@@ -1,0 +1,1479 @@
+<!doctype html>
+<html lang="en" data-textsize="1">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Our Family Tree — the Beck family's story in large, clear letters: the family chart, the crossing from Prussia in 1883, the family branches, pictures, and a timeline from the 1630s to today." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='20' r='15' fill='%231d5c38'/%3E%3Ccircle cx='16' cy='30' r='10' fill='%231d5c38'/%3E%3Ccircle cx='48' cy='30' r='10' fill='%231d5c38'/%3E%3Crect x='29' y='32' width='6' height='24' rx='2' fill='%237a4a21'/%3E%3C/svg%3E" />
+<title>Our Family Tree — The Beck Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbf7ef;
+    --surface:#ffffff;
+    --surface-2:#f1ead9;
+    --ink:#1c2a1e;
+    --ink-soft:#44543f;
+    --line:#c9bd9d;
+    --green:#1d5c38;
+    --green-deep:#123d25;
+    --green-soft:#e2edda;
+    --gold:#a8741a;
+    --gold-soft:#f8ecd2;
+    --focus:#0b5fff;
+    --radius:20px;
+  }
+  html[data-textsize="0"]{ font-size:18px; }
+  html[data-textsize="1"]{ font-size:20px; }
+  html[data-textsize="2"]{ font-size:23px; }
+  html[data-textsize="3"]{ font-size:26px; }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141a13;
+      --surface:#1f2a1e;
+      --surface-2:#2a3627;
+      --ink:#f2f5ec;
+      --ink-soft:#ccd6c2;
+      --line:#5a6b52;
+      --green:#8fd0a6;
+      --green-deep:#b7e3c6;
+      --green-soft:#2c4634;
+      --gold:#eec26e;
+      --gold-soft:#453a1e;
+      --focus:#8db8ff;
+    }
+  }
+  html.contrast{
+    --bg:#ffffff; --surface:#ffffff; --surface-2:#f0f0e6;
+    --ink:#000000; --ink-soft:#1c1c1c; --line:#44543f;
+    --green:#0b4d26; --green-deep:#063318; --green-soft:#d9ead9;
+    --gold:#7a5200; --gold-soft:#fff0c2;
+  }
+  @media (prefers-color-scheme: dark){
+    html.contrast{
+      --bg:#000000; --surface:#0a0a0a; --surface-2:#161616;
+      --ink:#ffffff; --ink-soft:#e8e8e8; --line:#9a9a9a;
+      --green:#8ff0b3; --green-deep:#c2ffd6; --green-soft:#12351f;
+      --gold:#ffd968; --gold-soft:#332a08;
+    }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Atkinson Hyperlegible", Verdana, Geneva, sans-serif;
+    font-size:1rem; line-height:1.55;
+    padding-bottom:calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  }
+  button, input{ font:inherit; }
+  button{ min-height:56px; cursor:pointer; }
+  :focus-visible{ outline:5px solid var(--focus); outline-offset:3px; border-radius:8px; }
+
+  .wrap{ max-width:1120px; margin:0 auto; padding:1rem 1rem 2rem; }
+
+  /* ---------- Welcome ---------- */
+  .welcome{ padding:1.2rem 0 .2rem; max-width:46rem; }
+  .welcome h1{
+    font-family:"Fraunces", Georgia, serif; font-weight:700;
+    font-size:2.7rem; line-height:1.08; margin:0 0 .5rem; color:var(--green-deep);
+  }
+  .welcome .tapline{ font-size:1.3rem; font-weight:700; margin:0 0 .6rem; }
+  .welcome p{ font-size:1.1rem; color:var(--ink-soft); margin:0; }
+  .welcome p strong{ color:var(--ink); }
+
+  /* ---------- Explore overview ---------- */
+  .explore{ margin-top:1.4rem; }
+  .explore h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .4rem; }
+  .explore p{ font-size:1.15rem; color:var(--ink-soft); margin:0 0 1rem; max-width:44rem; }
+  .explore-grid{ display:grid; gap:.8rem; }
+  @media (min-width:700px){ .explore-grid{ grid-template-columns:1fr 1fr; } }
+  .explore-btn{
+    display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
+    background:var(--surface); border:3px solid var(--green); border-radius:20px;
+    padding:1.1rem 1.2rem; color:var(--ink); text-decoration:none; min-height:84px; width:100%;
+  }
+  .explore-btn .eb-title{ font-weight:700; font-size:1.35rem; color:var(--green-deep); line-height:1.2; }
+  .explore-btn .eb-sub{ font-size:1.1rem; color:var(--ink-soft); }
+  a.explore-btn{ justify-content:center; }
+
+  /* ---------- Controls ---------- */
+  .controls{
+    background:var(--bg);
+    padding:.8rem 0 .5rem; margin-top:1rem;
+  }
+  .control-row{ display:flex; flex-wrap:wrap; gap:.6rem; }
+  .ctl-group{
+    display:flex; flex-wrap:wrap; gap:.5rem; align-items:center;
+    background:var(--surface); border:2px solid var(--line); border-radius:22px; padding:.45rem;
+  }
+  .ctl-label{ font-weight:700; padding:0 .3rem 0 .6rem; font-size:1rem; }
+  .pill{
+    border:3px solid var(--green); background:var(--surface); color:var(--green-deep);
+    border-radius:999px; padding:.55rem 1.15rem; font-weight:700; font-size:1.1rem;
+  }
+  .pill[aria-pressed="true"]{ background:var(--green); color:#fff; }
+  @media (prefers-color-scheme: dark){ .pill[aria-pressed="true"]{ color:#0c1a10; } }
+  html.contrast .pill[aria-pressed="true"]{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .pill[aria-pressed="true"]{ color:#000; } }
+  .pill[disabled]{ opacity:.4; cursor:default; }
+
+  .searchbar{ display:flex; gap:.6rem; margin-top:.7rem; flex-wrap:wrap; }
+  .searchbar label{ width:100%; font-weight:700; font-size:1.15rem; }
+  .searchbar input{
+    flex:1; min-width:220px; min-height:60px; font-size:1.15rem; padding:.6rem 1.1rem;
+    border:3px solid var(--line); border-radius:16px; background:var(--surface); color:var(--ink);
+  }
+  .searchbar input::placeholder{ color:var(--ink-soft); }
+  .find-btn{
+    border:3px solid var(--green); background:var(--green); color:#fff;
+    border-radius:16px; padding:.55rem 1.6rem; font-weight:700; font-size:1.15rem;
+  }
+  @media (prefers-color-scheme: dark){ .find-btn{ color:#0c1a10; } }
+  html.contrast .find-btn{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .find-btn{ color:#000; } }
+  .search-msg{ min-height:1.6em; font-size:1.1rem; font-weight:700; color:var(--green-deep); margin:.5rem .2rem 0; }
+
+  /* ---------- Chart ---------- */
+  .chart-head{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; justify-content:space-between; margin-top:.8rem; }
+  .chart-head h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0; }
+  .gen{ margin-top:1.3rem; }
+  .gen-label{
+    display:flex; align-items:center; gap:.7rem; margin:0 0 .7rem;
+    font-weight:700; font-size:1.2rem; color:var(--green-deep);
+  }
+  .gen-label::after{ content:""; flex:1; height:3px; background:var(--line); border-radius:2px; }
+  .connector{ width:4px; height:30px; background:var(--line); margin:.9rem auto 0; border-radius:2px; }
+  .gen-cards{ display:flex; flex-wrap:wrap; gap:.9rem; justify-content:center; }
+
+  .person{
+    text-align:left; width:330px; max-width:100%;
+    background:var(--surface); border:3px solid var(--line); border-radius:var(--radius);
+    padding:1rem 1.1rem; display:flex; gap:.9rem; align-items:flex-start; color:var(--ink);
+  }
+  .person:hover{ border-color:var(--green); }
+  .person.selected{ border-color:var(--gold); background:var(--gold-soft); box-shadow:0 0 0 3px var(--gold); }
+  .person.found{ border-color:var(--focus); box-shadow:0 0 0 5px var(--focus); }
+  .avatar{
+    flex:0 0 auto; width:64px; height:64px; border-radius:50%;
+    background:var(--green); color:#fff; display:flex; align-items:center; justify-content:center;
+    font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.5rem;
+  }
+  @media (prefers-color-scheme: dark){ .avatar{ color:#0c1a10; } }
+  html.contrast .avatar{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .avatar{ color:#000; } }
+  .avatar.female{ background:var(--gold); color:#2c1e00; }
+  .person .p-name{ font-weight:700; font-size:1.3rem; line-height:1.2; display:block; }
+  .person .p-dates{ font-size:1.05rem; color:var(--ink-soft); display:block; margin-top:.2rem; }
+  .person .p-rel{
+    display:inline-block; margin-top:.5rem; background:var(--green-soft); color:var(--green-deep);
+    font-weight:700; font-size:1rem; padding:.25rem .7rem; border-radius:999px;
+  }
+  .focus-note{
+    background:var(--gold-soft); border:2px solid var(--gold); border-radius:var(--radius);
+    padding:.9rem 1.1rem; font-size:1.1rem; margin-top:1rem;
+  }
+
+  /* ---------- Detail panel ---------- */
+  .detail{
+    background:var(--surface); border:4px solid var(--green); border-radius:var(--radius);
+    padding:1.4rem; margin-top:1.8rem;
+  }
+  .detail .d-avatar{
+    width:88px; height:88px; border-radius:50%; background:var(--green); color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:2rem; margin-bottom:.7rem;
+  }
+  @media (prefers-color-scheme: dark){ .detail .d-avatar{ color:#0c1a10; } }
+  html.contrast .detail .d-avatar{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .detail .d-avatar{ color:#000; } }
+  .detail .d-avatar.female{ background:var(--gold); color:#2c1e00; }
+  .detail h2{ font-family:"Fraunces", Georgia, serif; font-size:2rem; line-height:1.15; margin:0 0 .3rem; color:var(--green-deep); }
+  .detail .d-rel{ font-size:1.35rem; font-weight:700; margin:0 0 .6rem; }
+  .detail dl{ margin:0; }
+  .detail dt{ font-weight:700; font-size:1.05rem; color:var(--ink-soft); margin-top:1rem; }
+  .detail dd{ margin:.1rem 0 0; font-size:1.25rem; }
+  .detail .d-actions{ display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.4rem; }
+  .big-btn{
+    border:3px solid var(--green); border-radius:16px; padding:.7rem 1.5rem;
+    font-weight:700; font-size:1.2rem; background:var(--green); color:#fff;
+  }
+  @media (prefers-color-scheme: dark){ .big-btn{ color:#0c1a10; } }
+  html.contrast .big-btn{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .big-btn{ color:#000; } }
+  .big-btn.secondary{ background:var(--surface); color:var(--green-deep); }
+
+  /* ---------- List view ---------- */
+  .list-rows{ display:grid; gap:.7rem; margin-top:1rem; }
+  .list-row{
+    width:100%; text-align:left; display:flex; gap:1rem; align-items:center;
+    background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
+    padding:.9rem 1.1rem; color:var(--ink);
+  }
+  .list-row:hover{ border-color:var(--green); }
+  .list-row.selected{ border-color:var(--gold); background:var(--gold-soft); }
+  .list-row .avatar{ width:58px; height:58px; font-size:1.3rem; }
+  .list-row .lr-name{ font-weight:700; font-size:1.3rem; display:block; line-height:1.2; }
+  .list-row .lr-sub{ color:var(--ink-soft); font-size:1.05rem; display:block; margin-top:.15rem; }
+  .list-row .lr-arrow{ margin-left:auto; font-size:1.8rem; color:var(--green); font-weight:700; }
+
+  /* ---------- History navigation ---------- */
+  .hist-nav{ display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.1rem; }
+  .hist-nav a{
+    display:inline-flex; align-items:center; min-height:60px;
+    border:3px solid var(--gold); background:var(--gold-soft); color:var(--ink);
+    border-radius:999px; padding:.6rem 1.4rem; font-weight:700; font-size:1.2rem; text-decoration:none;
+  }
+
+  /* ---------- History sections ---------- */
+  .hist{ margin-top:2.8rem; }
+  .hist > h2{ font-family:"Fraunces", Georgia, serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .4rem; }
+  .hist > .lede{ font-size:1.2rem; color:var(--ink-soft); margin:0 0 1.2rem; max-width:44rem; }
+  .hist-card{
+    background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
+    padding:1.3rem; margin-bottom:1.2rem;
+  }
+  .hist-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.6rem; color:var(--green-deep); margin:0 0 .6rem; }
+  .hist-card p{ font-size:1.2rem; margin:0 0 .9rem; max-width:44rem; }
+  .hist-card p:last-child{ margin-bottom:0; }
+  .hist-card figure{ margin:0 0 1rem; }
+  .hist-card img{
+    width:100%; height:auto; display:block; border-radius:14px; border:2px solid var(--line);
+  }
+  .hist-card figcaption{ font-size:1.1rem; font-weight:700; margin-top:.55rem; }
+  @media (min-width:820px){
+    .hist-card.with-pic{ display:grid; grid-template-columns:1fr 1fr; gap:1.4rem; }
+    .hist-card.with-pic figure{ margin:0; }
+  }
+  .journey{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:stretch; margin-top:1rem; }
+  .journey .step{
+    flex:1 1 150px; background:var(--green-soft); border:2px solid var(--green); border-radius:16px;
+    padding:.9rem 1rem; text-align:center;
+  }
+  .journey .step .place{ font-weight:700; font-size:1.3rem; display:block; }
+  .journey .step .how{ font-size:1.05rem; color:var(--ink-soft); display:block; margin-top:.2rem; }
+  .journey .arrow{ align-self:center; font-size:1.8rem; font-weight:700; color:var(--gold); }
+  .timeline{ list-style:none; margin:0; padding:0; display:grid; gap:.7rem; }
+  .timeline li{
+    background:var(--surface); border:2px solid var(--line); border-radius:16px;
+    padding:1rem 1.2rem; font-size:1.2rem; display:flex; gap:1rem; align-items:baseline; flex-wrap:wrap;
+  }
+  .timeline .yr{ font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.5rem; color:var(--gold); min-width:5.2em; }
+  html.contrast .timeline .yr{ color:var(--gold); }
+
+  footer{ margin-top:2.4rem; border-top:2px solid var(--line); padding-top:1rem; font-size:1.05rem; color:var(--ink-soft); max-width:46rem; }
+
+  /* ---------- Site header & top navigation ---------- */
+  html{ scroll-behavior:smooth; }
+  .site-head{
+    background:var(--green-deep); color:#fff;
+    padding:1rem 1rem .9rem;
+  }
+  @media (prefers-color-scheme: dark){ .site-head{ color:#0c1a10; } }
+  html.contrast .site-head{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .site-head{ color:#000; } }
+  .site-head .head-in{ max-width:1120px; margin:0 auto; }
+  .site-title{
+    font-family:"Fraunces", Georgia, serif; font-weight:700;
+    font-size:2rem; line-height:1.1; margin:0;
+  }
+  .site-sub{ font-size:1.05rem; margin:.25rem 0 0; opacity:.92; }
+  .site-nav{ background:var(--surface); border-bottom:3px solid var(--green); }
+  .site-nav .nav-in{
+    max-width:1120px; margin:0 auto; padding:.55rem 1rem;
+    display:flex; flex-wrap:wrap; gap:.5rem;
+  }
+  .site-nav a, .site-nav button{
+    display:inline-flex; align-items:center; min-height:56px;
+    border:3px solid var(--green); background:var(--surface); color:var(--green-deep);
+    border-radius:999px; padding:.5rem 1.25rem; font-weight:700; font-size:1.15rem; text-decoration:none;
+  }
+  .site-nav a:hover, .site-nav button:hover{ background:var(--green-soft); }
+
+  /* ---------- Journey map ---------- */
+  .map-card{
+    background:var(--surface); border:3px solid var(--gold); border-radius:var(--radius);
+    padding:1.3rem; margin-bottom:1.2rem;
+  }
+  .map-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .8rem; }
+  .map-wrap{ position:relative; }
+  .map-wrap img{
+    width:100%; height:auto; display:block; border-radius:14px; border:2px solid var(--line);
+  }
+  .map-stop{
+    position:absolute; transform:translate(-50%,-50%);
+    background:var(--surface); border:3px solid var(--green); border-radius:14px;
+    padding:.3rem .6rem; text-align:center; line-height:1.15; max-width:34%;
+    box-shadow:0 2px 8px rgba(0,0,0,.25);
+  }
+  .map-stop .ms-name{ display:block; font-weight:700; font-size:1.05rem; color:var(--green-deep); }
+  .map-stop .ms-line{ display:block; font-size:.85rem; color:var(--ink-soft); }
+  @media (max-width:640px){
+    .map-stop{ padding:.2rem .4rem; border-width:2px; }
+    .map-stop .ms-name{ font-size:.8rem; }
+    .map-stop .ms-line{ display:none; }
+  }
+  .map-stops{ list-style:none; margin:1rem 0 0; padding:0; display:grid; gap:.5rem; }
+  @media (min-width:820px){ .map-stops{ grid-template-columns:1fr 1fr 1fr; } }
+  .map-stops li{
+    background:var(--green-soft); border:2px solid var(--green); border-radius:14px;
+    padding:.7rem .9rem; font-size:1.1rem;
+  }
+  .map-stops .ms-place{ font-weight:700; font-size:1.25rem; display:block; color:var(--green-deep); }
+
+  /* ---------- Photo credits ---------- */
+  .credit{ display:block; font-size:.95rem; font-weight:400; color:var(--ink-soft); margin-top:.2rem; }
+
+  /* ---------- Pictures gallery ---------- */
+  .gallery-grid{ display:grid; gap:1rem; }
+  @media (min-width:700px){ .gallery-grid{ grid-template-columns:1fr 1fr; } }
+  @media (min-width:1000px){ .gallery-grid{ grid-template-columns:1fr 1fr 1fr; } }
+  .gal-item{
+    background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
+    padding:.8rem; text-align:left; color:var(--ink); width:100%;
+  }
+  .gal-item:hover{ border-color:var(--green); }
+  .gal-item img{ width:100%; height:auto; display:block; border-radius:12px; border:2px solid var(--line); }
+  .gal-item .gal-cap{ display:block; font-size:1.1rem; font-weight:700; margin-top:.55rem; }
+  .gal-item .gal-open{ display:block; font-size:1rem; color:var(--green-deep); font-weight:700; margin-top:.25rem; }
+
+  /* ---------- Lightbox ---------- */
+  .lightbox{
+    position:fixed; inset:0; z-index:100; background:rgba(10,14,10,.94);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:1rem 1rem calc(1rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  }
+  .lightbox img{
+    max-width:100%; max-height:62vh; width:auto; height:auto;
+    border-radius:12px; border:3px solid #fff; background:#fff;
+  }
+  .lightbox .lb-cap{
+    color:#fff; font-size:1.25rem; font-weight:700; text-align:center;
+    margin:.9rem 0 0; max-width:46rem;
+  }
+  .lightbox .lb-count{ color:#fff; font-size:1.05rem; margin:.3rem 0 0; }
+  .lb-row{ display:flex; flex-wrap:wrap; gap:.7rem; justify-content:center; margin-top:1rem; }
+  .lb-btn{
+    border:3px solid #fff; background:#fff; color:#123d25;
+    border-radius:999px; padding:.6rem 1.7rem; font-weight:700; font-size:1.2rem; min-height:60px;
+  }
+  .lb-btn.ghost{ background:transparent; color:#fff; }
+
+  /* ---------- Family branches ---------- */
+  .branch-grid{ display:grid; gap:.8rem; }
+  @media (min-width:700px){ .branch-grid{ grid-template-columns:1fr 1fr; } }
+  .branch-btn{
+    display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
+    background:var(--surface); border:3px solid var(--green); border-radius:20px;
+    padding:1.1rem 1.2rem; color:var(--ink); min-height:84px; width:100%;
+  }
+  .branch-btn .bb-title{ font-weight:700; font-size:1.35rem; color:var(--green-deep); line-height:1.2; }
+  .branch-btn .bb-sub{ font-size:1.1rem; color:var(--ink-soft); }
+  .branch-page{
+    background:var(--surface); border:3px solid var(--green); border-radius:var(--radius);
+    padding:1.4rem; margin-top:1.4rem;
+  }
+  .branch-page h3{ font-family:"Fraunces", Georgia, serif; font-size:1.9rem; color:var(--green-deep); margin:0 0 .8rem; }
+  .branch-page h4{
+    font-family:"Fraunces", Georgia, serif; font-size:1.4rem; color:var(--gold);
+    margin:1.3rem 0 .4rem;
+  }
+  html.contrast .branch-page h4{ color:var(--gold); }
+  .branch-page p{ font-size:1.2rem; margin:0 0 .8rem; max-width:44rem; }
+  .branch-page figure{ margin:0 0 1rem; }
+  .branch-page figure img{
+    width:100%; height:auto; display:block; border-radius:14px; border:2px solid var(--line);
+  }
+  @media (min-width:820px){ .branch-page figure{ max-width:560px; } }
+  .branch-page figcaption{ font-size:1.1rem; font-weight:700; margin-top:.55rem; }
+  .story-tag{
+    display:inline-block; background:var(--gold-soft); border:2px solid var(--gold);
+    color:var(--ink); font-weight:700; font-size:1rem;
+    padding:.15rem .7rem; border-radius:999px; margin-bottom:.4rem;
+  }
+
+  /* ---------- Timeline thumbnails ---------- */
+  .timeline li{ align-items:center; }
+  .timeline .thumb{
+    width:96px; height:72px; object-fit:cover; flex:0 0 auto;
+    border-radius:10px; border:2px solid var(--line);
+  }
+
+  /* ---------- Gentle transitions ---------- */
+  .person, .list-row, .explore-btn, .branch-btn, .gal-item, .pill{ transition:border-color .18s ease, background-color .18s ease; }
+  section{ scroll-margin-top:1rem; }
+
+  /* ---------- Print ---------- */
+  @media print{
+    .backbar, .controls, .hist-nav, .site-nav, .explore, .lightbox, .branch-back-row{ display:none !important; }
+    body{ padding-bottom:0; background:#fff; color:#000; }
+    .branch-panel.hidden{ display:block !important; }
+    .hist-card, .branch-page, .map-card{ break-inside:avoid; border-color:#666; }
+    .timeline li, .person, .list-row{ break-inside:avoid; }
+    a{ color:#000; text-decoration:none; }
+  }
+
+  /* ---------- Always-visible Back to start bar ---------- */
+  .backbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    background:var(--surface); border-top:3px solid var(--green);
+    padding:.6rem 1rem calc(.6rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+    display:flex; justify-content:center;
+  }
+  .backbar button{
+    border:3px solid var(--green); background:var(--green); color:#fff;
+    border-radius:999px; padding:.6rem 2.2rem; font-weight:700; font-size:1.25rem; min-height:60px;
+  }
+  @media (prefers-color-scheme: dark){ .backbar button{ color:#0c1a10; } }
+  html.contrast .backbar button{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .backbar button{ color:#000; } }
+
+  .hidden{ display:none !important; }
+  @media (max-width:560px){
+    .welcome h1{ font-size:2.2rem; }
+    .person{ width:100%; }
+  }
+  @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } html{ scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-in">
+    <p class="site-title">Our Family Tree</p>
+    <p class="site-sub">The Beck family story — from Prussia and Holland to Ohio, California, and Florida — told in big, clear letters.</p>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Main parts of this page">
+  <div class="nav-in">
+    <button type="button" id="navChartBtn">Family Chart</button>
+    <a href="#our-story">Our Story</a>
+    <a href="#branches">The Branches</a>
+    <a href="#pictures">Pictures</a>
+    <a href="#timeline">Timeline</a>
+    <button type="button" id="navListBtn">Family List</button>
+  </div>
+</nav>
+<div class="wrap">
+
+  <section class="welcome" id="start">
+    <h1>Welcome to the family</h1>
+    <p class="tapline">Welcome! This is the story of the whole Beck family.</p>
+    <p>Here you can explore everyone in the family — from the earliest grandparents, through <strong>Helen and Phillip</strong> and their sons, down to the grandchildren and great-grandchildren alive today. Helen, born in 1936, is the family's eldest generation and is easy to find in the chart below. Everything is written in large, clear letters. Tap any name to see more about that person.</p>
+  </section>
+
+  <section class="explore" aria-label="Explore the family tree">
+    <h2>Where would you like to start?</h2>
+    <p>Tap a big button to go straight to that part. You can come back here any time with the “Back to start” button at the bottom.</p>
+    <div class="explore-grid">
+      <button class="explore-btn" id="exploreMainBtn" type="button"><span class="eb-title">Helen and Phillip's family</span><span class="eb-sub">See Helen, Phillip, their sons and everyone who came after them</span></button>
+      <button class="explore-btn" id="exploreChartBtn" type="button"><span class="eb-title">The whole family chart</span><span class="eb-sub">See all generations together, from the earliest grandparents to today</span></button>
+      <a class="explore-btn" href="#our-story"><span class="eb-title">Our family history</span><span class="eb-sub">Our Story, The Crossing, The Old Country, and more</span></a>
+      <a class="explore-btn" href="#branches"><span class="eb-title">Family branches</span><span class="eb-sub">Every branch of the family — where they came from and how they got to America</span></a>
+      <a class="explore-btn" href="#pictures"><span class="eb-title">Pictures</span><span class="eb-sub">All the pictures in one place — the ship, the old towns, the maps, and more</span></a>
+      <button class="explore-btn" id="exploreListBtn" type="button"><span class="eb-title">Family list, A to Z</span><span class="eb-sub">Every person in alphabetical order — easy to find a name</span></button>
+      <button class="explore-btn" id="exploreSearchBtn" type="button"><span class="eb-title">Find a person</span><span class="eb-sub">Type a first name to find someone quickly</span></button>
+      <a class="explore-btn" href="#timeline"><span class="eb-title">Timeline</span><span class="eb-sub">The family's story, year by year, from the 1630s to today</span></a>
+    </div>
+  </section>
+
+  <div class="controls">
+    <div class="control-row">
+      <div class="ctl-group" role="group" aria-label="Letter size">
+        <span class="ctl-label">Letters</span>
+        <button class="pill" id="biggerBtn">Bigger letters</button>
+        <button class="pill" id="smallerBtn">Smaller letters</button>
+      </div>
+      <div class="ctl-group" role="group" aria-label="Reading contrast">
+        <span class="ctl-label">Reading</span>
+        <button class="pill" id="contrastBtn" aria-pressed="false">Extra contrast</button>
+      </div>
+      <div class="ctl-group" role="group" aria-label="Choose a view">
+        <span class="ctl-label">View</span>
+        <button class="pill" id="chartViewBtn" aria-pressed="true">Family chart</button>
+        <button class="pill" id="listViewBtn" aria-pressed="false">Family list</button>
+      </div>
+    </div>
+    <div class="searchbar">
+      <label for="search">Find a family member</label>
+      <input id="search" type="search" placeholder="Type a first name — try Trevor or Apollo" autocomplete="off">
+      <button class="find-btn" id="findBtn">Find</button>
+    </div>
+    <p class="search-msg" id="searchMsg" role="status" aria-live="polite"></p>
+  </div>
+
+  <nav class="hist-nav" aria-label="Parts of our family history">
+    <a href="#our-story">Our Story</a>
+    <a href="#old-country">The Old Country</a>
+    <a href="#the-crossing">The Crossing</a>
+    <a href="#ohio-california">Ohio &amp; California</a>
+    <a href="#even-earlier">Even Earlier</a>
+    <a href="#branches">Family Branches</a>
+    <a href="#pictures">Pictures</a>
+    <a href="#timeline">Timeline</a>
+  </nav>
+
+  <main id="chartView">
+    <div class="chart-head">
+      <h2 id="chartTitle">The whole family</h2>
+    </div>
+    <div id="focusNote" class="focus-note hidden"></div>
+    <div id="chart"></div>
+  </main>
+
+  <main id="listView" class="hidden">
+    <div class="chart-head">
+      <h2>Everyone in the family, A to Z</h2>
+    </div>
+    <div class="list-rows" id="listRows"></div>
+  </main>
+
+  <aside class="detail" id="detail" aria-live="polite" aria-label="About the person you tapped"></aside>
+
+  <section class="hist" id="our-story">
+    <h2>Our Story</h2>
+    <p class="lede">How our family crossed an ocean and a continent to become the family on this page.</p>
+    <div class="map-card">
+      <h3>The family's journey, on one map</h3>
+      <figure style="margin:0">
+        <div class="map-wrap">
+          <img src="assets/img-01.jpg" alt="An illustrated map showing the family's journey: from the towns of Prussia to the port of Hamburg, across the Atlantic Ocean by steamship to New York, then west to Ohio and California, and finally down to Florida">
+          <span class="map-stop" style="left:74%;top:8%"><span class="ms-name">PRUSSIA</span><span class="ms-line">Königsberg &amp; Kolmar — where Gustav and Rosa began</span></span>
+          <span class="map-stop" style="left:59%;top:35%"><span class="ms-name">HAMBURG</span><span class="ms-line">the great port they sailed from</span></span>
+          <span class="map-stop" style="left:35%;top:28%"><span class="ms-name">NEW YORK</span><span class="ms-line">arrived February 19, 1883</span></span>
+          <span class="map-stop" style="left:23%;top:56%"><span class="ms-name">OHIO</span><span class="ms-line">the family's first American home</span></span>
+          <span class="map-stop" style="left:13%;top:59%"><span class="ms-name">CALIFORNIA</span><span class="ms-line">where Helen and Phillip raised their sons</span></span>
+          <span class="map-stop" style="left:40%;top:84%"><span class="ms-name">FLORIDA</span><span class="ms-line">where Apollo and Rocco live today</span></span>
+        </div>
+        <figcaption style="font-size:1.1rem;font-weight:700;margin-top:.55rem">Follow the red dashed line — that is the road our family traveled, from Prussia all the way to Florida.<span class="credit">An illustrated map drawn for this family page.</span></figcaption>
+      </figure>
+      <ul class="map-stops">
+        <li><span class="ms-place">1. Prussia</span>Königsberg and Kolmar, the towns Gustav and Rosa came from — in Poland today.</li>
+        <li><span class="ms-place">2. Hamburg</span>The great German port. The family boarded the ship Silesia here on January 31, 1883.</li>
+        <li><span class="ms-place">3. New York</span>Across the Atlantic Ocean — about two weeks at sea — arriving February 19, 1883.</li>
+        <li><span class="ms-place">4. Ohio</span>The family's first home in America. Charles Beck was born in Dennison, Ohio, in 1886.</li>
+        <li><span class="ms-place">5. California</span>Helen was born in Dinuba in 1936, and she and Phillip raised their three sons in California.</li>
+        <li><span class="ms-place">6. Florida</span>The newest chapter — Helen's great-grandsons Apollo and Rocco live in Florida today.</li>
+      </ul>
+    </div>
+    <div class="hist-card">
+      <p>The Boeck family came from Prussia, in what is now Poland. Gustav and Rosa Boeck sailed from Hamburg and arrived in New York on <strong>February 19, 1883</strong>, aboard the ship <strong>Silesia</strong>, and settled in Ohio. Their son Charles was the father of Phillip.</p>
+      <p>Helen's own family, the Browns and the McClains, came through Kansas and Arkansas to California, where Helen was born in Dinuba in 1936. The McClains were a Kansas family who lived for a few years in Benton County, Arkansas, around the time Ruby was born there in 1915, before returning to Kansas.</p>
+      <p>Helen and Phillip raised their three sons in California, and the family now reaches all the way to Florida, where her great-grandsons Apollo and Rocco live.</p>
+      <div class="journey" aria-label="The family's journey">
+        <div class="step"><span class="place">Prussia</span><span class="how">where Gustav and Rosa began</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="step"><span class="place">Hamburg</span><span class="how">the great port they sailed from</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="step"><span class="place">New York</span><span class="how">aboard the Silesia, 1883</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="step"><span class="place">Ohio</span><span class="how">the family's first American home</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="step"><span class="place">California</span><span class="how">where Helen and Phillip raised their sons</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="step"><span class="place">Florida</span><span class="how">where Apollo and Rocco live today</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hist" id="the-crossing">
+    <h2>The Crossing, 1883</h2>
+    <p class="lede">The journey that brought the Becks to America.</p>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-02.jpg" alt="An old engraving of German families boarding a steamship at Hamburg, carrying bundles and baskets up the gangway">
+        <figcaption>German families boarding a steamship at Hamburg, as artists drew it in the 1880s.</figcaption>
+      </figure>
+      <div>
+        <h3>Leaving Hamburg</h3>
+        <p>Gustav and Rosa Boeck left Hamburg on <strong>January 31, 1883</strong>, and reached New York on <strong>February 19</strong>, aboard the steamship <strong>Silesia</strong>.</p>
+        <p>Hamburg was Europe's great emigrant port. Most families traveled in steerage, down in the lower decks, for about two weeks at sea.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-03.jpg" alt="A colored engraving from 1874 of German emigrants at the Hamburg docks, carrying bundles and trunks up the gangway of a big steamship">
+        <figcaption>German emigrants boarding a Hamburg steamship in 1874, in a colored engraving of the time.<span class="credit">Engraving, 1874.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Waiting at the Hamburg docks</h3>
+        <p>Before a ship sailed, the docks at Hamburg were crowded with families and everything they owned — trunks, baskets, and bundles tied up in cloth.</p>
+        <p>Families waited for their names to be called, then climbed the steep gangway to the ship. For many, it was the last time they would ever see Germany.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-04.jpg" alt="An old photograph of the steamship Silesia, a long black ship with two masts and one smokestack">
+        <figcaption>The steamship Silesia — the very ship Gustav and Rosa sailed on in 1883.</figcaption>
+      </figure>
+      <div>
+        <h3>The ship Silesia</h3>
+        <p>The Silesia belonged to the Hamburg-America Line. She carried a smokestack and two masts, so she could travel by steam and by sail.</p>
+        <p>Think of Gustav and Rosa standing at her rail in February 1883, watching America come into view.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-05.jpg" alt="A painting from 1886 of emigrant passengers on the deck of a steamship, sitting and standing around the big air funnels of the ship">
+        <figcaption>Emigrants on deck during the crossing, painted in 1886 — the steerage passengers came up for fresh air whenever the weather allowed.<span class="credit">Painting: “Coming South” by Tom Roberts, 1886.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Life on board, in steerage</h3>
+        <p>Steerage was the cheapest way to cross. Families slept in bunks in the lower decks and spent their days on deck when the weather was kind.</p>
+        <p>The crossing took about two weeks. Passengers passed the time talking, mending clothes, watching the sea, and dreaming about the new country.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-06.jpg" alt="An old engraving of Castle Garden in New York, the round building where arriving emigrants were welcomed">
+        <figcaption>Castle Garden in New York, where new arrivals were welcomed in 1883.</figcaption>
+      </figure>
+      <div>
+        <h3>Arriving at Castle Garden</h3>
+        <p>In 1883, new arrivals in New York were processed at <strong>Castle Garden</strong>, because Ellis Island did not open until 1892.</p>
+        <p>From New York, the family made their way to Ohio and settled there. Their daughter Frieda had been born in Germany in 1881, and their son Walter was born in Ohio in 1885 — so Ohio is where the family's American story begins.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-07.jpg" alt="An old Hamburg-American Line poster showing a great steamship in Hamburg harbor, with the words Hamburg, Germany's biggest seaport">
+        <figcaption>An advertisement for the Hamburg-American Line — the company whose ship, the Silesia, carried Gustav and Rosa to America.<span class="credit">Hamburg-American Line poster.</span></figcaption>
+      </figure>
+      <div>
+        <h3>The Hamburg-America Line</h3>
+        <p>The Silesia's company was the Hamburg-America Line, the biggest shipping company in Germany. Its posters and advertisements promised a safe, steady crossing to the New World.</p>
+        <p>Over the years, its ships carried hundreds of thousands of emigrants across the Atlantic — our family among them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hist" id="old-country">
+    <h2>The Old Country</h2>
+    <p class="lede">The Prussian towns Gustav and Rosa came from. Prussia is gone from the map now — those towns are in Poland today.</p>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-08.jpg" alt="An old picture of Königsberg Cathedral, a tall brick church with a clock tower">
+        <figcaption>Königsberg Cathedral, in the city where Gustav was baptized in 1853.</figcaption>
+      </figure>
+      <div>
+        <h3>Königsberg, where Gustav was born</h3>
+        <p>Gustav was baptized in Königsberg in <strong>October 1853</strong>. It was a Baltic port city in East Prussia, famous as the home of the philosopher Immanuel Kant.</p>
+        <p>Today the city has a new name and a new country: it is Kaliningrad, in Russia.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-09.jpg" alt="An old postcard of the market square in Kolmar, with shops and the Central Hotel">
+        <figcaption>An old postcard of the market square in Kolmar, Rosa's home town.</figcaption>
+      </figure>
+      <div>
+        <h3>Kolmar, Rosa's home</h3>
+        <p>Rosa Mittelstaedt was baptized in Kolmar, in the province of Posen, in <strong>April 1843</strong>.</p>
+        <p>She and Gustav married in 1879 in nearby Schneidemühl. Both towns were then in Prussia, and both are now in Poland — Kolmar is called Chodzież, and Schneidemühl is called Piła.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-10.webp" alt="An artist's picture of a Prussian railway station in the 1880s, with a steam train arriving and travelers carrying suitcases">
+        <figcaption>An artist's picture of a Prussian railway town like Schneidemühl, where Gustav and Rosa married in 1879.</figcaption>
+      </figure>
+      <div>
+        <h3>Schneidemühl, where they married</h3>
+        <p>Schneidemühl was a railway town, busy with trains coming and going. It was a fitting place for two young people to begin a life that would soon carry them across the ocean.</p>
+        <p>Four years after their wedding, Gustav and Rosa were on a ship to America.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-11.jpg" alt="An old postcard of Sanssouci Palace in Potsdam, with its terraced gardens and long stairway">
+        <figcaption>An old postcard of Sanssouci Palace in Potsdam — the family's last home before sailing.<span class="credit">Period postcard.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Potsdam, the last home</h3>
+        <p>When Gustav sailed in 1883, his papers named <strong>Potsdam</strong> as his last home. Potsdam, near Berlin, was famous for Sanssouci, the palace of the Prussian kings.</p>
+        <p>From Potsdam, Gustav and Rosa traveled to Hamburg and boarded the Silesia — leaving the old country behind for good.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-12.jpg" alt="A map of Prussia and the German Empire printed in the 1880s, showing East Prussia, Posen, and the Baltic Sea">
+        <figcaption>A map of Prussia printed in the 1880s — the world Gustav and Rosa left behind.</figcaption>
+      </figure>
+      <div>
+        <h3>Prussia on the map</h3>
+        <p>On this old map you can find the family's whole old world: Königsberg in East Prussia, near the Baltic Sea, and Kolmar and Schneidemühl in Posen, to the south-west.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-13.jpg" alt="A painting from the 1800s of Prussian farm families gathering the grain harvest, with sheaves of wheat standing in a wide field and a windmill in the distance">
+        <figcaption>Gathering the grain harvest in the old country, painted in the 1800s — the farming life most Prussian families knew.<span class="credit">Painting: Adolf Heinrich Lier, 1800s.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Farming in the old country</h3>
+        <p>Most families in Prussia lived from the land. The year's great work was the grain harvest, when everyone — grandparents and children alike — went out to the fields.</p>
+        <p>It was a hard life, and one reason so many families dreamed of farmland of their own in America.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hist" id="ohio-california">
+    <h2>Ohio &amp; California</h2>
+    <p class="lede">The places where the family put down roots in America — Ohio and California, and the Kansas and Arkansas stops on Helen's side.</p>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-14.jpg" alt="The old railroad depot at Dennison, Ohio, a long brick station building beside the tracks">
+        <figcaption>The old railroad depot at Dennison, Ohio, the family's railroad town.</figcaption>
+      </figure>
+      <div>
+        <h3>Dennison, Ohio</h3>
+        <p>The family lived in Dennison, a railroad town in Tuscarawas County, Ohio. Charles — Phillip's father — was born there in 1886, and Rosa died there in 1923.</p>
+        <p>Gustav lived to a good age, and died in Elyria, Ohio, in 1931 — the same year his grandson Phillip was born there.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-15.jpg" alt="An old postcard looking down Main Street in Elyria, Ohio, with shops, early cars, and the Capitol theater">
+        <figcaption>An old postcard of Main Street in Elyria, Ohio — where Phillip was born in 1931.<span class="credit">Period postcard.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Elyria, Ohio</h3>
+        <p>Gustav spent his last years in Elyria, in northern Ohio, and died there in 1931. That same year, his grandson Phillip — Helen's husband — was born in Elyria.</p>
+        <p>Phillip later went west to California, where he and Helen raised their family.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-16.jpg" alt="An old postcard of a melon harvest at Dinuba, California, with melons spread across a wide field">
+        <figcaption>An old postcard of the melon harvest at Dinuba, California, where Helen was born.</figcaption>
+      </figure>
+      <div>
+        <h3>Dinuba, California — Helen's side</h3>
+        <p>Helen was born in Dinuba, California, in 1936, in the farming country of the San Joaquin Valley.</p>
+        <p>Her father was born in Emporia, Kansas, and her mother in Cave Springs, Arkansas. Like so many families, the Browns and McClains came west, and California became home.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-17.jpg" alt="An old postcard of Commercial Street in Emporia, Kansas, with brick shops and horse-drawn carriages">
+        <figcaption>An old postcard of Commercial Street in Emporia, Kansas — where Helen's father was born in 1912.<span class="credit">Period postcard.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Emporia, Kansas</h3>
+        <p>Helen's father, John Edgar Brown, was born in Emporia, Kansas, in 1912. His own father, Edgar Brown, had come to Kansas from Illinois, and Emporia was the Browns' Kansas home.</p>
+        <p>Helen's grandparents on her mother's side were Kansas farming people too, in Linn County.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-18.jpg" alt="A wide old photograph of the Monte Ne resort hotel in Benton County, Arkansas, with early cars and people on horseback in front">
+        <figcaption>The Monte Ne resort in Benton County, Arkansas, in the 1920s — the county where Ruby was born in 1915.<span class="credit">Photograph: Encyclopedia of Arkansas.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Cave Springs &amp; Benton County, Arkansas</h3>
+        <p>Helen's mother, Ruby McClain, was born in Cave Springs, in Benton County, Arkansas, in 1915. The McClains were a Kansas family who lived in Arkansas for a few years before returning to Kansas.</p>
+        <p>Benton County, in the Ozark hills of northwest Arkansas, was farming country — apples, timber, and small towns like Cave Springs.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-19.jpg" alt="An old photograph of haymaking in the San Joaquin Valley of California, with horse-drawn wagons and workers in a wide alfalfa field">
+        <figcaption>Haymaking in California's San Joaquin Valley in the old days — the farming valley where Helen was born.<span class="credit">Period photograph.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Farming in the San Joaquin Valley</h3>
+        <p>Dinuba sits in the San Joaquin Valley, California's great farming valley. When Helen was born there in 1936, the valley was already famous for grapes, melons, and orchards.</p>
+        <p>Generations of families — including ours — came to the valley to work the land and make a new home.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hist" id="even-earlier">
+    <h2>Even Earlier</h2>
+    <p class="lede">Two more journeys, from long before Gustav and Rosa — other branches of the family reached America much earlier.</p>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-20.jpg" alt="An old picture of Palatine families from Germany gathered by sailing ships, setting out for America">
+        <figcaption>Palatine families from Germany setting out for America in the 1700s.</figcaption>
+      </figure>
+      <div>
+        <h3>An earlier arrival, 1770</h3>
+        <p>More than a hundred years before the Silesia, another ancestor from Germany made the crossing. Johan Valentin Franc reached Philadelphia aboard the ship <strong>Sally</strong> in <strong>October 1770</strong>, at just 16 years old.</p>
+        <p>He was one of the Palatine Germans who settled in Lancaster County, Pennsylvania.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-20.jpg" alt="An old engraving of Palatine emigrants from Germany on the deck of a sailing ship, with more sailing ships on the sea behind them">
+        <figcaption>Palatine emigrants aboard a sailing ship in the 1700s — the kind of ship that carried Valentin Franc to Philadelphia in 1770.<span class="credit">Period engraving.</span></figcaption>
+      </figure>
+      <div>
+        <h3>The ships of the 1700s</h3>
+        <p>A hundred years before steamships, emigrants crossed the ocean under sail. The voyage could take two months or more, in crowded ships at the mercy of the wind.</p>
+        <p>Valentin Franc made that crossing in 1770, at only 16 years old.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-21.jpg" alt="An old photograph of a Lancaster County, Pennsylvania farm, with a big white barn, cattle in the yard, and horses by the fence">
+        <figcaption>An old photograph of a farm in Lancaster County, Pennsylvania — where Valentin Franc settled after 1770.<span class="credit">Photograph: Alfred Eisenstaedt.</span></figcaption>
+      </figure>
+      <div>
+        <h3>Lancaster County, Pennsylvania</h3>
+        <p>Valentin Franc settled in Lancaster County, the rich farming country of Pennsylvania. German families — the “Pennsylvania Dutch” — made it some of the finest farmland in America.</p>
+        <p>Franc's descendants carried the name Frank as the family spread across the new country.</p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img src="assets/img-22.jpg" alt="A painting of New Amsterdam in the 1600s, a small Dutch town with gabled houses and sailing ships in the harbor">
+        <figcaption>New Amsterdam, the Dutch town that became New York, in the 1600s.</figcaption>
+      </figure>
+      <div>
+        <h3>The Dutch line, the 1600s</h3>
+        <p>The earliest of all: Phillip's Ryerson ancestors came from Amsterdam to New Netherland — the Dutch colony at Brooklyn — in the 1600s.</p>
+        <p>They were among the earliest settlers of what became New York.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hist" id="branches">
+    <h2>Family Branches</h2>
+    <p class="lede">Our family is made of many families. Tap a name to read that branch's story — where they came from, how they got to America, and a few of their people. Where the old records do not tell us something, we say so plainly.</p>
+    <div class="branch-grid" id="branchGrid">
+      <button class="branch-btn" type="button" data-branch="beck"><span class="bb-title">Beck / Boeck</span><span class="bb-sub">From Prussia, 1883 — Phillip's family</span></button>
+      <button class="branch-btn" type="button" data-branch="ryerson"><span class="bb-title">Ryerson</span><span class="bb-sub">From Holland in the 1600s — among New York's first settlers</span></button>
+      <button class="branch-btn" type="button" data-branch="mitchell"><span class="bb-title">Mitchell &amp; Place</span><span class="bb-sub">English colonial families of New England</span></button>
+      <button class="branch-btn" type="button" data-branch="brown"><span class="bb-title">Brown</span><span class="bb-sub">Through Kentucky and Illinois to Kansas — Helen's father's family</span></button>
+      <button class="branch-btn" type="button" data-branch="mcclain"><span class="bb-title">McClain</span><span class="bb-sub">From Kentucky to Kansas — Helen's mother's family</span></button>
+      <button class="branch-btn" type="button" data-branch="givens"><span class="bb-title">Givens</span><span class="bb-sub">Pioneers of Missouri — Helen's grandmother's family</span></button>
+      <button class="branch-btn" type="button" data-branch="cochran"><span class="bb-title">Cochran</span><span class="bb-sub">From South Carolina to Mississippi — Trevor's mother's family</span></button>
+      <button class="branch-btn" type="button" data-branch="brewer"><span class="bb-title">Brewer &amp; Ball</span><span class="bb-sub">Mississippi families — a Civil War soldier and an early immigrant</span></button>
+      <button class="branch-btn" type="button" data-branch="mcinnis"><span class="bb-title">McInnis &amp; McIntosh</span><span class="bb-sub">From Scotland to Mississippi</span></button>
+      <button class="branch-btn" type="button" data-branch="franc"><span class="bb-title">Franc / Frank</span><span class="bb-sub">From Germany in 1770 — a boy of 16, alone</span></button>
+      <button class="branch-btn" type="button" data-branch="duarte"><span class="bb-title">Duarte</span><span class="bb-sub">From Baja California, Mexico — Sara's father's family</span></button>
+      <button class="branch-btn" type="button" data-branch="tovar"><span class="bb-title">Tovar, Loredo &amp; Soto</span><span class="bb-sub">From San Luis Potosí and the Texas border country — Sara's mother's families</span></button>
+    </div>
+
+    <article class="branch-page branch-panel hidden" id="branch-beck">
+      <h3>Beck / Boeck — from Prussia</h3>
+      <figure>
+        <img src="assets/img-04.jpg" alt="An old photograph of the steamship Silesia, the ship that carried Gustav and Rosa Boeck to America">
+        <figcaption>The steamship Silesia, which carried Gustav and Rosa to New York in 1883.</figcaption>
+      </figure>
+      <h4>Where they came from</h4>
+      <p>The Boeck family came from Prussia, in what is now Poland. Gustav was baptized in Königsberg in East Prussia in 1853. Rosa Mittelstaedt came from Kolmar in Posen. They married in Schneidemühl in 1879, and Gustav's last home before sailing was Potsdam.</p>
+      <h4>How they got to America</h4>
+      <p>Gustav and Rosa sailed from Hamburg on January 31, 1883, and arrived in New York on February 19, aboard the steamship Silesia. Their whole journey is told in its own part of this page:</p>
+      <p><a class="big-btn" href="#the-crossing" style="display:inline-block;text-decoration:none">Read The Crossing, 1883</a></p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Gustav and Rosa's crossing.</strong> They left everything they knew with a baby daughter, Frieda, born in Germany in 1881. In America they settled in Ohio, where their son Charles was born in Dennison in 1886. Gustav died in Elyria, Ohio, in 1931; Rosa had died in Dennison in 1923.</p>
+      <p><strong>Phillip and Helen.</strong> Gustav's grandson Phillip was born in Elyria in 1931 and went west to California. There he and Helen raised their three sons — James, Donald, and Timothy. Phillip died in 2024, and Helen, born in 1936, is the family's eldest today.</p>
+      <p><strong>Trevor.</strong> Phillip and Helen's grandson Trevor served in the United States Navy aboard the aircraft carrier USS Ronald Reagan. He is an electrical engineer, and he and his wife Sara now live in Florida, where their sons Apollo and Rocco were born — the family's newest chapter, clear across the continent from Prussia.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-ryerson">
+      <h3>Ryerson — from Holland</h3>
+      <figure>
+        <img src="assets/img-22.jpg" alt="A painting of New Amsterdam in the 1600s, the Dutch town that became New York">
+        <figcaption>New Amsterdam, the Dutch town that became New York.</figcaption>
+      </figure>
+      <h4>Where they came from</h4>
+      <p>The Ryersons were a Dutch family from Amsterdam, in Holland.</p>
+      <h4>How they got to America</h4>
+      <p>The Ryersons reached New Netherland — the Dutch colony at Brooklyn — in the 1600s. They were among the earliest settlers of what became New York. Later generations lived in New Jersey, and then in Ohio.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Catherine Ryerson</strong> was born in Ohio in 1865. She married Freeman Mitchell, and their daughter Cornelia married Charles Beck — which is how this old Dutch family joined the Becks. George M. Ryerson, Catherine's father, had been born in New Jersey in 1821, and her mother Hannah had come from England.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-mitchell">
+      <h3>Mitchell &amp; Place — from England</h3>
+      <h4>Where they came from</h4>
+      <p>The Mitchells and the Places were English families who settled in colonial New England, in the early days of America.</p>
+      <h4>How they got to America</h4>
+      <p>How these families first crossed the ocean is not recorded in our family's documents. The records we have pick them up in America, and by the 1800s they were living in Ohio.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Elias Beach Mitchell</strong> was born in North Fairfield, Ohio, in 1839, and lived a long life, dying in 1925. His son Freeman married Catherine Ryerson, and their daughter Cornelia — Phillip's mother — was born in North Fairfield in 1900.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-brown">
+      <h3>Brown — through Kentucky and Illinois</h3>
+      <figure>
+        <img src="assets/img-17.jpg" alt="An old postcard of Commercial Street in Emporia, Kansas, where Edgar Brown died in 1932">
+        <figcaption>Emporia, Kansas, where Edgar Brown spent his last years.</figcaption>
+      </figure>
+      <h4>Where they came from</h4>
+      <p>The Browns are Helen's father's family. The records we have pick them up in Ohio and Illinois. Edgar Brown was born in Bond County, Illinois, in 1847, and died in Emporia, Kansas, in 1932. His wife, Laura Ann, came from the Frank and Metcalf families of Kentucky, who married in Bracken County, Kentucky, in 1852.</p>
+      <h4>How they got to America</h4>
+      <p>The Browns' earlier origins are not yet documented in our family's records. What we know begins in Kentucky, Ohio, and Illinois in the 1800s, and the family is still researching what came before.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Edgar and Laura Ann</strong> made their home in Kansas, in Emporia, where Laura Ann died in 1945. Their son John W. Brown Sr. was Helen's grandfather, and his son John Edgar Brown — born in Emporia in 1912 — was Helen's father.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-mcclain">
+      <h3>McClain — from Kentucky to Kansas</h3>
+      <figure>
+        <img src="assets/img-18.jpg" alt="A wide old photograph of the Monte Ne resort in Benton County, Arkansas, where Ruby McClain was born in 1915">
+        <figcaption>Benton County, Arkansas, where Ruby McClain was born.</figcaption>
+      </figure>
+      <h4>Where they came from</h4>
+      <p>The McClains are Helen's mother's family. William D. McClain was born in Madison County, Kentucky, in 1811. The family moved west through Iowa to Kansas, and by the 1860s they were farming in Linn County, Kansas.</p>
+      <h4>How they got to America</h4>
+      <p>The McClains' ocean crossing is not recorded in our family's documents. The records pick this family up in Kentucky by 1811; how they crossed is not recorded. Their American journey — Kentucky, Iowa, Kansas — is the part we know.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Ruby's Arkansas years.</strong> Charles William McClain, Helen's grandfather, took his family from Kansas to Benton County, Arkansas, for a few years. His daughter Ruby — Helen's mother — was born in Cave Springs, Arkansas, in 1915. The family later returned to Kansas, and Ruby lived a very long life, dying in Palm Springs, California, in 2014, at 99 years old.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-givens">
+      <h3>Givens — pioneers of Missouri</h3>
+      <h4>Where they came from</h4>
+      <p>The Givens family are Helen's grandmother Maude's people. Merritt Givens was an early settler of Daviess County, Missouri, when that country was still frontier.</p>
+      <h4>How they got to America</h4>
+      <p>How the Givens family first reached America is not recorded in our family's documents. The records we have begin with Merritt Givens in Missouri.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Merritt Givens, the pioneer.</strong> Merritt settled in Daviess County, Missouri, and died in an accident in 1862, while the Civil War was raging. His son Isaac's family carried the line on, and Isaac's daughter Maude married John W. Brown Sr. — making Maude Helen's grandmother.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-cochran">
+      <h3>Cochran — from South Carolina to Mississippi</h3>
+      <h4>Where they came from</h4>
+      <p>The Cochrans are Trevor's mother's family. Henry Charles Cochran was born in Orangeburg, South Carolina, in 1800.</p>
+      <h4>How they got to America</h4>
+      <p>The family's earlier crossing is not recorded in our family's documents. What we know is the move west: Henry Charles Cochran left South Carolina and settled in Mississippi, where he died at Corinth in 1862. The family has been in Mississippi ever since, around Jackson and George Counties.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>A Mississippi family.</strong> Generation after generation of Cochrans stayed in Mississippi. Trevor's grandfather Aubrey Cochran was part of this line, and his mother Kymberley was born in Los Angeles in 1965, after the family had spread west — she married Timothy Beck, Phillip and Helen's son.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-brewer">
+      <h3>Brewer &amp; Ball — Mississippi families</h3>
+      <h4>Where they came from</h4>
+      <p>The Brewers and the Balls are part of Trevor's mother's Mississippi family. Osborn Brewer was born about 1790. The Balls trace back to William Ball, called “the Immigrant,” who was born in London in 1678 and settled in South Carolina; his family later reached Mississippi and Texas.</p>
+      <h4>How they got to America</h4>
+      <p>William Ball crossed from London and settled in South Carolina in the early days of the colonies. The Brewers' own crossing is not recorded in our family's documents; the records pick them up in the South by about 1790.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Christopher Columbus Brewer</strong>, Osborn's great-grandson, served in Company A of the 24th Mississippi Infantry in the Civil War. His wife Minerva — a Daughdrill — filed for a widow's pension in 1916, and that pension paper is one of the records that keeps their story alive. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-mcinnis">
+      <h3>McInnis &amp; McIntosh — from Scotland</h3>
+      <h4>Where they came from</h4>
+      <p>John McInnis was born in Argyllshire, Scotland, in 1780, and Mary Margaret McIntosh was born in Inverness-shire, Scotland, in 1773.</p>
+      <h4>How they got to America</h4>
+      <p>John and Mary crossed the Atlantic from Scotland and came to Mississippi. The ship they sailed on, and the year they crossed, are not recorded in our family's documents.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Isabell McInnis</strong>, their daughter, married Osborn Brewer — joining the Scots of this branch to the Brewers of Mississippi, and tying this branch into Trevor's mother's family.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-franc">
+      <h3>Franc / Frank — from Germany, 1770</h3>
+      <figure>
+        <img src="assets/img-21.jpg" alt="An old photograph of a Lancaster County, Pennsylvania farm, where Valentin Franc settled">
+        <figcaption>Lancaster County, Pennsylvania, where Valentin Franc made his home.</figcaption>
+      </figure>
+      <h4>Where they came from</h4>
+      <p>Johan Valentin Franc came from the Palatinate, in Germany — one of the many German families, the Palatines, who left for America in the 1700s.</p>
+      <h4>How they got to America</h4>
+      <p>Valentin sailed across the Atlantic under sail and landed in Philadelphia aboard the ship Sally in October 1770. He settled in Lancaster County, Pennsylvania, and the family name became Frank in America.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>A boy of 16, alone.</strong> Valentin was only 16 years old when he stepped off the Sally in Philadelphia in 1770 — more than a hundred years before Gustav and Rosa made their own crossing. Whatever he carried, he carried it himself, and he built a life in a new country from nothing.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-duarte">
+      <h3>Duarte — from Mexico</h3>
+      <h4>Where they came from</h4>
+      <p>The Duartes are Sara's father's family, from San José del Cabo, in Baja California Sur, Mexico, at the tip of the Baja peninsula. Jose Ramon Duarte was born there in 1956, and his mother was Sofia Duarte.</p>
+      <h4>How they got to America</h4>
+      <p>The Duartes are a Mexican family whose story begins in Baja California. Jose's daughter Sara was born in Oakland, California, in 1990, and married Trevor Beck — joining the Duarte family to the Becks. The family's earlier story in Mexico is still being researched.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>Jose Ramon Duarte</strong> was born in San José del Cabo in 1956. His grandchildren, Apollo and Rocco Beck, carry the Duarte family's story forward in Florida.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+
+    <article class="branch-page branch-panel hidden" id="branch-tovar">
+      <h3>Tovar, Loredo &amp; Soto — Mexico and Texas</h3>
+      <h4>Where they came from</h4>
+      <p>These are Sara's mother's families, from San Luis Potosí in Mexico and from the Texas border country. Guadalupe Tovar was born in Texas about 1906, and his wife Nicolasa was baptized in Matamoros, just across the river in Mexico, in 1908. Mercedes Loredo was born in Texas in 1933.</p>
+      <h4>How they got to America</h4>
+      <p>These families lived on both sides of the border for generations — born in Texas, baptized in Matamoros, rooted in San Luis Potosí. The border country was one homeland to them, long before it was two.</p>
+      <h4>Stories from this branch</h4>
+      <p><strong>A border family.</strong> Guadalupe and Nicolasa's family story is written in records from both countries — a Texas birth here, a Matamoros baptism there. Their descendant Sara carries their names and their story into the Beck family, and her sons Apollo and Rocco are their great-great-grandchildren.</p>
+      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+    </article>
+  </section>
+
+  <section class="hist" id="pictures">
+    <h2>Pictures</h2>
+    <p class="lede">Every picture on this page, gathered in one place. Tap any picture to see it big, and use the big Next and Back buttons to walk through them all.</p>
+    <div class="gallery-grid" id="galleryGrid">
+      <button class="gal-item" type="button"><img src="assets/img-01.jpg" alt="An illustrated map of the family's journey from Prussia to Hamburg, across the Atlantic to New York, then to Ohio, California, and Florida"><span class="gal-cap">The family's journey, on one map — from Prussia to Florida.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-04.jpg" alt="An old photograph of the steamship Silesia"><span class="gal-cap">The steamship Silesia — the very ship Gustav and Rosa sailed on in 1883.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-02.jpg" alt="An old engraving of German families boarding a steamship at Hamburg"><span class="gal-cap">German families boarding a steamship at Hamburg, as artists drew it in the 1880s.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-03.jpg" alt="A colored engraving from 1874 of German emigrants boarding a ship at the Hamburg docks"><span class="gal-cap">Emigrants at the Hamburg docks in 1874, carrying everything they owned.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-05.jpg" alt="A painting from 1886 of emigrant passengers on the deck of a steamship"><span class="gal-cap">Emigrants on deck during the crossing, painted in 1886.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-07.jpg" alt="An old Hamburg-American Line poster with a great steamship in Hamburg harbor"><span class="gal-cap">A Hamburg-American Line poster — the Silesia's company.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-06.jpg" alt="An old engraving of Castle Garden in New York"><span class="gal-cap">Castle Garden in New York, where new arrivals were welcomed in 1883.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-08.jpg" alt="An old picture of Königsberg Cathedral"><span class="gal-cap">Königsberg Cathedral, in the city where Gustav was baptized in 1853.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-09.jpg" alt="An old postcard of the market square in Kolmar"><span class="gal-cap">An old postcard of the market square in Kolmar, Rosa's home town.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-10.webp" alt="An artist's picture of a Prussian railway station in the 1880s"><span class="gal-cap">An artist's picture of a Prussian railway town like Schneidemühl, where Gustav and Rosa married in 1879.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-11.jpg" alt="An old postcard of Sanssouci Palace in Potsdam"><span class="gal-cap">Sanssouci Palace in Potsdam — the family's last home before sailing.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-12.jpg" alt="A map of Prussia printed in the 1880s"><span class="gal-cap">A map of Prussia printed in the 1880s — the world Gustav and Rosa left behind.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-13.jpg" alt="A painting from the 1800s of Prussian farm families gathering the grain harvest"><span class="gal-cap">Gathering the grain harvest in the old country, painted in the 1800s.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-14.jpg" alt="The old railroad depot at Dennison, Ohio"><span class="gal-cap">The old railroad depot at Dennison, Ohio, the family's railroad town.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-15.jpg" alt="An old postcard of Main Street in Elyria, Ohio"><span class="gal-cap">Main Street in Elyria, Ohio — where Phillip was born in 1931.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-16.jpg" alt="An old postcard of a melon harvest at Dinuba, California"><span class="gal-cap">The melon harvest at Dinuba, California, where Helen was born.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-17.jpg" alt="An old postcard of Commercial Street in Emporia, Kansas"><span class="gal-cap">Commercial Street in Emporia, Kansas — where Helen's father was born in 1912.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-18.jpg" alt="A wide old photograph of the Monte Ne resort in Benton County, Arkansas"><span class="gal-cap">The Monte Ne resort in Benton County, Arkansas — where Ruby was born in 1915.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-19.jpg" alt="An old photograph of haymaking in California's San Joaquin Valley"><span class="gal-cap">Haymaking in the San Joaquin Valley — the farming valley where Helen was born.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-20.jpg" alt="An old picture of Palatine families from Germany setting out for America"><span class="gal-cap">Palatine families from Germany setting out for America in the 1700s.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-20.jpg" alt="An old engraving of Palatine emigrants on the deck of a sailing ship"><span class="gal-cap">Palatine emigrants aboard a sailing ship in the 1700s.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-21.jpg" alt="An old photograph of a Lancaster County, Pennsylvania farm"><span class="gal-cap">A farm in Lancaster County, Pennsylvania — where Valentin Franc settled.</span><span class="gal-open">Tap to see it big</span></button>
+      <button class="gal-item" type="button"><img src="assets/img-22.jpg" alt="A painting of New Amsterdam in the 1600s"><span class="gal-cap">New Amsterdam, the Dutch town that became New York, in the 1600s.</span><span class="gal-open">Tap to see it big</span></button>
+    </div>
+  </section>
+
+  <section class="hist" id="timeline">
+    <h2>Timeline</h2>
+    <p class="lede">Our family's story, year by year.</p>
+    <ul class="timeline">
+      <li><img class="thumb" src="assets/img-22.jpg" alt=""><span class="yr">1630s</span><span>The Ryersons reach New Netherland from Amsterdam.</span></li>
+      <li><img class="thumb" src="assets/img-20.jpg" alt=""><span class="yr">1770</span><span>Valentin Franc lands in Philadelphia aboard the Sally.</span></li>
+      <li><span class="yr">1853</span><span>Gustav Boeck is born in Prussia.</span></li>
+      <li><img class="thumb" src="assets/img-10.webp" alt=""><span class="yr">1879</span><span>Gustav and Rosa marry in Schneidemühl.</span></li>
+      <li><img class="thumb" src="assets/img-04.jpg" alt=""><span class="yr">1883</span><span>The crossing — Hamburg to New York aboard the Silesia.</span></li>
+      <li><img class="thumb" src="assets/img-14.jpg" alt=""><span class="yr">1886</span><span>Charles Beck is born in Dennison, Ohio.</span></li>
+      <li><img class="thumb" src="assets/img-15.jpg" alt=""><span class="yr">1931</span><span>Phillip Beck is born in Elyria, Ohio.</span></li>
+      <li><img class="thumb" src="assets/img-16.jpg" alt=""><span class="yr">1936</span><span>Helen Brown is born in Dinuba, California.</span></li>
+      <li><span class="yr">2020 &amp; 2023</span><span>Great-grandsons Apollo and Rocco are born.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Made with love for the whole Beck family, including Eva Helena “Helen” Beck, the family's eldest. Names, dates, and places come from the family's own records, exactly as the family gave them.</p>
+    <p><strong>Our Family Tree</strong> · The Beck Family · 2026</p>
+  </footer>
+</div>
+
+<div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Picture viewer">
+  <img id="lbImg" src="assets/img-01.jpg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+  <p class="lb-count" id="lbCount"></p>
+  <div class="lb-row">
+    <button class="lb-btn" id="lbPrev" type="button">← Back</button>
+    <button class="lb-btn" id="lbNext" type="button">Next →</button>
+    <button class="lb-btn ghost" id="lbClose" type="button">Close ✕</button>
+  </div>
+</div>
+
+<div class="backbar">
+  <button id="backBarBtn">⌂&ensp;Back to start</button>
+</div>
+
+<script>
+var PEOPLE = {
+  elias:      { name:"Elias Beach Mitchell", female:false, rel:"Phillip's great-grandfather", born:"1839, in North Fairfield, Ohio", died:"1925", short:"1839 – 1925", spouses:["corneliaPlace"], children:["freeman"] },
+  corneliaPlace:{ name:"Cornelia Place", female:true, rel:"Phillip's great-grandmother", born:"1842, in New York", died:"1883", short:"1842 – 1883", spouses:["elias"], children:["freeman"] },
+  george:     { name:"George M. Ryerson", female:false, rel:"Phillip's great-grandfather", born:"1821, in New Jersey", died:"1900, in Ohio", short:"1821 – 1900", spouses:["hannah"], children:["catherine"] },
+  hannah:     { name:"Hannah Ryerson", female:true, rel:"Phillip's great-grandmother", born:"1837, in England", died:"1933, in Huron County, Ohio", short:"1837 – 1933", spouses:["george"], children:["catherine"] },
+  carl:       { name:"Carl Mittelstaedt", female:false, rel:"Phillip's great-grandfather", born:null, died:null, short:"Dates not recorded", spouses:["hanna"], children:["rosa"] },
+  hanna:      { name:"Hanna Dorothea Weidener", female:true, rel:"Phillip's great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["carl"], children:["rosa"] },
+
+  gustav:     { name:"Gustav Edward Boeck", female:false, rel:"Phillip's grandfather", born:"September 17, 1853, in Konigsberg, East Prussia", died:"October 6, 1931, in Elyria, Ohio", short:"1853 – 1931", spouses:["rosa"], children:["charles"] },
+  rosa:       { name:"Rosa Mittelstaedt", female:true, rel:"Phillip's grandmother", born:"March 21, 1843, in Kolmar, Posen, Prussia", died:"1923, in Dennison, Ohio", short:"1843 – 1923", spouses:["gustav"], parents:["carl","hanna"], children:["charles"] },
+  freeman:    { name:"Freeman Place Mitchell", female:false, rel:"Phillip's grandfather", born:"1866, in Ohio", died:"1913, in Huron, Ohio", short:"1866 – 1913", spouses:["catherine"], parents:["elias","corneliaPlace"], children:["corneliaJoy"] },
+  catherine:  { name:"Catherine Ryerson", female:true, rel:"Phillip's grandmother", born:"1865, in Ohio", died:"1921, in North Fairfield, Ohio", short:"1865 – 1921", spouses:["freeman"], parents:["george","hannah"], children:["corneliaJoy"] },
+
+  charles:    { name:"Charles Robert Beck", female:false, rel:"Phillip's father", born:"May 5, 1886, in Dennison, Ohio", died:"August 2, 1962, in Santa Ana, California", short:"1886 – 1962", spouses:["corneliaJoy"], parents:["gustav","rosa"], children:["phillip"] },
+  corneliaJoy:{ name:"Cornelia Joy Mitchell", female:true, rel:"Phillip's mother", born:"January 27, 1900, in North Fairfield, Ohio", died:"August 18, 1984, in Upland, California", short:"1900 – 1984", spouses:["charles"], parents:["freeman","catherine"], children:["phillip"] },
+
+  williamMcClain:{ name:"William D. McClain", female:false, rel:"Helen's great-great-grandfather", born:"1811, in Madison County, Kentucky", died:"1860, in Linn County, Kansas", short:"1811 – 1860", spouses:["marthaStrickland"], children:["henryMcClain"] },
+  marthaStrickland:{ name:"Martha Ann Strickland", female:true, rel:"Helen's great-great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["williamMcClain"], children:["henryMcClain"] },
+  edgarBrown: { name:"Edgar Brown", female:false, rel:"Helen's great-grandfather", born:"1847, in Bond County, Illinois", died:"1932, in Emporia, Kansas", short:"1847 – 1932", spouses:["lauraBrown"], children:["johnBrownSr"] },
+  lauraBrown: { name:"Laura Ann Brown", female:true, rel:"Helen's great-grandmother", born:"1853, in Brooksville, Kentucky", died:"1945, in Emporia, Kansas", short:"1853 – 1945", spouses:["edgarBrown"], children:["johnBrownSr"] },
+  henryMcClain:{ name:"Henry Bascomb McClain", female:false, rel:"Helen's great-grandfather", born:"1851, in Appanoose County, Iowa", died:"1930, in Centerville, Kansas", short:"1851 – 1930", spouses:["maryMcClain"], parents:["williamMcClain","marthaStrickland"], children:["charlesMcClain"] },
+  maryMcClain:{ name:"Mary Florence McClain", female:true, rel:"Helen's great-grandmother", born:"1857, in Ipava, Illinois", died:"1946, in Centerville, Kansas", short:"1857 – 1946", spouses:["henryMcClain"], children:["charlesMcClain"] },
+
+  johnBrownSr:{ name:"John W. Brown Sr.", female:false, rel:"Helen's grandfather", born:"About 1882, in Kansas", died:"1955, in Sacramento, California", short:"About 1882 – 1955", spouses:["maudeGivens"], parents:["edgarBrown","lauraBrown"], children:["john"] },
+  maudeGivens:{ name:"Maude H. Givens", female:true, rel:"Helen's grandmother", born:"About 1884, in Missouri", died:null, short:"Born about 1884", spouses:["johnBrownSr"], children:["john"] },
+  charlesMcClain:{ name:"Charles William McClain", female:false, rel:"Helen's grandfather", born:"August 22, 1882, in Prescott, Kansas", died:"December 18, 1950, in Centerville, Kansas", short:"1882 – 1950", spouses:["evaStephens"], parents:["henryMcClain","maryMcClain"], children:["ruby"] },
+  evaStephens:{ name:"Eva Leana Stephens", female:true, rel:"Helen's grandmother", born:"September 18, 1885, in Centerville, Kansas", died:"September 17, 1982, in Sacramento, California", short:"1885 – 1982", spouses:["charlesMcClain"], children:["ruby"] },
+
+  john:       { name:"John Edgar Brown", female:false, rel:"Helen's father", born:"January 16, 1912, in Emporia, Kansas", died:"August 1, 1991, in Desert Hot Springs, California", short:"1912 – 1991", spouses:["ruby"], parents:["johnBrownSr","maudeGivens"], children:["helen"] },
+  ruby:       { name:"Ruby Iva McClain", female:true, rel:"Helen's mother", born:"January 18, 1915, in Cave Springs, Arkansas", died:"May 13, 2014, in Palm Springs, California", short:"1915 – 2014", spouses:["john"], parents:["charlesMcClain","evaStephens"], children:["helen"] },
+
+  phillip:    { name:"Phillip Mitchell Beck", female:false, rel:"Helen's husband", born:"February 24, 1931, in Elyria, Ohio", died:"May 17, 2024, in Lake Havasu City, Arizona", short:"1931 – 2024", spouses:["helen"], parents:["charles","corneliaJoy"], children:["james","donald","timothy"] },
+  helen:      { name:"Eva Helena (Brown) Beck", female:true, rel:"Helen — the family's eldest", born:"May 10, 1936, in Dinuba, California", died:null, short:"Born 1936", spouses:["phillip"], parents:["john","ruby"], children:["james","donald","timothy"] },
+
+  james:      { name:"James Mitchell Beck", female:false, rel:"Helen's son", born:"1959, in Bellflower, California", died:null, short:"Born 1959", spouses:["deborah"], parents:["phillip","helen"], children:["patricia"] },
+  donald:     { name:"Donald Robert Beck", female:false, rel:"Helen's son", born:"1961, in Glendora, California", died:null, short:"Born 1961", spouses:["susanB"], parents:["phillip","helen"], children:["saraJoy","weston"] },
+  timothy:    { name:"Timothy John Beck", female:false, rel:"Helen's son", born:"September 11, 1965, in Glendora, California", died:null, short:"Born 1965", spouses:["kymberley","susanT"], parents:["phillip","helen"], children:["ashton","trevor","zachary"] },
+
+  deborah:    { name:"Deborah Jean Andrews", female:true, rel:"James's wife", born:"1959, in Schenectady, New York", died:null, short:"Born 1959", spouses:["james"], children:["patricia"] },
+  susanB:     { name:"Susan Allison Bierman", female:true, rel:"Donald's wife", born:"1962", died:null, short:"Born 1962", spouses:["donald"], children:["saraJoy","weston"] },
+  kymberley:  { name:"Kymberley Marie Cochran", female:true, rel:"Timothy's first wife", born:"1965, in Los Angeles", died:null, short:"Born 1965", spouses:["timothy"], children:["ashton","trevor","zachary"] },
+  susanT:     { name:"Susan", female:true, rel:"Timothy's wife", born:null, died:null, short:"Dates not recorded", spouses:["timothy"], children:[] },
+
+  patricia:   { name:"Patricia Helena Beck", female:true, rel:"Helen's granddaughter", born:"1987, in West Covina, California", died:null, short:"Born 1987", parents:["james","deborah"], children:["ezra"] },
+  saraJoy:    { name:"Sara Joy Beck", female:true, rel:"Helen's granddaughter", born:"1986, in Glendora", died:null, short:"Born 1986", parents:["donald","susanB"], children:[] },
+  weston:     { name:"Weston Daniel Beck", female:false, rel:"Helen's grandson", born:"1990, in Glendora", died:null, short:"Born 1990", parents:["donald","susanB"], children:[] },
+  ashton:     { name:"Ashton Oneill Beck", female:false, rel:"Helen's grandson", born:"September 13, 1988, in Solano, California", died:null, short:"Born 1988", parents:["timothy","kymberley"], children:["isen","rosalyn"] },
+  trevor:     { name:"Trevor John Beck", female:false, rel:"Helen's grandson", born:"January 19, 1990, in Fairfield, California", died:null, short:"Born 1990", spouses:["saraRaquel"], parents:["timothy","kymberley"], children:["apollo","rocco"] },
+  zachary:    { name:"Zachary Taylor Beck", female:false, rel:"Helen's grandson", born:"May 20, 1992", died:null, short:"Born 1992", parents:["timothy","kymberley"], children:[] },
+
+  saraRaquel: { name:"Sara Raquel Beck", female:true, rel:"Trevor's wife", born:"May 4, 1990, in Oakland, California", died:null, short:"Born 1990", spouses:["trevor"], children:["apollo","rocco"] },
+  apollo:     { name:"Apollo Wolf Beck", female:false, rel:"Helen's great-grandson", born:"December 1, 2020, in San Leandro, California", died:null, short:"Born 2020", parents:["trevor","saraRaquel"], children:[] },
+  rocco:      { name:"Rocco Quirino Beck", female:false, rel:"Helen's great-grandson", born:"October 13, 2023", died:null, short:"Born 2023", parents:["trevor","saraRaquel"], children:[] },
+  ezra:       { name:"Ezra Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["patricia"], children:[] },
+  isen:       { name:"Isen Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["ashton"], children:[] },
+  rosalyn:    { name:"Rosalyn Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["ashton"], children:[] }
+};
+
+var FULL_CHART = [
+  { label:"Phillip's great-grandparents", ids:["elias","corneliaPlace","george","hannah","carl","hanna"] },
+  { label:"Phillip's grandparents", ids:["gustav","rosa","freeman","catherine"] },
+  { label:"Phillip's parents", ids:["charles","corneliaJoy"] },
+  { label:"Helen's great-great-grandparents", ids:["williamMcClain","marthaStrickland"] },
+  { label:"Helen's great-grandparents", ids:["edgarBrown","lauraBrown","henryMcClain","maryMcClain"] },
+  { label:"Helen's grandparents", ids:["johnBrownSr","maudeGivens","charlesMcClain","evaStephens"] },
+  { label:"Helen's parents", ids:["john","ruby"] },
+  { label:"Helen and Phillip", ids:["phillip","helen"] },
+  { label:"Helen and Phillip's sons", ids:["james","donald","timothy"] },
+  { label:"Wives who joined the family", ids:["deborah","susanB","kymberley","susanT","saraRaquel"] },
+  { label:"Grandchildren", ids:["patricia","saraJoy","weston","ashton","trevor","zachary"] },
+  { label:"Great-grandchildren", ids:["apollo","rocco","ezra","isen","rosalyn"] }
+];
+
+var selectedId = null;
+var focusedId = null;
+var currentView = "chart";
+
+var chartEl = document.getElementById("chart");
+var chartTitle = document.getElementById("chartTitle");
+var focusNote = document.getElementById("focusNote");
+var detail = document.getElementById("detail");
+var listRows = document.getElementById("listRows");
+
+function initials(name){
+  var clean = name.replace(/\(.*?\)/g, "").trim().split(/\s+/);
+  return (clean[0].charAt(0) + clean[clean.length - 1].charAt(0)).toUpperCase();
+}
+function namesOf(ids){
+  return (ids || []).map(function(id){ return PEOPLE[id].name; }).join(", ");
+}
+
+function personCard(id){
+  var p = PEOPLE[id];
+  var btn = document.createElement("button");
+  btn.className = "person" + (id === selectedId ? " selected" : "");
+  btn.setAttribute("data-id", id);
+  btn.setAttribute("aria-label", "See more about " + p.name);
+  btn.innerHTML =
+    '<span class="avatar' + (p.female ? " female" : "") + '" aria-hidden="true">' + initials(p.name) + '</span>' +
+    '<span><span class="p-name">' + p.name + '</span>' +
+    '<span class="p-dates">' + p.short + '</span>' +
+    '<span class="p-rel">' + p.rel + '</span></span>';
+  btn.addEventListener("click", function(){ selectPerson(id, true); });
+  return btn;
+}
+
+function genSection(label, ids){
+  var sec = document.createElement("div"); sec.className = "gen";
+  var lab = document.createElement("div"); lab.className = "gen-label"; lab.textContent = label;
+  var cards = document.createElement("div"); cards.className = "gen-cards";
+  ids.forEach(function(id){ cards.appendChild(personCard(id)); });
+  sec.appendChild(lab); sec.appendChild(cards);
+  return sec;
+}
+
+function renderChart(){
+  chartEl.innerHTML = "";
+  if(!focusedId){
+    chartTitle.textContent = "The whole family";
+    focusNote.classList.add("hidden");
+    FULL_CHART.forEach(function(g, i){
+      if(i > 0){
+        var c = document.createElement("div"); c.className = "connector"; c.setAttribute("aria-hidden","true");
+        chartEl.appendChild(c);
+      }
+      chartEl.appendChild(genSection(g.label, g.ids));
+    });
+  } else {
+    var p = PEOPLE[focusedId];
+    chartTitle.textContent = "The family of " + p.name;
+    focusNote.classList.remove("hidden");
+    focusNote.textContent = "You are looking at the family of " + p.name + " (" + p.rel.toLowerCase() + "). Tap “Back to start” below to see the whole family again.";
+    var rows = [];
+    if(p.parents && p.parents.length) rows.push({ label:"Parents", ids:p.parents });
+    var middle = [focusedId].concat(p.spouses || []);
+    rows.push({ label: p.name, ids: middle });
+    if(p.children && p.children.length) rows.push({ label:"Children", ids:p.children });
+    rows.forEach(function(g, i){
+      if(i > 0){
+        var c = document.createElement("div"); c.className = "connector"; c.setAttribute("aria-hidden","true");
+        chartEl.appendChild(c);
+      }
+      chartEl.appendChild(genSection(g.label, g.ids));
+    });
+  }
+}
+
+function buildList(){
+  var ids = Object.keys(PEOPLE).sort(function(a, b){
+    var an = PEOPLE[a].name.replace(/\(.*?\)/g, "").trim().split(/\s+/);
+    var bn = PEOPLE[b].name.replace(/\(.*?\)/g, "").trim().split(/\s+/);
+    var ak = an[an.length - 1] + ", " + an[0];
+    var bk = bn[bn.length - 1] + ", " + bn[0];
+    return ak < bk ? -1 : (ak > bk ? 1 : 0);
+  });
+  listRows.innerHTML = "";
+  ids.forEach(function(id){
+    var p = PEOPLE[id];
+    var btn = document.createElement("button");
+    btn.className = "list-row" + (id === selectedId ? " selected" : "");
+    btn.setAttribute("data-id", id);
+    btn.setAttribute("aria-label", "See more about " + p.name);
+    btn.innerHTML =
+      '<span class="avatar' + (p.female ? " female" : "") + '" aria-hidden="true">' + initials(p.name) + '</span>' +
+      '<span><span class="lr-name">' + p.name + '</span>' +
+      '<span class="lr-sub">' + p.rel + " · " + p.short + '</span></span>' +
+      '<span class="lr-arrow" aria-hidden="true">›</span>';
+    btn.addEventListener("click", function(){
+      selectPerson(id, false);
+      detail.scrollIntoView({ behavior:"smooth", block:"start" });
+    });
+    listRows.appendChild(btn);
+  });
+}
+
+function showDetail(id){
+  var p = PEOPLE[id];
+  var html =
+    '<span class="d-avatar' + (p.female ? " female" : "") + '" aria-hidden="true">' + initials(p.name) + '</span>' +
+    '<h2>' + p.name + '</h2>' +
+    '<p class="d-rel">' + p.rel + '</p>' +
+    '<dl>' +
+    '<dt>Born</dt><dd>' + (p.born ? p.born : "Not recorded") + '</dd>';
+  if(p.died) html += '<dt>Died</dt><dd>' + p.died + '</dd>';
+  if(p.parents && p.parents.length) html += '<dt>Parents</dt><dd>' + namesOf(p.parents) + '</dd>';
+  if(p.spouses && p.spouses.length) html += '<dt>Married</dt><dd>' + namesOf(p.spouses) + '</dd>';
+  if(p.children && p.children.length) html += '<dt>Children</dt><dd>' + namesOf(p.children) + '</dd>';
+  html += '</dl>' +
+    '<div class="d-actions">' +
+    '<button class="big-btn" id="seeFamilyBtn">See their family</button>' +
+    '<button class="big-btn secondary" id="backBtn">Back to start</button>' +
+    '</div>';
+  detail.innerHTML = html;
+  document.getElementById("seeFamilyBtn").addEventListener("click", function(){
+    focusedId = id;
+    setView("chart");
+    renderChart();
+    selectPerson(id, false);
+    document.getElementById("chartView").scrollIntoView({ behavior:"smooth", block:"start" });
+  });
+  document.getElementById("backBtn").addEventListener("click", backToStart);
+}
+
+function showWelcomeDetail(){
+  selectedId = null;
+  detail.innerHTML =
+    '<h2>Welcome to our family tree</h2>' +
+    '<p class="d-rel">Tap any name in the chart or list to learn more about that person.</p>' +
+    '<p style="font-size:1.2rem;max-width:44rem">Start with the whole family chart, look for Helen and Phillip in the middle generations, or use the big buttons at the top to explore the history, the family list, and search.</p>';
+}
+
+function selectPerson(id, scrollToDetail){
+  selectedId = id;
+  var cards = document.querySelectorAll(".person, .list-row");
+  for(var i=0;i<cards.length;i++){
+    cards[i].classList.toggle("selected", cards[i].getAttribute("data-id") === id);
+  }
+  showDetail(id);
+  if(scrollToDetail){
+    detail.scrollIntoView({ behavior:"smooth", block:"nearest" });
+  }
+}
+
+function backToStart(){
+  focusedId = null;
+  setView("chart");
+  renderChart();
+  buildList();
+  showWelcomeDetail();
+  var cards = document.querySelectorAll(".person, .list-row");
+  for(var i=0;i<cards.length;i++) cards[i].classList.remove("selected");
+  window.scrollTo({ top:0, behavior:"smooth" });
+  var startEl = document.getElementById("start");
+  if(startEl) startEl.scrollIntoView({ behavior:"smooth", block:"start" });
+}
+
+function setView(v){
+  currentView = v;
+  document.getElementById("chartView").classList.toggle("hidden", v !== "chart");
+  document.getElementById("listView").classList.toggle("hidden", v !== "list");
+  document.getElementById("chartViewBtn").setAttribute("aria-pressed", v === "chart" ? "true" : "false");
+  document.getElementById("listViewBtn").setAttribute("aria-pressed", v === "list" ? "true" : "false");
+}
+document.getElementById("chartViewBtn").addEventListener("click", function(){ setView("chart"); });
+document.getElementById("listViewBtn").addEventListener("click", function(){ setView("list"); });
+document.getElementById("backBarBtn").addEventListener("click", backToStart);
+
+/* Explore overview buttons */
+document.getElementById("exploreChartBtn").addEventListener("click", function(){
+  focusedId = null; setView("chart"); renderChart();
+  document.getElementById("chartView").scrollIntoView({ behavior:"smooth", block:"start" });
+});
+document.getElementById("exploreMainBtn").addEventListener("click", function(){
+  focusedId = "helen"; setView("chart"); renderChart(); selectPerson("helen", false);
+  document.getElementById("chartView").scrollIntoView({ behavior:"smooth", block:"start" });
+});
+document.getElementById("exploreListBtn").addEventListener("click", function(){
+  setView("list");
+  document.getElementById("listView").scrollIntoView({ behavior:"smooth", block:"start" });
+});
+document.getElementById("exploreSearchBtn").addEventListener("click", function(){
+  var inp = document.getElementById("search");
+  inp.scrollIntoView({ behavior:"smooth", block:"center" });
+  setTimeout(function(){ inp.focus(); }, 350);
+});
+
+/* Letter size */
+var sizeStep = 1;
+var biggerBtn = document.getElementById("biggerBtn");
+var smallerBtn = document.getElementById("smallerBtn");
+function applySize(){
+  document.documentElement.setAttribute("data-textsize", String(sizeStep));
+  biggerBtn.disabled = sizeStep >= 3;
+  smallerBtn.disabled = sizeStep <= 0;
+}
+biggerBtn.addEventListener("click", function(){ if(sizeStep < 3){ sizeStep++; applySize(); } });
+smallerBtn.addEventListener("click", function(){ if(sizeStep > 0){ sizeStep--; applySize(); } });
+
+/* Contrast */
+var contrastBtn = document.getElementById("contrastBtn");
+contrastBtn.addEventListener("click", function(){
+  var on = document.documentElement.classList.toggle("contrast");
+  this.setAttribute("aria-pressed", on ? "true" : "false");
+});
+
+/* Search — matches first names */
+var searchInput = document.getElementById("search");
+var searchMsg = document.getElementById("searchMsg");
+function doSearch(){
+  var q = searchInput.value.trim().toLowerCase();
+  var cards = chartEl.querySelectorAll(".person");
+  for(var i=0;i<cards.length;i++) cards[i].classList.remove("found");
+  if(!q){ searchMsg.textContent = ""; return; }
+  var match = null;
+  var ids = Object.keys(PEOPLE);
+  for(var j=0;j<ids.length;j++){
+    var first = PEOPLE[ids[j]].name.replace(/\(.*?\)/g, "").trim().split(/\s+/)[0].toLowerCase();
+    if(first === q || first.indexOf(q) === 0){ match = ids[j]; break; }
+  }
+  if(!match){
+    for(var k=0;k<ids.length;k++){
+      if(PEOPLE[ids[k]].name.toLowerCase().indexOf(q) !== -1){ match = ids[k]; break; }
+    }
+  }
+  if(match){
+    focusedId = null;
+    setView("chart");
+    renderChart();
+    selectPerson(match, false);
+    var el = chartEl.querySelector('.person[data-id="' + match + '"]');
+    if(el){ el.classList.add("found"); el.scrollIntoView({ behavior:"smooth", block:"center" }); }
+    searchMsg.textContent = "Found " + PEOPLE[match].name + " — " + PEOPLE[match].rel.toLowerCase() + ". Their card is outlined in blue, and you can read about them just below the chart.";
+  } else {
+    searchMsg.textContent = "We could not find that name. Try a first name, like Helen, Trevor, Apollo, or Gustav.";
+  }
+}
+document.getElementById("findBtn").addEventListener("click", doSearch);
+searchInput.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); doSearch(); } });
+
+/* Top navigation */
+document.getElementById("navChartBtn").addEventListener("click", function(){
+  focusedId = null; setView("chart"); renderChart();
+  document.getElementById("chartView").scrollIntoView({ behavior:"smooth", block:"start" });
+});
+document.getElementById("navListBtn").addEventListener("click", function(){
+  setView("list");
+  document.getElementById("listView").scrollIntoView({ behavior:"smooth", block:"start" });
+});
+
+/* Family branches */
+var branchBtns = document.querySelectorAll(".branch-btn");
+function showBranch(id){
+  var panels = document.querySelectorAll(".branch-panel");
+  for(var i=0;i<panels.length;i++) panels[i].classList.add("hidden");
+  var panel = document.getElementById("branch-" + id);
+  if(panel){
+    panel.classList.remove("hidden");
+    panel.scrollIntoView({ behavior:"smooth", block:"start" });
+  }
+}
+for(var b=0;b<branchBtns.length;b++){
+  branchBtns[b].addEventListener("click", function(){ showBranch(this.getAttribute("data-branch")); });
+}
+var backBranchBtns = document.querySelectorAll("[data-back-branches]");
+for(var c=0;c<backBranchBtns.length;c++){
+  backBranchBtns[c].addEventListener("click", function(){
+    var panels = document.querySelectorAll(".branch-panel");
+    for(var i=0;i<panels.length;i++) panels[i].classList.add("hidden");
+    document.getElementById("branches").scrollIntoView({ behavior:"smooth", block:"start" });
+  });
+}
+
+/* Pictures lightbox */
+var galItems = Array.prototype.slice.call(document.querySelectorAll(".gal-item"));
+var lightbox = document.getElementById("lightbox");
+var lbImg = document.getElementById("lbImg");
+var lbCap = document.getElementById("lbCap");
+var lbCount = document.getElementById("lbCount");
+var lbIndex = 0;
+function openLightbox(i){
+  lbIndex = (i + galItems.length) % galItems.length;
+  var img = galItems[lbIndex].querySelector("img");
+  var cap = galItems[lbIndex].querySelector(".gal-cap");
+  lbImg.src = img.getAttribute("src");
+  lbImg.alt = img.getAttribute("alt") || "";
+  lbCap.textContent = cap ? cap.textContent : "";
+  lbCount.textContent = "Picture " + (lbIndex + 1) + " of " + galItems.length;
+  lightbox.classList.remove("hidden");
+  document.getElementById("lbClose").focus();
+}
+function closeLightbox(){ lightbox.classList.add("hidden"); }
+galItems.forEach(function(item, i){
+  item.addEventListener("click", function(){ openLightbox(i); });
+});
+document.getElementById("lbNext").addEventListener("click", function(){ openLightbox(lbIndex + 1); });
+document.getElementById("lbPrev").addEventListener("click", function(){ openLightbox(lbIndex - 1); });
+document.getElementById("lbClose").addEventListener("click", closeLightbox);
+lightbox.addEventListener("click", function(e){ if(e.target === lightbox) closeLightbox(); });
+document.addEventListener("keydown", function(e){
+  if(lightbox.classList.contains("hidden")) return;
+  if(e.key === "Escape") closeLightbox();
+  if(e.key === "ArrowRight") openLightbox(lbIndex + 1);
+  if(e.key === "ArrowLeft") openLightbox(lbIndex - 1);
+});
+
+renderChart();
+buildList();
+showWelcomeDetail();
+applySize();
+
+/* Open the page at the start, on the welcoming whole-family overview. */
+window.addEventListener("load", function(){
+  window.scrollTo(0, 0);
+});
+</script>
+</body>
+</html>
