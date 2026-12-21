@@ -6,26 +6,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="Our Family Tree — the Beck family's story in large, clear letters: the family chart, the crossing from Prussia in 1883, the family branches, pictures, and a timeline from the 1630s to today." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='20' r='15' fill='%231d5c38'/%3E%3Ccircle cx='16' cy='30' r='10' fill='%231d5c38'/%3E%3Ccircle cx='48' cy='30' r='10' fill='%231d5c38'/%3E%3Crect x='29' y='32' width='6' height='24' rx='2' fill='%237a4a21'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='20' r='15' fill='%23175c37'/%3E%3Ccircle cx='16' cy='30' r='10' fill='%23175c37'/%3E%3Ccircle cx='48' cy='30' r='10' fill='%23175c37'/%3E%3Crect x='29' y='32' width='6' height='24' rx='2' fill='%238a5f0e'/%3E%3C/svg%3E" />
 <title>Our Family Tree — The Beck Family</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#fbf7ef;
+    --bg:#f4f6f1;
     --surface:#ffffff;
-    --surface-2:#f1ead9;
-    --ink:#1c2a1e;
-    --ink-soft:#44543f;
-    --line:#c9bd9d;
-    --green:#1d5c38;
-    --green-deep:#123d25;
-    --green-soft:#e2edda;
-    --gold:#a8741a;
-    --gold-soft:#f8ecd2;
+    --surface-2:#e9ede1;
+    --ink:#182420;
+    --ink-soft:#3d4f45;
+    --line:#9dab90;
+    --green:#175c37;
+    --green-deep:#0e3a22;
+    --green-soft:#e2ecda;
+    --gold:#8a5f0e;
+    --gold-soft:#f5ecd2;
     --focus:#0b5fff;
-    --radius:20px;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(16,42,26,.07), 0 6px 18px rgba(16,42,26,.07);
+    --shadow-lg:0 2px 4px rgba(16,42,26,.08), 0 12px 28px rgba(16,42,26,.12);
   }
   html[data-textsize="0"]{ font-size:18px; }
   html[data-textsize="1"]{ font-size:20px; }
@@ -33,18 +35,20 @@
   html[data-textsize="3"]{ font-size:26px; }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#141a13;
-      --surface:#1f2a1e;
-      --surface-2:#2a3627;
-      --ink:#f2f5ec;
-      --ink-soft:#ccd6c2;
-      --line:#5a6b52;
-      --green:#8fd0a6;
-      --green-deep:#b7e3c6;
-      --green-soft:#2c4634;
+      --bg:#0d120d;
+      --surface:#1b231b;
+      --surface-2:#273126;
+      --ink:#f1f4ea;
+      --ink-soft:#c9d4bf;
+      --line:#61755c;
+      --green:#93d3ab;
+      --green-deep:#bde6cb;
+      --green-soft:#2a4433;
       --gold:#eec26e;
-      --gold-soft:#453a1e;
+      --gold-soft:#40351a;
       --focus:#8db8ff;
+      --shadow:0 1px 2px rgba(0,0,0,.45), 0 6px 18px rgba(0,0,0,.35);
+      --shadow-lg:0 2px 4px rgba(0,0,0,.5), 0 12px 28px rgba(0,0,0,.45);
     }
   }
   html.contrast{
@@ -52,6 +56,7 @@
     --ink:#000000; --ink-soft:#1c1c1c; --line:#44543f;
     --green:#0b4d26; --green-deep:#063318; --green-soft:#d9ead9;
     --gold:#7a5200; --gold-soft:#fff0c2;
+    --shadow:none; --shadow-lg:none;
   }
   @media (prefers-color-scheme: dark){
     html.contrast{
@@ -59,6 +64,7 @@
       --ink:#ffffff; --ink-soft:#e8e8e8; --line:#9a9a9a;
       --green:#8ff0b3; --green-deep:#c2ffd6; --green-soft:#12351f;
       --gold:#ffd968; --gold-soft:#332a08;
+      --shadow:none; --shadow-lg:none;
     }
   }
   *{ box-sizing:border-box; }
@@ -80,21 +86,27 @@
     font-family:"Fraunces", Georgia, serif; font-weight:700;
     font-size:2.7rem; line-height:1.08; margin:0 0 .5rem; color:var(--green-deep);
   }
+  .welcome h1::after{
+    content:""; display:block; width:72px; height:5px; border-radius:3px;
+    background:var(--gold); margin-top:.6rem;
+  }
   .welcome .tapline{ font-size:1.3rem; font-weight:700; margin:0 0 .6rem; }
   .welcome p{ font-size:1.1rem; color:var(--ink-soft); margin:0; }
   .welcome p strong{ color:var(--ink); }
 
   /* ---------- Explore overview ---------- */
   .explore{ margin-top:1.4rem; }
-  .explore h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .4rem; }
+  .explore h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .8rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
   .explore p{ font-size:1.15rem; color:var(--ink-soft); margin:0 0 1rem; max-width:44rem; }
   .explore-grid{ display:grid; gap:.8rem; }
   @media (min-width:700px){ .explore-grid{ grid-template-columns:1fr 1fr; } }
   .explore-btn{
     display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
-    background:var(--surface); border:3px solid var(--green); border-radius:20px;
+    background:var(--surface); border:2px solid var(--green); border-radius:20px;
     padding:1.1rem 1.2rem; color:var(--ink); text-decoration:none; min-height:84px; width:100%;
+    box-shadow:var(--shadow);
   }
+  .explore-btn:hover{ box-shadow:var(--shadow-lg); }
   .explore-btn .eb-title{ font-weight:700; font-size:1.35rem; color:var(--green-deep); line-height:1.2; }
   .explore-btn .eb-sub{ font-size:1.1rem; color:var(--ink-soft); }
   a.explore-btn{ justify-content:center; }
@@ -108,6 +120,7 @@
   .ctl-group{
     display:flex; flex-wrap:wrap; gap:.5rem; align-items:center;
     background:var(--surface); border:2px solid var(--line); border-radius:22px; padding:.45rem;
+    box-shadow:var(--shadow);
   }
   .ctl-label{ font-weight:700; padding:0 .3rem 0 .6rem; font-size:1rem; }
   .pill{
@@ -152,8 +165,9 @@
     text-align:left; width:330px; max-width:100%;
     background:var(--surface); border:3px solid var(--line); border-radius:var(--radius);
     padding:1rem 1.1rem; display:flex; gap:.9rem; align-items:flex-start; color:var(--ink);
+    box-shadow:var(--shadow);
   }
-  .person:hover{ border-color:var(--green); }
+  .person:hover{ border-color:var(--green); box-shadow:var(--shadow-lg); }
   .person.selected{ border-color:var(--gold); background:var(--gold-soft); box-shadow:0 0 0 3px var(--gold); }
   .person.found{ border-color:var(--focus); box-shadow:0 0 0 5px var(--focus); }
   .avatar{
@@ -164,7 +178,10 @@
   @media (prefers-color-scheme: dark){ .avatar{ color:#0c1a10; } }
   html.contrast .avatar{ color:#fff; }
   @media (prefers-color-scheme: dark){ html.contrast .avatar{ color:#000; } }
-  .avatar.female{ background:var(--gold); color:#2c1e00; }
+  .avatar.female{ background:var(--gold); color:#fff; }
+  @media (prefers-color-scheme: dark){ .avatar.female{ color:#2c1e00; } }
+  html.contrast .avatar.female{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .avatar.female{ color:#000; } }
   .person .p-name{ font-weight:700; font-size:1.3rem; line-height:1.2; display:block; }
   .person .p-dates{ font-size:1.05rem; color:var(--ink-soft); display:block; margin-top:.2rem; }
   .person .p-rel{
@@ -178,8 +195,8 @@
 
   /* ---------- Detail panel ---------- */
   .detail{
-    background:var(--surface); border:4px solid var(--green); border-radius:var(--radius);
-    padding:1.4rem; margin-top:1.8rem;
+    background:var(--surface); border:3px solid var(--green); border-radius:var(--radius);
+    padding:1.4rem; margin-top:1.8rem; box-shadow:var(--shadow-lg);
   }
   .detail .d-avatar{
     width:88px; height:88px; border-radius:50%; background:var(--green); color:#fff;
@@ -189,7 +206,10 @@
   @media (prefers-color-scheme: dark){ .detail .d-avatar{ color:#0c1a10; } }
   html.contrast .detail .d-avatar{ color:#fff; }
   @media (prefers-color-scheme: dark){ html.contrast .detail .d-avatar{ color:#000; } }
-  .detail .d-avatar.female{ background:var(--gold); color:#2c1e00; }
+  .detail .d-avatar.female{ background:var(--gold); color:#fff; }
+  @media (prefers-color-scheme: dark){ .detail .d-avatar.female{ color:#2c1e00; } }
+  html.contrast .detail .d-avatar.female{ color:#fff; }
+  @media (prefers-color-scheme: dark){ html.contrast .detail .d-avatar.female{ color:#000; } }
   .detail h2{ font-family:"Fraunces", Georgia, serif; font-size:2rem; line-height:1.15; margin:0 0 .3rem; color:var(--green-deep); }
   .detail .d-rel{ font-size:1.35rem; font-weight:700; margin:0 0 .6rem; }
   .detail dl{ margin:0; }
@@ -210,7 +230,7 @@
   .list-row{
     width:100%; text-align:left; display:flex; gap:1rem; align-items:center;
     background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
-    padding:.9rem 1.1rem; color:var(--ink);
+    padding:.9rem 1.1rem; color:var(--ink); box-shadow:var(--shadow);
   }
   .list-row:hover{ border-color:var(--green); }
   .list-row.selected{ border-color:var(--gold); background:var(--gold-soft); }
@@ -229,11 +249,11 @@
 
   /* ---------- History sections ---------- */
   .hist{ margin-top:2.8rem; }
-  .hist > h2{ font-family:"Fraunces", Georgia, serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .4rem; }
+  .hist > h2{ font-family:"Fraunces", Georgia, serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .6rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
   .hist > .lede{ font-size:1.2rem; color:var(--ink-soft); margin:0 0 1.2rem; max-width:44rem; }
   .hist-card{
     background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
-    padding:1.3rem; margin-bottom:1.2rem;
+    padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
   }
   .hist-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.6rem; color:var(--green-deep); margin:0 0 .6rem; }
   .hist-card p{ font-size:1.2rem; margin:0 0 .9rem; max-width:44rem; }
@@ -259,6 +279,7 @@
   .timeline li{
     background:var(--surface); border:2px solid var(--line); border-radius:16px;
     padding:1rem 1.2rem; font-size:1.2rem; display:flex; gap:1rem; align-items:baseline; flex-wrap:wrap;
+    box-shadow:var(--shadow);
   }
   .timeline .yr{ font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.5rem; color:var(--gold); min-width:5.2em; }
   html.contrast .timeline .yr{ color:var(--gold); }
@@ -269,18 +290,20 @@
   html{ scroll-behavior:smooth; }
   .site-head{
     background:var(--green-deep); color:#fff;
-    padding:1rem 1rem .9rem;
+    padding:1.1rem 1rem 1rem;
+    border-bottom:4px solid var(--gold);
   }
   @media (prefers-color-scheme: dark){ .site-head{ color:#0c1a10; } }
   html.contrast .site-head{ color:#fff; }
   @media (prefers-color-scheme: dark){ html.contrast .site-head{ color:#000; } }
-  .site-head .head-in{ max-width:1120px; margin:0 auto; }
+  .site-head .head-in{ max-width:1120px; margin:0 auto; display:flex; align-items:center; gap:1rem; }
+  .mast-mark{ width:54px; height:54px; flex:0 0 auto; }
   .site-title{
     font-family:"Fraunces", Georgia, serif; font-weight:700;
-    font-size:2rem; line-height:1.1; margin:0;
+    font-size:2rem; line-height:1.1; margin:0; letter-spacing:.01em;
   }
   .site-sub{ font-size:1.05rem; margin:.25rem 0 0; opacity:.92; }
-  .site-nav{ background:var(--surface); border-bottom:3px solid var(--green); }
+  .site-nav{ background:var(--surface); border-bottom:3px solid var(--green); box-shadow:0 1px 6px rgba(0,0,0,.08); }
   .site-nav .nav-in{
     max-width:1120px; margin:0 auto; padding:.55rem 1rem;
     display:flex; flex-wrap:wrap; gap:.5rem;
@@ -295,7 +318,7 @@
   /* ---------- Journey map ---------- */
   .map-card{
     background:var(--surface); border:3px solid var(--gold); border-radius:var(--radius);
-    padding:1.3rem; margin-bottom:1.2rem;
+    padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
   }
   .map-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .8rem; }
   .map-wrap{ position:relative; }
@@ -332,9 +355,9 @@
   @media (min-width:1000px){ .gallery-grid{ grid-template-columns:1fr 1fr 1fr; } }
   .gal-item{
     background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
-    padding:.8rem; text-align:left; color:var(--ink); width:100%;
+    padding:.8rem; text-align:left; color:var(--ink); width:100%; box-shadow:var(--shadow);
   }
-  .gal-item:hover{ border-color:var(--green); }
+  .gal-item:hover{ border-color:var(--green); box-shadow:var(--shadow-lg); }
   .gal-item img{ width:100%; height:auto; display:block; border-radius:12px; border:2px solid var(--line); }
   .gal-item .gal-cap{ display:block; font-size:1.1rem; font-weight:700; margin-top:.55rem; }
   .gal-item .gal-open{ display:block; font-size:1rem; color:var(--green-deep); font-weight:700; margin-top:.25rem; }
@@ -356,7 +379,7 @@
   .lightbox .lb-count{ color:#fff; font-size:1.05rem; margin:.3rem 0 0; }
   .lb-row{ display:flex; flex-wrap:wrap; gap:.7rem; justify-content:center; margin-top:1rem; }
   .lb-btn{
-    border:3px solid #fff; background:#fff; color:#123d25;
+    border:3px solid #fff; background:#fff; color:#0e3a22;
     border-radius:999px; padding:.6rem 1.7rem; font-weight:700; font-size:1.2rem; min-height:60px;
   }
   .lb-btn.ghost{ background:transparent; color:#fff; }
@@ -366,14 +389,16 @@
   @media (min-width:700px){ .branch-grid{ grid-template-columns:1fr 1fr; } }
   .branch-btn{
     display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
-    background:var(--surface); border:3px solid var(--green); border-radius:20px;
+    background:var(--surface); border:2px solid var(--green); border-radius:20px;
     padding:1.1rem 1.2rem; color:var(--ink); min-height:84px; width:100%;
+    box-shadow:var(--shadow);
   }
+  .branch-btn:hover{ box-shadow:var(--shadow-lg); }
   .branch-btn .bb-title{ font-weight:700; font-size:1.35rem; color:var(--green-deep); line-height:1.2; }
   .branch-btn .bb-sub{ font-size:1.1rem; color:var(--ink-soft); }
   .branch-page{
     background:var(--surface); border:3px solid var(--green); border-radius:var(--radius);
-    padding:1.4rem; margin-top:1.4rem;
+    padding:1.4rem; margin-top:1.4rem; box-shadow:var(--shadow-lg);
   }
   .branch-page h3{ font-family:"Fraunces", Georgia, serif; font-size:1.9rem; color:var(--green-deep); margin:0 0 .8rem; }
   .branch-page h4{
@@ -402,13 +427,14 @@
   }
 
   /* ---------- Gentle transitions ---------- */
-  .person, .list-row, .explore-btn, .branch-btn, .gal-item, .pill{ transition:border-color .18s ease, background-color .18s ease; }
+  .person, .list-row, .explore-btn, .branch-btn, .gal-item, .pill{ transition:border-color .18s ease, background-color .18s ease, box-shadow .18s ease; }
   section{ scroll-margin-top:1rem; }
 
   /* ---------- Print ---------- */
   @media print{
     .backbar, .controls, .hist-nav, .site-nav, .explore, .lightbox, .branch-back-row{ display:none !important; }
     body{ padding-bottom:0; background:#fff; color:#000; }
+    *{ box-shadow:none !important; }
     .branch-panel.hidden{ display:block !important; }
     .hist-card, .branch-page, .map-card{ break-inside:avoid; border-color:#666; }
     .timeline li, .person, .list-row{ break-inside:avoid; }
@@ -419,6 +445,7 @@
   .backbar{
     position:fixed; left:0; right:0; bottom:0; z-index:50;
     background:var(--surface); border-top:3px solid var(--green);
+    box-shadow:0 -2px 10px rgba(0,0,0,.10);
     padding:.6rem 1rem calc(.6rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
     display:flex; justify-content:center;
   }
@@ -441,8 +468,11 @@
 <body>
 <header class="site-head">
   <div class="head-in">
-    <p class="site-title">Our Family Tree</p>
-    <p class="site-sub">The Beck family story — from Prussia and Holland to Ohio, California, and Florida — told in big, clear letters.</p>
+    <svg class="mast-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="19" r="14" fill="currentColor"/><circle cx="17" cy="29" r="9.5" fill="currentColor"/><circle cx="47" cy="29" r="9.5" fill="currentColor"/><rect x="29" y="31" width="6" height="25" rx="2" fill="currentColor" opacity=".55"/></svg>
+    <div class="mast-text">
+      <p class="site-title">Our Family Tree</p>
+      <p class="site-sub">The Beck family story — from Prussia and Holland to Ohio, California, and Florida — told in big, clear letters.</p>
+    </div>
   </div>
 </header>
 <nav class="site-nav" aria-label="Main parts of this page">
@@ -885,7 +915,8 @@
       <h4>How they got to America</h4>
       <p>The Ryersons reached New Netherland — the Dutch colony at Brooklyn — in the 1600s. They were among the earliest settlers of what became New York. Later generations lived in New Jersey, and then in Ohio.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Catherine Ryerson</strong> was born in Ohio in 1865. She married Freeman Mitchell, and their daughter Cornelia married Charles Beck — which is how this old Dutch family joined the Becks. George M. Ryerson, Catherine's father, had been born in New Jersey in 1821, and her mother Hannah had come from England.</p>
+      <p><strong>Catherine Ryerson</strong> was born in Ohio in 1865. She married Freeman Mitchell, and their daughter Cornelia married Charles Beck — which is how this old Dutch family joined the Becks. George M. Ryerson, Catherine's father, had been born in New Jersey in 1821.</p>
+      <p><strong>George's two families.</strong> George's first wife was <strong>Sarah C. Edsall</strong>. She was the mother of his children born from 1848 to 1865: Elizabeth, Price, Edsall, Esther, George, Dora, and Catherine. George's second wife, <strong>Hannah</strong>, had come from England. Her children were Delano, Grace, Mabel, and Susan Agnes. Earlier copies of this page named Hannah as Catherine's mother — the old records show it was Sarah.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -935,9 +966,11 @@
       <h4>Where they came from</h4>
       <p>The Givens family are Helen's grandmother Maude's people. Merritt Givens was an early settler of Daviess County, Missouri, when that country was still frontier.</p>
       <h4>How they got to America</h4>
-      <p>How the Givens family first reached America is not recorded in our family's documents. The records we have begin with Merritt Givens in Missouri.</p>
+      <p>How the Givens family first reached America is not recorded in our family's documents. The records we have begin with Merritt Givens and his mother, Susanna Graves, in Missouri.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Merritt Givens, the pioneer.</strong> Merritt settled in Daviess County, Missouri, and died in an accident in 1862, while the Civil War was raging. His son Isaac's family carried the line on, and Isaac's daughter Maude married John W. Brown Sr. — making Maude Helen's grandmother.</p>
+      <p><strong>Merritt Givens, the pioneer.</strong> Merritt settled in Daviess County, Missouri, when that country was still frontier. His mother was <strong>Susanna Graves</strong>. Merritt served as a captain in the Missouri militia during the Civil War, and he was killed in the fighting on <strong>June 8, 1864</strong>. Earlier copies of this page said 1862 — the old records give 1864.</p>
+      <p><strong>Merritt's wife, Nancy Allen.</strong> Merritt married Nancy Allen. Her parents were <strong>Jesse Allen</strong> and <strong>Sabrina Splawn</strong>. Merritt and Nancy's son Isaac carried the line on.</p>
+      <p><strong>Isaac and Katie.</strong> Isaac Givens married <strong>Katie Roseberry</strong>. Her parents were <strong>John Roseberry</strong> and <strong>Rebecca Calhoon</strong>. Isaac and Katie's daughter Maude married John W. Brown Sr. — making Maude Helen's grandmother.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -948,6 +981,8 @@
       <h4>How they got to America</h4>
       <p>The family's earlier crossing is not recorded in our family's documents. What we know is the move west: Henry Charles Cochran left South Carolina and settled in Mississippi, where he died at Corinth in 1862. The family has been in Mississippi ever since, around Jackson and George Counties.</p>
       <h4>Stories from this branch</h4>
+      <p><strong>John Alexander and Ruth.</strong> One of Henry's descendants was <strong>John Alexander Cochran</strong>. For a long time this page did not have his wife's name. The old records now give it: his wife was <strong>Ruth Cooley</strong>. They married in 1853.</p>
+      <p><strong>William Wesley Cochran.</strong> John Alexander and Ruth's son was William Wesley Cochran. He was born <strong>about 1858</strong>. Earlier copies of this page said 1851, but that cannot be right, because his parents did not marry until 1853.</p>
       <p><strong>A Mississippi family.</strong> Generation after generation of Cochrans stayed in Mississippi. Trevor's grandfather Aubrey Cochran was part of this line, and his mother Kymberley was born in Los Angeles in 1965, after the family had spread west — she married Timothy Beck, Phillip and Helen's son.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
@@ -960,6 +995,7 @@
       <p>William Ball crossed from London and settled in South Carolina in the early days of the colonies. The Brewers' own crossing is not recorded in our family's documents; the records pick them up in the South by about 1790.</p>
       <h4>Stories from this branch</h4>
       <p><strong>Christopher Columbus Brewer</strong>, Osborn's great-grandson, served in Company A of the 24th Mississippi Infantry in the Civil War. His wife Minerva — a Daughdrill — filed for a widow's pension in 1916, and that pension paper is one of the records that keeps their story alive. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi.</p>
+      <p><strong>Minerva's parents.</strong> Minerva's full name was Minerva Angeline Daughdrill. Her father was <strong>John Daughdrill</strong> (1817–1904), a Baptist minister in Mississippi whom people called <strong>“Uncle Jackie.”</strong> Her mother was <strong>Sarah Breland</strong>. Minerva was one of their ten children. John's own parents — Minerva's grandparents — were <strong>John Daughdrill</strong> and <strong>Winnie Harrell</strong>. You can find John and Sarah in the family list on this page, shown as Minerva's parents.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -986,6 +1022,7 @@
       <p>Valentin sailed across the Atlantic under sail and landed in Philadelphia aboard the ship Sally in October 1770. He settled in Lancaster County, Pennsylvania, and the family name became Frank in America.</p>
       <h4>Stories from this branch</h4>
       <p><strong>A boy of 16, alone.</strong> Valentin was only 16 years old when he stepped off the Sally in Philadelphia in 1770 — more than a hundred years before Gustav and Rosa made their own crossing. Whatever he carried, he carried it himself, and he built a life in a new country from nothing.</p>
+      <p><strong>A second marriage, 1852.</strong> John Frank, the father of John W. Frank, was married first to Margaret Meyer, John W.'s mother. After Margaret died, John married again, in 1852, to <strong>Hannah Wilson</strong>. John W.'s family later joined the Browns of Kentucky.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -1083,15 +1120,26 @@
 var PEOPLE = {
   elias:      { name:"Elias Beach Mitchell", female:false, rel:"Phillip's great-grandfather", born:"1839, in North Fairfield, Ohio", died:"1925", short:"1839 – 1925", spouses:["corneliaPlace"], children:["freeman"] },
   corneliaPlace:{ name:"Cornelia Place", female:true, rel:"Phillip's great-grandmother", born:"1842, in New York", died:"1883", short:"1842 – 1883", spouses:["elias"], children:["freeman"] },
-  george:     { name:"George M. Ryerson", female:false, rel:"Phillip's great-grandfather", born:"1821, in New Jersey", died:"1900, in Ohio", short:"1821 – 1900", spouses:["hannah"], children:["catherine"] },
-  hannah:     { name:"Hannah Ryerson", female:true, rel:"Phillip's great-grandmother", born:"1837, in England", died:"1933, in Huron County, Ohio", short:"1837 – 1933", spouses:["george"], children:["catherine"] },
+  george:     { name:"George M. Ryerson", female:false, rel:"Phillip's great-grandfather", born:"1821, in New Jersey", died:"1900, in Ohio", short:"1821 – 1900", spouses:["sarahEdsall","hannah"], children:["elizabethR","priceR","edsallR","estherR","georgeJrR","doraR","catherine","delanoR","graceR","mabelR","susanAgnesR"] },
+  sarahEdsall:{ name:"Sarah C. Edsall", female:true, rel:"Phillip's great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["george"], children:["elizabethR","priceR","edsallR","estherR","georgeJrR","doraR","catherine"] },
+  hannah:     { name:"Hannah Ryerson", female:true, rel:"George M. Ryerson's second wife", born:"1837, in England", died:"1933, in Huron County, Ohio", short:"1837 – 1933", spouses:["george"], children:["delanoR","graceR","mabelR","susanAgnesR"] },
+  elizabethR: { name:"Elizabeth Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  priceR:     { name:"Price Ryerson", female:false, rel:"Phillip's great-uncle", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  edsallR:    { name:"Edsall Ryerson", female:false, rel:"Phillip's great-uncle", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  estherR:    { name:"Esther Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  georgeJrR:  { name:"George Ryerson", female:false, rel:"Phillip's great-uncle", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  doraR:      { name:"Dora Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","sarahEdsall"], children:[] },
+  delanoR:    { name:"Delano Ryerson", female:false, rel:"Phillip's great-uncle", born:null, died:null, short:"Dates not recorded", parents:["george","hannah"], children:[] },
+  graceR:     { name:"Grace Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","hannah"], children:[] },
+  mabelR:     { name:"Mabel Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","hannah"], children:[] },
+  susanAgnesR:{ name:"Susan Agnes Ryerson", female:true, rel:"Phillip's great-aunt", born:null, died:null, short:"Dates not recorded", parents:["george","hannah"], children:[] },
   carl:       { name:"Carl Mittelstaedt", female:false, rel:"Phillip's great-grandfather", born:null, died:null, short:"Dates not recorded", spouses:["hanna"], children:["rosa"] },
   hanna:      { name:"Hanna Dorothea Weidener", female:true, rel:"Phillip's great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["carl"], children:["rosa"] },
 
   gustav:     { name:"Gustav Edward Boeck", female:false, rel:"Phillip's grandfather", born:"September 17, 1853, in Konigsberg, East Prussia", died:"October 6, 1931, in Elyria, Ohio", short:"1853 – 1931", spouses:["rosa"], children:["charles"] },
   rosa:       { name:"Rosa Mittelstaedt", female:true, rel:"Phillip's grandmother", born:"March 21, 1843, in Kolmar, Posen, Prussia", died:"1923, in Dennison, Ohio", short:"1843 – 1923", spouses:["gustav"], parents:["carl","hanna"], children:["charles"] },
   freeman:    { name:"Freeman Place Mitchell", female:false, rel:"Phillip's grandfather", born:"1866, in Ohio", died:"1913, in Huron, Ohio", short:"1866 – 1913", spouses:["catherine"], parents:["elias","corneliaPlace"], children:["corneliaJoy"] },
-  catherine:  { name:"Catherine Ryerson", female:true, rel:"Phillip's grandmother", born:"1865, in Ohio", died:"1921, in North Fairfield, Ohio", short:"1865 – 1921", spouses:["freeman"], parents:["george","hannah"], children:["corneliaJoy"] },
+  catherine:  { name:"Catherine Ryerson", female:true, rel:"Phillip's grandmother", born:"1865, in Ohio", died:"1921, in North Fairfield, Ohio", short:"1865 – 1921", spouses:["freeman"], parents:["george","sarahEdsall"], children:["corneliaJoy"] },
 
   charles:    { name:"Charles Robert Beck", female:false, rel:"Phillip's father", born:"May 5, 1886, in Dennison, Ohio", died:"August 2, 1962, in Santa Ana, California", short:"1886 – 1962", spouses:["corneliaJoy"], parents:["gustav","rosa"], children:["phillip"] },
   corneliaJoy:{ name:"Cornelia Joy Mitchell", female:true, rel:"Phillip's mother", born:"January 27, 1900, in North Fairfield, Ohio", died:"August 18, 1984, in Upland, California", short:"1900 – 1984", spouses:["charles"], parents:["freeman","catherine"], children:["phillip"] },
@@ -1104,7 +1152,16 @@ var PEOPLE = {
   maryMcClain:{ name:"Mary Florence McClain", female:true, rel:"Helen's great-grandmother", born:"1857, in Ipava, Illinois", died:"1946, in Centerville, Kansas", short:"1857 – 1946", spouses:["henryMcClain"], children:["charlesMcClain"] },
 
   johnBrownSr:{ name:"John W. Brown Sr.", female:false, rel:"Helen's grandfather", born:"About 1882, in Kansas", died:"1955, in Sacramento, California", short:"About 1882 – 1955", spouses:["maudeGivens"], parents:["edgarBrown","lauraBrown"], children:["john"] },
-  maudeGivens:{ name:"Maude H. Givens", female:true, rel:"Helen's grandmother", born:"About 1884, in Missouri", died:null, short:"Born about 1884", spouses:["johnBrownSr"], children:["john"] },
+  maudeGivens:{ name:"Maude H. Givens", female:true, rel:"Helen's grandmother", born:"About 1884, in Missouri", died:null, short:"Born about 1884", spouses:["johnBrownSr"], parents:["isaacGivens","katieRoseberry"], children:["john"] },
+  susannaGraves:{ name:"Susanna Graves", female:true, rel:"Merritt Givens's mother", born:null, died:null, short:"Dates not recorded", spouses:[], children:["merrittGivens"] },
+  jesseAllen: { name:"Jesse Allen", female:false, rel:"Nancy Allen's father", born:null, died:null, short:"Dates not recorded", spouses:["sabrinaSplawn"], children:["nancyAllen"] },
+  sabrinaSplawn:{ name:"Sabrina Splawn", female:true, rel:"Nancy Allen's mother", born:null, died:null, short:"Dates not recorded", spouses:["jesseAllen"], children:["nancyAllen"] },
+  merrittGivens:{ name:"Merritt Givens", female:false, rel:"Helen's great-great-grandfather", born:null, died:"June 8, 1864, in Missouri", short:"Died June 8, 1864", spouses:["nancyAllen"], parents:["susannaGraves"], children:["isaacGivens"] },
+  nancyAllen: { name:"Nancy Allen", female:true, rel:"Helen's great-great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["merrittGivens"], parents:["jesseAllen","sabrinaSplawn"], children:["isaacGivens"] },
+  johnRoseberry:{ name:"John Roseberry", female:false, rel:"Katie Roseberry's father", born:null, died:null, short:"Dates not recorded", spouses:["rebeccaCalhoon"], children:["katieRoseberry"] },
+  rebeccaCalhoon:{ name:"Rebecca Calhoon", female:true, rel:"Katie Roseberry's mother", born:null, died:null, short:"Dates not recorded", spouses:["johnRoseberry"], children:["katieRoseberry"] },
+  isaacGivens:{ name:"Isaac Givens", female:false, rel:"Helen's great-grandfather", born:null, died:null, short:"Dates not recorded", spouses:["katieRoseberry"], parents:["merrittGivens","nancyAllen"], children:["maudeGivens"] },
+  katieRoseberry:{ name:"Katie Roseberry", female:true, rel:"Helen's great-grandmother", born:null, died:null, short:"Dates not recorded", spouses:["isaacGivens"], parents:["johnRoseberry","rebeccaCalhoon"], children:["maudeGivens"] },
   charlesMcClain:{ name:"Charles William McClain", female:false, rel:"Helen's grandfather", born:"August 22, 1882, in Prescott, Kansas", died:"December 18, 1950, in Centerville, Kansas", short:"1882 – 1950", spouses:["evaStephens"], parents:["henryMcClain","maryMcClain"], children:["ruby"] },
   evaStephens:{ name:"Eva Leana Stephens", female:true, rel:"Helen's grandmother", born:"September 18, 1885, in Centerville, Kansas", died:"September 17, 1982, in Sacramento, California", short:"1885 – 1982", spouses:["charlesMcClain"], children:["ruby"] },
 
@@ -1135,11 +1192,22 @@ var PEOPLE = {
   rocco:      { name:"Rocco Quirino Beck", female:false, rel:"Helen's great-grandson", born:"October 13, 2023", died:null, short:"Born 2023", parents:["trevor","saraRaquel"], children:[] },
   ezra:       { name:"Ezra Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["patricia"], children:[] },
   isen:       { name:"Isen Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["ashton"], children:[] },
-  rosalyn:    { name:"Rosalyn Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["ashton"], children:[] }
+  rosalyn:    { name:"Rosalyn Beck", female:false, rel:"Helen's great-grandchild", born:null, died:null, short:"Dates not recorded", parents:["ashton"], children:[] },
+
+  johnAlexanderCochran:{ name:"John Alexander Cochran", female:false, rel:"Trevor's mother's ancestor", born:null, died:null, short:"Dates not recorded", spouses:["ruthCooley"], children:["williamWesleyCochran"] },
+  ruthCooley: { name:"Ruth Cooley", female:true, rel:"John Alexander Cochran's wife", born:"1835, in Alabama", died:"1908", short:"1835 – 1908", spouses:["johnAlexanderCochran"], children:["williamWesleyCochran"] },
+  williamWesleyCochran:{ name:"William Wesley Cochran", female:false, rel:"Trevor's mother's ancestor", born:"About 1858", died:null, short:"Born about 1858", parents:["johnAlexanderCochran","ruthCooley"], children:[] },
+
+  johnDaughdrillSr:{ name:"John Daughdrill Sr.", female:false, rel:"Minerva Brewer's grandfather", born:null, died:null, short:"Dates not recorded", spouses:["winnieHarrell"], children:["johnDaughdrill"] },
+  winnieHarrell:{ name:"Winnie Harrell", female:true, rel:"Minerva Brewer's grandmother", born:"1790, in South Carolina", died:null, short:"Born 1790", spouses:["johnDaughdrillSr"], children:["johnDaughdrill"] },
+  johnDaughdrill:{ name:"John Daughdrill", female:false, rel:"Minerva Brewer's father", born:"April 2, 1817", died:"July 2, 1904, in Greene County, Mississippi", short:"1817 – 1904", spouses:["sarahBreland"], parents:["johnDaughdrillSr","winnieHarrell"], children:["minervaBrewer"] },
+  sarahBreland:{ name:"Sarah Breland", female:true, rel:"Minerva Brewer's mother", born:"1819, in South Carolina", died:null, short:"Born 1819", spouses:["johnDaughdrill"], children:["minervaBrewer"] },
+  christopherBrewer:{ name:"Christopher Columbus Brewer", female:false, rel:"Trevor's mother's ancestor", born:null, died:null, short:"Dates not recorded", spouses:["minervaBrewer"], children:[] },
+  minervaBrewer:{ name:"Minerva Angeline (Daughdrill) Brewer", female:true, rel:"Trevor's mother's ancestor", born:null, died:null, short:"Dates not recorded", spouses:["christopherBrewer"], parents:["johnDaughdrill","sarahBreland"], children:[] }
 };
 
 var FULL_CHART = [
-  { label:"Phillip's great-grandparents", ids:["elias","corneliaPlace","george","hannah","carl","hanna"] },
+  { label:"Phillip's great-grandparents", ids:["elias","corneliaPlace","george","sarahEdsall","hannah","carl","hanna"] },
   { label:"Phillip's grandparents", ids:["gustav","rosa","freeman","catherine"] },
   { label:"Phillip's parents", ids:["charles","corneliaJoy"] },
   { label:"Helen's great-great-grandparents", ids:["williamMcClain","marthaStrickland"] },
