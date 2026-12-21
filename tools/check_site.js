@@ -40,6 +40,15 @@ function dayOf(s) {
   if (m) return [m[3], MON.indexOf(m[2]) + 1, +m[1]].join("-");
   return null;
 }
+// Every full day-month-year date in a text, either order ("March 4, 1980" or "4 Mar 1980").
+function allDays(s) {
+  s = (s || "").toLowerCase(); const found = [];
+  for (const m of s.matchAll(/(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),?\s+(\d{4})/g))
+    found.push([m[3], MON.indexOf(m[1].slice(0, 3)) + 1, +m[2]].join("-"));
+  for (const m of s.matchAll(/(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{4})/g))
+    found.push([m[3], MON.indexOf(m[2]) + 1, +m[1]].join("-"));
+  return found;
+}
 const placeOf = s => { s = s || ""; const i = s.indexOf(" in "); return i < 0 ? "" : s.slice(i + 4).split(",")[0].trim().toLowerCase(); };
 
 // Site card id -> exact tree name, for people whose names differ on purpose.
@@ -82,12 +91,20 @@ function findTree(id, p) {
   return c;
 }
 
-const out = { loose: [], unmatched: [], ambiguous: [], dates: [], places: [], parents: [], privacy: [] };
+const out = { review: [], loose: [], unmatched: [], ambiguous: [], dates: [], places: [], parents: [], privacy: [] };
 for (const [id, p] of Object.entries(PEOPLE)) {
   // Privacy: no death recorded and born after 1916 -> the card may show a year only.
   const living = !p.died && years(p.born).some(y => +y > 1916);
   if (living && dayOf(p.born)) out.privacy.push(`${id} (${p.name}): living, but the card shows a full birth date "${p.born}"`);
-  if (living && /\b(19[2-9]\d|20\d\d)\b.*\b\d{1,2}\b/.test(p.sources || "") && dayOf(p.sources)) out.privacy.push(`${id}: living, and its sources text contains a full date`);
+  if (living) {
+    // A full date in the birth year is treated as a birth date and fails the check;
+    // other full dates (a marriage, a census) are listed for a person to review.
+    const by = years(p.born)[0];
+    for (const d of allDays(p.sources)) {
+      if (d.slice(0, 4) === by) out.privacy.push(`${id} (${p.name}): living, and its sources text shows a full date in the birth year (${d})`);
+      else if (+d.slice(0, 4) > 1916) out.review.push(`${id} (${p.name}): living; sources text shows ${d} — fine if it is not a birth date`);
+    }
+  }
 
   const c = findTree(id, p);
   if (!c.length) { out.unmatched.push(`${id} (${p.name})`); continue; }
@@ -107,7 +124,7 @@ for (const [id, p] of Object.entries(PEOPLE)) {
 }
 
 const titles = {
-  privacy: "PRIVACY (fix before publishing)", dates: "Date differences", places: "Death-place differences",
+  privacy: "PRIVACY (fix before publishing)", review: "Full dates on living people's cards (check they are not birth dates)", dates: "Date differences", places: "Death-place differences",
   parents: "Parents in the tree but not on the site (may be deliberate)", ambiguous: "Ambiguous names (add to ALIASES)",
   unmatched: "Site cards with no tree match (add to ALIASES)",
   loose: "Loose name matches (check these are the same person)",
