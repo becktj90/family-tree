@@ -19,24 +19,27 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f3f5f8;
-    --surface:#ffffff;
-    --surface-2:#edf1f6;
-    --ink:#0a1628;
-    --ink-soft:#4b5b70;
-    --line:#d7dfe9;
-    --green:#0284c7;
-    --green-deep:#0a1628;
-    --green-soft:#e0f2fe;
-    --gold:#ea580c;
-    --gold-soft:#ffedd5;
-    --focus:#1d4ed8;
+    /* Astra palette — midnight navy, harbor cards, ivory text,
+       apricot buttons, sea-glass links, copper dividers */
+    --bg:#0B1B2B;
+    --surface:#142D40;
+    --surface-2:#1D3D57;
+    --ink:#FFF4DF;
+    --ink-soft:#CDBFA9;
+    --line:#33506B;
+    --green:#89DFDA;
+    --green-deep:#FFF4DF;
+    --green-soft:#173A52;
+    --gold:#FFB574;
+    --gold-soft:#3D2C17;
+    --copper:#B87D4B;
+    --focus:#FFB574;
     --radius:18px;
-    --shadow:0 1px 2px rgba(10,22,40,.05), 0 8px 24px rgba(10,22,40,.07);
-    --shadow-lg:0 2px 6px rgba(10,22,40,.06), 0 16px 36px rgba(10,22,40,.12);
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    --shadow-lg:0 2px 6px rgba(0,0,0,.45), 0 16px 36px rgba(0,0,0,.5);
   }
   html[data-textsize="0"]{ font-size:18px; }
   html[data-textsize="1"]{ font-size:20px; }
@@ -44,18 +47,19 @@
   html[data-textsize="3"]{ font-size:26px; }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#04070d;
-      --surface:#0a1220;
-      --surface-2:#101b30;
-      --ink:#eef4fb;
-      --ink-soft:#a9bcd4;
-      --line:#22334d;
-      --green:#38bdf8;
-      --green-deep:#f2f8ff;
-      --green-soft:#0c2438;
-      --gold:#fb923c;
-      --gold-soft:#2a1a0c;
-      --focus:#7dd3fc;
+      --bg:#071422;
+      --surface:#0E2438;
+      --surface-2:#16334C;
+      --ink:#FFF4DF;
+      --ink-soft:#CDBFA9;
+      --line:#2A4763;
+      --green:#89DFDA;
+      --green-deep:#FFF4DF;
+      --green-soft:#123145;
+      --gold:#FFB574;
+      --gold-soft:#33270F;
+      --copper:#B87D4B;
+      --focus:#FFB574;
       --shadow:0 1px 2px rgba(0,0,0,.45), 0 8px 24px rgba(0,0,0,.35);
       --shadow-lg:0 2px 4px rgba(0,0,0,.5), 0 16px 36px rgba(0,0,0,.45);
     }
@@ -92,7 +96,7 @@
   /* ---------- Welcome ---------- */
   .welcome{ padding:1.2rem 0 .2rem; max-width:46rem; }
   .welcome h1{
-    font-family:"Fraunces", Georgia, serif; font-weight:700;
+    font-family:"Source Serif 4", Georgia, serif; font-weight:700;
     font-size:2.7rem; line-height:1.08; margin:0 0 .5rem; color:var(--green-deep);
   }
   .welcome h1::after{
@@ -105,7 +109,7 @@
 
   /* ---------- Explore overview ---------- */
   .explore{ margin-top:1.4rem; }
-  .explore h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .8rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
+  .explore h2{ font-family:"Source Serif 4", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .8rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
   .explore p{ font-size:1.15rem; color:var(--ink-soft); margin:0 0 1rem; max-width:44rem; }
   .explore-grid{ display:grid; gap:.8rem; }
   @media (min-width:700px){ .explore-grid{ grid-template-columns:1fr 1fr; } }
@@ -160,7 +164,7 @@
 
   /* ---------- Chart ---------- */
   .chart-head{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; justify-content:space-between; margin-top:.8rem; }
-  .chart-head h2{ font-family:"Fraunces", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0; }
+  .chart-head h2{ font-family:"Source Serif 4", Georgia, serif; font-size:1.8rem; color:var(--green-deep); margin:0; }
   .gen{ margin-top:1.3rem; }
   .gen-label{
     display:flex; align-items:center; gap:.7rem; margin:0 0 .7rem;
@@ -182,7 +186,7 @@
   .avatar{
     flex:0 0 auto; width:64px; height:64px; border-radius:50%;
     background:var(--green); color:#fff; display:flex; align-items:center; justify-content:center;
-    font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.5rem;
+    font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:1.5rem;
   }
   @media (prefers-color-scheme: dark){ .avatar{ color:#0c1a10; } }
   html.contrast .avatar{ color:#fff; }
@@ -210,7 +214,7 @@
   .detail .d-avatar{
     width:88px; height:88px; border-radius:50%; background:var(--green); color:#fff;
     display:flex; align-items:center; justify-content:center;
-    font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:2rem; margin-bottom:.7rem;
+    font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:2rem; margin-bottom:.7rem;
   }
   @media (prefers-color-scheme: dark){ .detail .d-avatar{ color:#0c1a10; } }
   html.contrast .detail .d-avatar{ color:#fff; }
@@ -219,7 +223,7 @@
   @media (prefers-color-scheme: dark){ .detail .d-avatar.female{ color:#2c1e00; } }
   html.contrast .detail .d-avatar.female{ color:#fff; }
   @media (prefers-color-scheme: dark){ html.contrast .detail .d-avatar.female{ color:#000; } }
-  .detail h2{ font-family:"Fraunces", Georgia, serif; font-size:2rem; line-height:1.15; margin:0 0 .3rem; color:var(--green-deep); }
+  .detail h2{ font-family:"Source Serif 4", Georgia, serif; font-size:2rem; line-height:1.15; margin:0 0 .3rem; color:var(--green-deep); }
   .detail .d-rel{ font-size:1.35rem; font-weight:700; margin:0 0 .6rem; }
   .detail dl{ margin:0; }
   .detail dt{ font-weight:700; font-size:1.05rem; color:var(--ink-soft); margin-top:1rem; }
@@ -258,13 +262,13 @@
 
   /* ---------- History sections ---------- */
   .hist{ margin-top:2.8rem; }
-  .hist > h2{ font-family:"Fraunces", Georgia, serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .6rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
+  .hist > h2{ font-family:"Source Serif 4", Georgia, serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .6rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
   .hist > .lede{ font-size:1.2rem; color:var(--ink-soft); margin:0 0 1.2rem; max-width:44rem; }
   .hist-card{
     background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
     padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
   }
-  .hist-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.6rem; color:var(--green-deep); margin:0 0 .6rem; }
+  .hist-card h3{ font-family:"Source Serif 4", Georgia, serif; font-size:1.6rem; color:var(--green-deep); margin:0 0 .6rem; }
   .hist-card p{ font-size:1.2rem; margin:0 0 .9rem; max-width:44rem; }
   .hist-card p:last-child{ margin-bottom:0; }
   .hist-card figure{ margin:0 0 1rem; }
@@ -290,7 +294,7 @@
     padding:1rem 1.2rem; font-size:1.2rem; display:flex; gap:1rem; align-items:baseline; flex-wrap:wrap;
     box-shadow:var(--shadow);
   }
-  .timeline .yr{ font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.5rem; color:var(--gold); min-width:5.2em; }
+  .timeline .yr{ font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:1.5rem; color:var(--gold); min-width:5.2em; }
   html.contrast .timeline .yr{ color:var(--gold); }
 
   footer{ margin-top:2.4rem; border-top:2px solid var(--line); padding-top:1rem; font-size:1.05rem; color:var(--ink-soft); max-width:46rem; }
@@ -308,7 +312,7 @@
   .site-head .head-in{ max-width:1120px; margin:0 auto; display:flex; align-items:center; gap:1rem; }
   .mast-mark{ width:54px; height:54px; flex:0 0 auto; }
   .site-title{
-    font-family:"Fraunces", Georgia, serif; font-weight:700;
+    font-family:"Source Serif 4", Georgia, serif; font-weight:700;
     font-size:2rem; line-height:1.1; margin:0; letter-spacing:.01em;
   }
   .site-sub{ font-size:1.05rem; margin:.25rem 0 0; opacity:.92; }
@@ -329,7 +333,7 @@
     background:var(--surface); border:3px solid var(--gold); border-radius:var(--radius);
     padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
   }
-  .map-card h3{ font-family:"Fraunces", Georgia, serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .8rem; }
+  .map-card h3{ font-family:"Source Serif 4", Georgia, serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .8rem; }
   .map-wrap{ position:relative; }
   .map-wrap img{
     width:100%; height:auto; display:block; border-radius:14px; border:2px solid var(--line);
@@ -409,9 +413,9 @@
     background:var(--surface); border:3px solid var(--green); border-radius:var(--radius);
     padding:1.4rem; margin-top:1.4rem; box-shadow:var(--shadow-lg);
   }
-  .branch-page h3{ font-family:"Fraunces", Georgia, serif; font-size:1.9rem; color:var(--green-deep); margin:0 0 .8rem; }
+  .branch-page h3{ font-family:"Source Serif 4", Georgia, serif; font-size:1.9rem; color:var(--green-deep); margin:0 0 .8rem; }
   .branch-page h4{
-    font-family:"Fraunces", Georgia, serif; font-size:1.4rem; color:var(--gold);
+    font-family:"Source Serif 4", Georgia, serif; font-size:1.4rem; color:var(--gold);
     margin:1.3rem 0 .4rem;
   }
   html.contrast .branch-page h4{ color:var(--gold); }
@@ -469,7 +473,7 @@
   .tree-split{ display:grid; gap:1rem; }
   @media (min-width:820px){ .tree-split{ grid-template-columns:1fr 1fr; } }
   .tree-side{ min-width:0; border:2px solid var(--line); border-radius:var(--radius); padding:1rem; background:var(--surface-2); }
-  .tree-side h3{ font-family:"Fraunces", Georgia, serif; color:var(--green-deep); margin:.1rem 0 .8rem; font-size:1.35rem; text-align:center; }
+  .tree-side h3{ font-family:"Source Serif 4", Georgia, serif; color:var(--green-deep); margin:.1rem 0 .8rem; font-size:1.35rem; text-align:center; }
   .person.center-person{ border-color:var(--gold); border-width:4px; background:var(--gold-soft); }
   .branch-nav{ display:none; }
   @media (max-width:760px){
@@ -477,7 +481,7 @@
     .branch-nav{ display:block; margin-top:1rem; }
   }
   .branch-nav .bn-card{ background:var(--surface); border:3px solid var(--green); border-radius:var(--radius); padding:1.2rem; box-shadow:var(--shadow-lg); }
-  .branch-nav h3{ font-family:"Fraunces", Georgia, serif; color:var(--green-deep); font-size:1.6rem; margin:.2rem 0 .4rem; }
+  .branch-nav h3{ font-family:"Source Serif 4", Georgia, serif; color:var(--green-deep); font-size:1.6rem; margin:.2rem 0 .4rem; }
   .bn-row{ display:flex; flex-wrap:wrap; gap:.6rem; margin-top:.8rem; }
   .bn-btn{ border:3px solid var(--green); background:var(--surface); color:var(--green-deep); border-radius:14px; padding:.6rem 1.1rem; font-weight:700; font-size:1.1rem; min-height:52px; }
   .bn-btn.primary{ background:var(--green); color:#fff; }
@@ -489,7 +493,7 @@
   @media (min-width:700px){ .modal{ align-items:center; padding:1.2rem; } }
   .modal-card{ background:var(--surface); color:var(--ink); border:3px solid var(--green); border-radius:22px; padding:1.4rem; max-width:38rem; width:100%; max-height:92vh; overflow:auto; box-shadow:var(--shadow-lg); }
   .modal-card .d-avatar.female{ background:var(--gold) !important; }
-  .modal-card h2{ font-family:"Fraunces", Georgia, serif; font-size:2rem; color:var(--green-deep); margin:0 0 .2rem; line-height:1.15; }
+  .modal-card h2{ font-family:"Source Serif 4", Georgia, serif; font-size:2rem; color:var(--green-deep); margin:0 0 .2rem; line-height:1.15; }
   .modal-card .m-full{ font-size:1.1rem; color:var(--ink-soft); margin:0 0 .4rem; }
   .modal-card dt{ font-weight:700; color:var(--ink-soft); margin-top:.9rem; font-size:1.05rem; }
   .modal-card dd{ margin:.1rem 0 0; font-size:1.25rem; }
@@ -503,7 +507,7 @@
   .vtimeline::before{ content:""; position:absolute; left:.45rem; top:.4rem; bottom:.4rem; width:4px; background:var(--line); border-radius:2px; }
   .vtimeline li{ position:relative; background:var(--surface); border:2px solid var(--line); border-radius:16px; padding:1rem 1.1rem; margin:0 0 .9rem 1rem; box-shadow:var(--shadow); display:flex; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
   .vtimeline li::before{ content:""; position:absolute; left:-1.85rem; top:1.4rem; width:18px; height:18px; border-radius:50%; background:var(--gold); border:3px solid var(--surface); }
-  .vtimeline .yr{ font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.6rem; color:var(--green-deep); display:block; line-height:1.1; }
+  .vtimeline .yr{ font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:1.6rem; color:var(--green-deep); display:block; line-height:1.1; }
   .vtimeline .vtext{ flex:1 1 220px; font-size:1.15rem; }
   .vtimeline .thumb{ width:110px; height:84px; }
   .pic-link{ display:inline-block; margin-top:.4rem; font-weight:700; color:var(--green-deep); }
@@ -529,7 +533,7 @@
   .journey .step{ min-width:0; }
   img{ max-width:100%; }
   /* ---------- Family lines directory ---------- */
-  .lines-head{ font-family:"Fraunces", Georgia, serif; font-size:1.5rem; color:var(--green-deep); margin:1.2rem 0 .3rem; }
+  .lines-head{ font-family:"Source Serif 4", Georgia, serif; font-size:1.5rem; color:var(--green-deep); margin:1.2rem 0 .3rem; }
   .lines-sub{ font-size:1.1rem; color:var(--ink-soft); margin:0 0 .8rem; max-width:44rem; }
   .line-grid{ display:grid; gap:.8rem; }
   @media (min-width:700px){ .line-grid{ grid-template-columns:1fr 1fr; } }
@@ -552,7 +556,7 @@
   .focal-bar .fb-btns{ display:flex; flex-wrap:wrap; gap:.5rem; }
   .tree-note{ font-size:1.1rem; color:var(--ink-soft); max-width:44rem; }
   .line-people{ margin-top:1rem; }
-  .line-people h5{ font-family:"Fraunces", Georgia, serif; font-size:1.25rem; color:var(--green-deep); margin:.6rem 0 .3rem; }
+  .line-people h5{ font-family:"Source Serif 4", Georgia, serif; font-size:1.25rem; color:var(--green-deep); margin:.6rem 0 .3rem; }
   .hidden{ display:none !important; }
   @media (max-width:560px){
     .welcome h1{ font-size:2.2rem; }
@@ -571,7 +575,7 @@
     background:var(--surface-2); border:2px solid var(--line); border-radius:16px;
     padding:.85rem 1rem; text-align:center;
   }
-  .stat-num{ display:block; font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.65rem; color:var(--green-deep); line-height:1.1; }
+  .stat-num{ display:block; font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:1.65rem; color:var(--green-deep); line-height:1.1; }
   .stat-label{ display:block; font-size:1rem; color:var(--ink-soft); font-weight:700; margin-top:.2rem; }
   .explore{
     background:var(--surface); border:2px solid var(--line); border-radius:24px;
@@ -587,7 +591,7 @@
   .lb-mono{
     flex:0 0 auto; width:58px; height:58px; border-radius:16px;
     background:var(--green); color:#fff; display:flex; align-items:center; justify-content:center;
-    font-family:"Fraunces", Georgia, serif; font-weight:700; font-size:1.3rem;
+    font-family:"Source Serif 4", Georgia, serif; font-weight:700; font-size:1.3rem;
   }
   @media (prefers-color-scheme: dark){ .lb-mono{ color:#0c1a10; } }
   html.contrast .lb-mono{ color:#fff; }
@@ -609,7 +613,7 @@
   .map-card h3, .branch-page h3, .branch-page h4, .detail h2, .modal-card h2,
   .site-title, .stat-num, .lb-mono, .avatar, .detail .d-avatar, .timeline .yr,
   .vtimeline .yr, .tree-side h3, .branch-nav h3, .line-people h5{
-    font-family:"Space Grotesk", "Atkinson Hyperlegible", Verdana, sans-serif;
+    font-family:"Source Serif 4", "Atkinson Hyperlegible", Verdana, sans-serif;
     letter-spacing:-0.015em;
   }
   @media (prefers-color-scheme: dark){
@@ -771,8 +775,8 @@
 
   /* ---------- Explore mode ---------- */
   .explore-profile{ background:var(--surface); border:2px solid var(--line); border-radius:20px; padding:1.4rem; margin-top:1rem; box-shadow:var(--shadow-lg); }
-  .explore-profile h2{ font-family:"Space Grotesk",Verdana,sans-serif; font-size:2rem; color:var(--green-deep); margin:0 0 .2rem; line-height:1.15; }
-  .explore-profile h3{ font-family:"Space Grotesk",Verdana,sans-serif; font-size:1.45rem; color:var(--green-deep); margin:1.4rem 0 .5rem; border-bottom:2px solid var(--line); padding-bottom:.3rem; }
+  .explore-profile h2{ font-family:"Source Serif 4",Verdana,sans-serif; font-size:2rem; color:var(--green-deep); margin:0 0 .2rem; line-height:1.15; }
+  .explore-profile h3{ font-family:"Source Serif 4",Verdana,sans-serif; font-size:1.45rem; color:var(--green-deep); margin:1.4rem 0 .5rem; border-bottom:2px solid var(--line); padding-bottom:.3rem; }
   .explore-profile p{ font-size:1.15rem; max-width:44rem; }
   .fact-table{ width:100%; border-collapse:collapse; font-size:1.12rem; }
   .fact-table th, .fact-table td{ text-align:left; vertical-align:top; padding:.55rem .6rem; border-bottom:1px solid var(--line); }
@@ -788,11 +792,85 @@
   .explore-pics img{ width:100%; height:auto; display:block; border-radius:10px; }
   .explore-pics figcaption{ font-size:1.05rem; font-weight:700; margin-top:.45rem; }
   .explore-line-detail{ background:var(--surface); border:2px solid var(--line); border-radius:20px; padding:1.4rem; margin-top:1rem; box-shadow:var(--shadow); }
-  .explore-line-detail h3{ font-family:"Space Grotesk",Verdana,sans-serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .6rem; }
+  .explore-line-detail h3{ font-family:"Source Serif 4",Verdana,sans-serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .6rem; }
   .explore-line-detail h4{ font-size:1.25rem; color:var(--green-deep); margin:1.1rem 0 .4rem; }
   .explore-line-detail p{ font-size:1.12rem; max-width:44rem; }
   @media print{ .mode-bar, .picker-row, .gen-controls, .ped-mobile-nav{ display:none !important; } .pedigree{ min-width:0; } #treeView, #exploreView{ display:block !important; } }
   img[width][height]{ height:auto; }
+
+  /* ============================================================
+     ASTRA REFRESH — the design language from Astra's site draft
+     (family-site-astra.html) laid over the real page: midnight
+     navy, harbor cards, ivory text, apricot buttons, sea-glass
+     links, copper dividers, Source Serif 4 headings.
+     ============================================================ */
+  body{
+    background:
+      radial-gradient(1000px 520px at 88% -5%, rgba(137,223,218,.07), rgba(137,223,218,0) 60%),
+      radial-gradient(820px 420px at -12% 22%, rgba(255,181,116,.05), rgba(255,181,116,0) 60%),
+      var(--bg);
+  }
+  /* Dark navy text on the bright accent fills (apricot / sea glass) */
+  html:not(.contrast) .pill[aria-pressed="true"],
+  html:not(.contrast) .find-btn,
+  html:not(.contrast) .big-btn:not(.secondary),
+  html:not(.contrast) .bn-btn.primary,
+  html:not(.contrast) .mode-btn[aria-pressed="true"],
+  html:not(.contrast) .avatar,
+  html:not(.contrast) .lb-mono{ color:#0B1B2B; }
+  html:not(.contrast) .avatar.female,
+  html:not(.contrast) .lb-mono.female{ color:#2C1E00; }
+  html:not(.contrast) .d-avatar{ color:#0B1B2B !important; }
+  html:not(.contrast) .d-avatar.female{ color:#2C1E00 !important; }
+  /* Copper dividers under section headings */
+  .hist > h2{ border-bottom:2px solid var(--copper); }
+  .explore h2{ border-bottom:2px solid var(--copper); }
+  .welcome h1::after{ background:linear-gradient(90deg, var(--gold), var(--copper)); }
+  /* Hero panel: Astra navy gradient */
+  .welcome{
+    background:linear-gradient(155deg, #142D40 0%, #0B1B2B 55%, #050D16 100%);
+    border:1px solid var(--line);
+  }
+  html.contrast .welcome{ background:#000000; border-color:#5a6b7f; }
+  /* Videos inside story cards behave like the pictures */
+  .hist-card figure video{
+    width:100%; height:auto; display:block; border-radius:12px;
+    border:1px solid var(--line); background:#000;
+  }
+  /* ---------- Films ---------- */
+  .film-grid{ display:grid; gap:1rem; margin-top:1rem; }
+  @media (min-width:900px){ .film-grid{ grid-template-columns:1fr 1fr; } }
+  .film-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:20px;
+    padding:1rem; box-shadow:var(--shadow);
+  }
+  .film-card video{
+    width:100%; aspect-ratio:16/9; height:auto; display:block;
+    border-radius:12px; background:#000; border:1px solid var(--line);
+  }
+  .film-card h3{
+    font-family:"Source Serif 4", Georgia, serif; font-size:1.55rem;
+    color:var(--green-deep); margin:.8rem 0 .3rem; line-height:1.2;
+  }
+  .film-card p{ font-size:1.08rem; color:var(--ink-soft); margin:.2rem 0 .4rem; max-width:44rem; }
+  .film-card p strong{ color:var(--ink); }
+  .film-meta{
+    display:inline-block; background:var(--green-soft); color:var(--green-deep);
+    font-weight:700; font-size:1rem; padding:.25rem .7rem; border-radius:999px; margin-top:.35rem;
+  }
+  /* Print: force light paper colors (the Astra theme is a screen theme) */
+  @media print{
+    :root{ --bg:#ffffff; --surface:#ffffff; --surface-2:#eeeeee; --ink:#000000;
+      --ink-soft:#333333; --line:#999999; --green:#005b96; --green-deep:#000000;
+      --green-soft:#d6ecfa; --gold:#b34700; --gold-soft:#ffe3c2; }
+    body{ background:#ffffff !important; }
+    .welcome{ background:#ffffff; color:#000000; border-color:#999999; box-shadow:none; }
+    .welcome h1, .welcome .tapline{ color:#000000; }
+    .welcome p{ color:#333333; } .welcome p strong{ color:#000000; }
+    .welcome .stat{ background:#ffffff; border-color:#999999; }
+    .welcome .stat-num{ color:#005b96; } .welcome .stat-label{ color:#333333; }
+    .film-card video{ display:none; }
+  }
 </style>
 </head>
 <body>
@@ -810,6 +888,7 @@
     <a href="#family-tree">Family Tree</a>
     <a href="#our-story">Our Story</a>
     <a href="#branches">Branches</a>
+    <a href="#films">Films</a>
     <a href="#pictures">Pictures</a>
     <a href="#timeline">Timeline</a>
   </div>
@@ -975,7 +1054,7 @@
     </div>
     <p class="search-msg" id="exploreMsg" role="status" aria-live="polite"></p>
     <div id="exploreProfile" aria-live="polite"></div>
-    <h3 style="font-family:'Space Grotesk',Verdana,sans-serif;font-size:1.7rem;color:var(--green-deep);margin:2rem 0 .3rem">Explore by line</h3>
+    <h3 style="font-family:'Source Serif 4',Verdana,sans-serif;font-size:1.7rem;color:var(--green-deep);margin:2rem 0 .3rem">Explore by line</h3>
     <p style="font-size:1.12rem;color:var(--ink-soft);max-width:44rem;margin:0 0 .8rem">Pick a family line to see its full story, all its people, its places and its key dates in one long view.</p>
     <div class="line-grid" id="exploreLineGrid"></div>
     <div id="exploreLineDetail" aria-live="polite"></div>
@@ -1074,6 +1153,50 @@
         <h3>Matamoros, 1908</h3>
         <p>Nicolasa Jimenez Hernandez was baptized at Matamoros on <strong>August 19, 1908</strong> — her record names her parents, Pedro Jimenez and Guadalupe Hernandez. This rendering shows the Refugio church plaza that year. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Tovar · Jimenez</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-baptism.webp" alt="A rendering of a baptism inside a Matamoros church in 1908, a priest pouring water over a baby at a stone font, the mother in a lace mantilla and the family gathered around">
+        <figcaption>A baptism at Matamoros, 1908. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>A baptism at Matamoros, 1908</h3>
+        <p><strong>Nicolasa Jimenez Hernandez</strong> was baptized at <strong>Matamoros</strong> on <strong>August 19, 1908</strong> — her baptism record names her parents, Pedro Jimenez and Guadalupe Hernandez. This rendering imagines that morning at the font.</p>
+        <p><span class="branch-tag">Tovar · Jimenez</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="760" loading="lazy" decoding="async" src="assets/scene-crossing.webp" alt="A rendering of the international bridge over the Rio Grande between Matamoros and Brownsville in the early 1900s, families with suitcases and bundles crossing on foot, the Mexican and American flags at the far end">
+        <figcaption>Crossing the Rio Grande at Brownsville. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Crossing the Rio Grande at Brownsville</h3>
+        <p>The bridge between <strong>Matamoros</strong> and <strong>Brownsville</strong> — the crossing point of the border families’ one homeland, walked in both directions for generations: born on one bank, baptized on the other, married and buried on both.</p>
+        <p><span class="branch-tag">Tovar</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="760" loading="lazy" decoding="async" src="assets/scene-harlingen.webp" alt="A rendering of Harlingen, Texas in the 1940s, a main street with a picture palace, palm trees and period cars, citrus groves at the edge of town, the Harlingen water tower behind">
+        <figcaption>Harlingen, Texas, 1940s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Harlingen, Texas, 1940s</h3>
+        <p>The Rio Grande Valley town next to <strong>Combes</strong>, where the 1950 census found the Tovar and Loredo households two doors apart. This rendering shows Harlingen’s main street and citrus country as those families knew it.</p>
+        <p><span class="branch-tag">Tovar · Loredo</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="760" loading="lazy" decoding="async" src="assets/scene-peoria.webp" alt="A rendering of a Peoria, Arizona street in the 1960s, a family at a ranch house with a station wagon in the drive, children playing on the lawn, desert mountains behind">
+        <figcaption>Peoria, Arizona, 1960s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Peoria, Arizona, 1960s</h3>
+        <p>The desert suburb west of Phoenix, at the far end of the family’s road west — <strong>Nicolasa Tovar</strong> was living in <strong>Peoria</strong> in 1971. This rendering shows a Peoria street of those years, citrus tree in the yard and the mountains behind.</p>
+        <p><span class="branch-tag">Tovar</span></p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1284,6 +1407,17 @@
     </div>
     <div class="hist-card with-pic">
       <figure>
+        <video controls preload="none" poster="assets/films/coppersmith-animated.jpg" src="assets/films/coppersmith-animated.mp4" aria-label="The Coppersmith, a short animated rendering of Gustav Boeck at his coppersmith's bench"></video>
+        <figcaption>The Coppersmith — an animated rendering. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>The Coppersmith — an animated rendering</h3>
+        <p>Gustav Boeck’s Ohio death record names his trade: <strong>retired coppersmith</strong>. This short silent animation imagines him at the bench — the trade itself comes from the record; the scene is a rendering, and no likeness of Gustav survives. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p><span class="branch-tag">Beck / Boeck</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
         <img width="810" height="512" loading="lazy" decoding="async" src="assets/img-16.jpg" alt="An old postcard of a melon harvest at Dinuba, California, with melons spread across a wide field">
         <figcaption>An old postcard of the melon harvest at Dinuba, California, where Helen was born.</figcaption>
       </figure>
@@ -1346,6 +1480,17 @@
         <h3>Dinuba, California, about 1920</h3>
         <p>Raisin grapes and orchards under the Sierra foothills — the San Joaquin Valley country where the family farmed after Ohio and Kansas, and where Helen Beck was born in 1936. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Beck · Brown · McClain</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="760" loading="lazy" decoding="async" src="assets/scene-kansas.webp" alt="A rendering of Kansas farm country in the late 1800s, wheat fields and a small farmhouse under a wide sky, a family with a horse-drawn wagon on a dirt road">
+        <figcaption>Kansas, late 1800s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Kansas, late 1800s</h3>
+        <p>Kansas was the family’s plains stop on the way west — the Becks farmed there after Ohio, on the road to California, and the Brown line’s John Edgar Brown was born in <strong>Emporia, Kansas</strong>, in 1912. This rendering shows the wheat country those families knew.</p>
+        <p><span class="branch-tag">Beck · Brown</span></p>
       </div>
     </div>
   </section>
@@ -1413,6 +1558,17 @@
         <h3>Bracken County, Kentucky, 1852</h3>
         <p>Where the Franc line — spelled <strong>Fronk</strong> in the 1850 census — put down Kentucky roots: John W. Frank and Sarah Ann Metcalf married here in <strong>1852</strong>. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Franc / Frank · Metcalf</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="760" loading="lazy" decoding="async" src="assets/scene-lancaster.webp" alt="A rendering of Lancaster County, Pennsylvania farm country in the late 1700s, stone farmhouses, barns and split-rail fences along a dirt road, a family with a horse-drawn wagon">
+        <figcaption>Lancaster County, Pennsylvania, late 1700s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Lancaster County, Pennsylvania, late 1700s</h3>
+        <p>After landing at Philadelphia in 1770, <strong>Valentin Franc</strong> settled in the Pennsylvania German farm country of <strong>Lancaster County</strong> — the world of stone farmhouses, big barns, and German-speaking farm families that the Franc line first called home in America.</p>
+        <p><span class="branch-tag">Franc / Frank</span></p>
       </div>
     </div>
   </section>
@@ -1631,10 +1787,52 @@
       <p>The Tovar family comes from the Texas border country — born in Texas, baptized just across the river in Matamoros, Tamaulipas. Guadalupe Tovar was born in Texas about 1906. His wife was <strong>Nicolasa Jimenez Hernandez</strong>, baptized in Matamoros on August 19, 1908 — her full name and her parents, <strong>Pedro Jimenez</strong> and <strong>Guadalupe Hernandez</strong>, are confirmed from the baptism record itself, read directly in the December 2026 research. The Tovar line joins the Loredo and Soto lines — each has its own page in this directory. The 1950 census, read from the image in December 2026, shows the Tovar and Loredo households two doors apart outside Combes, Texas — Raul on one side, Mercedes on the other, months before their December wedding.</p>
       <h4>How they got to America</h4>
       <p>These families lived on both sides of the border for generations — born in Texas, baptized in Matamoros, rooted on both banks of the Rio Grande. The border country was one homeland to them, long before it was two.</p>
+      <figure style="margin:1rem 0">
+        <video controls preload="none" poster="assets/films/tovar-road-west.jpg" src="assets/films/tovar-road-west.mp4" style="width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#000" aria-label="The Road West, an animated map of the Tovar family’s journey from Matamoros to Arizona"></video>
+        <figcaption style="font-size:1.05rem;font-weight:700;margin-top:.45rem">The Road West — an animated map of the family’s journey: Matamoros, Brownsville, Harlingen, and west to Peoria, Arizona. Silent, 20 seconds.</figcaption>
+      </figure>
       <h4>Stories from this branch</h4>
       <p><strong>A border family.</strong> Guadalupe and Nicolasa's family story is written in records from both countries — a Texas birth here, a Matamoros baptism there. Their son <strong>Raul Roy Tovar</strong> married <strong>Mercedes Loredo</strong> in Cameron County, Texas, on December 18, 1950 — a match the research verified carefully, after an earlier confusion placed Mercedes with the wrong generation. One question stays open: Guadalupe's death. A Texas certificate says he died in Lamesa on November 29, 1967; an SSDI record points to a man of the same name who died the same month at El Mirage, Arizona, next door to Peoria, where Nicolasa was living in 1971. Both are kept on his card. Their descendant Sara carries their names and their story into the Beck family, and her sons Apollo and Rocco are their great-great-grandchildren.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
+  </section>
+
+  <section class="hist" id="films">
+    <h2>Family Films</h2>
+    <p class="lede">Short documentary films about the family’s lines — the places, the journeys, and the people, narrated over paintings, renderings, and animated maps made from the records.</p>
+    <p style="font-size:1.15rem;max-width:44rem">Tap a film to watch it right here on the page. The scenes in the films are renderings based on the family’s records — not photographs — and the films say so, just as the pictures on this page do.</p>
+    <div class="film-grid">
+      <article class="film-card">
+        <video controls preload="none" poster="assets/films/franc-flagship.jpg" src="assets/films/franc-flagship.mp4" aria-label="The Franc Line — Flagship, a narrated film about the Franc and Frank family line"></video>
+        <h3>The Franc Line — Flagship</h3>
+        <p>From <strong>Göllheim</strong> in the Palatinate, down the Rhine and across the Atlantic on the <strong>Sally</strong> in 1770, to Lancaster County and Bracken County, Kentucky — the Franc line becomes the Frank family in America.</p>
+        <span class="film-meta">Running time 5:18 · Narrated</span>
+      </article>
+      <article class="film-card">
+        <video controls preload="none" poster="assets/films/beck-line.jpg" src="assets/films/beck-line.mp4" aria-label="The Beck Line — Flagship, a narrated film about the Beck and Boeck family line"></video>
+        <h3>The Beck Line — Flagship</h3>
+        <p><strong>Gustav and Rosa Boeck</strong> leave Prussia, sail from Hamburg in 1883, and put down roots in Dennison, Ohio — Gustav the coppersmith, the family on to Kansas, Dinuba, Oakland, and Florida.</p>
+        <span class="film-meta">Running time 7:57 · Narrated</span>
+      </article>
+      <article class="film-card">
+        <video controls preload="none" poster="assets/films/tovar-flagship.jpg" src="assets/films/tovar-flagship.mp4" aria-label="The Tovar Line — Flagship, a narrated film about the Tovar family line"></video>
+        <h3>The Tovar Line — Flagship</h3>
+        <p>The border country family of <strong>Matamoros and Texas</strong> — Guadalupe and Nicolasa Tovar, the two-doors-apart census of 1950, the road west to Arizona, and on through Oakland to Florida.</p>
+        <span class="film-meta">Running time 6:37 · Narrated</span>
+      </article>
+      <article class="film-card">
+        <video controls preload="none" poster="assets/films/duarte-line.jpg" src="assets/films/duarte-line.mp4" aria-label="The Duarte Line — Flagship, a narrated film about the Duarte family line"></video>
+        <h3>The Duarte Line — Flagship</h3>
+        <p>From the mission town of <strong>San José del Cabo</strong> at the end of the Baja peninsula, up the long road north — José Ramón's story, told honestly, including what the records don't say.</p>
+        <span class="film-meta">Running time 5:59 · Narrated</span>
+      </article>
+      <article class="film-card">
+        <video controls preload="none" poster="assets/films/tovar-road-west.jpg" src="assets/films/tovar-road-west.mp4" aria-label="The Road West, an animated map of the Tovar family’s journey from Matamoros to Arizona"></video>
+        <h3>The Road West — Animated Map</h3>
+        <p>A short animated map of the journey the Tovar film tells: <strong>Matamoros</strong> across the Rio Grande to Brownsville and Harlingen, then west across Texas to Peoria, Arizona. Silent — the map tells the story. It also appears on the <strong>Tovar branch page</strong>.</p>
+        <span class="film-meta">Running time 0:20 · Silent · Animated map</span>
+      </article>
+    </div>
   </section>
 
   <section class="hist" id="pictures">
@@ -1675,6 +1873,17 @@
       <li><a href="#scenes"><span>Guanajuato, early 1800s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
       <li><a href="#scenes"><span>Matamoros, 1908 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
       <li><a href="#scenes"><span>San José del Cabo, 1956 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Göllheim, the Palatinate, 1700s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Lancaster County, Pennsylvania, late 1700s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Königsberg, East Prussia, 1850s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>The coppersmith’s bench — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Kansas, late 1800s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>A baptism at Matamoros, 1908 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Crossing the Rio Grande at Brownsville — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Harlingen, Texas, 1940s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Peoria, Arizona, 1960s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#films"><span>The family films — Franc, Beck and Tovar, plus the animated Road West map</span><span>See them in Family Films →</span></a></li>
+      <li><a href="#ohio-california"><span>The Coppersmith — a short animated rendering</span><span>See it in Ohio &amp; California →</span></a></li>
     </ul>
   </section>
 
@@ -1682,6 +1891,17 @@
     <h2>Scenes &amp; Renderings</h2>
     <p class="lede">The places of this family’s story, as artists’ renderings.</p>
     <p style="font-size:1.15rem;max-width:44rem">For some places and moments in our story, no photograph or picture from the time survives in the family records. These scenes were made for this page from the records themselves — the ship, the port, the town, and the year are real; the picture is an artist’s rendering, and it says so in tiny letters in its corner: <em>“Rendering based on available data — not a photograph.”</em> You will also meet them in the story sections above, always with the rendering note on the picture — never mixed in as if they were photographs.</p>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-gollheim.webp" alt="A rendering of Göllheim in the Palatinate in the 1700s, a German farming village of half-timbered houses and a church spire, families at work in the fields">
+        <figcaption>Göllheim, the Palatinate, 1700s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Göllheim, the Palatinate, 1700s</h3>
+        <p><strong>Göllheim</strong> is the village <strong>Valentin Franc</strong> left as a teenager before sailing for America in 1770. This rendering shows a Palatinate farming village of his day — church spire, half-timbered houses, and the fields the village lived from.</p>
+        <p><span class="branch-tag">Franc / Frank</span></p>
+      </div>
+    </div>
     <div class="hist-card with-pic">
       <figure>
         <img width="1600" height="761" loading="lazy" decoding="async" src="assets/scene-sally.webp" alt="A rendering of the ship Sally arriving at Philadelphia in October 1770, German emigrant families coming ashore with chests and bundles, the colonial city behind the dock">
@@ -1712,6 +1932,28 @@
       <div>
         <h3>Boarding the Silesia, Hamburg, 1883</h3>
         <p>The family’s story says Gustav and Rosa Boeck sailed from Hamburg aboard the <strong>Silesia</strong> in <strong>1883</strong>. This rendering shows the Hamburg-America Line emigrant dock as it looked in those years — the ship, the line, the port, and the year come from the records; the scene itself is imagined.</p>
+        <p><span class="branch-tag">Beck / Boeck</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-konigsberg.webp" alt="A rendering of Königsberg in East Prussia in the 1850s, the great brick cathedral on its river island, market boats and timber rafts on the Pregel">
+        <figcaption>Königsberg, East Prussia, 1850s. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>Königsberg, East Prussia, 1850s</h3>
+        <p><strong>Gustav Boeck</strong> was baptized at <strong>Königsberg</strong> in <strong>October 1853</strong>. This rendering shows the cathedral city on the Pregel river as it looked in his childhood years — the Prussian east the Boeck family came from.</p>
+        <p><span class="branch-tag">Beck / Boeck</span></p>
+      </div>
+    </div>
+    <div class="hist-card with-pic">
+      <figure>
+        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-coppersmith.webp" alt="A rendering of a coppersmith at his bench in a 19th-century workshop, hammering a copper vessel over an anvil, finished pots and pans on the wall behind him">
+        <figcaption>The coppersmith’s bench. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div>
+        <h3>The coppersmith’s bench</h3>
+        <p>Gustav Boeck’s trade, from his Ohio death record: <strong>coppersmith</strong>. This rendering imagines his workshop bench; an <a class="pic-link" href="#ohio-california">animated version plays in Ohio &amp; California →</a></p>
         <p><span class="branch-tag">Beck / Boeck</span></p>
       </div>
     </div>
@@ -1794,12 +2036,12 @@
     </div>
     <div class="hist-card with-pic">
       <figure>
-        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-sanjose.webp" alt="A rendering of San José del Cabo, Baja California Sur, Mexico in November 1956, a whitewashed mission church and plaza, palms and desert mountains, a family carrying a baby in a christening gown to the church">
+        <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-sanjose.webp" alt="A rendering of San José del Cabo, Baja California Sur, Mexico in the 1950s, a whitewashed mission church and plaza, palms and desert mountains, a family carrying a baby in a christening gown to the church">
         <figcaption>San José del Cabo, 1956. Rendering based on available data — not a photograph.</figcaption>
       </figure>
       <div>
         <h3>San José del Cabo, 1956</h3>
-        <p>Jose Ramon Duarte was baptized at <strong>San José del Cabo</strong> in <strong>November 1956</strong>. This rendering shows the mission church and plaza as the Duarte family would have seen them that day.</p>
+        <p>Family tradition places <strong>Jose Ramon Duarte’s</strong> baptism at <strong>San José del Cabo</strong> in <strong>November 1956</strong>, when he was a baby — the family has always told it that way. The parish record itself has not been found: a baptism entry once thought to be his proved to belong to a different man, and the San José baptism books that survive end in 1918, so the story rests on the family’s telling, not on a document. This rendering shows the mission church and plaza as the Duarte family would have seen them in those years.</p>
         <p><span class="branch-tag">Duarte</span></p>
       </div>
     </div>
@@ -1880,11 +2122,11 @@ var PEOPLE = {
   susannaGraves:{ sources:"Her parents were not found in the December 2026 research", name:"Susanna Graves", female:true, rel:"Merritt Givens's mother", born:null, died:null, short:"Dates not recorded", spouses:["jamesGivens"], children:["merrittGivens"] },
   jesseAllen:{ name:"Jesse Allen", female:false, rel:"Nancy Allen's father", born:null, died:null, short:"Dates not recorded", spouses:["sabrinaSplawn"], children:["nancyAllen"] },
   sabrinaSplawn:{ sources:"Her mother is disputed in the sources, so no mother is entered · She married second, Richard Wooderson, June 7, 1841, in Daviess County, Missouri", name:"Sabrina Splawn", female:true, rel:"Nancy Allen's mother", born:null, died:null, short:"Dates not recorded", spouses:["jesseAllen","richardWooderson"], parents:["isaacSplawn"], children:["nancyAllen"] },
-  merrittGivens:{ sources:"Civil War militia service record, Missouri, 1864 · His death place is also given as Caldwell County, and his service record spells his name “Merrit”", name:"Merritt Givens", female:false, rel:"Helen's great-great-grandfather", born:null, died:"June 8, 1864, in Daviess County, Missouri", short:"Died June 8, 1864", spouses:["nancyAllen"], parents:["jamesGivens","susannaGraves"], children:["isaacGivens"] },
+  merrittGivens:{ sources:"Civil War militia service record, Missouri, 1864 · His death place is also given as Caldwell County, and his service record spells his name “Merrit” · Captain, Company G, 33rd Missouri Enrolled Militia (state adjutant-general service card) · Killed June 8, 1864 by friendly fire — shot by mistake by another Union company hunting escaped Confederate prisoners near the Weldon settlement (Graves Family Association, Gen. 355; his successor's letter in the Official Records)", name:"Merritt Givens", female:false, rel:"Helen's great-great-grandfather", born:null, died:"June 8, 1864, in Daviess County, Missouri", short:"Died June 8, 1864", spouses:["nancyAllen"], parents:["jamesGivens","susannaGraves"], children:["isaacGivens"] },
   nancyAllen:{ name:"Nancy Allen", female:true, rel:"Helen's great-great-grandmother", born:null, died:"February 25, 1905, in Daviess County, Missouri", short:"Died February 25, 1905", spouses:["merrittGivens"], parents:["jesseAllen","sabrinaSplawn"], children:["isaacGivens"] },
   johnRoseberry:{ name:"John Roseberry", female:false, rel:"Katie Roseberry's father", born:null, died:null, short:"Dates not recorded", spouses:["rebeccaCalhoon"], children:["katieRoseberry"] },
   rebeccaCalhoon:{ name:"Rebecca Calhoon", female:true, rel:"Katie Roseberry's mother", born:null, died:null, short:"Dates not recorded", spouses:["johnRoseberry"], parents:["samuelCalhoonJr","margaretBurk"], children:["katieRoseberry"] },
-  isaacGivens:{ sources:"1915 probate file, Daviess County, Missouri — it names his children Myrtle, Effie and Virgil", name:"Isaac Givens", female:false, rel:"Helen's great-grandfather", born:"November 7, 1847, in Daviess County, Missouri", died:"December 9, 1915, in Daviess County, Missouri", short:"1847 – 1915", spouses:["katieRoseberry"], parents:["merrittGivens","nancyAllen"], children:["maudeGivens"] },
+  isaacGivens:{ sources:"1915 probate file, Daviess County, Missouri — it names his children Myrtle, Effie and Virgil · His 1882 Daviess County biography: a home guardsman at about 15 in 1862, bought his Sheridan Township farm in 1872, and spent 1876 mining at Georgetown, Colorado (the family tradition that the Colorado year was for his first wife Elizabeth's health is possible only)", name:"Isaac Givens", female:false, rel:"Helen's great-grandfather", born:"November 7, 1847, in Daviess County, Missouri", died:"December 9, 1915, in Daviess County, Missouri", short:"1847 – 1915", spouses:["katieRoseberry"], parents:["merrittGivens","nancyAllen"], children:["maudeGivens"] },
   katieRoseberry:{ sources:"Her Missouri death certificate (State File 38677), read in December 2026, gives November 18, 1952, at Lakeside Hospital, Kansas City, and names her parents John Roseberry and Rebecca Calhoun · Graves Genealogy 355's November 8 is an error", name:"Katie Estella Roseberry", female:true, rel:"Helen's great-grandmother", born:"May 8, 1865, in Milan, Missouri", died:"November 18, 1952, at Lakeside Hospital, Kansas City, Missouri", short:"1865 – 1952", spouses:["isaacGivens"], parents:["johnRoseberry", "rebeccaCalhoon"], children:["maudeGivens"] },
   charlesMcClain:{ name:"Charles William McClain", female:false, rel:"Helen's grandfather", born:"August 22, 1882, in Prescott, Kansas", died:"December 18, 1950, in Centerville, Kansas", short:"1882 – 1950", spouses:["evaStephens"], parents:["henryMcClain","maryMcClain"], children:["berthaMcClain","norisMcClain","otisMcClain","herbertMcClain","ruby","earlMcClain"] },
   evaStephens:{ name:"Eva Leana Stephens", female:true, rel:"Helen's grandmother", born:"September 18, 1885, in Centerville, Kansas", died:"September 17, 1982, in Sacramento, California", short:"1885 – 1982", spouses:["charlesMcClain"], parents:["josephStephens","sarahBeaty"], children:["berthaMcClain","norisMcClain","otisMcClain","herbertMcClain","ruby","earlMcClain"] },
@@ -1918,7 +2160,7 @@ var PEOPLE = {
   winnieHarrell:{ name:"Winnie Harrell", female:true, rel:"Minerva Brewer's grandmother", born:"1790, in South Carolina", died:null, short:"Born 1790", spouses:["johnDaughdrillSr"], children:["johnDaughdrill"] },
   johnDaughdrill:{ sources:"Baptist minister, called “Uncle Jackie” · His death day is disputed: the tree follows a headstone survey, May 2, 1904; the family history and DAR lines read July 2, 1904 — a photograph of the stone settles it", name:"John Daughdrill", female:false, rel:"Minerva Brewer's father", born:"April 2, 1817, in Greene County, Mississippi", died:"May 2, 1904, in Greene County, Mississippi (some records say July 2)", short:"1817 – 1904", spouses:["sarahBreland"], parents:["johnDaughdrillSr", "winnieHarrell"], children:["minervaBrewer"] },
   sarahBreland:{ sources:"Headstone dates — confirmed · Her parents, Absalom Breland Jr. and Elizabeth Isabelle Smith, are rated probable", name:"Sarah Breland", female:true, rel:"Minerva Brewer's mother", born:"January 30, 1819, in South Carolina", died:"September 2, 1900", short:"1819 – 1900", spouses:["johnDaughdrill"], parents:["absalomBreland","elizabethSmithBreland"], children:["minervaBrewer"] },
-  christopherBrewer:{ sources:"Civil War service record, Company A, 24th Mississippi Infantry · Widow's pension paper, 1916 · His sonship to Osborn Brewer is rated probable (1870 census household)", name:"Christopher Columbus Brewer", female:false, rel:"Trevor's mother's ancestor", born:"June 5, 1837", died:"December 4, 1900", short:"1837 – 1900", spouses:["minervaBrewer"], parents:["osbornBrewer","isabellBrewer"], children:["johnRBrewer"] },
+  christopherBrewer:{ sources:"Civil War service record, Company A, 24th Mississippi Infantry · Widow's pension paper, 1916 · His sonship to Osborn Brewer is rated probable (1870 census household) · Color Corporal of Company A — appointed January 1, 1862 to carry the regimental colors, served to the surrender at Citronelle, and died in 1900 “of old wounds” (Huffman, Greene County Confederate Burials — rated probable)", name:"Christopher Columbus Brewer", female:false, rel:"Trevor's mother's ancestor", born:"June 5, 1837", died:"December 4, 1900", short:"1837 – 1900", spouses:["minervaBrewer"], parents:["osbornBrewer","isabellBrewer"], children:["johnRBrewer"] },
   minervaBrewer:{ sources:"Widow's pension paper, filed 1916", name:"Minerva Angeline (Daughdrill) Brewer", female:true, rel:"Trevor's mother's ancestor", born:"July 8, 1848", died:"September 5, 1916", short:"1848 – 1916", spouses:["christopherBrewer"], parents:["johnDaughdrill","sarahBreland"], children:["johnRBrewer"] },
   jamesGivens:{ sources:"Merritt Givens's father — rated probable: three converging compiled lines (Dale Givens; Givens Family Association) · A Fleming County candidate, Alexander Givens, stays possible only and is not entered", name:"James Givens", female:false, rel:"Of the Givens line · Merritt Givens's father", born:null, died:null, short:"Dates not recorded", spouses:["susannaGraves"], children:["merrittGivens"] },
   isaacSplawn:{ sources:"Sabrina Splawn's father — rated probable · His own parents stay possible only and are not entered", name:"Isaac Splawn", female:false, rel:"Of the Splawn line · Sabrina Splawn's father", born:"1779", died:"1853", short:"1779 – 1853", children:["sabrinaSplawn"] },
@@ -1942,14 +2184,14 @@ var PEOPLE = {
   johnFrank:{ name:"John Frank", female:false, rel:"Of the Franc / Frank line", born:"May 21, 1789, in Lancaster County, Pennsylvania", died:"September 12, 1856, in Bracken County, Kentucky", short:"1789 – 1856", spouses:["margaretMeyer","hannahWilson"], parents:["valentinFranc","catherineBrua"], children:["johnWFrank"] },
   margaretMeyer:{ sources:"Her parents were not found in the December 2026 research", name:"Margaret Meyer", female:true, rel:"Of the Franc / Frank line · John W. Frank's mother", born:"1788, in Centre County, Pennsylvania", died:"February 9, 1852, in Bracken County, Kentucky", short:"1788 – 1852", spouses:["johnFrank"], children:["johnWFrank"] },
   hannahWilson:{ sources:"John Frank's second wife, married 1852, after Margaret Meyer's death", name:"Hannah Wilson", female:true, rel:"Of the Franc / Frank line · John Frank's second wife", born:null, died:null, short:"Dates not recorded", spouses:["johnFrank"] },
-  johnWFrank:{ sources:"Bracken County, Kentucky marriage register, May 7, 1852 · Both register entries spell the name Frank — “Fronk” appears in no primary record and is kept only as an alternate spelling", name:"John W. Frank", female:false, rel:"Of the Franc / Frank line · Laura Ann Brown's father", born:"About 1826, in Bracken County, Kentucky", died:"1874, in Welch, Missouri", short:"About 1826 – 1874", spouses:["sarahMetcalf"], parents:["johnFrank","margaretMeyer"], children:["lauraBrown"] },
+  johnWFrank:{ sources:"Bracken County, Kentucky marriage register, May 7, 1852 · Both register entries spell the name Frank — “Fronk” appears in no primary record and is kept only as an alternate spelling · Signed the March 5, 1862 Bracken County petition asking Governor Magoffin to pardon Johnson Mains (Civil War Governors of Kentucky, doc. KYR-0001-020-1774 — identity rated probable)", name:"John W. Frank", female:false, rel:"Of the Franc / Frank line · Laura Ann Brown's father", born:"About 1826, in Bracken County, Kentucky", died:"1874, in Welch, Missouri", short:"About 1826 – 1874", spouses:["sarahMetcalf"], parents:["johnFrank","margaretMeyer"], children:["lauraBrown"] },
   sarahMetcalf:{ sources:"Bracken County marriage register, 1852 — its two returns disagree on her age and birthplace · Her parents were probably Benjamin Franklin Metcalf and Emily Hathaway: the 1850 Bracken County census shows “Sallie Metcalf, 16” in their home", name:"Sarah Ann Metcalf", female:true, rel:"Of the Metcalf line · Laura Ann Brown's mother", born:"1834, in Bracken County, Kentucky", died:"April 25, 1876, in Bracken County, Kentucky", short:"1834 – 1876", spouses:["johnWFrank"], parents:["benjaminMetcalf", "emilyHathaway"], children:["lauraBrown"] },
   jamesMitchellSr:{ sources:"Baughman, History of Huron County, 1909 — a single family account: a Revolutionary War soldier at Trenton who died when his son was about nine · He is the top of the Mitchell line in v9; an older chain once carried above him was unsupported and partly a different Delaware family, and was removed", name:"James Mitchell Sr.", female:false, rel:"Of the Mitchell line — its top in v9", born:"About 1745", died:"About 1781", short:"About 1745 – 1781", children:["jamesMitchell"] },
-  jamesMitchell:{ sources:"Williams, History of the Fire Lands, 1879 · His 1844 Huron County will · Williams implies a birth in 1771 or 1772; the exact day is from family records", name:"James Mitchell", female:false, rel:"Of the Mitchell line", born:"May 17, 1773, in New Jersey", died:"November 4, 1844, in Huron County, Ohio", short:"1773 – 1844", spouses:["lorenaSutton"], parents:["jamesMitchellSr"], children:["williamNutterMitchell"] },
+  jamesMitchell:{ sources:"Williams, History of the Fire Lands, 1879 · His 1844 Huron County will · Williams implies a birth in 1771 or 1772; the exact day is from family records · Baughman's 1909 Huron County history sketches him as a miller at Macksville", name:"James Mitchell", female:false, rel:"Of the Mitchell line", born:"May 17, 1773, in New Jersey", died:"November 4, 1844, in Huron County, Ohio", short:"1773 – 1844", spouses:["lorenaSutton"], parents:["jamesMitchellSr"], children:["williamNutterMitchell"] },
   lorenaSutton:{ sources:"Named “Loraine” in James Mitchell's 1844 will · Her parents were not found", name:"Lorena Sutton", female:true, rel:"Of the Mitchell line", born:"December 24, 1779, in New Jersey", died:"August 1863", short:"1779 – 1863", spouses:["jamesMitchell"], children:["williamNutterMitchell"] },
   williamNutterMitchell:{ sources:"Baughman, 1909 — his death year is also given as 1890", name:"William Nutter Mitchell", female:false, rel:"Of the Mitchell line", born:"January 1, 1799, in Montgomery County, New York", died:"September 17, 1889, in North Fairfield, Ohio", short:"1799 – 1889", spouses:["charissaBeach"], parents:["jamesMitchell","lorenaSutton"], children:["elias"] },
   charissaBeach:{ name:"Charissa Beach", female:true, rel:"Of the Beach line", born:"November 6, 1812, in Pompey, New York", died:"January 10, 1896, in North Fairfield, Ohio", short:"1812 – 1896", spouses:["williamNutterMitchell"], parents:["eliasBeach","amandaHerrick"], children:["elias"] },
-  eliasBeach:{ sources:"His link to James D. Beach as his father is possible only — the weak rung of the Beach chain", name:"Elias Beach", female:false, rel:"Of the Beach line", born:"1782, in Simsbury, Connecticut", died:"January 31, 1852, in Bronson, Ohio", short:"1782 – 1852", spouses:["amandaHerrick"], children:["charissaBeach"] },
+  eliasBeach:{ sources:"His link to James D. Beach as his father is possible only — the weak rung of the Beach chain · A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)", name:"Elias Beach", female:false, rel:"Of the Beach line", born:"1782, in Simsbury, Connecticut", died:"January 31, 1852, in Bronson, Ohio", short:"1782 – 1852", spouses:["amandaHerrick"], children:["charissaBeach"] },
   amandaHerrick:{ sources:"Kept as Elias Beach's wife on the 1909 biography tradition · Dates and a Massachusetts birthplace once shown for her belong to a different Amanda Herrick and were removed in v9 — her own identity was not found", name:"Amanda (Polly) Herrick", female:true, rel:"Of the Beach line · Charissa Beach's mother", born:null, died:null, short:"Dates not recorded", spouses:["eliasBeach"], children:["charissaBeach"] },
   thomasPlace:{ sources:"Gravestone, Old Hempstead Cemetery · Long Island Surnames database", name:"Thomas Place", female:false, rel:"Of the Place line · Cornelia Place's father", born:"March 20, 1793, in Hempstead, New York", died:"February 1, 1848, in Hempstead, New York", short:"1793 – 1848", spouses:["mandoraBarker"], children:["corneliaPlace"] },
   mandoraBarker:{ sources:"Long Island Surnames database · She remarried James L. Coit Sr. and died as Mandora Barker Coit · Her birthplace was corrected from Tarrytown, which appears in no source", name:"Mandora (Dora) Barker", female:true, rel:"Of the Place line · Cornelia Place's mother", born:"April 26, 1812, in New York City", died:"October 2, 1881, in Steuben, Ohio", short:"1812 – 1881", spouses:["thomasPlace"], children:["corneliaPlace"] },
@@ -2013,7 +2255,7 @@ var PEOPLE = {
   absalomBreland:{ sources:"Sarah (Breland) Daughdrill's father — rated probable · A separate Samuel Breelo Breland cluster in the old tree was deliberately not linked to him", name:"Absalom Breland Jr.", female:false, rel:"Of the Breland line · Sarah Breland's father", born:"1790", died:"1849", short:"1790 – 1849", spouses:["elizabethSmithBreland"], children:["sarahBreland"] },
   elizabethSmithBreland:{ name:"Elizabeth Isabelle Smith", female:true, rel:"Of the Breland line · Sarah Breland's mother", born:"1792", died:"1902", short:"1792 – 1902", spouses:["absalomBreland"], children:["sarahBreland"] },
   sofiaDuarte:{ sources:"Jose Ramon Duarte's mother · His father's name is not yet known: the record once cited for his 1956 baptism (Ancestry 60982, record 56907) was read in December 2026 and belongs to a different man — Jose Ramon de Refugio Duarte, baptized in the same town sometime in 1823–1877. San José del Cabo's filmed baptism books end in 1918, so Jose's own baptism rests in the parish archive · Parents once entered for her were an unsourced stub and were removed in v9", name:"Sofia Duarte", female:true, rel:"Of the Duarte line · Jose Duarte's mother", born:"1934", died:null, short:"Born 1934", children:["silviaAguiar","joseDuarte"] },
-  joseDuarte:{ sources:"His father is not entered, because he is not yet known: Daniel Carillo, once suggested, would have been about 13 in 1956 and is effectively excluded, and Andres Gil Acosta is possible at best and probably wrong — both were removed in v9 · His father is unknown: the record once cited for his 1956 baptism was read in December 2026 and proved to be Jose Ramon de Refugio Duarte's, baptized in the same town sometime in 1823–1877; Jose's own baptism rests in San José del Cabo's unfilmed parish registers", name:"Jose Ramon Duarte", female:false, rel:"Of the Duarte line · Sara's father", born:"1956", died:null, short:"Born 1956", spouses:["marthaTovar"], parents:["sofiaDuarte"], children:["saraRaquel","karinaDuarte"] },
+  joseDuarte:{ sources:"His father is not entered, because he is not yet known: Daniel Carillo, once suggested, would have been about 13 in 1956 and is effectively excluded, and Andres Gil Acosta is possible at best and probably wrong — both were removed in v9 · His father is unknown: the record once cited for his 1956 baptism was read in December 2026 and proved to be Jose Ramon de Refugio Duarte's, baptized in the same town sometime in 1823–1877; Jose's own baptism rests in San José del Cabo's unfilmed parish registers · Family knowledge (Trevor Beck, December 2026): Jose did not know his father and was raised by his mother; no record found yet names his father", name:"Jose Ramon Duarte", female:false, rel:"Of the Duarte line · Sara's father", born:"1956", died:null, short:"Born 1956", spouses:["marthaTovar"], parents:["sofiaDuarte"], children:["saraRaquel","karinaDuarte"] },
   silviaAguiar:{ sources:"Sofia Duarte's daughter — rated probable · Her father is not entered", name:"Silvia Aguiar", female:true, rel:"Of the Duarte line · Sofia Duarte's daughter", born:"1954", died:null, short:"Born 1954", parents:["sofiaDuarte"] },
   karinaDuarte:{ name:"Karina Maya Duarte", female:true, rel:"Of the Duarte line · Sara's sister", born:"1996", died:null, short:"Born 1996", parents:["joseDuarte","marthaTovar"] },
   marthaTovar:{ name:"Martha Tovar", female:true, rel:"Of the Tovar line · Sara's mother", born:"1957", died:null, short:"Born 1957", spouses:["joseDuarte"], parents:["raulTovar","mercedesLoredo"], children:["saraRaquel","karinaDuarte"] },
@@ -2523,7 +2765,7 @@ function openModal(id){
   var bornPlace = "";
   if(p.born && p.born.indexOf(", in ") !== -1) bornPlace = p.born.split(", in ")[1];
   var html =
-    '<span class="d-avatar' + (p.female ? " female" : "") + '" aria-hidden="true" style="width:88px;height:88px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Space Grotesk,Verdana,sans-serif;font-weight:700;font-size:2rem;margin-bottom:.6rem">' + initials(p.name) + '</span>' +
+    '<span class="d-avatar' + (p.female ? " female" : "") + '" aria-hidden="true" style="width:88px;height:88px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Source Serif 4,Verdana,sans-serif;font-weight:700;font-size:2rem;margin-bottom:.6rem">' + initials(p.name) + '</span>' +
     '<h2 id="modalName">' + p.name + '</h2>';
   if(p.fullName) html += '<p class="m-full">Full name: ' + p.fullName + '</p>';
   html += '<p style="font-size:1.3rem;font-weight:700;margin:.2rem 0">' + fitLine(id) + '</p><dl>' +
@@ -2714,7 +2956,7 @@ function renderExploreProfile(id){
   var bornPlace = p.born && p.born.indexOf(", in ") !== -1 ? p.born.split(", in ")[1] : "";
   var diedPlace = p.died && p.died.indexOf(", in ") !== -1 ? p.died.split(", in ")[1] : "";
   var html = '<article class="explore-profile">' +
-    '<span class="d-avatar' + (p.female ? " female" : "") + '" aria-hidden="true" style="width:88px;height:88px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Space Grotesk,Verdana,sans-serif;font-weight:700;font-size:2rem;margin-bottom:.6rem">' + initials(p.name) + '</span>' +
+    '<span class="d-avatar' + (p.female ? " female" : "") + '" aria-hidden="true" style="width:88px;height:88px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Source Serif 4,Verdana,sans-serif;font-weight:700;font-size:2rem;margin-bottom:.6rem">' + initials(p.name) + '</span>' +
     '<h2>' + p.name + '</h2>' +
     (p.fullName ? '<p style="margin:.1rem 0;font-size:1.1rem;color:var(--ink-soft)">Full name: ' + p.fullName + '</p>' : '') +
     '<p style="font-size:1.3rem;font-weight:700;margin:.2rem 0">' + neutralDesc(id) + ' · ' + p.short + '</p>' +
