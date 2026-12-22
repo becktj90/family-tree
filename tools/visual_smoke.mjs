@@ -94,6 +94,12 @@ try {
     const visible = await page.locator('.person-head h1').isVisible();
     if (!visible) failures.push(`Profile ${profile}: person header not visible`);
   }
+  // Regression: quoted place qualifiers must not create a punctuation index bucket.
+  await page.goto(base + '/#people', { waitUntil: 'domcontentloaded' });
+  const franckCard = page.getByText('Johannes Franck of “Illem”', { exact: true });
+  const letterBucket = await franckCard.locator('xpath=ancestor::section[contains(@class,"letter")]').getAttribute('id');
+  if (letterBucket !== 'letter-F')
+    failures.push(`A–Z grouping: Johannes Franck of Illem is in ${letterBucket}, expected letter-F`);
   await page.close();
 } finally {
   await browser.close();
