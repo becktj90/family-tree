@@ -655,7 +655,7 @@ function route(){
   else if(/^film-\d+$/.test(hash) && $(hash)) page = "films";
   else if($(hash) && $(hash).classList.contains("hist-card")){ inner = $(hash); page = inner.closest(".page").id; }
   var sec = $(page);
-  if(!sec || !sec.classList.contains("page")){ page = "start"; sec = $("start"); }
+  if(!sec || !sec.classList.contains("page") || (page === "person" || page === "family") && !m){ page = "start"; sec = $("start"); }
   var first = current === null;
   all("video").forEach(function(v){ v.pause(); });
   if(viewer.open) viewer.close();
