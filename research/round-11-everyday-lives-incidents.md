@@ -79,7 +79,7 @@ https://www.historicpathways.com/download/uby.pdf#page=7
 Another compiled Ball Family Association list identifies the later **William Daniel Ball** as born **February 15, 1859** and married **Betty Edwina Moody in 1913**, whereas the current tree shows his earlier wife Cynthia and a conflicting 1860 birth:
 https://ballfamilyassociation.org/descendants-of-william-the-immigrant-ball/
 
-**Assessment:** The claimed 1913 marriage requires county vital/marriage verification; don't infer a divorce, affair, overlap, or missing death from different spouses alone. This is potentially useful later-life family history after original verification. The Ball Association page has an explicitly problematic “William the Immigrant Ball” line; **do not revive** that rejected ancestral attachment.
+**Important timeline check from the existing tree:** Cynthia J. Nelson's recorded death is **April 27, 1913**, while the claimed Betty Edwina Moody marriage is **September 21, 1913**—almost five months later. If each date proves correct, the second marriage would be a *widower's remarriage*, not overlapping spouses. This is an unusually tangible later-life story, but the 1913 marriage still requires the original Greene County marriage entry and Cynthia's death evidence before linking Betty into the tree. Don't imply infidelity or scandal. This is potentially useful later-life family history after original verification. The Ball Association page has an explicitly problematic “William the Immigrant Ball” line; **do not revive** that rejected ancestral attachment.
 
 ## Searches run without a verified person-specific result
 - Gustav Boeck / Bocke, Richmond coppersmith and vehicle/business inquiries: public web results did not establish an additional distinct business or a specific automobile. Existing site already has 1900 Richmond occupation/address and 1901 travel clipping.
@@ -107,7 +107,7 @@ Avoid accusations against the wrong homonym. For a criminal matter use neutral p
 2. **Merritt Givens** — original 1864 service/fatality correspondence vs 1882 book's 1862 story. Assigned to Astra December 22; historical conflict remains open.
 3. **Merritt Givens Jr. 1897 note** — original probate handwriting and 1900 census cross-match; do not attach without identity proof. Assigned to Astra December 22; candidate lead only.
 4. **Vehicle register** — California 1905–22 ownership lookup after address-based filters. Assigned to Astra December 22; no verified car.
-5. **Ball later marriages** — obtain 1913 Mississippi marriage register before adding any spouse. Open.
+5. **Ball later marriages** — existing research gives Cynthia's death Apr 27, 1913; compiled list gives Betty Moody marriage Sep 21, 1913. Verify both originals before adding spouse or telling the widowhood/remarriage story. Open.
 6. **Continue earlier generations:** Rhode Island Maxson probate; Prussian Boeck parent marriages; Mexico Tovar/Loredo; already queued; do not overtake separately assigned Claude/Yamila lines.
 
 **Publishing status:** Research report only. No family cards, genealogical links, people.json or GEDCOM changed. No legally prejudicial allegations have been attached to anyone.
