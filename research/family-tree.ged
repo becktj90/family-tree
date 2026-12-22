@@ -130,7 +130,7 @@
 1 NOTE His age varies: records put his birth anywhere from 1872 to 1885
 1 NOTE A child Andrés with the same parents died in 1890, so the link to them is rated probable
 1 FAMC @F5@
-1 FAMS @F101@
+1 FAMS @F98@
 0 @I15@ INDI
 1 NAME Benigna /Núñez/
 1 SEX F
@@ -146,7 +146,7 @@
 1 NOTE A María Núñez, wife of Andrés Loredo, with the same parents, has a death registered December 13, 1913 — probably Benigna (index)
 1 NOTE An index also shows a Benigna Núñez with these parents marrying Fortino Almaguer in 1900
 1 FAMC @F6@
-1 FAMS @F101@
+1 FAMS @F98@
 0 @I16@ INDI
 1 NAME Ascención /Loredo/
 1 SEX M
@@ -284,7 +284,7 @@
 1 NOTE Several compiled genealogies agree; no original record seen — rated probable
 1 NOTE One genealogy cites the 1800 census
 1 NOTE Ireland as his birthplace is unproven
-1 FAMS @F84@
+1 FAMS @F81@
 0 @I33@ INDI
 1 NAME Margaret /Cochran/
 1 SEX F
@@ -292,7 +292,7 @@
 2 DATE ABT 1760
 1 NOTE Several compiled genealogies agree; no original record seen — rated probable
 1 NOTE Her maiden name is not known; “McChief” in some trees is unsupported
-1 FAMS @F84@
+1 FAMS @F81@
 0 @I34@ INDI
 1 NAME Jane /Beach/
 1 NAME Jane /Barker/
@@ -589,7 +589,7 @@
 1 NOTE Married Cornelia Mitchell on February 5, 1921, in Huron County, Ohio (county marriage index, which names his parents as Gustov E. Beck and Rose Middleton)
 1 NOTE Marriage notice, Norwalk Reflector-Herald, February 5, 1921 (index; article not read)
 1 FAMC @F4@
-1 FAMS @F37@
+1 FAMS @F34@
 0 @I65@ INDI
 1 NAME Cornelia Joy /Mitchell/
 1 SEX F
@@ -601,32 +601,8 @@
 2 PLAC Upland, California
 1 NOTE Conflict: the California Death Index gives her death as August 18, 1983, in Los Angeles County, and her birth as January 27, 1901, each one year off the dates here. Not settled
 1 FAMC @F20@
-1 FAMS @F37@
+1 FAMS @F34@
 0 @I66@ INDI
-1 NAME William D. /McClain/
-1 SEX M
-1 BIRT
-2 DATE DEC 1811
-2 PLAC Madison County, Kentucky
-1 DEAT
-2 DATE 1860
-2 PLAC Linn County, Kansas
-1 NOTE Appanoose County coroner, 1855 (History of Appanoose County, 1913)
-1 NOTE His death year is also given as 1861 in one unverified snippet
-1 NOTE His parents are not entered — the claim naming them is unsourced
-1 FAMS @F23@
-0 @I67@ INDI
-1 NAME Martha Ann /Strickland/
-1 SEX F
-1 BIRT
-2 DATE 6 AUG 1815
-2 PLAC Virginia
-1 DEAT
-2 DATE 21 OCT 1903
-2 PLAC Greenwood, Indiana
-1 NOTE Hendricks County, Indiana marriage record, August 31, 1836
-1 FAMS @F23@
-0 @I68@ INDI
 1 NAME Edgar /Brown/
 1 SEX M
 1 BIRT
@@ -637,8 +613,8 @@
 2 PLAC Emporia, Kansas
 1 NOTE Emporia Gazette, 1928 veterans' reunion photo caption
 1 FAMC @F21@
-1 FAMS @F25@
-0 @I69@ INDI
+1 FAMS @F23@
+0 @I67@ INDI
 1 NAME Laura Ann /Brown/
 1 SEX F
 1 BIRT
@@ -648,34 +624,8 @@
 2 DATE 5 AUG 1945
 2 PLAC Emporia, Kansas
 1 FAMC @F22@
-1 FAMS @F25@
-0 @I70@ INDI
-1 NAME Henry Bascomb /McClain/
-1 SEX M
-1 BIRT
-2 DATE 2 SEP 1851
-2 PLAC Appanoose County, Iowa
-1 DEAT
-2 DATE 3 JAN 1930
-2 PLAC Centerville, Kansas
-1 FAMC @F23@
-1 FAMS @F33@
-0 @I71@ INDI
-1 NAME Mary Florence /Lambert/
-1 NAME Mary Florence /McClain/
-2 TYPE married
-1 SEX F
-1 BIRT
-2 DATE 3 MAR 1857
-2 PLAC Ipava, Illinois
-1 DEAT
-2 DATE 7 JAN 1946
-2 PLAC Centerville, Kansas
-1 NOTE Her maiden name, Lambert, is confirmed by the Kansas county marriage record: Henry B. McClain married Mary F. Lambert on October 19, 1879, in Linn County, Kansas
-1 NOTE Her parents, Andrew M. Lambert and Martha J. Clark, come from a single compiled source and are rated probable
-1 FAMC @F24@
-1 FAMS @F33@
-0 @I72@ INDI
+1 FAMS @F23@
+0 @I68@ INDI
 1 NAME John W. /Brown/ Sr.
 1 SEX M
 1 BIRT
@@ -684,9 +634,9 @@
 1 DEAT
 2 DATE 3 APR 1955
 2 PLAC Sacramento, California
-1 FAMC @F25@
-1 FAMS @F35@
-0 @I73@ INDI
+1 FAMC @F23@
+1 FAMS @F31@
+0 @I69@ INDI
 1 NAME Maude Calhoon /Givens/
 1 SEX F
 1 BIRT
@@ -699,9 +649,9 @@
 2 CONC ts unknown.
 1 NOTE Married John W. W. Brown on July 3, 1905, in Jackson County, Missouri, as Maude H. Givens (index)
 1 NOTE Dale Givens genealogy
-1 FAMC @F26@
-1 FAMS @F35@
-0 @I74@ INDI
+1 FAMC @F24@
+1 FAMS @F31@
+0 @I70@ INDI
 1 NAME Susanna /Graves/
 1 SEX F
 1 BIRT
@@ -714,12 +664,12 @@
 1 NOTE Family group sheet by A. Morrow (rootsweb), citing the censuses of 1830 to 1860: married second Wallace William McAfee, March 16, 1821, Lillard County, Missouri; aged 60 in 1850 and 70 in 1860, born i
 2 CONC n Virginia
 1 NOTE Mary (Graves) Tyree and John Graves of Lafayette County were probably her sister and brother
-1 FAMS @F28@
-0 @I75@ INDI
+1 FAMS @F26@
+0 @I71@ INDI
 1 NAME Jesse /Allen/
 1 SEX M
-1 FAMS @F29@
-0 @I76@ INDI
+1 FAMS @F27@
+0 @I72@ INDI
 1 NAME Sabrina /Splawn/
 1 SEX F
 1 BIRT
@@ -731,10 +681,10 @@
 1 NOTE Her mother is disputed in the sources, so no mother is entered
 1 NOTE She married second, Richard Wooderson, June 7, 1841, in Daviess County, Missouri
 1 NOTE The Green Hills pioneers database (thegreenhills.org) for her dates, rated probable; it names her mother as Elizabeth Wood
-1 FAMC @F27@
-1 FAMS @F29@
-1 FAMS @F104@
-0 @I77@ INDI
+1 FAMC @F25@
+1 FAMS @F27@
+1 FAMS @F101@
+0 @I73@ INDI
 1 NAME Merritt /Givens/
 1 SEX M
 1 BIRT
@@ -750,9 +700,9 @@
 2 CONC etter in the Official Records)
 1 NOTE Birth from The Green Hills pioneers database (thegreenhills.org), rated probable
 1 NOTE Married Nancy Allen on January 10, 1839, Daviess County marriage index
-1 FAMC @F28@
-1 FAMS @F31@
-0 @I78@ INDI
+1 FAMC @F26@
+1 FAMS @F29@
+0 @I74@ INDI
 1 NAME Nancy /Allen/
 1 SEX F
 1 BIRT
@@ -764,13 +714,13 @@
 1 NOTE The Green Hills pioneers database (thegreenhills.org), which says her dates come from the family Bible
 1 NOTE Twelve children with Merritt; married second Joshua Talbott, October 4, 1869
 1 NOTE Rated probable
-1 FAMC @F29@
-1 FAMS @F31@
-0 @I79@ INDI
+1 FAMC @F27@
+1 FAMS @F29@
+0 @I75@ INDI
 1 NAME John /Roseberry/
 1 SEX M
-1 FAMS @F32@
-0 @I80@ INDI
+1 FAMS @F30@
+0 @I76@ INDI
 1 NAME Rebecca /Calhoon/
 1 SEX F
 1 BIRT
@@ -781,9 +731,9 @@
 2 PLAC Kidder, Missouri
 1 NOTE Compiled genealogy (thegreenhills.org), which reports a death certificate in the name Rebecca Wilson, wife of John Roseberry, and lists a daughter Katie Estella
 1 NOTE Rated probable: the certificate itself has not been read
-1 FAMC @F30@
-1 FAMS @F32@
-0 @I81@ INDI
+1 FAMC @F28@
+1 FAMS @F30@
+0 @I77@ INDI
 1 NAME Isaac /Givens/
 1 SEX M
 1 BIRT
@@ -795,9 +745,9 @@
 1 NOTE 1915 probate file, Daviess County, Missouri — it names his children Myrtle, Effie and Virgil
 1 NOTE His 1882 Daviess County biography: a home guardsman at about 15 in 1862, bought his Sheridan Township farm in 1872, and spent 1876 mining at Georgetown, Colorado (the family tradition that the Colorad
 2 CONC o year was for his first wife Elizabeth's health is possible only)
-1 FAMS @F26@
-1 FAMC @F31@
-0 @I82@ INDI
+1 FAMS @F24@
+1 FAMC @F29@
+0 @I78@ INDI
 1 NAME Katie Estella /Roseberry/
 1 SEX F
 1 BIRT
@@ -808,33 +758,9 @@
 2 PLAC Lakeside Hospital, Kansas City, Missouri
 1 NOTE Her Missouri death certificate (State File 38677), read in December 2026, gives November 18, 1952, at Lakeside Hospital, Kansas City, and names her parents John Roseberry and Rebecca Calhoun
 1 NOTE Graves Genealogy 355's November 8 is an error
-1 FAMS @F26@
-1 FAMC @F32@
-0 @I83@ INDI
-1 NAME Charles William /McClain/
-1 SEX M
-1 BIRT
-2 DATE 22 AUG 1882
-2 PLAC Prescott, Kansas
-1 DEAT
-2 DATE 18 DEC 1950
-2 PLAC Centerville, Kansas
-1 NOTE 1942 draft card (image read), signed April 27, 1942: born August 22, 1882, in Linn County, Kansas; a farmer for himself at Centerville; nearest contact Ruby Bratton of Oklahoma City, who is probably h
-2 CONC is daughter Ruby Irene, born in Kansas and not the same woman as Helen’s mother Ruby Iva; 5 feet 9½, blue eyes
-1 FAMC @F33@
-1 FAMS @F36@
-0 @I84@ INDI
-1 NAME Eva Leana /Stephens/
-1 SEX F
-1 BIRT
-2 DATE 18 SEP 1885
-2 PLAC Centerville, Kansas
-1 DEAT
-2 DATE 17 SEP 1982
-2 PLAC Sacramento, California
-1 FAMC @F34@
-1 FAMS @F36@
-0 @I85@ INDI
+1 FAMS @F24@
+1 FAMC @F30@
+0 @I79@ INDI
 1 NAME John Edgar /Brown/
 1 SEX M
 1 BIRT
@@ -846,9 +772,61 @@
 1 NOTE 1940 draft card (image read), signed October 16, 1940: born January 16, 1912, at Emporia; living at 736 Pacific Avenue, Bellflower, with his wife Ruby; working for J. W. Smith in Artesia; gray eyes, b
 2 CONC rown hair
 1 NOTE The California Death Index gives January 15
-1 FAMC @F35@
-1 FAMS @F38@
-0 @I86@ INDI
+1 FAMC @F31@
+1 FAMS @F35@
+0 @I80@ INDI
+1 NAME Joseph W. /McClain/
+1 SEX M
+1 BIRT
+2 DATE JAN 1848
+2 PLAC Georgia
+1 NOTE 1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6): Joseph W., 52, born in Georgia, married 32 years to Louiza, with sons William W., Walter C. and John M. and daughter Mary E.
+1 NOTE Rated probable
+1 FAMS @F32@
+0 @I81@ INDI
+1 NAME Louiza /McClain/
+1 SEX F
+1 BIRT
+2 DATE ABT 1849
+2 PLAC Alabama
+1 NOTE 1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6)
+1 NOTE Her maiden name is not known
+1 NOTE Rated probable
+1 FAMS @F32@
+0 @I82@ INDI
+1 NAME Walter Clingman /McClain/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1882
+2 PLAC Benton County, Arkansas
+1 DEAT
+2 DATE FEB 1922
+2 PLAC Benton County, Arkansas
+1 NOTE Father of Ruby in the 1920 census, Colville Township, Benton County, Arkansas (index MDNM-V68)
+1 NOTE Married Eva Maxson in Benton County, December 24, 1911 (Arkansas marriage indexes N9Q8-FMK and FQPN-R2K, spelled Maxon)
+1 NOTE His daughter Kathleen’s Social Security record names him as Walter C. McClain (index 6K49-Z11M)
+1 NOTE Buried at Barron Cemetery, Bentonville; one gravestone index says he died February 20, another February 22
+1 NOTE Rated probable as Helen’s grandfather: this replaces Charles William McClain of Linn County, Kansas, whose daughter Ruby was another girl. See the round 5 report
+1 FAMC @F32@
+1 FAMS @F33@
+1 FAMS @F80@
+0 @I83@ INDI
+1 NAME Eva Mary /Maxson/
+1 SEX F
+1 BIRT
+2 DATE 21 JAN 1883
+2 PLAC Kansas
+1 DEAT
+2 DATE 27 AUG 1965
+2 PLAC Los Angeles County, California
+1 NOTE Married W. C. McClain in Benton County, Arkansas, December 24, 1911 (marriage indexes, spelled Maxon)
+1 NOTE 1920 and 1930 censuses, Benton County, with Ruby; a widow in 1930 (index)
+1 NOTE Later married a Carver: her son Earl’s obituary calls her Eva C. Carver, and in 1940 Eva Carver, a widow from Gentry, Arkansas, was living in Montebello, California (index K9WM-7JF)
+1 NOTE California Death Index: Eva M. Carver, mother’s maiden name Childs
+1 NOTE Buried at Rose Hills, Whittier (Find a Grave index)
+1 NOTE Rated probable as Helen’s grandmother
+1 FAMS @F33@
+0 @I84@ INDI
 1 NAME Ruby Iva /McClain/
 1 SEX F
 1 BIRT
@@ -857,14 +835,16 @@
 1 DEAT
 2 DATE 13 MAY 2014
 2 PLAC Palm Springs, California
-1 NOTE Arkansas birth record located (FamilySearch)
 1 NOTE Family knowledge — Helen's mother
-1 NOTE One compiled tree lists a different woman, Ruby Irene McClain, as Charles and Eva's daughter; the family's own records name Ruby Iva
-1 NOTE UNDER REVIEW, December 2026: her parents are probably not Charles and Eva Stephens but Walter Clingman McClain and Eva Mary Maxson of Benton County, Arkansas. The 1920 and 1930 censuses there list Rub
-2 CONC y, born in Arkansas about 1915, as their daughter (index), while Charles and Eva’s Ruby was born in Kansas and married George Bratton. See the round 5 report
-1 FAMC @F36@
-1 FAMS @F38@
-0 @I87@ INDI
+1 NOTE Arkansas birth record located (FamilySearch); the parents’ names on it were not written down
+1 NOTE Parents rated probable: the 1920 and 1930 censuses of Benton County, Arkansas, list Ruby, born in Arkansas about 1915, with Walter and Eva McClain (index), and her brother Earl and sister Kathleen wer
+2 CONC e born at Cave Springs too
+1 NOTE CORRECTED December 2026: this page gave her parents as Charles William McClain and Eva Leana Stephens of Linn County, Kansas. Their Ruby was born in Kansas and married George Bratton. See the roun
+2 CONC d 5 report
+1 NOTE Best next record: her birth record or Social Security application
+1 FAMC @F33@
+1 FAMS @F35@
+0 @I85@ INDI
 1 NAME Phillip Mitchell /Beck/
 1 SEX M
 1 BIRT
@@ -881,132 +861,132 @@
 1 NOTE Air Force service, aerospace work, and his place in the Air Force photograph: family account
 1 NOTE Aerojet and SNAP-8: family recollection and a likely match, not yet confirmed
 1 NOTE No service or employment record found yet
-1 FAMC @F37@
-1 FAMS @F39@
-0 @I88@ INDI
+1 FAMC @F34@
+1 FAMS @F36@
+0 @I86@ INDI
 1 NAME Helen /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1936
-1 FAMC @F38@
-1 FAMS @F39@
-0 @I89@ INDI
+1 FAMC @F35@
+1 FAMS @F36@
+0 @I87@ INDI
 1 NAME James Mitchell /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1959
-1 FAMC @F39@
-1 FAMS @F41@
-0 @I90@ INDI
+1 FAMC @F36@
+1 FAMS @F38@
+0 @I88@ INDI
 1 NAME Donald Robert /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1961
-1 FAMC @F39@
-1 FAMS @F42@
-0 @I91@ INDI
+1 FAMC @F36@
+1 FAMS @F39@
+0 @I89@ INDI
 1 NAME Timothy John /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1965
-1 FAMC @F39@
-1 FAMS @F43@
-1 FAMS @F105@
-0 @I92@ INDI
+1 FAMC @F36@
+1 FAMS @F40@
+1 FAMS @F102@
+0 @I90@ INDI
 1 NAME Deborah Jean /Andrews/
 1 SEX F
 1 BIRT
 2 DATE 1959
-1 FAMS @F41@
-0 @I93@ INDI
+1 FAMS @F38@
+0 @I91@ INDI
 1 NAME Susan Allison /Bierman/
 1 SEX F
 1 BIRT
 2 DATE 1962
-1 FAMS @F42@
-0 @I94@ INDI
+1 FAMS @F39@
+0 @I92@ INDI
 1 NAME Kymberley Marie /Cochran/
 1 SEX F
 1 BIRT
 2 DATE 1965
-1 FAMC @F40@
-1 FAMS @F43@
-1 FAMS @F103@
-0 @I95@ INDI
+1 FAMC @F37@
+1 FAMS @F40@
+1 FAMS @F100@
+0 @I93@ INDI
 1 NAME Susan
 1 SEX F
-1 FAMS @F105@
-0 @I96@ INDI
+1 FAMS @F102@
+0 @I94@ INDI
 1 NAME Patricia Helena /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1987
-1 FAMC @F41@
-1 FAMS @F46@
-0 @I97@ INDI
+1 FAMC @F38@
+1 FAMS @F43@
+0 @I95@ INDI
 1 NAME Sara Joy /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1986
-1 FAMC @F42@
-0 @I98@ INDI
+1 FAMC @F39@
+0 @I96@ INDI
 1 NAME Weston Daniel /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1990
-1 FAMC @F42@
-0 @I99@ INDI
+1 FAMC @F39@
+0 @I97@ INDI
 1 NAME Ashton Oneill /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1988
-1 FAMC @F43@
-1 FAMS @F47@
-0 @I100@ INDI
+1 FAMC @F40@
+1 FAMS @F44@
+0 @I98@ INDI
 1 NAME Trevor John /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1990
-1 FAMC @F43@
-1 FAMS @F45@
-0 @I101@ INDI
+1 FAMC @F40@
+1 FAMS @F42@
+0 @I99@ INDI
 1 NAME Zachary Taylor /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1992
-1 FAMC @F43@
-0 @I102@ INDI
+1 FAMC @F40@
+0 @I100@ INDI
 1 NAME Sara Raquel /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1990
-1 FAMC @F44@
-1 FAMS @F45@
-0 @I103@ INDI
+1 FAMC @F41@
+1 FAMS @F42@
+0 @I101@ INDI
 1 NAME Apollo Wolf /Beck/
 1 SEX M
 1 BIRT
 2 DATE 2020
-1 FAMC @F45@
-0 @I104@ INDI
+1 FAMC @F42@
+0 @I102@ INDI
 1 NAME Rocco Quirino /Beck/
 1 SEX M
 1 BIRT
 2 DATE 2023
-1 FAMC @F45@
-0 @I105@ INDI
+1 FAMC @F42@
+0 @I103@ INDI
 1 NAME Ezra /Beck/
 1 SEX M
-1 FAMC @F46@
-0 @I106@ INDI
+1 FAMC @F43@
+0 @I104@ INDI
 1 NAME Isen /Beck/
 1 SEX M
-1 FAMC @F47@
-0 @I107@ INDI
+1 FAMC @F44@
+0 @I105@ INDI
 1 NAME Rosalyn /Beck/
 1 SEX F
-1 FAMC @F47@
-0 @I108@ INDI
+1 FAMC @F44@
+0 @I106@ INDI
 1 NAME John Alexander /Cochran/
 1 SEX M
 1 BIRT
@@ -1017,9 +997,9 @@
 2 PLAC Lucedale, Mississippi
 1 NOTE Headstone dates — confirmed in the December 2026 research
 1 NOTE Records also spell the name Cockran or Cockren
-1 FAMC @F48@
-1 FAMS @F50@
-0 @I109@ INDI
+1 FAMC @F45@
+1 FAMS @F47@
+0 @I107@ INDI
 1 NAME Ruth /Cooley/
 1 SEX F
 1 BIRT
@@ -1028,9 +1008,9 @@
 1 DEAT
 2 DATE 1908
 1 NOTE Her parentage — Kinchen Cooley and Lucy Shepherd — is rated probable in the December 2026 research
-1 FAMC @F49@
-1 FAMS @F50@
-0 @I110@ INDI
+1 FAMC @F46@
+1 FAMS @F47@
+0 @I108@ INDI
 1 NAME William Wesley /Cochran/
 1 SEX M
 1 BIRT
@@ -1045,9 +1025,9 @@
 1 NOTE He married Harriet Cowart on April 11, 1878, in Jackson County
 1 NOTE A younger William Wesley “Willie W.” Cochran (1888–1961) is a different man
 1 NOTE Two published indexes date the marriage April 3, 1878, against April 11 in the record read; both are kept here
-1 FAMC @F50@
-1 FAMS @F85@
-0 @I111@ INDI
+1 FAMC @F47@
+1 FAMS @F82@
+0 @I109@ INDI
 1 NAME John /Daughdrill/ Sr.
 1 SEX M
 1 BIRT
@@ -1062,15 +1042,15 @@
 1 NOTE The December 2026 research, following DAR-vetted lines, makes James Dodrill his father; a 1952 family history makes James his older brother instead — see James Dodrill's record
 1 NOTE Served in Nixon’s regiment of Mississippi militia in the War of 1812
 1 NOTE Georgia issued passports for him to cross the Creek Nation in 1809, 1810 and, with his bride, February 7, 1811 (Daughdrill: A Family History (rootsweb))
-1 FAMC @F51@
-1 FAMS @F53@
-0 @I112@ INDI
+1 FAMC @F48@
+1 FAMS @F50@
+0 @I110@ INDI
 1 NAME Zachariah /Harrell/
 1 SEX M
 1 NOTE Daughdrill: A Family History (rootsweb) — father of Winnie, of Barnwell District, South Carolina; his wife’s name is not known
 1 NOTE Rated probable
-1 FAMS @F52@
-0 @I113@ INDI
+1 FAMS @F49@
+0 @I111@ INDI
 1 NAME Winnie /Harrell/
 1 SEX F
 1 BIRT
@@ -1080,9 +1060,9 @@
 2 DATE AFT 1861
 1 NOTE Daughdrill: A Family History (rootsweb) — married John in Barnwell District in the fall of 1810 or 1811 by her own later statement, claimed bounty land for his War of 1812 service, probably married Jo
 2 CONC hn Bradford Vaughn about 1839, and lived to see the Civil War with her daughter Winnie Turner
-1 FAMC @F52@
-1 FAMS @F53@
-0 @I114@ INDI
+1 FAMC @F49@
+1 FAMS @F50@
+0 @I112@ INDI
 1 NAME John /Daughdrill/
 1 SEX M
 1 BIRT
@@ -1094,9 +1074,9 @@
 2 NOTE As recorded on the site: May 2, 1904, in Greene County, Mississippi (some records say July 2)
 1 NOTE Baptist minister, called “Uncle Jackie”
 1 NOTE His death day is disputed: the tree follows a headstone survey, May 2, 1904; the family history and DAR lines read July 2, 1904 — a photograph of the stone settles it
-1 FAMC @F53@
-1 FAMS @F56@
-0 @I115@ INDI
+1 FAMC @F50@
+1 FAMS @F53@
+0 @I113@ INDI
 1 NAME Sarah /Breland/
 1 SEX F
 1 BIRT
@@ -1106,9 +1086,9 @@
 2 DATE 2 SEP 1900
 1 NOTE Headstone dates — confirmed
 1 NOTE Her parents, Absalom Breland Jr. and Elizabeth Isabelle Smith, are rated probable
-1 FAMC @F54@
-1 FAMS @F56@
-0 @I116@ INDI
+1 FAMC @F51@
+1 FAMS @F53@
+0 @I114@ INDI
 1 NAME Christopher Columbus /Brewer/
 1 SEX M
 1 BIRT
@@ -1120,9 +1100,9 @@
 1 NOTE His sonship to Osborn Brewer is rated probable (1870 census household)
 1 NOTE Color Corporal of Company A — appointed January 1, 1862 to carry the regimental colors, served to the surrender at Citronelle, and died in 1900 “of old wounds” (Huffman, Greene County Confederate Buri
 2 CONC als — rated probable)
-1 FAMC @F55@
-1 FAMS @F91@
-0 @I117@ INDI
+1 FAMC @F52@
+1 FAMS @F88@
+0 @I115@ INDI
 1 NAME Minerva Angeline /Daughdrill/
 1 NAME Minerva Angeline /Brewer/
 2 TYPE married
@@ -1134,9 +1114,9 @@
 1 NOTE Widow's pension paper, filed 1916
 1 NOTE Daughdrill: A Family History (rootsweb) names her as a daughter of John and Sarah and wife of Christopher C. Brewer, and says both are buried at Unity Cemetery near Neely, while this page has Hillma
 2 CONC n Cemetery; not settled
-1 FAMC @F56@
-1 FAMS @F91@
-0 @I118@ INDI
+1 FAMC @F53@
+1 FAMS @F88@
+0 @I116@ INDI
 1 NAME James /Givens/
 1 SEX M
 1 BIRT
@@ -1149,8 +1129,8 @@
 1 NOTE The Green Hills pioneers database (thegreenhills.org) for his birthplace and a death in 1820; his widow married again on March 16, 1821
 1 NOTE Married Susanna Graves about 1808
 1 NOTE A James Givens served as a private in Byrd’s command in the War of 1812 (compiled tree)
-1 FAMS @F28@
-0 @I119@ INDI
+1 FAMS @F26@
+0 @I117@ INDI
 1 NAME Isaac /Splawn/
 1 SEX M
 1 BIRT
@@ -1159,8 +1139,8 @@
 2 DATE 1853
 1 NOTE Sabrina Splawn's father — rated probable
 1 NOTE His own parents stay possible only and are not entered
-1 FAMS @F27@
-0 @I120@ INDI
+1 FAMS @F25@
+0 @I118@ INDI
 1 NAME Samuel /Calhoun/
 1 SEX M
 1 BIRT
@@ -1175,8 +1155,8 @@
 1 NOTE Married Mary Clendennin about 1745
 1 NOTE Rated probable; original record not seen
 1 NOTE A compiled tree makes him a son of Hugh Calhoun and Agnes McCleary (possible only)
-1 FAMS @F57@
-0 @I121@ INDI
+1 FAMS @F54@
+0 @I119@ INDI
 1 NAME Mary /Clendennin/
 1 SEX F
 1 BIRT
@@ -1185,8 +1165,8 @@
 2 DATE 23 DEC 1805
 1 NOTE Compiled genealogies (WikiTree; the Calhoun line at westerly-journeys.com)
 1 NOTE Rated probable; original record not seen
-1 FAMS @F57@
-0 @I122@ INDI
+1 FAMS @F54@
+0 @I120@ INDI
 1 NAME Samuel /Calhoon/ Sr.
 1 SEX M
 1 BIRT
@@ -1200,9 +1180,9 @@
 1 NOTE Revolutionary War pension S2413; DAR ancestor A018307
 1 NOTE Find a Grave and compiled genealogies for the dates
 1 NOTE Rated probable
-1 FAMC @F57@
-1 FAMS @F58@
-0 @I123@ INDI
+1 FAMC @F54@
+1 FAMS @F55@
+0 @I121@ INDI
 1 NAME Agnes (Nancy) /Thompson/
 1 SEX F
 1 BIRT
@@ -1211,8 +1191,8 @@
 2 DATE SEP 1847
 1 NOTE Compiled genealogies: married Samuel Calhoon in 1778; sons Andrew, Samuel and Matthew
 1 NOTE Rated probable
-1 FAMS @F58@
-0 @I124@ INDI
+1 FAMS @F55@
+0 @I122@ INDI
 1 NAME Samuel /Calhoon/ Jr.
 1 SEX M
 1 BIRT
@@ -1221,9 +1201,9 @@
 2 DATE 1869
 1 NOTE Dates from a Find a Grave entry
 1 NOTE Rated probable
-1 FAMS @F30@
-1 FAMC @F58@
-0 @I125@ INDI
+1 FAMS @F28@
+1 FAMC @F55@
+0 @I123@ INDI
 1 NAME Margaret /Burk/
 1 SEX F
 1 BIRT
@@ -1231,52 +1211,13 @@
 2 PLAC Ohio
 1 NOTE Compiled genealogy; the surname is also written Burke
 1 NOTE Rated probable
-1 FAMS @F30@
-0 @I126@ INDI
+1 FAMS @F28@
+0 @I124@ INDI
 1 NAME Richard /Wooderson/
 1 SEX M
 1 NOTE Marriage to Sabrina (Splawn) Allen, June 7, 1841, Daviess County, Missouri — the record itself is confirmed
-1 FAMS @F104@
-0 @I127@ INDI
-1 NAME Joseph /Stephens/
-1 SEX M
-1 BIRT
-2 DATE 26 JUL 1839
-2 PLAC Astoria, Illinois
-1 DEAT
-2 DATE 1 JUL 1913
-2 PLAC Linn County, Kansas
-1 FAMS @F34@
-1 FAMC @F59@
-0 @I128@ INDI
-1 NAME Sarah Jane /Beaty/
-1 SEX F
-1 BIRT
-2 DATE 1850
-2 PLAC Ohio
-1 DEAT
-2 DATE 1925
-1 NOTE Illinois Statewide Marriage Index — Joseph Stephens married Sarah Jane Beaty, May 18, 1876, Fulton County, Illinois
-1 NOTE Caution: if any of their children were born before May 1876, this identification must be revisited
-1 FAMS @F34@
-0 @I129@ INDI
-1 NAME James /Stephens/
-1 SEX M
-1 BIRT
-2 DATE ABT 1801
-2 PLAC Kentucky
-1 DEAT
-2 DATE 27 MAY 1876
-2 PLAC Astoria, Illinois
-1 FAMS @F59@
-0 @I130@ INDI
-1 NAME Margaret /Stephens/
-1 SEX F
-1 BIRT
-2 DATE ABT 1811
-2 PLAC Kentucky
-1 FAMS @F59@
-0 @I131@ INDI
+1 FAMS @F101@
+0 @I125@ INDI
 1 NAME Simon /Brown/
 1 SEX M
 1 BIRT
@@ -1287,8 +1228,8 @@
 1 NOTE History of Bond County, Illinois, 1882, chapter 9 — it names “Thomas M., W. W. and McCune” as sons of Simon Brown and gives his birth as 1783 in Virginia; WeRelate says 1780
 1 NOTE A millwright and farmer; married Martha Williams on March 15, 1804
 1 NOTE Rated probable
-1 FAMS @F60@
-0 @I132@ INDI
+1 FAMS @F56@
+0 @I126@ INDI
 1 NAME Martha /Williams/
 1 SEX F
 1 BIRT
@@ -1298,8 +1239,8 @@
 1 NOTE WeRelate; the 1882 Bond County history for the family
 1 NOTE Her maiden name would explain her son’s middle name
 1 NOTE Rated probable
-1 FAMS @F60@
-0 @I133@ INDI
+1 FAMS @F56@
+0 @I127@ INDI
 1 NAME William Williams /Brown/
 1 SEX M
 1 BIRT
@@ -1310,8 +1251,8 @@
 2 PLAC Bond County, Illinois
 1 NOTE His parents are rated probable, from the 1882 Bond County history, which lists “W. W.” among the sons of Simon Brown
 1 FAMS @F21@
-1 FAMC @F60@
-0 @I134@ INDI
+1 FAMC @F56@
+0 @I128@ INDI
 1 NAME Elisa /Prosser/
 1 SEX F
 1 BIRT
@@ -1321,7 +1262,7 @@
 2 DATE 28 SEP 1881
 1 NOTE Some citations once attached to her — an 1848 New York arrival and London records — probably belong to a different woman
 1 FAMS @F21@
-0 @I135@ INDI
+0 @I129@ INDI
 1 NAME Johannes /Franck/
 1 SEX M
 1 NOTE Summary: Named in 1715
@@ -1329,8 +1270,8 @@
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 206, p. 403) — named as father, “Gemeinsmann” (householder) at “Illem oder Illheim”, Schwarzburg territory, in his son Johannes’s marriage
 2 CONC , March 5, 1715
 1 NOTE The village has not been identified; it lies in the Schwarzburg lands of Thuringia
-1 FAMS @F62@
-0 @I136@ INDI
+1 FAMS @F58@
+0 @I130@ INDI
 1 NAME Andreas /Geiß/
 1 SEX M
 1 BIRT
@@ -1342,15 +1283,15 @@
 1 NOTE Named as the late father of Anna Margaretha at her marriage, May 12, 1722
 1 NOTE A 1709 baptism calls an Andreas Geiß of Dreisen the brother of Wilhelm Geiß (Bild 43, p. 76)
 1 NOTE An Andreas Geiß, master carpenter of Dreisen, married Katharina Werner in January 1712 (Bild 84, p. 160). Whether he is this man, marrying again, or a younger namesake is not settled
-1 FAMS @F61@
-0 @I137@ INDI
+1 FAMS @F57@
+0 @I131@ INDI
 1 NAME Johann Daniel /Geiß/
 1 SEX M
 1 NOTE Summary: Married 1726
 1 NOTE Göllheim register, transcript copy (Archion 46641, Bild 91, p. 174) — married Anna Katharina Keller, July 16, 1726, as son of the late Andreas Geiß of Dreisen
 1 NOTE Rated probable as Anna Margaretha’s brother: same village, same father’s name, and a daughter of Daniel Geiß was godmother to Valentin Franc in 1754
-1 FAMC @F61@
-0 @I138@ INDI
+1 FAMC @F57@
+0 @I132@ INDI
 1 NAME Johannes /Franck/
 1 SEX M
 1 DEAT
@@ -1361,9 +1302,9 @@
 1 NOTE Married (1) Engel Richter, March 5, 1715 (Bild 206, p. 403); she was buried in April 1721
 1 NOTE Married (2) Anna Margaretha Geiß, May 12, 1722 (Bild 209, p. 408)
 1 NOTE Already dead when his small daughter was buried in March 1732 (Bild 174, p. 338); his own burial entry has not been found
-1 FAMC @F62@
-1 FAMS @F65@
-0 @I139@ INDI
+1 FAMC @F58@
+1 FAMS @F61@
+0 @I133@ INDI
 1 NAME Anna Margaretha /Geiß/
 1 SEX F
 1 NOTE Summary: Married 1722
@@ -1371,48 +1312,48 @@
 1 NOTE Named as mother at her son Johannes’s baptism, 1725 (Bild 61, p. 112)
 1 NOTE An earlier version of this page thought she had probably remarried to the carpenter Johannes Süß. That is withdrawn: he married Maria Margaretha, daughter of Wilhelm Geiß, on November 12, 1726 (46641
 2 CONC , Bild 91, p. 174), so the wife buried in 1737 was most likely she
-1 FAMC @F61@
-1 FAMS @F65@
-0 @I140@ INDI
+1 FAMC @F57@
+1 FAMS @F61@
+0 @I134@ INDI
 1 NAME Johann Jacob /Wagner/
 1 SEX M
 1 DEAT
 2 DATE BEF OCT 1717
 1 NOTE Summary: Died before 1717
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — named as the late father of Johann Friedrich at his marriage, October 1717; of Rodenbach
-1 FAMS @F63@
-0 @I141@ INDI
+1 FAMS @F59@
+0 @I135@ INDI
 1 NAME Johann Valentin /Beyer/
 1 SEX M
 1 NOTE Summary: Named 1698 to 1717
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — member of the village court at Ebertsheim, named as father of the bride, October 1717
 1 NOTE Church censor at Ebertsheim in 1698, and court member too by 1700 (Bild 8 and 9), with a wife Elisabetha
-1 FAMS @F64@
-0 @I142@ INDI
+1 FAMS @F60@
+0 @I136@ INDI
 1 NAME Elisabetha /Beyer/
 1 SEX F
 1 NOTE Summary: Named in 1698 and 1700
 1 NOTE Ebertsheim church book (Archion 53634) — named as Valentin Beyer’s wife at the baptisms of Maria Margretha, September 1698 (Bild 8), and Johannes Fridericus, December 12, 1700 (Bild 9)
 1 NOTE Rated probable as Anna Catharina’s mother: that baptism was not found and probably fell before the book opens in June 1695
 1 NOTE Her maiden name is not given
-1 FAMS @F64@
-0 @I143@ INDI
+1 FAMS @F60@
+0 @I137@ INDI
 1 NAME Johann Friedrich /Wagner/
 1 SEX M
 1 NOTE Summary: Married 1717
 1 NOTE Ebertsheim church book (Archion 53634) — householder at Ebertsheim; married Anna Catharina Beyer in October 1717 (Bild 34)
 1 NOTE Named as father of the bride, January 27, 1750 (Bild 38)
-1 FAMC @F63@
-1 FAMS @F66@
-0 @I144@ INDI
+1 FAMC @F59@
+1 FAMS @F62@
+0 @I138@ INDI
 1 NAME Anna Catharina /Beyer/
 1 SEX F
 1 NOTE Summary: Married 1717
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — married October 1717
 1 NOTE Named as mother at Anna Magdalena’s baptism, 1726 (Bild 25); that this is the same Anna Magdalena is rated probable
-1 FAMC @F64@
-1 FAMS @F66@
-0 @I145@ INDI
+1 FAMC @F60@
+1 FAMS @F62@
+0 @I139@ INDI
 1 NAME Johannes /Franck/
 1 SEX M
 1 BIRT
@@ -1426,9 +1367,9 @@
 1 NOTE Married again in January 1765 (Maria Judith Sebastian, died that July) and May 1766 (Anna Elisabeth Göring) (Bild 169, p. 328)
 1 NOTE No Göllheim record of him found after 1766
 1 NOTE A Johannes Franck signed the Sally’s list with Valentin in 1770 — possibly the father, not proven
-1 FAMC @F65@
-1 FAMS @F67@
-0 @I146@ INDI
+1 FAMC @F61@
+1 FAMS @F63@
+0 @I140@ INDI
 1 NAME Anna Magdalena /Wagner/
 1 SEX F
 1 BIRT
@@ -1439,17 +1380,17 @@
 1 NOTE Maiden name found: her burial entry reads “Joh: Francs Frau, Anna Magdalena, eine geborne Wagnerin von Ebertsheim”, June 24, 1764, aged 39 (Göllheim original register, Archion 46638, Bild 197, p. 383)
 1 NOTE Marriage at Ebertsheim, January 27, 1750 (Archion 53634, Bild 38)
 1 NOTE Birth from the baptism of an Anna Magdalena Wagner there (Bild 25), rated probable: the burial age points to about 1725
-1 FAMC @F66@
-1 FAMS @F67@
-0 @I147@ INDI
+1 FAMC @F62@
+1 FAMS @F63@
+0 @I141@ INDI
 1 NAME Johann Conrad /Franck/
 1 SEX M
 1 NOTE Summary: Baptized July 21, 1759
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 136, p. 263) — baptized July 21, 1759, son of Johannes Franck of Dreisen; the later transcript copy puts it in August, and the original i
 2 CONC s followed here
 1 NOTE Mother not named in the entry, but Johannes was then married to Anna Magdalena Wagner
-1 FAMC @F67@
-0 @I148@ INDI
+1 FAMC @F63@
+0 @I142@ INDI
 1 NAME Johann Theobald /Brua/
 1 SEX M
 1 BIRT
@@ -1459,8 +1400,8 @@
 1 NOTE Came to Pennsylvania in 1741 and settled in Strasburg Township, Lancaster County (Lisa Minardi, American Furniture 2015, Chipstone Foundation; The Brouwer Genealogy Database)
 1 NOTE Rated probable: compiled sources, originals not yet seen
 1 NOTE They disagree on his wife — Anna Margaretha Schmidt or Rhein
-1 FAMS @F69@
-0 @I149@ INDI
+1 FAMS @F65@
+0 @I143@ INDI
 1 NAME Johan Valentin /Franc/
 1 SEX M
 1 BIRT
@@ -1475,16 +1416,16 @@
 2 CONC py, so the “May 3” shown here before is withdrawn
 1 NOTE That the Dreisen child is the Lancaster settler is rated probable: same name, right age, and a Find a Grave entry gives the Lancaster man’s birth as May 12, 1754 — the baptism date — though its sourc
 2 CONC e is not stated
-1 FAMC @F67@
-1 FAMS @F70@
-0 @I150@ INDI
+1 FAMC @F63@
+1 FAMS @F66@
+0 @I144@ INDI
 1 NAME Anna Maria /Franck/
 1 SEX F
 1 NOTE Summary: Baptized August 9, 1762
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 140, p. 271) — baptized August 9, 1762, daughter of Johannes Franck of Dreisen
 1 NOTE Mother not named in the entry, but Johannes was then married to Anna Magdalena Wagner
-1 FAMC @F67@
-0 @I151@ INDI
+1 FAMC @F63@
+0 @I145@ INDI
 1 NAME Catherine /Brua/
 1 SEX F
 1 BIRT
@@ -1496,9 +1437,9 @@
 1 NOTE Valentin Franc’s wife — in the old tree she existed only inside a note; in v9 she is a person in her own right
 1 NOTE Dates from compiled genealogies (Geni; Find a Grave), not yet seen in an original record; another compiled tree gives 1763 for her birth
 1 NOTE The same sources say she later married Henry Paulus
-1 FAMC @F68@
-1 FAMS @F70@
-0 @I152@ INDI
+1 FAMC @F64@
+1 FAMS @F66@
+0 @I146@ INDI
 1 NAME Hans Jacob /Brua/
 1 SEX M
 1 BIRT
@@ -1510,28 +1451,28 @@
 1 NOTE The Brouwer Genealogy Database (birth worked out from his age at death; no birth record found) and Find a Grave
 1 NOTE Married Jenny Ferree June 24, 1746
 1 NOTE Will dated March 5, 1800, proved April 16, 1800 (compiled Ferree genealogy)
-1 FAMS @F68@
-1 FAMC @F69@
-0 @I153@ INDI
+1 FAMS @F64@
+1 FAMC @F65@
+0 @I147@ INDI
 1 NAME Jenny /Ferree/
 1 SEX F
 1 NOTE Summary: Married 1746
 1 NOTE Married Jacob Brua June 24, 1746 (The Brouwer Genealogy Database)
 1 NOTE Said to be a great-granddaughter of the Huguenot widow Mary Ferree of the Pequea (Minardi, American Furniture 2015, makes her first cousin to one of Mary’s great-grandsons); compiled trees disagree o
 2 CONC n her birth year (1726 to 1733), and her parents are not settled
-1 FAMS @F68@
-0 @I154@ INDI
+1 FAMS @F64@
+0 @I148@ INDI
 1 NAME Catherine /Frank/
 1 SEX F
 1 NOTE Biographical Annals of Lancaster County, 1903
-1 FAMC @F70@
-1 FAMS @F106@
-0 @I155@ INDI
+1 FAMC @F66@
+1 FAMS @F103@
+0 @I149@ INDI
 1 NAME Henry /Eshleman/
 1 SEX M
 1 NOTE Biographical Annals of Lancaster County, 1903
-1 FAMS @F106@
-0 @I156@ INDI
+1 FAMS @F103@
+0 @I150@ INDI
 1 NAME John /Frank/
 1 SEX M
 1 BIRT
@@ -1540,10 +1481,10 @@
 1 DEAT
 2 DATE 12 SEP 1856
 2 PLAC Bracken County, Kentucky
-1 FAMC @F70@
-1 FAMS @F71@
-1 FAMS @F107@
-0 @I157@ INDI
+1 FAMC @F66@
+1 FAMS @F67@
+1 FAMS @F104@
+0 @I151@ INDI
 1 NAME Margaret /Meyer/
 1 SEX F
 1 BIRT
@@ -1553,13 +1494,13 @@
 2 DATE 9 FEB 1852
 2 PLAC Bracken County, Kentucky
 1 NOTE Her parents were not found in the December 2026 research
-1 FAMS @F71@
-0 @I158@ INDI
+1 FAMS @F67@
+0 @I152@ INDI
 1 NAME Hannah /Wilson/
 1 SEX F
 1 NOTE John Frank's second wife, married 1852, after Margaret Meyer's death
-1 FAMS @F107@
-0 @I159@ INDI
+1 FAMS @F104@
+0 @I153@ INDI
 1 NAME John W. /Frank/
 1 SEX M
 1 BIRT
@@ -1572,8 +1513,8 @@
 1 NOTE Both register entries spell the name Frank — “Fronk” appears in no primary record and is kept only as an alternate spelling
 1 NOTE Signed the March 5, 1862 Bracken County petition asking Governor Magoffin to pardon Johnson Mains (Civil War Governors of Kentucky, doc. KYR-0001-020-1774 — identity rated probable)
 1 FAMS @F22@
-1 FAMC @F71@
-0 @I160@ INDI
+1 FAMC @F67@
+0 @I154@ INDI
 1 NAME Sarah Ann /Metcalf/
 1 SEX F
 1 BIRT
@@ -1585,8 +1526,8 @@
 1 NOTE Bracken County marriage register, 1852 — its two returns disagree on her age and birthplace
 1 NOTE Her parents were probably Benjamin Franklin Metcalf and Emily Hathaway: the 1850 Bracken County census shows “Sallie Metcalf, 16” in their home
 1 FAMS @F22@
-1 FAMC @F72@
-0 @I161@ INDI
+1 FAMC @F68@
+0 @I155@ INDI
 1 NAME James /Mitchell/ Sr.
 1 SEX M
 1 BIRT
@@ -1595,8 +1536,8 @@
 2 DATE ABT 1781
 1 NOTE Baughman, History of Huron County, 1909 — a single family account: a Revolutionary War soldier at Trenton who died when his son was about nine
 1 NOTE He is the top of the Mitchell line in v9; an older chain once carried above him was unsupported and partly a different Delaware family, and was removed
-1 FAMS @F73@
-0 @I162@ INDI
+1 FAMS @F69@
+0 @I156@ INDI
 1 NAME James /Mitchell/
 1 SEX M
 1 BIRT
@@ -1609,9 +1550,9 @@
 1 NOTE His 1844 Huron County will
 1 NOTE Williams implies a birth in 1771 or 1772; the exact day is from family records
 1 NOTE Baughman's 1909 Huron County history sketches him as a miller at Macksville
-1 FAMC @F73@
-1 FAMS @F74@
-0 @I163@ INDI
+1 FAMC @F69@
+1 FAMS @F70@
+0 @I157@ INDI
 1 NAME Lorena /Sutton/
 1 SEX F
 1 BIRT
@@ -1621,8 +1562,8 @@
 2 DATE AUG 1863
 1 NOTE Named “Loraine” in James Mitchell's 1844 will
 1 NOTE Her parents were not found
-1 FAMS @F74@
-0 @I164@ INDI
+1 FAMS @F70@
+0 @I158@ INDI
 1 NAME William Nutter /Mitchell/
 1 SEX M
 1 BIRT
@@ -1633,8 +1574,8 @@
 2 PLAC North Fairfield, Ohio
 1 NOTE Baughman, 1909 — his death year is also given as 1890
 1 FAMS @F12@
-1 FAMC @F74@
-0 @I165@ INDI
+1 FAMC @F70@
+0 @I159@ INDI
 1 NAME Charissa /Beach/
 1 SEX F
 1 BIRT
@@ -1646,7 +1587,7 @@
 1 NOTE Probably the “Chancy Mitchell” of her father’s 1851 will (published abstract)
 1 FAMC @F11@
 1 FAMS @F12@
-0 @I166@ INDI
+0 @I160@ INDI
 1 NAME Elias /Beach/
 1 SEX M
 1 BIRT
@@ -1660,14 +1601,14 @@
 1 NOTE His link to James D. Beach as his father is possible only — the weak rung of the Beach chain
 1 NOTE A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)
 1 FAMS @F11@
-0 @I167@ INDI
+0 @I161@ INDI
 1 NAME Amanda (Polly) /Herrick/
 1 SEX F
 1 NOTE Named as Elias’s wife Amanda in his 1851 will, and as Armanda Herrick on her son Thomas’s Ohio death record (index)
 1 NOTE Kept as Elias Beach's wife on the 1909 biography tradition
 1 NOTE Dates and a Massachusetts birthplace once shown for her belong to a different Amanda Herrick and were removed in v9 — her own identity was not found
 1 FAMS @F11@
-0 @I168@ INDI
+0 @I162@ INDI
 1 NAME Thomas /Place/
 1 SEX M
 1 BIRT
@@ -1679,7 +1620,7 @@
 1 NOTE Gravestone, Old Hempstead Cemetery
 1 NOTE Long Island Surnames database
 1 FAMS @F13@
-0 @I169@ INDI
+0 @I163@ INDI
 1 NAME Mandora (Dora) /Barker/
 1 SEX F
 1 BIRT
@@ -1692,47 +1633,47 @@
 1 NOTE She remarried James L. Coit Sr. and died as Mandora Barker Coit
 1 NOTE Her birthplace was corrected from Tarrytown, which appears in no source
 1 FAMS @F13@
-0 @I170@ INDI
+0 @I164@ INDI
 1 NAME Gertrude /Mitchell/
 1 SEX F
 1 BIRT
 2 DATE ABT 1874
 2 PLAC Ohio
 1 FAMC @F19@
-0 @I171@ INDI
+0 @I165@ INDI
 1 NAME Grant /Mitchell/
 1 SEX M
 1 DEAT
 2 DATE 6 SEP 1864
 1 NOTE Summary: Died September 6, 1864
 1 FAMC @F19@
-0 @I172@ INDI
+0 @I166@ INDI
 1 NAME Philip /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE OCT 1896
 2 PLAC Ohio
 1 FAMC @F20@
-0 @I173@ INDI
+0 @I167@ INDI
 1 NAME Donald /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE JAN 1894
 2 PLAC Ohio
 1 FAMC @F20@
-0 @I174@ INDI
+0 @I168@ INDI
 1 NAME Joris Jansen /de Rapalje/
 1 SEX M
 1 NOTE Compiled genealogies — his marriage and daughter are given in the published Rapalje and Ryerson accounts
 1 NOTE Rated probable; no original record seen
-1 FAMS @F75@
-0 @I175@ INDI
+1 FAMS @F71@
+0 @I169@ INDI
 1 NAME Catalina /Trico/
 1 SEX F
 1 NOTE Compiled genealogies
 1 NOTE Rated probable; no original record seen
-1 FAMS @F75@
-0 @I176@ INDI
+1 FAMS @F71@
+0 @I170@ INDI
 1 NAME Marten /Reyerszen/
 1 SEX M
 1 BIRT
@@ -1742,17 +1683,17 @@
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Came from Amsterdam about 1646 and married Annetje Rapalje on May 14, 1663, at Breukelen (Brooklyn)
 1 NOTE Rated probable; original record not seen
-1 FAMS @F76@
-0 @I177@ INDI
+1 FAMS @F72@
+0 @I171@ INDI
 1 NAME Annetje /Rapalje/
 1 SEX F
 1 BIRT
 2 DATE 8 FEB 1646
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Rated probable; original record not seen
-1 FAMC @F75@
-1 FAMS @F76@
-0 @I178@ INDI
+1 FAMC @F71@
+1 FAMS @F72@
+0 @I172@ INDI
 1 NAME Joris Martensen /Ryerson/
 1 SEX M
 1 DEAT
@@ -1761,17 +1702,17 @@
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Baptized September 19, 1666; married Anneken Schouten on August 11, 1691, in the New York Dutch Reformed Church
 1 NOTE Rated probable; original record not seen
-1 FAMC @F76@
-1 FAMS @F77@
-0 @I179@ INDI
+1 FAMC @F72@
+1 FAMS @F73@
+0 @I173@ INDI
 1 NAME Anneken /Schouten/
 1 SEX F
 1 NOTE Summary: Married 1691
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Widow of Theunis Dey; her parents are given as Johannes Schouten and Sara Jans
 1 NOTE Rated probable; original record not seen
-1 FAMS @F77@
-0 @I180@ INDI
+1 FAMS @F73@
+0 @I174@ INDI
 1 NAME Johannis /Ryerson/
 1 SEX M
 1 BIRT
@@ -1785,16 +1726,16 @@
 1 NOTE Lived at Goffle, now Hawthorne, New Jersey
 1 NOTE Hassel is listed among his children by Geertje; the first name fits her own father, Hessel Pieterse
 1 NOTE Rated probable; original record not seen
-1 FAMC @F77@
-1 FAMS @F78@
-0 @I181@ INDI
+1 FAMC @F73@
+1 FAMS @F74@
+0 @I175@ INDI
 1 NAME Geertje /Hessels/
 1 SEX F
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Named as a daughter of Hessel Pieterse and Lysbeth Claes Kuyper in a compiled tree (possible only)
 1 NOTE Her death year is disputed: 1738 in one account, before 1779 in another
-1 FAMS @F78@
-0 @I182@ INDI
+1 FAMS @F74@
+0 @I176@ INDI
 1 NAME Hassel /Ryerson/
 1 SEX M
 1 BIRT
@@ -1807,10 +1748,10 @@
 1 NOTE His birth year is unresolved in the sources
 1 NOTE His parents, Johannis Ryerson and Geertje Hessels, are rated probable, from the 1916 genealogy and the Bergen County society’s files
 1 NOTE Those files also list his children Johannes (March 21, 1772), Geertje (July 5, 1774), Enoch and Nicholas (April 8, 1781) and Catherine (March 17, 1792), and date Peter exactly as this tree does
-1 FAMC @F78@
-1 FAMS @F79@
-1 FAMS @F81@
-0 @I183@ INDI
+1 FAMC @F74@
+1 FAMS @F75@
+1 FAMS @F77@
+0 @I177@ INDI
 1 NAME Theodocia /Earl/
 1 SEX F
 1 DEAT
@@ -1820,14 +1761,14 @@
 1 NOTE Marriage license, December 11, 1771
 1 NOTE Birth and death dates once shown for her (born 1750 in Sussex, died 1804 in Monmouth) are supported by no source and were removed in v9
 1 NOTE Her parents were not found
-1 FAMS @F79@
-0 @I184@ INDI
+1 FAMS @F75@
+0 @I178@ INDI
 1 NAME Catrina /Van Veghter/
 1 SEX F
 1 NOTE Marriage license, November 20, 1787
 1 NOTE She was born Van Veghter and was a Van Allen widow — the license used her married name, “Catherine Van Alen,” which earlier trees mistook for her birth name
-1 FAMS @F81@
-0 @I185@ INDI
+1 FAMS @F77@
+0 @I179@ INDI
 1 NAME Peter /Ryerson/
 1 SEX M
 1 BIRT
@@ -1839,8 +1780,8 @@
 1 NOTE Baptized May 9, 1784, Totowa Reformed Dutch Church — confirmed
 1 NOTE An unattested middle initial “M” was removed in v9
 1 FAMS @F14@
-1 FAMC @F79@
-0 @I186@ INDI
+1 FAMC @F75@
+0 @I180@ INDI
 1 NAME Elizabeth /Farber/
 1 SEX F
 1 BIRT
@@ -1852,8 +1793,8 @@
 1 NOTE Her father's will names her — confirmed
 1 NOTE Her birth date is also given as March 16, 1793, and she was 14 or 15 at her 1808 marriage
 1 FAMS @F14@
-1 FAMC @F80@
-0 @I187@ INDI
+1 FAMC @F76@
+0 @I181@ INDI
 1 NAME Paul /Farber/
 1 SEX M
 1 DEAT
@@ -1863,8 +1804,8 @@
 1 NOTE Rockaway Records, a published local history: Paul Farber Jr. settled near Stockholm, New Jersey, in 1785, died in March 1848 and was buried in the old “Lyons” ground — rated probable
 1 NOTE It names his daughters Anna, wife of Nicholas Ryerson, and Elizabeth, wife of Peter Ryerson, and a son Paul
 1 NOTE Find a Grave gives his birth as April 21, 1765, at Morristown, not confirmed
-1 FAMS @F80@
-0 @I188@ INDI
+1 FAMS @F76@
+0 @I182@ INDI
 1 NAME Elizabeth /Rude/
 1 SEX F
 1 BIRT
@@ -1873,15 +1814,15 @@
 2 DATE 1842
 1 NOTE DAR listing — wife of Paul Farber
 1 NOTE Rockaway Records: a sister of Caleb Rude, died in 1842 aged 81 — rated probable
-1 FAMS @F80@
-0 @I189@ INDI
+1 FAMS @F76@
+0 @I183@ INDI
 1 NAME Doocie (Dolly) /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 9 OCT 1789
 1 NOTE Totowa Reformed Dutch Church baptism register, November 1, 1789 — confirmed
-1 FAMC @F81@
-0 @I190@ INDI
+1 FAMC @F77@
+0 @I184@ INDI
 1 NAME Jacobus /Edsall/
 1 SEX M
 1 BIRT
@@ -1897,8 +1838,8 @@
 1 NOTE Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)
 1 NOTE Rated probable; no original record seen
 1 NOTE His parents are given as Richard Edsall, a surveyor, and Hillegonda DeKay (possible only)
-1 FAMS @F82@
-0 @I191@ INDI
+1 FAMS @F78@
+0 @I185@ INDI
 1 NAME Charlotte /Barton/
 1 SEX F
 1 BIRT
@@ -1907,8 +1848,8 @@
 1 NOTE Her death is given as 1760 and as 1777
 1 NOTE Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)
 1 NOTE Rated probable; no original record seen
-1 FAMS @F82@
-0 @I192@ INDI
+1 FAMS @F78@
+0 @I186@ INDI
 1 NAME Benjamin /Edsall/
 1 SEX M
 1 BIRT
@@ -1920,9 +1861,9 @@
 1 NOTE Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)
 1 NOTE Rated probable; no original record seen
 1 NOTE WikiTree instead puts his death before March 29, 1820
-1 FAMC @F82@
-1 FAMS @F83@
-0 @I193@ INDI
+1 FAMC @F78@
+1 FAMS @F79@
+0 @I187@ INDI
 1 NAME Sarah /Burt/
 1 SEX F
 1 BIRT
@@ -1931,8 +1872,8 @@
 2 DATE 1820
 1 NOTE Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)
 1 NOTE Rated probable; no original record seen
-1 FAMS @F83@
-0 @I194@ INDI
+1 FAMS @F79@
+0 @I188@ INDI
 1 NAME David /Edsall/
 1 SEX M
 1 BIRT
@@ -1945,15 +1886,15 @@
 1 NOTE Full dates from WikiTree, rated probable
 1 NOTE His parents are rated probable, from compiled genealogies
 1 FAMS @F15@
-1 FAMC @F83@
-0 @I195@ INDI
+1 FAMC @F79@
+0 @I189@ INDI
 1 NAME Walter /Bocke/
 1 SEX M
 1 BIRT
 2 DATE FEB 1885
 2 PLAC Ohio
 1 FAMC @F4@
-0 @I196@ INDI
+0 @I190@ INDI
 1 NAME Frieda /Boeck/
 1 SEX F
 1 BIRT
@@ -1961,7 +1902,7 @@
 2 PLAC Germany
 1 NOTE Caution: her existence rests on the 1900 Richmond, Virginia census alone, which is itself probably a wrong-person merge — kept with that warning in v9
 1 FAMC @F4@
-0 @I197@ INDI
+0 @I191@ INDI
 1 NAME Catherine Rose /Beck/
 1 SEX F
 1 BIRT
@@ -1969,8 +1910,8 @@
 2 PLAC Ohio
 1 DEAT
 2 DATE 26 JUL 1990
-1 FAMC @F37@
-0 @I198@ INDI
+1 FAMC @F34@
+0 @I192@ INDI
 1 NAME Freeman Gustav /Beck/
 1 SEX M
 1 BIRT
@@ -1984,22 +1925,22 @@
 1 NOTE Arrived in New York on the ship Mormacwave in 1947, aged 19 (passenger index)
 1 NOTE 1950 census, Long Beach, California (image read): 23, single, sharing a home at 41 Roswell with his brother Phillip
 1 NOTE Three indexes give his death as June 11, 1991; this page said June 6 before
-1 FAMC @F37@
-0 @I199@ INDI
+1 FAMC @F34@
+0 @I193@ INDI
 1 NAME Carl /Brown/
 1 SEX M
 1 BIRT
 2 DATE ABT 1904
 2 PLAC Missouri
-1 FAMC @F35@
-0 @I200@ INDI
+1 FAMC @F31@
+0 @I194@ INDI
 1 NAME James /Brown/
 1 SEX M
 1 BIRT
 2 DATE ABT 1911
 2 PLAC Missouri
-1 FAMC @F35@
-0 @I201@ INDI
+1 FAMC @F31@
+0 @I195@ INDI
 1 NAME Gladys Edna /Brown/
 1 SEX F
 1 BIRT
@@ -2008,8 +1949,8 @@
 1 DEAT
 2 DATE 7 MAY 2005
 2 PLAC Sacramento, California
-1 FAMC @F35@
-0 @I202@ INDI
+1 FAMC @F31@
+0 @I196@ INDI
 1 NAME James Earl /Brown/
 1 SEX M
 1 BIRT
@@ -2017,50 +1958,59 @@
 2 PLAC California
 1 DEAT
 2 DATE 22 NOV 1986
-1 FAMC @F38@
-0 @I203@ INDI
+1 FAMC @F35@
+0 @I197@ INDI
 1 NAME Bertha /McClain/
 1 SEX F
 1 BIRT
 2 DATE ABT 1906
 2 PLAC Arkansas
-1 FAMC @F36@
-0 @I204@ INDI
+1 NOTE 1920 census, Colville Township, Benton County, Arkansas (index MDNM-V6H), aged 14, with Walter and Eva
+1 NOTE Walter married Eva in 1911, so her mother was probably an earlier wife, not yet named
+1 FAMC @F80@
+0 @I198@ INDI
 1 NAME Noris /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1909
 2 PLAC Arkansas
-1 FAMC @F36@
-0 @I205@ INDI
-1 NAME Otis Miller /McClain/
+1 NOTE 1920 census, Colville Township, Benton County, Arkansas (index MDNM-V6C), aged 11, with Walter and Eva
+1 NOTE Walter married Eva in 1911, so his mother was probably an earlier wife, not yet named
+1 FAMC @F80@
+0 @I199@ INDI
+1 NAME Herbert L. /McClain/
 1 SEX M
 1 BIRT
-2 DATE 16 APR 1912
-2 PLAC Linn County, Kansas
-1 DEAT
-2 DATE 10 APR 2003
-2 PLAC Topeka, Kansas
-1 NOTE 1940 draft card (image read), signed October 16, 1940: Otis Miller McClain, born April 16, 1912, in Linn County; a farmer for himself at Centerville; contact his father, Charles William McClain; 6 fee
-2 CONC t, gray eyes
-1 NOTE Drafted into the Army as a private at Fort Leavenworth, April 22, 1943 (enlistment index)
-1 NOTE Death date from the Social Security and Find a Grave indexes
-1 FAMC @F36@
-0 @I206@ INDI
-1 NAME Herbert /McClain/
-1 SEX M
-1 BIRT
-2 DATE ABT 1914
+2 DATE ABT 1913
 2 PLAC Arkansas
-1 FAMC @F36@
-0 @I207@ INDI
-1 NAME Earl /McClain/
+1 NOTE 1920 and 1930 censuses, Benton County, Arkansas (index), aged 6 and 17
+1 FAMC @F33@
+0 @I200@ INDI
+1 NAME Sanford Earl /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1916
-2 PLAC Arkansas
-1 FAMC @F36@
-0 @I208@ INDI
+2 PLAC Cave Springs, Arkansas
+1 DEAT
+2 DATE 1 APR 2011
+2 PLAC California
+1 NOTE Obituary, The Tribune, San Luis Obispo, April 6, 2011 (index QK2T-2W2C): aged 94, born at Cave Springs, Arkansas, mother Eva C. Carver
+1 NOTE 1920 and 1930 censuses, Benton County (index)
+1 FAMC @F33@
+0 @I201@ INDI
+1 NAME Kathleen Clara /McClain/
+1 NAME Kathleen Clara /Price/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 25 APR 1921
+2 PLAC Cave Springs, Arkansas
+1 DEAT
+2 DATE 1 JAN 2003
+1 NOTE Social Security record (index 6K49-Z11M): born at Cave Springs, parents Walter C. McClain and Eva L. Maxson
+1 NOTE 1930 census, Gentry, Benton County, as C. Kathleen, 8 (index)
+1 FAMC @F33@
+0 @I202@ INDI
 1 NAME Henry Charles /Cochran/
 1 SEX M
 1 BIRT
@@ -2072,9 +2022,9 @@
 1 NOTE His death at Corinth is unverified: no Confederate-burial entry, he would have been 62 to 72, and the date is the Battle of Corinth date
 1 NOTE His birthplace was corrected from a garbled “Orangeburg, Winston, South Carolina” — almost certainly a miscopy of Winton, a county inside Orangeburg District from 1785 that became Barnwell
 1 NOTE Parents William and Margaret come from several compiled genealogies that agree, not from a record — rated probable
-1 FAMS @F48@
-1 FAMC @F84@
-0 @I209@ INDI
+1 FAMS @F45@
+1 FAMC @F81@
+0 @I203@ INDI
 1 NAME Mary /Breland/
 1 SEX F
 1 BIRT
@@ -2083,8 +2033,8 @@
 1 DEAT
 2 DATE 1860
 2 PLAC Mississippi
-1 FAMS @F48@
-0 @I210@ INDI
+1 FAMS @F45@
+0 @I204@ INDI
 1 NAME Harriet /Cowart/
 1 NAME Harriet /Cochran/
 2 TYPE married
@@ -2098,8 +2048,8 @@
 2 CONC s from the index and is rated probable
 1 NOTE The cemetery transcription calls her Harriett O. Cochran
 1 NOTE Find a Grave gives her full name as Harriet Octavia Cowart
-1 FAMS @F85@
-0 @I211@ INDI
+1 FAMS @F82@
+0 @I205@ INDI
 1 NAME Julian James /Cochran/
 1 SEX M
 1 BIRT
@@ -2110,9 +2060,9 @@
 2 PLAC George County, Mississippi
 1 NOTE His birthday was disputed: January 20 in the tree and Breland, February 20 on his stone. His World War I draft card (image read), signed September 12, 1918, gives January 20, 1884, which settles it
 1 NOTE The same card: a farmer working for himself at Lucedale, wife Lillie, medium height and build, dark brown eyes, black hair
-1 FAMC @F85@
-1 FAMS @F86@
-0 @I212@ INDI
+1 FAMC @F82@
+1 FAMS @F83@
+0 @I206@ INDI
 1 NAME Lillian Ann /Rouse/
 1 SEX F
 1 BIRT
@@ -2122,8 +2072,8 @@
 2 DATE 11 FEB 1973
 2 PLAC Lucedale, Mississippi
 1 NOTE A cemetery listing gives the death of Lillie A. Cochran as February 11, 1973
-1 FAMS @F86@
-0 @I213@ INDI
+1 FAMS @F83@
+0 @I207@ INDI
 1 NAME Aubrey Anderson /Cochran/
 1 SEX M
 1 BIRT
@@ -2135,9 +2085,9 @@
 1 NOTE 1940 draft card (image read), signed October 16, 1940: born at Lucedale; home R.F.D. 3, Lucedale; out of work; contact Virginia Cathrine Cochran
 1 NOTE He lived in Lucedale but registered in Lea County, New Mexico, the county where the Hardy brothers lived
 1 NOTE Marriage notice to Miss Virginia Hardy, Biloxi Daily Herald, January 24, 1936 (index; article not read)
-1 FAMC @F86@
-1 FAMS @F87@
-0 @I214@ INDI
+1 FAMC @F83@
+1 FAMS @F84@
+0 @I208@ INDI
 1 NAME P. D. /Hardy/
 1 SEX M
 1 BIRT
@@ -2147,7 +2097,7 @@
 1 NOTE Probably the Put D. Hardy, born about 1876 in Mississippi, in the 1910 census at Monument and the 1920 census at Eunice, New Mexico, with wife Cordelia (index), and in federal land entries there in 19
 2 CONC 17, 1921 and 1922
 1 FAMS @F10@
-0 @I215@ INDI
+0 @I209@ INDI
 1 NAME Cordelia Lenora /Worsham/
 1 SEX F
 1 BIRT
@@ -2164,7 +2114,7 @@
 1 NOTE 1880 census, Leflore County, Mississippi: Cordelia, 4, with R. G. and Josephine Worsham (index) — rated probable
 1 FAMC @F2@
 1 FAMS @F10@
-0 @I216@ INDI
+0 @I210@ INDI
 1 NAME Katherine Virginia /Hardy/
 1 SEX F
 1 BIRT
@@ -2177,8 +2127,8 @@
 1 NOTE In October 1940 her husband registered for the draft in Lea County, New Mexico, where Percy and Neval Hardy lived, which supports the Hardy family shown here
 1 NOTE Marriage notice, Biloxi Daily Herald, January 24, 1936 (index; article not read)
 1 FAMC @F10@
-1 FAMS @F87@
-0 @I217@ INDI
+1 FAMS @F84@
+0 @I211@ INDI
 1 NAME Aubrey Ray /Cochran/
 1 SEX M
 1 BIRT
@@ -2186,9 +2136,9 @@
 2 PLAC Mississippi
 1 DEAT
 2 DATE 30 MAY 2008
-1 FAMS @F40@
-1 FAMC @F87@
-0 @I218@ INDI
+1 FAMS @F37@
+1 FAMC @F84@
+0 @I212@ INDI
 1 NAME Marsha Marie /Brewer/
 1 SEX F
 1 BIRT
@@ -2197,15 +2147,15 @@
 1 DEAT
 2 DATE 15 FEB 1973
 1 NOTE California Birth Index, January 21, 1945, Los Angeles County — confirmed
-1 FAMS @F40@
-1 FAMC @F88@
-0 @I219@ INDI
+1 FAMS @F37@
+1 FAMC @F85@
+0 @I213@ INDI
 1 NAME Carla Rae /Cochran/
 1 SEX F
 1 BIRT
 2 DATE 1968
-1 FAMC @F40@
-0 @I220@ INDI
+1 FAMC @F37@
+0 @I214@ INDI
 1 NAME John A. /Cooley/
 1 SEX M
 1 BIRT
@@ -2218,14 +2168,14 @@
 1 NOTE An earlier John Cooley who died in 1767 in Halifax County, North Carolina stays possible only and is not entered
 1 NOTE Served 116 days in the South Carolina militia in 1781 and was paid for it (Stub Indents, claim 56)
 1 NOTE His will was proved in December 1795
-1 FAMS @F89@
-0 @I221@ INDI
+1 FAMS @F86@
+0 @I215@ INDI
 1 NAME Rachel /Cooley/
 1 SEX F
 1 NOTE Named in John A. Cooley's 1793 will
 1 NOTE Often called Rachel Kinchen in online trees; McKeehan found no proof of her maiden name, so it is possible only
-1 FAMS @F89@
-0 @I222@ INDI
+1 FAMS @F86@
+0 @I216@ INDI
 1 NAME Kinchen /Cooley/ Sr.
 1 SEX M
 1 BIRT
@@ -2239,9 +2189,9 @@
 1 NOTE A younger Kinchen (Jr., born 1803) is a different man
 1 NOTE Compiled trees give his death as July 1858 or July 1859
 1 NOTE His father’s will of December 2, 1793, left land to four sons: John, Allen, William and Kinchen
-1 FAMS @F49@
-1 FAMC @F89@
-0 @I223@ INDI
+1 FAMS @F46@
+1 FAMC @F86@
+0 @I217@ INDI
 1 NAME Lucy Drusilla /Shepherd/
 1 SEX F
 1 BIRT
@@ -2249,8 +2199,8 @@
 1 DEAT
 2 DATE 8 OCT 1882
 2 PLAC Mississippi
-1 FAMS @F49@
-0 @I224@ INDI
+1 FAMS @F46@
+0 @I218@ INDI
 1 NAME Osborn /Brewer/
 1 SEX M
 1 BIRT
@@ -2258,8 +2208,8 @@
 2 PLAC Alabama
 1 NOTE 1830 and 1870 Greene County, Mississippi censuses
 1 NOTE His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative
-1 FAMS @F55@
-0 @I225@ INDI
+1 FAMS @F52@
+0 @I219@ INDI
 1 NAME Isabell /McInnis/
 1 NAME Isabell /Brewer/
 2 TYPE married
@@ -2270,9 +2220,9 @@
 1 DEAT
 2 DATE 1885
 2 PLAC Greene County, Mississippi
-1 FAMS @F55@
-1 FAMC @F90@
-0 @I226@ INDI
+1 FAMS @F52@
+1 FAMC @F87@
+0 @I220@ INDI
 1 NAME Daniel Webster /Brewer/
 1 SEX M
 1 BIRT
@@ -2283,14 +2233,14 @@
 1 NOTE A son of Osborn the old tree had omitted entirely — rated probable
 1 NOTE His Confederate service in Company D, Consolidated Crescent Regiment is confirmed
 1 NOTE His death date is from his widow's pension application; Find a Grave gives July 16, 1907
-1 FAMC @F55@
-1 FAMS @F108@
-0 @I227@ INDI
+1 FAMC @F52@
+1 FAMS @F105@
+0 @I221@ INDI
 1 NAME Harriet Elizabeth /Hillman/
 1 SEX F
 1 NOTE Married Daniel Webster Brewer on December 22, 1853, Rapides Parish, Louisiana
-1 FAMS @F108@
-0 @I228@ INDI
+1 FAMS @F105@
+0 @I222@ INDI
 1 NAME John R. /Brewer/
 1 SEX M
 1 BIRT
@@ -2301,9 +2251,9 @@
 1 NOTE World War I draft card (image read), signed September 12, 1918: John R. Brewer of Leakesville, Greene County, 37, running his own sawmill; gray eyes, black hair. He did not know his birthday, only th
 2 CONC e year, 1881. Rated probable that this is our John: the name, place and age fit, but his wife is not named
 1 NOTE 1920 census, Leaf, Greene County (index): John R. and Francis Brewer with Rex, Avia, Jessie, Dan, Hermon, Devan and Willie D.
-1 FAMC @F91@
-1 FAMS @F93@
-0 @I229@ INDI
+1 FAMC @F88@
+1 FAMS @F90@
+0 @I223@ INDI
 1 NAME Francis /Ball/
 1 NAME Francis /Brewer/
 2 TYPE married
@@ -2313,9 +2263,9 @@
 2 PLAC Mississippi
 1 DEAT
 2 DATE 29 FEB 1920
-1 FAMC @F92@
-1 FAMS @F93@
-0 @I230@ INDI
+1 FAMC @F89@
+1 FAMS @F90@
+0 @I224@ INDI
 1 NAME Devin Oguynn /Brewer/
 1 SEX M
 1 BIRT
@@ -2328,9 +2278,9 @@
 1 NOTE Social Security index gives the same date and names his parents as Francis Ball and Jack R. Brewer
 1 NOTE This page said 1915 before; the 1920 census index (about 1915) is the only record found that supports it
 1 NOTE He signed his name Devan
-1 FAMS @F88@
-1 FAMC @F93@
-0 @I231@ INDI
+1 FAMS @F85@
+1 FAMC @F90@
+0 @I225@ INDI
 1 NAME Helen Marie /Littlefield/
 1 SEX F
 1 BIRT
@@ -2340,14 +2290,14 @@
 2 DATE 16 DEC 1961
 2 PLAC Los Angeles County, California
 1 NOTE Her maiden name, Littlefield, comes from her children's California Birth Index entries — rated probable
-1 FAMS @F88@
-0 @I232@ INDI
+1 FAMS @F85@
+0 @I226@ INDI
 1 NAME Gary /Brewer/
 1 SEX M
 1 BIRT
 2 DATE 1942
-1 FAMC @F88@
-0 @I233@ INDI
+1 FAMC @F85@
+0 @I227@ INDI
 1 NAME Henry Augustus /Ball/
 1 SEX M
 1 BIRT
@@ -2362,8 +2312,8 @@
 1 NOTE Marriages rated probable
 1 NOTE His Confederate pension application, sworn August 20, 1902, has been read: aged 80, a farmer, married, post office Eubank, resident in Mississippi 78 years, enlisted 1861 in Company A under Captain Mu
 2 CONC rdock McInnis, served three years. An age of 80 fits a birth about 1821 or 1822 and rules out 1811 (Mississippi Department of Archives and History, Series 1201)
-1 FAMS @F94@
-0 @I234@ INDI
+1 FAMS @F91@
+0 @I228@ INDI
 1 NAME Martha Ann /Lundy/
 1 SEX F
 1 BIRT
@@ -2373,8 +2323,8 @@
 2 DATE 21 OCT 1867
 1 NOTE Ball Family Association register
 1 NOTE A family query names Stephen Dale Lundy as her possible father (possible only)
-1 FAMS @F94@
-0 @I235@ INDI
+1 FAMS @F91@
+0 @I229@ INDI
 1 NAME William Daniel /Ball/
 1 SEX M
 1 BIRT
@@ -2383,9 +2333,9 @@
 2 DATE 21 OCT 1941
 1 NOTE Ball Family Association register — which gives his birth as February 15, 1859; the tree's February 11, 1860 is kept and the conflict noted
 1 NOTE His father is Henry Augustus Ball: an earlier research brief named Mansfield Warren Ball, who is in fact his younger half-brother
-1 FAMS @F92@
-1 FAMC @F94@
-0 @I236@ INDI
+1 FAMS @F89@
+1 FAMC @F91@
+0 @I230@ INDI
 1 NAME Cynthia J. /Nelson/
 1 SEX F
 1 BIRT
@@ -2395,8 +2345,8 @@
 1 NOTE Her maiden name, Nelson, comes from the Greene County marriage index: “BALL, Daniel — NELSON, Cynthia — September 2, 1883” — rated probable
 1 NOTE Her parents were not found
 1 NOTE 1870 census, Greene County: Cynthia, 4, with Martha Nelson, 21, head of household (index) — Martha is possibly her mother or an older sister, so no parent is entered
-1 FAMS @F92@
-0 @I237@ INDI
+1 FAMS @F89@
+0 @I231@ INDI
 1 NAME John /McInnis/
 1 SEX M
 1 BIRT
@@ -2407,8 +2357,8 @@
 2 PLAC Covington County, Mississippi
 1 NOTE Caution: these death details may belong to another man. Find a Grave shows a John McInnis, 1780–1832, buried in the same area with a wife named Nancy (1790–1867), not Mary Margaret McIntosh; compile
 2 CONC d trees give other death years too. Not settled
-1 FAMS @F90@
-0 @I238@ INDI
+1 FAMS @F87@
+0 @I232@ INDI
 1 NAME Mary Margaret /McIntosh/
 1 SEX F
 1 BIRT
@@ -2418,8 +2368,8 @@
 2 DATE 1872
 2 PLAC Greene County, Mississippi
 1 NOTE Compiled trees name her parents as Sir James McIntosh and Ann Fraser; no record supports it, so they are not shown
-1 FAMS @F90@
-0 @I239@ INDI
+1 FAMS @F87@
+0 @I233@ INDI
 1 NAME James /Dodrill/
 1 SEX M
 1 DEAT
@@ -2429,8 +2379,8 @@
 1 NOTE Shown on the site as: James Dodrill the elder
 1 NOTE Daughdrill: A Family History (rootsweb) — came to America in 1770 with his sons John and James; his estate was before the Bertie County court on August 13, 1777
 1 NOTE Rated probable
-1 FAMS @F95@
-0 @I240@ INDI
+1 FAMS @F92@
+0 @I234@ INDI
 1 NAME James /Dodrill/
 1 SEX M
 1 BIRT
@@ -2444,17 +2394,17 @@
 1 NOTE Daughdrill: A Family History (rootsweb) separates two men: this James, who died in 1806, and his son James (1779 to about 1827), who was John’s older brother. That explains the conflict above
 1 NOTE Enlisted July 20, 1778, in the 10th North Carolina Regiment and made corporal that October
 1 NOTE The same history says his wife’s name is unknown; see Elizabeth Harrell
-1 FAMS @F51@
-1 FAMC @F95@
-0 @I241@ INDI
+1 FAMS @F48@
+1 FAMC @F92@
+0 @I235@ INDI
 1 NAME Elizabeth /Harrell/
 1 SEX F
 1 NOTE DAR and SAR vetted lines
 1 NOTE Bertie County, North Carolina marriage, May 1, 1778
 1 NOTE Conflict, not settled: Daughdrill: A Family History (rootsweb) reads the 1778 bond as the marriage of John Dodrill, James’s brother, to the widow Elizabeth Harrell, with James only a witness. If so, s
 2 CONC he was not James’s wife. The bond itself has not been seen
-1 FAMS @F51@
-0 @I242@ INDI
+1 FAMS @F48@
+0 @I236@ INDI
 1 NAME Absalom /Breland/ Sr.
 1 SEX M
 1 BIRT
@@ -2466,8 +2416,8 @@
 1 NOTE Said to have served in the Revolutionary War militia
 1 NOTE Rated probable as Absalom Jr.’s father
 1 NOTE His own parents, given as Abraham Breland and Jemimah Hurley, are possible only
-1 FAMS @F96@
-0 @I243@ INDI
+1 FAMS @F93@
+0 @I237@ INDI
 1 NAME Alice Jane /Franklin/
 1 SEX F
 1 BIRT
@@ -2477,8 +2427,8 @@
 1 NOTE WeRelate and WikiTree; also called Mary Jane
 1 NOTE Married about 1783 or 1784
 1 NOTE Rated probable; no original record seen
-1 FAMS @F96@
-0 @I244@ INDI
+1 FAMS @F93@
+0 @I238@ INDI
 1 NAME Absalom /Breland/ Jr.
 1 SEX M
 1 BIRT
@@ -2491,9 +2441,9 @@
 1 NOTE Sarah (Breland) Daughdrill's father — rated probable
 1 NOTE A separate Samuel Breelo Breland cluster in the old tree was deliberately not linked to him
 1 NOTE Full dates from compiled trees, rated probable
-1 FAMS @F54@
-1 FAMC @F96@
-0 @I245@ INDI
+1 FAMS @F51@
+1 FAMC @F93@
+0 @I239@ INDI
 1 NAME Elizabeth Isabelle /Smith/
 1 SEX F
 1 BIRT
@@ -2502,40 +2452,40 @@
 2 DATE 1902
 1 NOTE Birth from compiled trees, rated probable
 1 NOTE Her death year here, 1902, would make her 110 and is probably an error; no record of it has been found
-1 FAMS @F54@
-0 @I246@ INDI
+1 FAMS @F51@
+0 @I240@ INDI
 1 NAME Sofia /Duarte/
 1 SEX F
 1 BIRT
 2 DATE 1934
-1 FAMS @F97@
-0 @I247@ INDI
+1 FAMS @F94@
+0 @I241@ INDI
 1 NAME Jose Ramon /Duarte/
 1 SEX M
 1 BIRT
 2 DATE 1956
-1 FAMS @F44@
-1 FAMC @F97@
-0 @I248@ INDI
+1 FAMS @F41@
+1 FAMC @F94@
+0 @I242@ INDI
 1 NAME Silvia /Aguiar/
 1 SEX F
 1 BIRT
 2 DATE 1954
-1 FAMC @F97@
-0 @I249@ INDI
+1 FAMC @F94@
+0 @I243@ INDI
 1 NAME Karina Maya /Duarte/
 1 SEX F
 1 BIRT
 2 DATE 1996
-1 FAMC @F44@
-0 @I250@ INDI
+1 FAMC @F41@
+0 @I244@ INDI
 1 NAME Martha /Tovar/
 1 SEX F
 1 BIRT
 2 DATE 1957
-1 FAMS @F44@
-1 FAMC @F98@
-0 @I251@ INDI
+1 FAMS @F41@
+1 FAMC @F95@
+0 @I245@ INDI
 1 NAME Raul Roy /Tovar/
 1 SEX M
 1 BIRT
@@ -2546,16 +2496,16 @@
 2 PLAC Texas
 1 NOTE Cameron County, Texas marriage record, December 18, 1950
 1 NOTE SSDI and obituary — a Zacatecas and Hayward Raul Tovar obituary is a different man
-1 FAMS @F98@
-1 FAMC @F99@
-0 @I252@ INDI
+1 FAMS @F95@
+1 FAMC @F96@
+0 @I246@ INDI
 1 NAME Mercedes /Loredo/
 1 SEX F
 1 BIRT
 2 DATE 1933
 1 FAMC @F7@
-1 FAMS @F98@
-0 @I253@ INDI
+1 FAMS @F95@
+0 @I247@ INDI
 1 NAME Guadalupe /Tovar/
 1 SEX M
 1 BIRT
@@ -2576,8 +2526,8 @@
 2 CONC ; nearest contact Mrs. Nicolasa Jimenez Tovar
 1 NOTE So his birthplace is confirmed. His birthday is not: he gave August 4 himself, and his death record agrees, while the baptism index and the Social Security entry read November 15
 1 FAMC @F8@
-1 FAMS @F99@
-0 @I254@ INDI
+1 FAMS @F96@
+0 @I248@ INDI
 1 NAME Louisa /Tovar/
 1 SEX F
 1 BIRT
@@ -2585,7 +2535,7 @@
 2 PLAC Texas
 1 NOTE 1950 U.S. Census, Cameron County, Texas, ED 31-107, read from the image — sister of the head of household, Guadalupe Tovar, 37, never married, a housekeeper in a private home
 1 NOTE Her parents are not known; she and Guadalupe are linked as siblings with no parents entered
-0 @I255@ INDI
+0 @I249@ INDI
 1 NAME Nicolasa /Jimenez Hernandez/
 1 SEX F
 1 BIRT
@@ -2598,19 +2548,19 @@
 1 NOTE Arizona Republic obituary, September 28, 1971
 1 NOTE Her old birthplace, Los Indios, Texas, was unsupported and was removed; her old birth date was corrected to March 13, 1908
 1 NOTE The 1950 census lists her as 'Nicholas,' 40, born in Texas — that conflicts with her Matamoros baptism (born March 13, 1908), and the baptism is kept
-1 FAMS @F99@
-1 FAMC @F100@
-0 @I256@ INDI
+1 FAMS @F96@
+1 FAMC @F97@
+0 @I250@ INDI
 1 NAME Pedro /Jimenez/
 1 SEX M
 1 NOTE CONFIRMED — named as father in Nicolasa's Matamoros baptism index record
-1 FAMS @F100@
-0 @I257@ INDI
+1 FAMS @F97@
+0 @I251@ INDI
 1 NAME Guadalupe /Hernandez/
 1 SEX F
 1 NOTE CONFIRMED — named as mother in Nicolasa's Matamoros baptism index record
-1 FAMS @F100@
-0 @I258@ INDI
+1 FAMS @F97@
+0 @I252@ INDI
 1 NAME Quirino /Loredo/
 1 SEX M
 1 BIRT
@@ -2622,8 +2572,8 @@
 1 NOTE Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40 — probably the same man, sinc
 2 CONC e a son in that house fits, by name and age, a boy in the 1930 Cárdenas household
 1 FAMS @F7@
-1 FAMC @F101@
-0 @I259@ INDI
+1 FAMC @F98@
+0 @I253@ INDI
 1 NAME Macaria /Soto/
 1 SEX F
 1 BIRT
@@ -2638,7 +2588,7 @@
 1 NOTE The 1950 census (ED 31-107) lists her as wife, 40, in the Loredo household two doors from the Tovars — which is how her daughter Mercedes and Raul Tovar were neighbors before they married
 1 FAMS @F7@
 1 FAMC @F9@
-0 @I260@ INDI
+0 @I254@ INDI
 1 NAME Fermin /Soto/
 1 SEX M
 1 BIRT
@@ -2650,12 +2600,12 @@
 1 NOTE His baptism was read in the index (FamilySearch, México bautismos): Fermin Soto Ponce, christened July 7, 1875, at San Luis Rey, San Luis de la Paz, Guanajuato — his parents, Rafael Soto and Tiburci
 2 CONC a Ponce, are confirmed at index level
 1 FAMS @F9@
-1 FAMC @F102@
-0 @I261@ INDI
+1 FAMC @F99@
+0 @I255@ INDI
 1 NAME Juana /Hernandez/
 1 SEX F
 1 FAMS @F9@
-0 @I262@ INDI
+0 @I256@ INDI
 1 NAME Rafael Ebaristo /Soto Castro/
 1 SEX M
 1 BIRT
@@ -2665,39 +2615,39 @@
 1 NOTE The 1843 Dolores Hidalgo baptism of Rafael Ebaristo Soto Castro, son of Teodoro Soto and Lucia Castro, is possibly the same man — not yet proven
 1 NOTE The Soto line is a Guanajuato line, not San Luis Potosí as family tradition had it
 1 NOTE His two 1866 marriage dates (July 1 and July 19) are unresolved — plausibly the civil and religious ceremonies
-1 FAMS @F102@
-0 @I263@ INDI
+1 FAMS @F99@
+0 @I257@ INDI
 1 NAME Tiburcia /Ponce/
 1 SEX F
 1 NOTE Married Rafael Soto on July 19, 1866, at San Diego de la Unión, Guanajuato — her name is written “Ponse” there
 1 NOTE Named as Fermín's mother in his 1875 baptism
-1 FAMS @F102@
-0 @I264@ INDI
+1 FAMS @F99@
+0 @I258@ INDI
 1 NAME Joshua /Parker/
 1 SEX M
 1 DEAT
 2 DATE ABT 2021
 1 NOTE Summary: Died about 2021
-1 FAMS @F103@
-0 @I265@ INDI
+1 FAMS @F100@
+0 @I259@ INDI
 1 NAME Ashlee Marie /Parker/
 1 SEX F
 1 BIRT
 2 DATE 1998
-1 FAMC @F103@
-0 @I266@ INDI
+1 FAMC @F100@
+0 @I260@ INDI
 1 NAME Caleb Jacob /Parker/
 1 SEX M
 1 BIRT
 2 DATE 2000
-1 FAMC @F103@
-0 @I267@ INDI
+1 FAMC @F100@
+0 @I261@ INDI
 1 NAME Henry /Boeck/
 1 SEX M
 1 NOTE Named as Gustav's father on Gustav's 1931 Ohio death certificate (the informant was Gustav's son Charles) — rated probable
 1 NOTE Written Heinrich Boeck in the Konitz baptism indexes
 1 FAMS @F3@
-0 @I268@ INDI
+0 @I262@ INDI
 1 NAME Henrieta /Schuskan/
 1 SEX F
 1 NOTE Named as Gustav's mother on Gustav's 1931 Ohio death certificate — her surname is a probable reading of a faint image
@@ -2705,26 +2655,7 @@
 1 NOTE The Konitz baptism indexes write it Schuckat, Schuckar, Schukar and Schucka
 1 NOTE A similar couple in other trees, Johann Heinrich Boeck and Henrieta Augusta Schukar, is kept separate until a record links them
 1 FAMS @F3@
-0 @I269@ INDI
-1 NAME Andrew M. /Lambert/
-1 SEX M
-1 BIRT
-2 DATE 1838
-1 DEAT
-2 DATE 1913
-1 NOTE A single compiled source (WikiTree) names him as Mary Florence's father — rated probable
-1 NOTE His marriage to Martha J. Clark was searched for in the Kansas county marriage records and not found
-1 FAMS @F24@
-0 @I270@ INDI
-1 NAME Martha J. /Clark/
-1 SEX F
-1 BIRT
-2 DATE 1835
-1 DEAT
-2 DATE 1913
-1 NOTE A single compiled source (WikiTree) names her as Mary Florence's mother — rated probable
-1 FAMS @F24@
-0 @I271@ INDI
+0 @I263@ INDI
 1 NAME Benjamin Franklin /Metcalf/
 1 SEX M
 1 BIRT
@@ -2738,8 +2669,8 @@
 1 NOTE Rated probable
 1 NOTE Married Emily Hathaway on December 13, 1831, in Bracken County (published marriage index)
 1 NOTE One compiled tree names his parents as Elias Metcalf and Sarah Pickett (possible only)
-1 FAMS @F72@
-0 @I272@ INDI
+1 FAMS @F68@
+0 @I264@ INDI
 1 NAME Emily /Hathaway/
 1 SEX F
 1 BIRT
@@ -2752,8 +2683,8 @@
 1 NOTE Dates from WeRelate
 1 NOTE Rated probable
 1 NOTE Married December 13, 1831, in Bracken County (published marriage index)
-1 FAMS @F72@
-0 @I273@ INDI
+1 FAMS @F68@
+0 @I265@ INDI
 1 NAME Sarah Catherine “Sally” /Perry/
 1 SEX F
 1 BIRT
@@ -2766,7 +2697,7 @@
 1 NOTE Two DAR descendant listings name her (Ancestor #A036453)
 1 NOTE Rated probable as Sarah C. Edsall's mother
 1 FAMS @F15@
-0 @I274@ INDI
+0 @I266@ INDI
 1 NAME Manuel /Loredo/
 1 SEX M
 1 BIRT
@@ -2781,10 +2712,10 @@
 1 HUSB @I1@
 1 WIFE @I2@
 1 CHIL @I6@
-1 CHIL @I215@
+1 CHIL @I209@
 0 @F3@ FAM
-1 HUSB @I267@
-1 WIFE @I268@
+1 HUSB @I261@
+1 WIFE @I262@
 1 CHIL @I7@
 1 CHIL @I8@
 1 CHIL @I9@
@@ -2797,8 +2728,8 @@
 1 WIFE @I61@
 1 CHIL @I13@
 1 CHIL @I64@
-1 CHIL @I195@
-1 CHIL @I196@
+1 CHIL @I189@
+1 CHIL @I190@
 0 @F5@ FAM
 1 HUSB @I16@
 1 WIFE @I17@
@@ -2808,35 +2739,35 @@
 1 WIFE @I19@
 1 CHIL @I15@
 0 @F7@ FAM
-1 HUSB @I258@
-1 WIFE @I259@
+1 HUSB @I252@
+1 WIFE @I253@
 1 CHIL @I20@
 1 CHIL @I21@
-1 CHIL @I252@
-1 CHIL @I274@
+1 CHIL @I246@
+1 CHIL @I266@
 0 @F8@ FAM
 1 HUSB @I22@
 1 WIFE @I23@
 1 CHIL @I24@
-1 CHIL @I253@
+1 CHIL @I247@
 0 @F9@ FAM
-1 HUSB @I260@
-1 WIFE @I261@
+1 HUSB @I254@
+1 WIFE @I255@
 1 CHIL @I25@
 1 CHIL @I26@
 1 CHIL @I27@
-1 CHIL @I259@
+1 CHIL @I253@
 0 @F10@ FAM
-1 HUSB @I214@
-1 WIFE @I215@
+1 HUSB @I208@
+1 WIFE @I209@
 1 CHIL @I28@
 1 CHIL @I29@
 1 CHIL @I30@
 1 CHIL @I31@
-1 CHIL @I216@
+1 CHIL @I210@
 0 @F11@ FAM
-1 HUSB @I166@
-1 WIFE @I167@
+1 HUSB @I160@
+1 WIFE @I161@
 1 CHIL @I34@
 1 CHIL @I35@
 1 CHIL @I36@
@@ -2845,22 +2776,22 @@
 1 CHIL @I39@
 1 CHIL @I40@
 1 CHIL @I41@
-1 CHIL @I165@
+1 CHIL @I159@
 0 @F12@ FAM
-1 HUSB @I164@
-1 WIFE @I165@
+1 HUSB @I158@
+1 WIFE @I159@
 1 CHIL @I42@
 0 @F13@ FAM
-1 HUSB @I168@
-1 WIFE @I169@
+1 HUSB @I162@
+1 WIFE @I163@
 1 CHIL @I43@
 0 @F14@ FAM
-1 HUSB @I185@
-1 WIFE @I186@
+1 HUSB @I179@
+1 WIFE @I180@
 1 CHIL @I44@
 0 @F15@ FAM
-1 HUSB @I194@
-1 WIFE @I273@
+1 HUSB @I188@
+1 WIFE @I265@
 1 CHIL @I45@
 0 @F16@ FAM
 1 HUSB @I44@
@@ -2888,376 +2819,362 @@
 1 HUSB @I42@
 1 WIFE @I43@
 1 CHIL @I62@
-1 CHIL @I170@
-1 CHIL @I171@
+1 CHIL @I164@
+1 CHIL @I165@
 0 @F20@ FAM
 1 HUSB @I62@
 1 WIFE @I63@
 1 CHIL @I65@
-1 CHIL @I172@
-1 CHIL @I173@
+1 CHIL @I166@
+1 CHIL @I167@
 0 @F21@ FAM
-1 HUSB @I133@
-1 WIFE @I134@
-1 CHIL @I68@
+1 HUSB @I127@
+1 WIFE @I128@
+1 CHIL @I66@
 0 @F22@ FAM
-1 HUSB @I159@
-1 WIFE @I160@
-1 CHIL @I69@
+1 HUSB @I153@
+1 WIFE @I154@
+1 CHIL @I67@
 0 @F23@ FAM
 1 HUSB @I66@
 1 WIFE @I67@
-1 CHIL @I70@
+1 CHIL @I68@
 0 @F24@ FAM
-1 HUSB @I269@
-1 WIFE @I270@
-1 CHIL @I71@
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I69@
 0 @F25@ FAM
-1 HUSB @I68@
-1 WIFE @I69@
+1 HUSB @I117@
 1 CHIL @I72@
 0 @F26@ FAM
-1 HUSB @I81@
-1 WIFE @I82@
+1 HUSB @I116@
+1 WIFE @I70@
 1 CHIL @I73@
 0 @F27@ FAM
-1 HUSB @I119@
-1 CHIL @I76@
+1 HUSB @I71@
+1 WIFE @I72@
+1 CHIL @I74@
 0 @F28@ FAM
-1 HUSB @I118@
+1 HUSB @I122@
+1 WIFE @I123@
+1 CHIL @I76@
+0 @F29@ FAM
+1 HUSB @I73@
 1 WIFE @I74@
 1 CHIL @I77@
-0 @F29@ FAM
+0 @F30@ FAM
 1 HUSB @I75@
 1 WIFE @I76@
 1 CHIL @I78@
-0 @F30@ FAM
-1 HUSB @I124@
-1 WIFE @I125@
-1 CHIL @I80@
 0 @F31@ FAM
-1 HUSB @I77@
-1 WIFE @I78@
-1 CHIL @I81@
+1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I79@
+1 CHIL @I193@
+1 CHIL @I194@
+1 CHIL @I195@
 0 @F32@ FAM
-1 HUSB @I79@
-1 WIFE @I80@
+1 HUSB @I80@
+1 WIFE @I81@
 1 CHIL @I82@
 0 @F33@ FAM
-1 HUSB @I70@
-1 WIFE @I71@
-1 CHIL @I83@
-0 @F34@ FAM
-1 HUSB @I127@
-1 WIFE @I128@
+1 HUSB @I82@
+1 WIFE @I83@
 1 CHIL @I84@
-0 @F35@ FAM
-1 HUSB @I72@
-1 WIFE @I73@
-1 CHIL @I85@
 1 CHIL @I199@
 1 CHIL @I200@
 1 CHIL @I201@
-0 @F36@ FAM
-1 HUSB @I83@
-1 WIFE @I84@
-1 CHIL @I86@
-1 CHIL @I203@
-1 CHIL @I204@
-1 CHIL @I205@
-1 CHIL @I206@
-1 CHIL @I207@
-0 @F37@ FAM
+0 @F34@ FAM
 1 HUSB @I64@
 1 WIFE @I65@
-1 CHIL @I87@
-1 CHIL @I197@
-1 CHIL @I198@
-0 @F38@ FAM
+1 CHIL @I85@
+1 CHIL @I191@
+1 CHIL @I192@
+0 @F35@ FAM
+1 HUSB @I79@
+1 WIFE @I84@
+1 CHIL @I86@
+1 CHIL @I196@
+0 @F36@ FAM
 1 HUSB @I85@
 1 WIFE @I86@
+1 CHIL @I87@
 1 CHIL @I88@
-1 CHIL @I202@
-0 @F39@ FAM
-1 HUSB @I87@
-1 WIFE @I88@
 1 CHIL @I89@
-1 CHIL @I90@
-1 CHIL @I91@
-0 @F40@ FAM
-1 HUSB @I217@
-1 WIFE @I218@
+0 @F37@ FAM
+1 HUSB @I211@
+1 WIFE @I212@
+1 CHIL @I92@
+1 CHIL @I213@
+0 @F38@ FAM
+1 HUSB @I87@
+1 WIFE @I90@
 1 CHIL @I94@
-1 CHIL @I219@
-0 @F41@ FAM
+0 @F39@ FAM
+1 HUSB @I88@
+1 WIFE @I91@
+1 CHIL @I95@
+1 CHIL @I96@
+0 @F40@ FAM
 1 HUSB @I89@
 1 WIFE @I92@
-1 CHIL @I96@
-0 @F42@ FAM
-1 HUSB @I90@
-1 WIFE @I93@
 1 CHIL @I97@
 1 CHIL @I98@
-0 @F43@ FAM
-1 HUSB @I91@
-1 WIFE @I94@
 1 CHIL @I99@
+0 @F41@ FAM
+1 HUSB @I241@
+1 WIFE @I244@
 1 CHIL @I100@
+1 CHIL @I243@
+0 @F42@ FAM
+1 HUSB @I98@
+1 WIFE @I100@
 1 CHIL @I101@
-0 @F44@ FAM
-1 HUSB @I247@
-1 WIFE @I250@
 1 CHIL @I102@
-1 CHIL @I249@
-0 @F45@ FAM
-1 HUSB @I100@
-1 WIFE @I102@
+0 @F43@ FAM
+1 WIFE @I94@
 1 CHIL @I103@
+0 @F44@ FAM
+1 HUSB @I97@
 1 CHIL @I104@
-0 @F46@ FAM
-1 WIFE @I96@
 1 CHIL @I105@
-0 @F47@ FAM
-1 HUSB @I99@
+0 @F45@ FAM
+1 HUSB @I202@
+1 WIFE @I203@
 1 CHIL @I106@
+0 @F46@ FAM
+1 HUSB @I216@
+1 WIFE @I217@
 1 CHIL @I107@
-0 @F48@ FAM
-1 HUSB @I208@
-1 WIFE @I209@
+0 @F47@ FAM
+1 HUSB @I106@
+1 WIFE @I107@
 1 CHIL @I108@
-0 @F49@ FAM
-1 HUSB @I222@
-1 WIFE @I223@
+0 @F48@ FAM
+1 HUSB @I234@
+1 WIFE @I235@
 1 CHIL @I109@
-0 @F50@ FAM
-1 HUSB @I108@
-1 WIFE @I109@
-1 CHIL @I110@
-0 @F51@ FAM
-1 HUSB @I240@
-1 WIFE @I241@
+0 @F49@ FAM
+1 HUSB @I110@
 1 CHIL @I111@
-0 @F52@ FAM
-1 HUSB @I112@
+0 @F50@ FAM
+1 HUSB @I109@
+1 WIFE @I111@
+1 CHIL @I112@
+0 @F51@ FAM
+1 HUSB @I238@
+1 WIFE @I239@
 1 CHIL @I113@
-0 @F53@ FAM
-1 HUSB @I111@
-1 WIFE @I113@
+0 @F52@ FAM
+1 HUSB @I218@
+1 WIFE @I219@
 1 CHIL @I114@
-0 @F54@ FAM
-1 HUSB @I244@
-1 WIFE @I245@
+1 CHIL @I220@
+0 @F53@ FAM
+1 HUSB @I112@
+1 WIFE @I113@
 1 CHIL @I115@
+0 @F54@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 CHIL @I120@
 0 @F55@ FAM
-1 HUSB @I224@
-1 WIFE @I225@
-1 CHIL @I116@
-1 CHIL @I226@
-0 @F56@ FAM
-1 HUSB @I114@
-1 WIFE @I115@
-1 CHIL @I117@
-0 @F57@ FAM
 1 HUSB @I120@
 1 WIFE @I121@
 1 CHIL @I122@
-0 @F58@ FAM
-1 HUSB @I122@
-1 WIFE @I123@
-1 CHIL @I124@
-0 @F59@ FAM
-1 HUSB @I129@
-1 WIFE @I130@
+0 @F56@ FAM
+1 HUSB @I125@
+1 WIFE @I126@
 1 CHIL @I127@
-0 @F60@ FAM
-1 HUSB @I131@
-1 WIFE @I132@
+0 @F57@ FAM
+1 HUSB @I130@
+1 CHIL @I131@
 1 CHIL @I133@
-0 @F61@ FAM
-1 HUSB @I136@
+0 @F58@ FAM
+1 HUSB @I129@
+1 CHIL @I132@
+0 @F59@ FAM
+1 HUSB @I134@
 1 CHIL @I137@
+0 @F60@ FAM
+1 HUSB @I135@
+1 WIFE @I136@
+1 CHIL @I138@
+0 @F61@ FAM
+1 HUSB @I132@
+1 WIFE @I133@
 1 CHIL @I139@
 0 @F62@ FAM
-1 HUSB @I135@
-1 CHIL @I138@
+1 HUSB @I137@
+1 WIFE @I138@
+1 CHIL @I140@
 0 @F63@ FAM
-1 HUSB @I140@
+1 HUSB @I139@
+1 WIFE @I140@
+1 CHIL @I141@
 1 CHIL @I143@
-0 @F64@ FAM
-1 HUSB @I141@
-1 WIFE @I142@
 1 CHIL @I144@
-0 @F65@ FAM
-1 HUSB @I138@
-1 WIFE @I139@
+0 @F64@ FAM
+1 HUSB @I146@
+1 WIFE @I147@
 1 CHIL @I145@
+0 @F65@ FAM
+1 HUSB @I142@
+1 CHIL @I146@
 0 @F66@ FAM
 1 HUSB @I143@
-1 WIFE @I144@
-1 CHIL @I146@
-0 @F67@ FAM
-1 HUSB @I145@
-1 WIFE @I146@
-1 CHIL @I147@
-1 CHIL @I149@
+1 WIFE @I145@
+1 CHIL @I148@
 1 CHIL @I150@
-0 @F68@ FAM
-1 HUSB @I152@
-1 WIFE @I153@
-1 CHIL @I151@
-0 @F69@ FAM
-1 HUSB @I148@
-1 CHIL @I152@
-0 @F70@ FAM
-1 HUSB @I149@
+0 @F67@ FAM
+1 HUSB @I150@
 1 WIFE @I151@
+1 CHIL @I153@
+0 @F68@ FAM
+1 HUSB @I263@
+1 WIFE @I264@
 1 CHIL @I154@
+0 @F69@ FAM
+1 HUSB @I155@
 1 CHIL @I156@
-0 @F71@ FAM
+0 @F70@ FAM
 1 HUSB @I156@
 1 WIFE @I157@
-1 CHIL @I159@
+1 CHIL @I158@
+0 @F71@ FAM
+1 HUSB @I168@
+1 WIFE @I169@
+1 CHIL @I171@
 0 @F72@ FAM
-1 HUSB @I271@
-1 WIFE @I272@
-1 CHIL @I160@
+1 HUSB @I170@
+1 WIFE @I171@
+1 CHIL @I172@
 0 @F73@ FAM
-1 HUSB @I161@
-1 CHIL @I162@
+1 HUSB @I172@
+1 WIFE @I173@
+1 CHIL @I174@
 0 @F74@ FAM
-1 HUSB @I162@
-1 WIFE @I163@
-1 CHIL @I164@
-0 @F75@ FAM
 1 HUSB @I174@
 1 WIFE @I175@
-1 CHIL @I177@
-0 @F76@ FAM
+1 CHIL @I176@
+0 @F75@ FAM
 1 HUSB @I176@
 1 WIFE @I177@
-1 CHIL @I178@
-0 @F77@ FAM
-1 HUSB @I178@
-1 WIFE @I179@
+1 CHIL @I179@
+0 @F76@ FAM
+1 HUSB @I181@
+1 WIFE @I182@
 1 CHIL @I180@
+0 @F77@ FAM
+1 HUSB @I176@
+1 WIFE @I178@
+1 CHIL @I183@
 0 @F78@ FAM
-1 HUSB @I180@
-1 WIFE @I181@
-1 CHIL @I182@
-0 @F79@ FAM
-1 HUSB @I182@
-1 WIFE @I183@
-1 CHIL @I185@
-0 @F80@ FAM
-1 HUSB @I187@
-1 WIFE @I188@
+1 HUSB @I184@
+1 WIFE @I185@
 1 CHIL @I186@
+0 @F79@ FAM
+1 HUSB @I186@
+1 WIFE @I187@
+1 CHIL @I188@
+0 @F80@ FAM
+1 HUSB @I82@
+1 CHIL @I197@
+1 CHIL @I198@
 0 @F81@ FAM
-1 HUSB @I182@
-1 WIFE @I184@
-1 CHIL @I189@
-0 @F82@ FAM
-1 HUSB @I190@
-1 WIFE @I191@
-1 CHIL @I192@
-0 @F83@ FAM
-1 HUSB @I192@
-1 WIFE @I193@
-1 CHIL @I194@
-0 @F84@ FAM
 1 HUSB @I32@
 1 WIFE @I33@
-1 CHIL @I208@
-0 @F85@ FAM
-1 HUSB @I110@
+1 CHIL @I202@
+0 @F82@ FAM
+1 HUSB @I108@
+1 WIFE @I204@
+1 CHIL @I205@
+0 @F83@ FAM
+1 HUSB @I205@
+1 WIFE @I206@
+1 CHIL @I207@
+0 @F84@ FAM
+1 HUSB @I207@
 1 WIFE @I210@
 1 CHIL @I211@
+0 @F85@ FAM
+1 HUSB @I224@
+1 WIFE @I225@
+1 CHIL @I212@
+1 CHIL @I226@
 0 @F86@ FAM
-1 HUSB @I211@
-1 WIFE @I212@
-1 CHIL @I213@
+1 HUSB @I214@
+1 WIFE @I215@
+1 CHIL @I216@
 0 @F87@ FAM
-1 HUSB @I213@
-1 WIFE @I216@
-1 CHIL @I217@
+1 HUSB @I231@
+1 WIFE @I232@
+1 CHIL @I219@
 0 @F88@ FAM
-1 HUSB @I230@
-1 WIFE @I231@
-1 CHIL @I218@
-1 CHIL @I232@
-0 @F89@ FAM
-1 HUSB @I220@
-1 WIFE @I221@
+1 HUSB @I114@
+1 WIFE @I115@
 1 CHIL @I222@
+0 @F89@ FAM
+1 HUSB @I229@
+1 WIFE @I230@
+1 CHIL @I223@
 0 @F90@ FAM
-1 HUSB @I237@
-1 WIFE @I238@
-1 CHIL @I225@
+1 HUSB @I222@
+1 WIFE @I223@
+1 CHIL @I224@
 0 @F91@ FAM
-1 HUSB @I116@
-1 WIFE @I117@
-1 CHIL @I228@
-0 @F92@ FAM
-1 HUSB @I235@
-1 WIFE @I236@
+1 HUSB @I227@
+1 WIFE @I228@
 1 CHIL @I229@
-0 @F93@ FAM
-1 HUSB @I228@
-1 WIFE @I229@
-1 CHIL @I230@
-0 @F94@ FAM
+0 @F92@ FAM
 1 HUSB @I233@
-1 WIFE @I234@
-1 CHIL @I235@
+1 CHIL @I234@
+0 @F93@ FAM
+1 HUSB @I236@
+1 WIFE @I237@
+1 CHIL @I238@
+0 @F94@ FAM
+1 WIFE @I240@
+1 CHIL @I241@
+1 CHIL @I242@
 0 @F95@ FAM
-1 HUSB @I239@
-1 CHIL @I240@
-0 @F96@ FAM
-1 HUSB @I242@
-1 WIFE @I243@
-1 CHIL @I244@
-0 @F97@ FAM
+1 HUSB @I245@
 1 WIFE @I246@
-1 CHIL @I247@
-1 CHIL @I248@
+1 CHIL @I244@
+0 @F96@ FAM
+1 HUSB @I247@
+1 WIFE @I249@
+1 CHIL @I245@
+0 @F97@ FAM
+1 HUSB @I250@
+1 WIFE @I251@
+1 CHIL @I249@
 0 @F98@ FAM
-1 HUSB @I251@
-1 WIFE @I252@
-1 CHIL @I250@
-0 @F99@ FAM
-1 HUSB @I253@
-1 WIFE @I255@
-1 CHIL @I251@
-0 @F100@ FAM
-1 HUSB @I256@
-1 WIFE @I257@
-1 CHIL @I255@
-0 @F101@ FAM
 1 HUSB @I14@
 1 WIFE @I15@
-1 CHIL @I258@
-0 @F102@ FAM
-1 HUSB @I262@
-1 WIFE @I263@
+1 CHIL @I252@
+0 @F99@ FAM
+1 HUSB @I256@
+1 WIFE @I257@
+1 CHIL @I254@
+0 @F100@ FAM
+1 HUSB @I258@
+1 WIFE @I92@
+1 CHIL @I259@
 1 CHIL @I260@
+0 @F101@ FAM
+1 WIFE @I72@
+1 HUSB @I124@
+0 @F102@ FAM
+1 HUSB @I89@
+1 WIFE @I93@
 0 @F103@ FAM
-1 HUSB @I264@
-1 WIFE @I94@
-1 CHIL @I265@
-1 CHIL @I266@
+1 WIFE @I148@
+1 HUSB @I149@
 0 @F104@ FAM
-1 WIFE @I76@
-1 HUSB @I126@
+1 HUSB @I150@
+1 WIFE @I152@
 0 @F105@ FAM
-1 HUSB @I91@
-1 WIFE @I95@
-0 @F106@ FAM
-1 WIFE @I154@
-1 HUSB @I155@
-0 @F107@ FAM
-1 HUSB @I156@
-1 WIFE @I158@
-0 @F108@ FAM
-1 HUSB @I226@
-1 WIFE @I227@
+1 HUSB @I220@
+1 WIFE @I221@
 0 TRLR
