@@ -213,6 +213,7 @@ html.light .pcard.me{ background:#0f2a4d; color:#fff; }
 @media (min-width:1000px){ .family-body{ grid-template-columns:minmax(0, 38rem) 1fr; } }
 .family-story h2{ margin:2rem 0 .5rem; } .family-story h2:first-of-type{ margin-top:0; }
 .family-story figure{ margin:1.4rem 0; }
+.family-story figure.family-art{ max-width:22rem; margin:0 0 1.6rem; } .family-art img{ display:block; width:100%; height:auto; border-radius:10px; }
 #familySide .names{ grid-template-columns:repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
 .family-extra > h2{ margin-top:3rem; } .family-extra .posters{ grid-template-columns:repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
 .onward{ margin-top:3rem; display:flex; flex-wrap:wrap; gap:.8rem; max-width:none; }
