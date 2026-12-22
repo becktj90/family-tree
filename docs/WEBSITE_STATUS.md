@@ -57,3 +57,11 @@ The existing `node tools/check_site.js index.html research/people.json` checker 
 ## Mobile compactness update — December 22, 2026
 
 **PR #34 merged:** https://github.com/becktj90/family-tree/pull/34 (commit `c33189cfa8e898da79c194e4e61c3be6d9ec2cc6`). Following user feedback that mobile appeared too large, the <=600px default typography is now 17px instead of 20px, with a smaller homepage hero, tighter section spacing, and shallower journey photographs. User-selected Large and Largest text modes remain unchanged; family-thread tap targets retain 44px minimum. The 390px homepage decreased from **8,373px to 6,997px** (16.4% shorter), measured from Chromium screenshots. [CI run #27](https://github.com/becktj90/family-tree/actions/runs/51106406837) passed visual smoke and comprehensive routing tests before merge. No genealogy facts or media changed. Claude should begin from current `main`, not earlier CSS branches.
+
+
+## Genealogy expansion sources — December 22, 2026
+
+**Research PR #35 merged** (commit `11fc43d3666ad7026d9ffe691014b8761a3c53b5`):
+https://github.com/becktj90/family-tree/pull/35
+
+The primary-source inventory is in [`research/source-opportunities-2026-12-22.md`](../research/source-opportunities-2026-12-22.md). It identifies verified archival collections for extending Tovar, Loredo, Soto, Duarte, Boeck, Schuckar, Mittelstaedt, Maxson, Ryerson, Ferree/Brua/Franc, Beach/Harrell and Civil War branches. New tasks 19–26 in `research/NEXT.md` are OPEN and **unassigned**. Existing Claude and Yamila assignments remain unchanged. No ancestors, facts, family links, images or GEDCOM were changed; the document is a collection-level research roadmap, not proof of any individual.
