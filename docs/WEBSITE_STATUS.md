@@ -35,5 +35,5 @@ This status is informational, not approval to bypass `AGENTS.md`.
 
 **Owner:** Astra / ChatGPT. **PR #31:** https://github.com/becktj90/family-tree/pull/31
 
-This is a tooling-only branch, `astra/interaction-qa-hardening-20261222`, expanding Playwright checks for people search, no-results messaging, gallery lightbox behavior, active navigation and reading preferences, plus CI run concurrency. It does **not** edit family data or the live presentation. CI must pass before merge. Claude can continue research independently.
+**Merged:** PR #31 on December 22, 2026, squash commit `74e71e975ab93079c9cc0a2a4bc9de59a2c459b3`. This tooling change expands Playwright checks for people search, no-results messaging, gallery lightbox behavior, active navigation and reading preferences, plus CI run concurrency. It does **not** edit family data or the live presentation. Its Chromium browser QA run [#20](https://github.com/becktj90/family-tree/actions/runs/51104461998) passed all checks before merge. Claude can continue research independently.
 
