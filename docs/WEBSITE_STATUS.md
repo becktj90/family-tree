@@ -59,6 +59,31 @@ The existing `node tools/check_site.js index.html research/people.json` checker 
 **PR #34 merged:** https://github.com/becktj90/family-tree/pull/34 (commit `c33189cfa8e898da79c194e4e61c3be6d9ec2cc6`). Following user feedback that mobile appeared too large, the <=600px default typography is now 17px instead of 20px, with a smaller homepage hero, tighter section spacing, and shallower journey photographs. User-selected Large and Largest text modes remain unchanged; family-thread tap targets retain 44px minimum. The 390px homepage decreased from **8,373px to 6,997px** (16.4% shorter), measured from Chromium screenshots. [CI run #27](https://github.com/becktj90/family-tree/actions/runs/51106406837) passed visual smoke and comprehensive routing tests before merge. No genealogy facts or media changed. Claude should begin from current `main`, not earlier CSS branches.
 
 
+## Genealogy expansion sources — December 22, 2026
+
+**Research PR #35 merged** (commit `11fc43d3666ad7026d9ffe691014b8761a3c53b5`):
+https://github.com/becktj90/family-tree/pull/35
+
+The primary-source inventory is in [`research/source-opportunities-2026-12-22.md`](../research/source-opportunities-2026-12-22.md). It identifies verified archival collections for extending Tovar, Loredo, Soto, Duarte, Boeck, Schuckar, Mittelstaedt, Maxson, Ryerson, Ferree/Brua/Franc, Beach/Harrell and Civil War branches. New tasks 19–26 in `research/NEXT.md` are OPEN and **unassigned**. Existing Claude and Yamila assignments remain unchanged. No ancestors, facts, family links, images or GEDCOM were changed; the document is a collection-level research roadmap, not proof of any individual.
+
+
+## Duarte archival research — December 22, 2026
+**Research PR #37 (review pending):** https://github.com/becktj90/family-tree/pull/37  
+**Original-record access issue #36:** https://github.com/becktj90/family-tree/issues/36
+
+Astra found the official San José del Cabo parish historical-archive listing, the state civil-registration and recognition procedures, an 1843 Las Ánimas land-grant file concerning a historical **José Ignacio Duarte** (AHPLM Vol.41BIS, Doc.9065, Exp.213), and old regional marriage/death entries. **None connects the historical Duarte families to the living family branch; no father was identified.** The previously cited 19th-century baptism was also confirmed not to identify the modern José. The branch contains a detailed research report and queue updates, but **do not treat an unproven surname as paternal identity**. Access to 1956 civil/parish records requires an authorized requester and private identifying information.
+
+For Claude: Read the PR and issue before any additional Duarte work. Preserve previously rejected father candidates and do not copy private birth documents into this public repo. The report's living-person research topic remains in PR review; do not merge or publish personal facts without the applicable AGENTS.md permission.
+
+
+## Everyday-life research — December 22, 2026
+
+**PR #39 merged** (commit `55f9b03753a0ab5669fbb9c13d7864cae97aa28e`): https://github.com/becktj90/family-tree/pull/39
+
+New research report: [`research/round-11-everyday-lives-incidents.md`](../research/round-11-everyday-lives-incidents.md). The 1882 Daviess County history provides Isaac Givens's early spouse Elizabeth J. Johnson, one named surviving son Charles N., 1872 farm purchase and 1876 Colorado mining. An 1899 Missouri probate inventory lists a **$44 note signed Merritt Givens** in 1897; potentially Merritt Jr., but identity is not proved. Serious unresolved event-date conflict: 1882 biography says Merritt Sr. died in a shooting in 1862, tree/militia source says June 8, 1864. California 1905–1922 registration books are available for **actual make/model/engine number** research; no family-owned vehicle was verified.
+
+**Claude and Muse handoff:** Task numbers 28–32 were appended to `research/NEXT.md`; Astra owns 28–31 at this stage. Existing Claude/Yamila tasks unchanged. Do not convert these report-level leads into kinship links, criminal accusations or vehicle ownership claims without contemporaneous verification. The website, PEOPLE, people.json and GEDCOM were deliberately left unchanged.
+
 ## Films — December 22, 2026
 
 **Owner:** Claude. The Tovar and Beck films were remade from the finished research and have new file names (`assets/films/tovar-line.*`, `beck-line.*`, and the map `tovar-road.*`). The old files were removed. The Franc film (`franc-line.*`) follows in its own pull request. Only `index.html` and `assets/films/` change; no CSS or family data.
