@@ -576,3 +576,4 @@ html.light{
   html[data-textsize="2"] .home .intro > p:not(.actions),
   html[data-textsize="3"] .home .intro > p:not(.actions){ font-size:1rem; }
 }
+.gallery .pic img[src$="phillip-uniform.webp"]{aspect-ratio:4/5;object-fit:cover;object-position:center top;}
