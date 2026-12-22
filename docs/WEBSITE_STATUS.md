@@ -14,11 +14,11 @@ This file is a durable GitHub handoff for Claude, Yamila (Muse), Astra (ChatGPT)
 
 **Files being changed:** `assets/site.css` (homepage, ancestor profiles, gallery, timeline and primary-source records), `assets/site.js` (small A–Z surname indexing fix) and automated visual test tooling (`tools/visual_smoke.mjs`, `.github/workflows/visual-smoke.yml`). No genealogy data or pictures are being modified; the JavaScript change only puts quoted-place names under the proper surname letter.
 
-**Status:** PR open, review/testing underway. Do not silently overwrite or merge this branch. Chromium screenshot and route smoke runs have passed (see PR #30); the latest run also checks that names like Johannes Franck of “Illem” appear under F. Check the most recent run for regression results. Read the PR and its workflow logs for actual pass/fail status rather than assuming tests are green.
+**Status:** PR #30 merged into main on December 22, 2026 (squash commit `b15f7f78e4c000fc7f63ba836a84f789e7d5c2db`). Continue from current main, not the old feature branch. Chromium screenshot and route smoke runs have passed (see PR #30); the latest run also checks that names like Johannes Franck of “Illem” appear under F. Check the most recent run for regression results. Chromium browser smoke tests passed (360/390/768/1360px, eight routes, profile, large text/light mode, loaded images and A–Z surname regression). See the merged PR and its workflow run logs.
 
 ## Claude's work
 
-Claude's research allocation stays in `research/NEXT.md`, notably the assigned remaining Ancestry trial research. Do not treat #30 as a research change. If Claude needs to modify overlapping layout code, inspect the PR's newest commits first and coordinate changes through the GitHub PR comments.
+Claude's research allocation stays in `research/NEXT.md`, notably the assigned remaining Ancestry trial research. Do not treat #30 as a research change. It was merged; the website appearance and A–Z presentation code now live on main. If Claude needs to modify overlapping layout code, inspect the PR's newest commits first and coordinate changes through the GitHub PR comments.
 
 ## Coordination protocol
 
