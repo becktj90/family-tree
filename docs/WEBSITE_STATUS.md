@@ -74,3 +74,12 @@ The primary-source inventory is in [`research/source-opportunities-2026-12-22.md
 Astra found the official San José del Cabo parish historical-archive listing, the state civil-registration and recognition procedures, an 1843 Las Ánimas land-grant file concerning a historical **José Ignacio Duarte** (AHPLM Vol.41BIS, Doc.9065, Exp.213), and old regional marriage/death entries. **None connects the historical Duarte families to the living family branch; no father was identified.** The previously cited 19th-century baptism was also confirmed not to identify the modern José. The branch contains a detailed research report and queue updates, but **do not treat an unproven surname as paternal identity**. Access to 1956 civil/parish records requires an authorized requester and private identifying information.
 
 For Claude: Read the PR and issue before any additional Duarte work. Preserve previously rejected father candidates and do not copy private birth documents into this public repo. The report's living-person research topic remains in PR review; do not merge or publish personal facts without the applicable AGENTS.md permission.
+
+
+## Everyday-life research — December 22, 2026
+
+**PR #39 merged** (commit `55f9b03753a0ab5669fbb9c13d7864cae97aa28e`): https://github.com/becktj90/family-tree/pull/39
+
+New research report: [`research/round-11-everyday-lives-incidents.md`](../research/round-11-everyday-lives-incidents.md). The 1882 Daviess County history provides Isaac Givens's early spouse Elizabeth J. Johnson, one named surviving son Charles N., 1872 farm purchase and 1876 Colorado mining. An 1899 Missouri probate inventory lists a **$44 note signed Merritt Givens** in 1897; potentially Merritt Jr., but identity is not proved. Serious unresolved event-date conflict: 1882 biography says Merritt Sr. died in a shooting in 1862, tree/militia source says June 8, 1864. California 1905–1922 registration books are available for **actual make/model/engine number** research; no family-owned vehicle was verified.
+
+**Claude and Muse handoff:** Task numbers 28–32 were appended to `research/NEXT.md`; Astra owns 28–31 at this stage. Existing Claude/Yamila tasks unchanged. Do not convert these report-level leads into kinship links, criminal accusations or vehicle ownership claims without contemporaneous verification. The website, PEOPLE, people.json and GEDCOM were deliberately left unchanged.
