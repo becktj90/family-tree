@@ -593,10 +593,11 @@
   ],
   "spouses": [
    "Sarah C. Edsall",
-   "Hannah Ryerson"
+   "Hannah (Harrison) Ryerson"
   ],
   "children": [
    "Elizabeth Ryerson",
+   "Sarah (Ryerson) Burg",
    "Price Venostran Ryerson",
    "Edsall F. Ryerson",
    "Esther (Ryerson) Roe",
@@ -604,7 +605,7 @@
    "Dora Ryerson",
    "Catherine Ryerson",
    "Delano Ryerson",
-   "Grace Ryerson",
+   "Grace (Ryerson) Graham",
    "Mabel Ryerson",
    "Susan Agnes Ryerson"
   ],
@@ -627,12 +628,15 @@
   ],
   "children": [
    "Elizabeth Ryerson",
+   "Sarah (Ryerson) Burg",
    "Price Venostran Ryerson",
    "Edsall F. Ryerson",
    "Esther (Ryerson) Roe",
    "George Ryerson",
    "Dora Ryerson",
-   "Catherine Ryerson"
+   "Catherine Ryerson",
+   "Delano Ryerson",
+   "Grace (Ryerson) Graham"
   ],
   "sources": [
    "Beers, Huron County history, 1894 — she died aged 53",
@@ -642,17 +646,18 @@
  },
  {
   "key": "hannah",
-  "name": "Hannah Ryerson",
+  "name": "Hannah (Harrison) Ryerson",
   "birth": "February 11, 1837, in Huntingdonshire, England",
   "death": "May 10, 1933, in Huron County, Ohio",
   "spouses": [
    "George M. Ryerson"
   ],
   "children": [
-   "Delano Ryerson",
-   "Grace Ryerson",
    "Mabel Ryerson",
    "Susan Agnes Ryerson"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894 — born Hannah Harrison; came to Norwalk, Ohio, in 1867 and married George on June 25, 1878"
   ]
  },
  {
@@ -698,10 +703,14 @@
  {
   "key": "georgeJrR",
   "name": "George Ryerson",
-  "birth": "About 1858, in Ohio",
+  "birth": "March 6, 1858, in Ohio",
+  "death": "March 14, 1943, in Huron County, Ohio",
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Exact dates from an Ancestry record listing for George E. Ryerson, rated probable"
   ]
  },
  {
@@ -712,6 +721,9 @@
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894 — Dora Elzie, wife of Fred Mitchell of Bronson Township"
   ]
  },
  {
@@ -720,25 +732,35 @@
   "birth": "About 1869, in Ohio",
   "parents": [
    "George M. Ryerson",
-   "Hannah Ryerson"
+   "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894, which writes his name Delno P. and lists him among Sarah Edsall’s children; earlier versions of this page placed him with Hannah"
   ]
  },
  {
   "key": "graceR",
-  "name": "Grace Ryerson",
-  "birth": "About 1870, in Ohio",
+  "name": "Grace (Ryerson) Graham",
+  "birth": "February 1871, in Ohio",
   "parents": [
    "George M. Ryerson",
-   "Hannah Ryerson"
+   "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894 — Sarah Edsall’s youngest child; earlier versions of this page placed her with Hannah",
+   "Married Henry T. Graham on November 15, 1893; one son, Edsall Graham, born January 4, 1896 (Baughman, History of Huron County, 1909, volume 2, page 75)"
   ]
  },
  {
   "key": "mabelR",
   "name": "Mabel Ryerson",
-  "birth": "About 1873, in Ohio",
+  "birth": "May 4, 1879, in Ohio",
   "parents": [
    "George M. Ryerson",
-   "Hannah Ryerson"
+   "Hannah (Harrison) Ryerson"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894 — Mabel B., born May 4, 1879; the “about 1873” shown here before could not be right, since her parents married in 1878"
   ]
  },
  {
@@ -748,7 +770,7 @@
   "death": "June 20, 1937",
   "parents": [
    "George M. Ryerson",
-   "Hannah Ryerson"
+   "Hannah (Harrison) Ryerson"
   ]
  },
  {
@@ -1049,6 +1071,8 @@
  {
   "key": "susannaGraves",
   "name": "Susanna Graves",
+  "birth": "About 1790, in Virginia",
+  "death": "After 1860, in Missouri",
   "spouses": [
    "James Givens"
   ],
@@ -1056,7 +1080,9 @@
    "Merritt Givens"
   ],
   "sources": [
-   "Her parents were not found in the December 2026 research"
+   "Her parents were not found in the December 2026 research",
+   "Family group sheet by A. Morrow (rootsweb), citing the censuses of 1830 to 1860: married second Wallace William McAfee, March 16, 1821, Lillard County, Missouri; aged 60 in 1850 and 70 in 1860, born in Virginia",
+   "Mary (Graves) Tyree and John Graves of Lafayette County were probably her sister and brother"
   ]
  },
  {
@@ -1072,6 +1098,8 @@
  {
   "key": "sabrinaSplawn",
   "name": "Sabrina Splawn",
+  "birth": "1805, in Jefferson County, Tennessee",
+  "death": "1870, in Daviess County, Missouri",
   "parents": [
    "Isaac Splawn"
   ],
@@ -1084,12 +1112,14 @@
   ],
   "sources": [
    "Her mother is disputed in the sources, so no mother is entered",
-   "She married second, Richard Wooderson, June 7, 1841, in Daviess County, Missouri"
+   "She married second, Richard Wooderson, June 7, 1841, in Daviess County, Missouri",
+   "The Green Hills pioneers database (thegreenhills.org) for her dates, rated probable; it names her mother as Elizabeth Wood"
   ]
  },
  {
   "key": "merrittGivens",
   "name": "Merritt Givens",
+  "birth": "1817, in Cooper County, Missouri",
   "death": "June 8, 1864, in Daviess County, Missouri",
   "parents": [
    "James Givens",
@@ -1105,12 +1135,15 @@
    "Civil War militia service record, Missouri, 1864",
    "His death place is also given as Caldwell County, and his service record spells his name “Merrit”",
    "Captain, Company G, 33rd Missouri Enrolled Militia (state adjutant-general service card)",
-   "Killed June 8, 1864 by friendly fire — shot by mistake by another Union company hunting escaped Confederate prisoners near the Weldon settlement (Graves Family Association, Gen. 355; his successor's letter in the Official Records)"
+   "Killed June 8, 1864 by friendly fire — shot by mistake by another Union company hunting escaped Confederate prisoners near the Weldon settlement (Graves Family Association, Gen. 355; his successor's letter in the Official Records)",
+   "Birth from The Green Hills pioneers database (thegreenhills.org), rated probable",
+   "Married Nancy Allen on January 10, 1839, Daviess County marriage index"
   ]
  },
  {
   "key": "nancyAllen",
   "name": "Nancy Allen",
+  "birth": "1822, in Bedford County, Tennessee",
   "death": "February 25, 1905, in Daviess County, Missouri",
   "parents": [
    "Jesse Allen",
@@ -1121,6 +1154,11 @@
   ],
   "children": [
    "Isaac Givens"
+  ],
+  "sources": [
+   "The Green Hills pioneers database (thegreenhills.org), which says her dates come from the family Bible",
+   "Twelve children with Merritt; married second Joshua Talbott, October 4, 1869",
+   "Rated probable"
   ]
  },
  {
@@ -1613,18 +1651,27 @@
    "Father of John Daughdrill (1817)",
    "Called John Daughdrill “No. 1” in the 1952 family history",
    "His dates come from that history and from DAR lineages, which differ on his birth year",
-   "The December 2026 research, following DAR-vetted lines, makes James Dodrill his father; a 1952 family history makes James his older brother instead — see James Dodrill's record"
+   "The December 2026 research, following DAR-vetted lines, makes James Dodrill his father; a 1952 family history makes James his older brother instead — see James Dodrill's record",
+   "Served in Nixon’s regiment of Mississippi militia in the War of 1812",
+   "Georgia issued passports for him to cross the Creek Nation in 1809, 1810 and, with his bride, February 7, 1811 (Daughdrill: A Family History (rootsweb))"
   ]
  },
  {
   "key": "winnieHarrell",
   "name": "Winnie Harrell",
   "birth": "1790, in South Carolina",
+  "death": "After 1861",
+  "parents": [
+   "Zachariah Harrell"
+  ],
   "spouses": [
    "John Daughdrill Sr."
   ],
   "children": [
    "John Daughdrill"
+  ],
+  "sources": [
+   "Daughdrill: A Family History (rootsweb) — married John in Barnwell District in the fall of 1810 or 1811 by her own later statement, claimed bounty land for his War of 1812 service, probably married John Bradford Vaughn about 1839, and lived to see the Civil War with her daughter Winnie Turner"
   ]
  },
  {
@@ -1705,12 +1752,15 @@
    "John R. Brewer"
   ],
   "sources": [
-   "Widow's pension paper, filed 1916"
+   "Widow's pension paper, filed 1916",
+   "Daughdrill: A Family History (rootsweb) names her as a daughter of John and Sarah and wife of Christopher C. Brewer, and says both are buried at Unity Cemetery near Neely, while this page has Hillman Cemetery; not settled"
   ]
  },
  {
   "key": "jamesGivens",
   "name": "James Givens",
+  "birth": "Fleming County, Kentucky",
+  "death": "Before March 1821, in Cooper County, Missouri",
   "spouses": [
    "Susanna Graves"
   ],
@@ -1719,7 +1769,10 @@
   ],
   "sources": [
    "Merritt Givens's father — rated probable: three converging compiled lines (Dale Givens; Givens Family Association)",
-   "A Fleming County candidate, Alexander Givens, stays possible only and is not entered"
+   "A Fleming County candidate, Alexander Givens, stays possible only and is not entered",
+   "The Green Hills pioneers database (thegreenhills.org) for his birthplace and a death in 1820; his widow married again on March 16, 1821",
+   "Married Susanna Graves about 1808",
+   "A James Givens served as a private in Byrd’s command in the War of 1812 (compiled tree)"
   ]
  },
  {
@@ -2886,8 +2939,12 @@
  {
   "key": "davidEdsall",
   "name": "David Edsall",
-  "birth": "1786",
-  "death": "1873, in Vernon, New Jersey",
+  "birth": "April 12, 1786, in Sussex County, New Jersey",
+  "death": "April 10, 1873, in Vernon, New Jersey",
+  "parents": [
+   "Benjamin Edsall",
+   "Sarah Burt"
+  ],
   "spouses": [
    "Sarah Catherine “Sally” Perry"
   ],
@@ -2895,7 +2952,9 @@
    "Sarah C. Edsall"
   ],
   "sources": [
-   "Sarah C. Edsall's father — rated probable (Beers, 1894; DAR material)"
+   "Sarah C. Edsall's father — rated probable (Beers, 1894; DAR material)",
+   "Full dates from WikiTree, rated probable",
+   "His parents are rated probable, from compiled genealogies"
   ]
  },
  {
@@ -3255,7 +3314,9 @@
   "sources": [
    "McKeehan's compiled Cooley genealogy",
    "His will, dated December 2, 1793, Darlington County, South Carolina, names a son Kinchen",
-   "An earlier John Cooley who died in 1767 in Halifax County, North Carolina stays possible only and is not entered"
+   "An earlier John Cooley who died in 1767 in Halifax County, North Carolina stays possible only and is not entered",
+   "Served 116 days in the South Carolina militia in 1781 and was paid for it (Stub Indents, claim 56)",
+   "His will was proved in December 1795"
   ]
  },
  {
@@ -3268,7 +3329,8 @@
    "Kinchen Cooley Sr."
   ],
   "sources": [
-   "Named in John A. Cooley's 1793 will"
+   "Named in John A. Cooley's 1793 will",
+   "Often called Rachel Kinchen in online trees; McKeehan found no proof of her maiden name, so it is possible only"
   ]
  },
  {
@@ -3290,7 +3352,8 @@
    "The 1850 Greene County census lists “Kinchin Cooly,” 70, born in North Carolina, with Lucy and 15-year-old Ruth — so Lucy's husband and Ruth's father is Kinchen Sr.",
    "McKeehan's compiled genealogy agrees",
    "A younger Kinchen (Jr., born 1803) is a different man",
-   "Compiled trees give his death as July 1858 or July 1859"
+   "Compiled trees give his death as July 1858 or July 1859",
+   "His father’s will of December 2, 1793, left land to four sons: John, Allen, William and Kinchen"
   ]
  },
  {
@@ -3458,8 +3521,8 @@
    "Ball Family Association register",
    "The 1860 census age of 39 supports 1821; Find a Grave and WikiTree say 1811",
    "Married Martha Ann Lundy on January 14, 1845, in Mobile, Alabama, then Louisa Jane Courtney",
-   "A Confederate pension application is dated August 20, 1902",
-   "Rated probable"
+   "Marriages rated probable",
+   "His Confederate pension application, sworn August 20, 1902, has been read: aged 80, a farmer, married, post office Eubank, resident in Mississippi 78 years, enlisted 1861 in Company A under Captain Murdock McInnis, served three years. An age of 80 fits a birth about 1821 or 1822 and rules out 1811 (Mississippi Department of Archives and History, Series 1201)"
   ]
  },
  {
@@ -3550,6 +3613,9 @@
   "name": "James Dodrill",
   "birth": "About 1750, in Ireland",
   "death": "1806, in Barnwell District, South Carolina",
+  "parents": [
+   "James Dodrill the elder"
+  ],
   "spouses": [
    "Elizabeth Harrell"
   ],
@@ -3558,7 +3624,10 @@
   ],
   "sources": [
    "DAR and SAR vetted lines, ancestor A032890 — rated probable",
-   "A 1952 family history makes him John Daughdrill's older brother rather than his father; the DAR reading is followed here and the conflict kept"
+   "A 1952 family history makes him John Daughdrill's older brother rather than his father; the DAR reading is followed here and the conflict kept",
+   "Daughdrill: A Family History (rootsweb) separates two men: this James, who died in 1806, and his son James (1779 to about 1827), who was John’s older brother. That explains the conflict above",
+   "Enlisted July 20, 1778, in the 10th North Carolina Regiment and made corporal that October",
+   "The same history says his wife’s name is unknown; see Elizabeth Harrell"
   ]
  },
  {
@@ -3572,7 +3641,8 @@
   ],
   "sources": [
    "DAR and SAR vetted lines",
-   "Bertie County, North Carolina marriage, May 1, 1778"
+   "Bertie County, North Carolina marriage, May 1, 1778",
+   "Conflict, not settled: Daughdrill: A Family History (rootsweb) reads the 1778 bond as the marriage of John Dodrill, James’s brother, to the widow Elizabeth Harrell, with James only a witness. If so, she was not James’s wife. The bond itself has not been seen"
   ]
  },
  {
@@ -3858,7 +3928,7 @@
    "Baptized June 4, 1907, at San Diego de la Unión, Guanajuato, son of Andrés Loredo and Benigna Núñez — read from the image; that he is our Quirino is rated probable",
    "1930 census, Cárdenas: Quirino, 23, born in Guanajuato, with Macaria Soto, their children, and Andrés Loredo, 52 (index)",
    "CORRECTED December 2026: the parents entered before, Agustín Loredo and Gregoria Rodríguez, had a son Quirino who died in 1919 aged 13",
-   "Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40, which stays unexplained"
+   "Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40 — probably the same man, since a son in that house fits, by name and age, a boy in the 1930 Cárdenas household"
   ]
  },
  {
@@ -4118,6 +4188,115 @@
   ],
   "sources": [
    "1950 U.S. Census, Cameron County, Texas, ED 31-107, read from the image — son, 18, in his parents' household"
+  ]
+ },
+ {
+  "key": "sarahR",
+  "name": "Sarah (Ryerson) Burg",
+  "birth": "October 22, 1849",
+  "parents": [
+   "George M. Ryerson",
+   "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Beers, Huron and Lorain counties, 1894",
+   "Married Charles H. Burg of Paterson, New Jersey"
+  ]
+ },
+ {
+  "key": "zachariahHarrell",
+  "name": "Zachariah Harrell",
+  "children": [
+   "Winnie Harrell"
+  ],
+  "sources": [
+   "Daughdrill: A Family History (rootsweb) — father of Winnie, of Barnwell District, South Carolina; his wife’s name is not known",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "jacobusEdsall",
+  "name": "Captain Jacobus Edsall",
+  "birth": "January 3, 1724, in Hackensack, New Jersey (some sources say 1725)",
+  "death": "1801, in Vernon, New Jersey",
+  "spouses": [
+   "Charlotte Barton"
+  ],
+  "children": [
+   "Benjamin Edsall"
+  ],
+  "sources": [
+   "Find a Grave: captain in Colonel Ephraim Martin’s New Jersey regiment in the Revolution",
+   "Will made December 18, 1800, proved December 3, 1801 (Geni)",
+   "Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)",
+   "Rated probable; no original record seen",
+   "His parents are given as Richard Edsall, a surveyor, and Hillegonda DeKay (possible only)"
+  ]
+ },
+ {
+  "key": "charlotteBarton",
+  "name": "Charlotte Barton",
+  "birth": "About 1731",
+  "spouses": [
+   "Captain Jacobus Edsall"
+  ],
+  "children": [
+   "Benjamin Edsall"
+  ],
+  "sources": [
+   "Find a Grave: daughter of Benjamin Barton and Abigail Shaw, and sister of the Loyalist Joseph Barton",
+   "Her death is given as 1760 and as 1777",
+   "Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)",
+   "Rated probable; no original record seen"
+  ]
+ },
+ {
+  "key": "benjaminEdsall",
+  "name": "Benjamin Edsall",
+  "birth": "1752, in New Jersey",
+  "death": "June 17, 1834, in Vernon, New Jersey",
+  "parents": [
+   "Captain Jacobus Edsall",
+   "Charlotte Barton"
+  ],
+  "spouses": [
+   "Sarah Burt"
+  ],
+  "children": [
+   "David Edsall"
+  ],
+  "sources": [
+   "Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)",
+   "Rated probable; no original record seen",
+   "WikiTree instead puts his death before March 29, 1820"
+  ]
+ },
+ {
+  "key": "sarahBurt",
+  "name": "Sarah Burt",
+  "birth": "1756",
+  "death": "1820",
+  "spouses": [
+   "Benjamin Edsall"
+  ],
+  "children": [
+   "David Edsall"
+  ],
+  "sources": [
+   "Compiled genealogies that agree with each other (Ancestry, Geni, Genealogy.com)",
+   "Rated probable; no original record seen"
+  ]
+ },
+ {
+  "key": "jamesDodrillElder",
+  "name": "James Dodrill the elder",
+  "death": "Before August 13, 1777, in Bertie County, North Carolina",
+  "children": [
+   "James Dodrill"
+  ],
+  "sources": [
+   "Daughdrill: A Family History (rootsweb) — came to America in 1770 with his sons John and James; his estate was before the Bertie County court on August 13, 1777",
+   "Rated probable"
   ]
  },
  {
