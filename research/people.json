@@ -871,9 +871,15 @@
   "sources": [
    "Named as Rosa’s father in her Kolmar baptism record and on her 1923 death certificate",
    "Rosa’s marriage record, October 25, 1879 (page read): a meadow master who had died at Driesen",
-   "His full name is on the 1839 baptism of Johann August, probably Rosa’s brother (index)"
+   "His full name is on the 1839 baptism of Johann August, probably Rosa’s brother (index)",
+   "Marriage index, Protestant parish of Kolmar (now Chodzież), entry 49 of 1838 (Poznan Project; register page not seen): Carl Ludwig Mittelstaedt, 18, son of Johann, and Dorothea Elisabeth Weidener, 21, daughter of Martin",
+   "That these are Rosa’s parents is rated probable"
   ],
-  "death": "Before October 25, 1879, in Driesen, Brandenburg, Prussia"
+  "death": "Before October 25, 1879, in Driesen, Brandenburg, Prussia",
+  "birth": "About 1820",
+  "parents": [
+   "Johann Mittelstaedt"
+  ]
  },
  {
   "key": "hanna",
@@ -887,9 +893,16 @@
   ],
   "sources": [
    "Named as Rosa’s mother in her Kolmar baptism record",
-   "Rosa’s marriage record, October 25, 1879 (page read): Hanna Dorothea, born Weidner, then living at Kahlstaedt in the Kolmar district"
+   "Rosa’s marriage record, October 25, 1879 (page read): Hanna Dorothea, born Weidner, then living at Kahlstaedt in the Kolmar district",
+   "Marriage index, Protestant parish of Kolmar (now Chodzież), entry 49 of 1838 (Poznan Project; register page not seen): Carl Ludwig Mittelstaedt, 18, son of Johann, and Dorothea Elisabeth Weidener, 21, daughter of Martin",
+   "That these are Rosa’s parents is rated probable",
+   "That index calls her Dorothea Elisabeth, while Rosa’s own records say Hanna Dorothea. It may be one woman with several baptismal names"
   ],
-  "death": "After October 25, 1879"
+  "death": "After October 25, 1879",
+  "birth": "About 1817",
+  "parents": [
+   "Martin Weidner"
+  ]
  },
  {
   "key": "gustav",
@@ -931,7 +944,7 @@
    "Hanna Dorothea Weidner"
   ],
   "spouses": [
-   "Albert Lück",
+   "Albert Ferdinand Lück",
    "Gustav Edward Boeck"
   ],
   "children": [
@@ -950,7 +963,8 @@
    "Ohio death certificate, 1923 (read): Mrs. Rosa Boeck, 417 Grant Street, Dennison, died August 27; it gives her birthday as March 21 and her parents as Carl Mittelstaed and Dorthy Weidner",
    "Marriage to Gustav, Schneidemühl, October 25, 1879 (page read): she was the widow of a Lück, and gave her birth year as 1845",
    "1910 census, Dennison: mother of 17 children, 6 of them living",
-   "Four children with her first husband, Albert Lück, were baptized at Nakel, 1866 to 1871 (index)"
+   "Four children with her first husband, Albert Lück, were baptized at Nakel, 1866 to 1871 (index)",
+   "Marriage index, Protestant parish of Filehne (now Wieleń), entry 27 of 1864 (Poznan Project; register page not seen): Rosalie Henriette Auguste Mittelstaedt, 21, daughter of Carl, married Albert Ferdinand Lück, 24. Rated probable"
   ]
  },
  {
@@ -6810,8 +6824,8 @@
  },
  {
   "key": "albertLueck",
-  "name": "Albert Lück",
-  "birth": "In Germany",
+  "name": "Albert Ferdinand Lück",
+  "birth": "About 1840",
   "death": "Before October 1879",
   "spouses": [
    "Rosa Mittelstaedt"
@@ -6825,7 +6839,11 @@
   "sources": [
    "Named as the father of four children baptized at Nakel, 1866 to 1871 (index)",
    "Named as Albert Luecht on his daughter Alma’s Ohio death record",
-   "Rosa was a widow when she married Gustav on October 25, 1879"
+   "Rosa was a widow when she married Gustav on October 25, 1879",
+   "Marriage index, Protestant parish of Filehne (now Wieleń), entry 27 of 1864 (Poznan Project; register page not seen): Albert Ferdinand Lück, 24, son of Daniel, who had died, married Rosa. Rated probable"
+  ],
+  "parents": [
+   "Daniel Lück"
   ]
  },
  {
@@ -6834,7 +6852,7 @@
   "birth": "September 9, 1869, in Nakel, Posen, Prussia",
   "death": "November 19, 1939, in Dennison, Ohio",
   "parents": [
-   "Albert Lück",
+   "Albert Ferdinand Lück",
    "Rosa Mittelstaedt"
   ],
   "spouses": [
@@ -6866,7 +6884,7 @@
   "birth": "July 14, 1871, in Nakel, Posen, Prussia",
   "death": "March 13, 1886, in Dennison, Ohio",
   "parents": [
-   "Albert Lück",
+   "Albert Ferdinand Lück",
    "Rosa Mittelstaedt"
   ],
   "sources": [
@@ -6880,7 +6898,7 @@
   "name": "Georg Albert Ferdinand Lück",
   "birth": "June 6, 1866, in Nakel, Posen, Prussia",
   "parents": [
-   "Albert Lück",
+   "Albert Ferdinand Lück",
    "Rosa Mittelstaedt"
   ],
   "sources": [
@@ -6893,7 +6911,7 @@
   "birth": "July 8, 1868, in Nakel, Posen, Prussia",
   "death": "August 13, 1868, in Nakel, Posen, Prussia",
   "parents": [
-   "Albert Lück",
+   "Albert Ferdinand Lück",
    "Rosa Mittelstaedt"
   ],
   "sources": [
@@ -7008,6 +7026,42 @@
   "sources": [
    "Baptism index, Kolmar, August 11, 1839",
    "Rated probable: same town and same parents’ names as Rosa"
+  ]
+ },
+ {
+  "key": "johannMittelstaedtElder",
+  "name": "Johann Mittelstaedt",
+  "children": [
+   "Carl Ludwig Mittelstaedt"
+  ],
+  "sources": [
+   "Named as Carl Ludwig’s father in the 1838 marriage index, Kolmar, entry 49 (Poznan Project; register page not seen)",
+   "Rated probable",
+   "Nothing else about him has been found"
+  ]
+ },
+ {
+  "key": "martinWeidner",
+  "name": "Martin Weidner",
+  "children": [
+   "Hanna Dorothea Weidner"
+  ],
+  "sources": [
+   "Named as the bride’s father in the 1838 marriage index, Kolmar, entry 49 (Poznan Project; register page not seen), which spells the name Weidener",
+   "Rated probable",
+   "Nothing else about him has been found"
+  ]
+ },
+ {
+  "key": "danielLueck",
+  "name": "Daniel Lück",
+  "death": "Before the 1864 marriage",
+  "children": [
+   "Albert Ferdinand Lück"
+  ],
+  "sources": [
+   "Named as Albert’s father in the 1864 marriage index, Filehne, entry 27 (Poznan Project; register page not seen), which marks him as dead",
+   "Rated probable"
   ]
  },
  {
