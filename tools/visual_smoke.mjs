@@ -54,16 +54,19 @@ try {
         failures.push(`${width}px #${route}: horizontal overflow ${metrics.scroll} > ${metrics.viewport}`);
     }
     await page.goto(base + '/#start', { waitUntil: 'domcontentloaded' });
-    await loadVisibleImages(page, `${width}px home`);\n    await page.screenshot({ path: join(out, `home-${width}.png`), fullPage: true });
+    await loadVisibleImages(page, `${width}px home`);
+    await page.screenshot({ path: join(out, `home-${width}.png`), fullPage: true });
     await page.goto(base + '/#people', { waitUntil: 'domcontentloaded' });
-    await loadVisibleImages(page, `${width}px people`);\n    await page.screenshot({ path: join(out, `people-${width}.png`), fullPage: true });
+    await loadVisibleImages(page, `${width}px people`);
+    await page.screenshot({ path: join(out, `people-${width}.png`), fullPage: true });
     if (width === 390 || width === 1360) {
       await page.evaluate(() => {
         localStorage.setItem('ft-textsize', '3');
         localStorage.setItem('ft-contrast', '1');
       });
       await page.reload({ waitUntil: 'domcontentloaded' });
-      await loadVisibleImages(page, `${width}px people large/light`);\n      await page.screenshot({ path: join(out, `people-${width}-largest-light.png`), fullPage: true });
+      await loadVisibleImages(page, `${width}px people large/light`);
+      await page.screenshot({ path: join(out, `people-${width}-largest-light.png`), fullPage: true });
       const large = await page.evaluate(() => ({
         size: document.documentElement.dataset.textsize,
         light: document.documentElement.classList.contains('light'),
@@ -86,7 +89,8 @@ try {
   if (!profile) failures.push('Cannot find a person profile link');
   else {
     await page.goto(base + '/' + profile, { waitUntil: 'domcontentloaded' });
-    await loadVisibleImages(page, 'ancestor profile');\n    await page.screenshot({ path: join(out, 'ancestor-profile.png'), fullPage: true });
+    await loadVisibleImages(page, 'ancestor profile');
+    await page.screenshot({ path: join(out, 'ancestor-profile.png'), fullPage: true });
     const visible = await page.locator('.person-head h1').isVisible();
     if (!visible) failures.push(`Profile ${profile}: person header not visible`);
   }
