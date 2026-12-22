@@ -95,3 +95,9 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 
 - Added two Historic American Buildings Survey photographs (Library of Congress, HABS NJ-165) as a record and a picture. US government photographs, no known restrictions.
 - Family portraits and gravestone photographs uploaded by other people to Ancestry or FamilySearch stay off the site until the uploader agrees.
+
+## Family photographs — December 22, 2026
+
+- Trevor asked for all the family photographs to be put on the site. 33 portraits and gravestone pictures are in `assets/photos/`, listed with their credits in `assets/photos.js`.
+- They were shared by other people on Ancestry, FamilySearch and Find a Grave. If one of those people asks, take their picture down.
+- Cleanup only: tone, noise, scratches and size. No face was redrawn or generated.
