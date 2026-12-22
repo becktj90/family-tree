@@ -178,7 +178,8 @@
   ],
   "spouses": [
    "Benigna Núñez",
-   "María Ramírez"
+   "María Ramírez",
+   "Juana Hernández"
   ],
   "children": [
    "Quirino Loredo",
@@ -191,7 +192,10 @@
    "CONFIRMED as Quirino’s father: on May 6, 1930, at Cárdenas, he reported the death of his grandson Benjamín, son of Quirino Loredo and Macaria Soto (page read)",
    "Reported his own father Ascención’s death in 1924",
    "Death record, Ciudad Valles, 1969 (read), aged 82 — rated probable",
-   "His age varies: records put his birth anywhere from 1872 to 1887"
+   "His age varies: records put his birth anywhere from 1872 to 1887",
+   "Church wedding with Benigna, San Diego de la Unión, September 5, 1906 (transcript)",
+   "In 1934 he was a trader at Rascón (page read)",
+   "PROBABLE: his later partner, Juana Hernández, was Macaria Soto’s widowed mother (death records of 1969, read)"
   ],
   "death": "December 15, 1969, in Ciudad Valles, San Luis Potosí, Mexico (probable)"
  },
@@ -218,7 +222,8 @@
    "Quirino’s 1907 baptism (page read)",
    "Marriage inquiry, August 6, 1906 (page read): a widow of 21",
    "First married Fortino Almaguer, 1900 (index)",
-   "Death record, December 13, 1913 (read): died the day before, after childbirth, aged 28"
+   "Death record, December 13, 1913 (read): died the day before, after childbirth, aged 28",
+   "Church wedding with Andrés, September 5, 1906 (transcript)"
   ]
  },
  {
@@ -233,7 +238,8 @@
   "sources": [
    "Baptized José Asención de Jesús, August 18, 1865, at Dolores Hidalgo, son of Anastasio Loredo and Lugarda Almendares",
    "Death record, August 26, 1924 (read), reported by his son Andrés",
-   "Marriage inquiry of his son, August 6, 1906 (page read)"
+   "Marriage inquiry of his son, August 6, 1906 (page read)",
+   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read), as José Asunción, 19, a labourer living at El Verde"
   ],
   "birth": "August 1865, in Dolores Hidalgo, Guanajuato, Mexico",
   "death": "August 25, 1924, in San Diego de la Unión, Guanajuato, Mexico",
@@ -253,7 +259,13 @@
   ],
   "sources": [
    "Named as a parent in the marriage inquiry of August 6, 1906, at San Diego de la Unión (page read)",
-   "Written “M Dolores” in the index"
+   "Written “M Dolores” in the index",
+   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): aged 19, daughter of Zeferino Cruz and Ruperta Granado"
+  ],
+  "birth": "About 1865, in San Isidro, San Luis de la Paz, Guanajuato, Mexico",
+  "parents": [
+   "Zeferino Cruz",
+   "Ruperta Granado"
   ]
  },
  {
@@ -329,7 +341,8 @@
    "Texas death certificate 10906 (image read): Francisco Tobar, farmer, widowed, died at San Marcos Ranch, Cameron County, March 14, 1954; born in Mexico in March 1875; parents Cresencio Tovar and Felicitas Castillo; told by Guadalupe Tovar; buried at El Pie Cemetery. It gives his age as 70, which does not fit 1875",
    "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record",
    "Baptized Francisco Marcelo at Tula, January 1872 (page read), son of Crescencio Tovar and Felicitas Castillo. The church book outweighs the March 1875 on his death certificate",
-   "1930 census, Willacy County, Texas, aged 58, with his wife, Guadalupe and Luisa"
+   "1930 census, Willacy County, Texas, aged 58, with his wife, Guadalupe and Luisa",
+   "Marriage of Francisco Tovar and Severiana Rodríguez, Tula, Tamaulipas, March 3, 1900 (page read), which names both sets of parents"
   ],
   "birth": "January 16, 1872, in Tula, Tamaulipas, Mexico",
   "death": "March 14, 1954, at San Marcos Ranch, Cameron County, Texas",
@@ -342,9 +355,11 @@
   "key": "severianaRodriguez",
   "name": "Severiana Rodríguez",
   "spouses": [
+   "Santiago Vázquez",
    "Francisco Tovar"
   ],
   "children": [
+   "José Hilario Vázquez",
    "Guadalupe Tovar",
    "Francisca Tovar",
    "Louisa Tovar"
@@ -353,7 +368,8 @@
    "Texas death certificate 5781 (image read): Severiana Rodriguez Tobar died at San Marcos Ranch, Cameron County, February 17, 1954, aged about 90; born in Mexico; parents Macario Rodriguez and Luisa Hernandez; told by Raul Tovar; buried at El Pie Cemetery",
    "Obituary, Harlingen, February 19, 1954 (clipping read): survived by her husband Francisco, sons Guadalupe Tovar and Hilario Vasquez, daughter Luisa Tovar, and a sister, Isidora Rodriguez de Guerrero",
    "Named in Guadalupe’s 1904 baptism",
-   "Baptized María Severiana at Tula, March 17, 1867 (page read), daughter of Macario Rodriguez and María Luisa Hernandez. She was 87 when she died, not 90"
+   "Baptized María Severiana at Tula, March 17, 1867 (page read), daughter of Macario Rodriguez and María Luisa Hernandez. She was 87 when she died, not 90",
+   "Marriage of Francisco Tovar and Severiana Rodríguez, Tula, Tamaulipas, March 3, 1900 (page read): the widow of Santiago Vázquez, whom she had buried two years before. They had at least five children"
   ],
   "birth": "February 11, 1867, in Tula, Tamaulipas, Mexico",
   "death": "February 17, 1954, at San Marcos Ranch, Cameron County, Texas",
@@ -380,7 +396,7 @@
   "birth": "June 1903, in San Luis de la Paz, Guanajuato, Mexico",
   "parents": [
    "Fermin Soto",
-   "Juana Hernandez"
+   "Juana Hernández"
   ],
   "sources": [
    "Baptism, June 14, 1903, gives June 10; the 1904 civil registration gives June 24 (index)"
@@ -392,7 +408,7 @@
   "birth": "December 1907, in San Luis de la Paz, Guanajuato, Mexico",
   "parents": [
    "Fermin Soto",
-   "Juana Hernandez"
+   "Juana Hernández"
   ],
   "sources": [
    "Baptism, December 22, 1907 (index)"
@@ -404,7 +420,7 @@
   "birth": "October 19, 1911, in San Luis de la Paz, Guanajuato, Mexico",
   "parents": [
    "Fermin Soto",
-   "Juana Hernandez"
+   "Juana Hernández"
   ],
   "sources": [
    "Civil birth registration, October 22, 1911 (index)"
@@ -1078,7 +1094,9 @@
    "The card says “Died Dec. 17, 1932, at Gentry, Ark.”",
    "Obituary, Gentry, Arkansas, December 29, 1932 (clipping read): died at his home east of Gentry; married Laura Frank March 14, 1869; six living children; a member of the Christian church. It prints his birth year as 1845",
    "Laura’s 1945 obituary in the Emporia Gazette says he died in Emporia; the pension card and his own obituary outweigh it",
-   "Emporia Gazette, 1928 veterans’ reunion photo caption"
+   "Emporia Gazette, 1928 veterans’ reunion photo caption",
+   "Illinois muster roll (index): joined March 7, 1865, at Camp Butler, aged 18, a farmer from Pocahontas, 5 feet 6 inches, with brown hair and gray eyes; mustered out December 16, 1865, at Pine Bluff, Arkansas",
+   "Joined the P. B. Plumb Post of the Grand Army of the Republic in 1886 (index)"
   ]
  },
  {
@@ -1253,7 +1271,8 @@
    "Killed June 8, 1864 by friendly fire — shot by mistake by another Union company hunting escaped Confederate prisoners near the Weldon settlement (Graves Family Association, Gen. 355; his successor's letter in the Official Records)",
    "Birth from The Green Hills pioneers database (thegreenhills.org), rated probable",
    "Married Nancy Allen on January 10, 1839, Daviess County marriage index",
-   "Pension card (image): his widow applied January 19, 1875, number 221,543. No certificate number is on the card"
+   "Pension card (image): his widow applied June 19, 1875, number 221,543. No certificate number is on the card",
+   "A claim for his young children was filed on May 15, 1875, number 221,033. Both pension cards say Company A, not G (cards read; the widow’s is pictured in Old records)"
   ]
  },
  {
@@ -1715,7 +1734,8 @@
   "sources": [
    "Headstone dates — confirmed in the December 2026 research",
    "Records also spell the name Cockran or Cockren",
-   "Obituary, Pascagoula, October 30, 1896 (read): a farmer and Methodist, died at home near where he was born; his widow, six children and twenty-four grandchildren survived him"
+   "Obituary, Pascagoula, October 30, 1896 (read): a farmer and Methodist, died at home near where he was born; his widow, six children and twenty-four grandchildren survived him",
+   "PROBABLE: J. A. Cochran, 7th Battalion Mississippi Infantry, enlisted October 5, 1863, in Greene County, promoted to corporal February 29, 1864, then moved to the 9th Mississippi Cavalry (National Archives cards on Fold3, read). The name, county and company fit; no card gives an age"
   ]
  },
  {
@@ -1861,9 +1881,11 @@
    "Civil War service record, Company A, 24th Mississippi Infantry",
    "Widow's pension paper, 1916",
    "His sonship to Osborn Brewer is rated probable (1870 census household)",
-   "Color Corporal of Company A — appointed January 1, 1862 to carry the regimental colors, served to the surrender at Citronelle, and died in 1900 “of old wounds” (Huffman, Greene County Confederate Burials — rated probable)",
+   "CONFIRMED: appointed Color Corporal on January 1, 1862, to carry the regimental colors (muster card read; pictured in Old records)",
+   "Died in 1900 “of old wounds” (Huffman, Greene County Confederate Burials — rated probable)",
    "His own pension application, September 1, 1900 (pages read; pictured in Old records): aged 63, wounded in the head and hand, lived in Mississippi all his life",
-   "Pension receipt, February 16, 1891, for $23.36 (pictured)"
+   "Pension receipt, February 16, 1891, for $23.36 (pictured)",
+   "His service cards (National Archives cards on Fold3, read): enlisted August 22, 1861, in Greene County; present on every roll read to February 1864; surrendered at Citronelle on May 4, 1865, and paroled at Mobile on May 21, 1865 (pictured)"
   ]
  },
  {
@@ -2757,7 +2779,8 @@
    "CORRECTED: two gravestone indexes say January 31, 1852, but he was dead by late February 1851, so the year is wrong and 1851 fits",
    "1850 census, Bronson: born about 1782 in Connecticut (index)",
    "His link to James D. Beach as his father is possible only — the weak rung of the Beach chain",
-   "A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)"
+   "A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)",
+   "Raised to PROBABLE: a private Elias Beach, Clark’s Regiment, New York Militia, is in the bounty land index, with a warrant for 120 acres granted under the 1855 act (index read, file not seen). His family was at Pompey, New York, in 1812"
   ]
  },
  {
@@ -3379,7 +3402,8 @@
   "sources": [
    "His death at Corinth is unverified: no Confederate-burial entry, he would have been 62 to 72, and the date is the Battle of Corinth date",
    "His birthplace was corrected from a garbled “Orangeburg, Winston, South Carolina” — almost certainly a miscopy of Winton, a county inside Orangeburg District from 1785 that became Barnwell",
-   "Parents William and Margaret come from several compiled genealogies that agree, not from a record — rated probable"
+   "Parents William and Margaret come from several compiled genealogies that agree, not from a record — rated probable",
+   "His son Henry C. was a corporal in the 9th Mississippi Cavalry, was captured in December 1864 and lived to 1899, so the Corinth story is not a mix-up with the son"
   ]
  },
  {
@@ -3625,7 +3649,8 @@
   ],
   "sources": [
    "1830 and 1870 Greene County, Mississippi censuses",
-   "His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative"
+   "His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative",
+   "PROBABLE: a private Osborn Brewer served six months from April 23, 1814, in Nixon’s Regiment, Mississippi Territory Militia, at Fort Claiborne on the Alabama River (National Archives cards on Fold3, read); the rare name and the region fit, but the cards give no age. The rolls end before the Battle of New Orleans"
   ]
  },
  {
@@ -3661,7 +3686,8 @@
    "A son of Osborn the old tree had omitted entirely — rated probable",
    "His Confederate service in Company D, Consolidated Crescent Regiment is confirmed",
    "His death date is from his widow's pension application; Find a Grave gives July 16, 1907",
-   "Pension application, September 3, 1900 (page read; pictured in Old records): aged 77, enlisted 1863 in Rapides Parish, Louisiana"
+   "Pension application, September 3, 1900 (page read; pictured in Old records): aged 77, enlisted 1863 in Rapides Parish, Louisiana",
+   "His service cards (National Archives cards on Fold3, read): enlisted June 6, 1863, at Alexandria, Louisiana; paroled there June 12, 1865 (pictured)"
   ]
  },
  {
@@ -3784,7 +3810,8 @@
    "Married Martha Ann Lundy on January 14, 1845, in Mobile, Alabama, then Louisa Jane Courtney",
    "Marriages rated probable",
    "His Confederate pension application, sworn August 20, 1902, has been read: aged 80, a farmer, married, post office Eubank, resident in Mississippi 78 years, enlisted 1861 in Company A under Captain Murdock McInnis, served three years. An age of 80 fits a birth about 1821 or 1822 and rules out 1811 (Mississippi Department of Archives and History, Series 1201)",
-   "On December 15, 1899, he asked the land office for a patent to the land his father had settled in 1811 (Mills)"
+   "On December 15, 1899, he asked the land office for a patent to the land his father had settled in 1811 (Mills)",
+   "His service cards (National Archives cards on Fold3, read): enlisted March 1, 1862, in Greene County, Company A, later part of the 9th Mississippi Cavalry; the roll for November and December 1864 marks him absent without leave (pictured in Old records)"
   ],
   "parents": [
    "William Ball",
@@ -4224,7 +4251,8 @@
    "Baptized June 4, 1907, at San Diego de la Unión, Guanajuato, son of Andrés Loredo and Benigna Núñez — read from the image. CONFIRMED as our Quirino: Andrés Loredo reported the death of Quirino and Macaria’s baby at Cárdenas in 1930 as the child’s grandfather",
    "1930 census, Cárdenas: Quirino, 23, born in Guanajuato, with Macaria Soto, their children, and Andrés Loredo, 52 (index)",
    "CORRECTED December 2026: the parents entered before, Agustín Loredo and Gregoria Rodríguez, had a son Quirino who died in 1919 aged 13",
-   "Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40 — probably the same man, since a son in that house fits, by name and age, a boy in the 1930 Cárdenas household"
+   "Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40 — probably the same man, since a son in that house fits, by name and age, a boy in the 1930 Cárdenas household",
+   "PROBABLE: the Quirino Loredo who signed as auxiliary judge at Rascón, near Ciudad Valles, in 1939 (one record read, six more in transcript)"
   ]
  },
  {
@@ -4234,7 +4262,7 @@
   "death": "October 15, 1998, in Oakland, California",
   "parents": [
    "Fermin Soto",
-   "Juana Hernandez"
+   "Juana Hernández"
   ],
   "spouses": [
    "Quirino Loredo"
@@ -4261,7 +4289,7 @@
    "Tiburcia Ponce"
   ],
   "spouses": [
-   "Juana Hernandez"
+   "Juana Hernández"
   ],
   "children": [
    "José Guadalupe Soto",
@@ -4271,20 +4299,32 @@
   ],
   "sources": [
    "His baptism was read in the index (FamilySearch, México bautismos): Fermin Soto Ponce, christened July 7, 1875, at San Luis Rey, San Luis de la Paz, Guanajuato — his parents, Rafael Soto and Tiburcia Ponce, are confirmed at index level",
-   "The ages in his later records vary, from 27 in 1909 to about 36 at his death"
+   "The ages in his later records vary, from 27 in 1909 to about 36 at his death",
+   "Marriage of Fermin Soto and Juana Hernández, San Luis de la Paz, Guanajuato, June 27, 1902 (page read): aged 24, of Los Terreros"
   ]
  },
  {
   "key": "juanaHernandez",
-  "name": "Juana Hernandez",
+  "name": "Juana Hernández",
   "spouses": [
-   "Fermin Soto"
+   "Fermin Soto",
+   "Andrés Loredo"
   ],
   "children": [
    "José Guadalupe Soto",
    "José Demetrio Soto",
    "Macaria Soto",
    "Rafael Soto"
+  ],
+  "birth": "About 1886, in Lourdes, San Luis de la Paz, Guanajuato, Mexico",
+  "death": "June 24, 1969, in Ciudad Valles, San Luis Potosí, Mexico (probable)",
+  "parents": [
+   "Jorge Hernández",
+   "Manuela Cárdenas"
+  ],
+  "sources": [
+   "Marriage of Fermin Soto and Juana Hernández, San Luis de la Paz, Guanajuato, June 27, 1902 (page read): aged 16, born at Lourdes, daughter of Jorge",
+   "PROBABLE: Juana Hernández Cárdenas, wife of Andrés Loredo and daughter of Manuela Cárdenas, died June 24, 1969, at Ciudad Valles (record read). Name, birthplace and mother fit, but the record gives her father a different name. If so, she and Quirino’s widowed father became a couple. No marriage record was found"
   ]
  },
  {
@@ -6205,7 +6245,9 @@
    "Marriage to Felicitas Castillo, October 29, 1867, Tula, Tamaulipas (page read): aged 24, son of Dionicio Tovar and Matilde",
    "Baptism of his son Francisco, 1872 (page read)",
    "Named on Francisco’s 1954 Texas death certificate (read)",
-   "His stone at El Pie Cemetery, Combes, Texas, was put up by his children Francisco and Refugia. It gives his birth as 1832, but his parents married in 1844"
+   "His stone at El Pie Cemetery, Combes, Texas, was put up by his children Francisco and Refugia. It gives his birth as 1832, but his parents married in 1844",
+   "Alive at his son Francisco’s wedding, March 3, 1900 (page read)",
+   "PROBABLE: godfather to Severiana’s son Juan Vázquez in 1891, years before she married Francisco (transcript)"
   ],
   "death": "December 14, 1937, in Cameron County, Texas",
   "parents": [
@@ -6247,7 +6289,9 @@
   "sources": [
    "Severiana’s baptism, 1867, Tula, Tamaulipas (page read), which also names his parents",
    "Texas death certificate, 1935 (read): aged 85, a widower, 30 years in the United States",
-   "Named on Severiana’s 1954 Texas death certificate (read)"
+   "Named on Severiana’s 1954 Texas death certificate (read)",
+   "Alive at Severiana’s wedding, March 3, 1900 (page read)",
+   "PROBABLE: the Elario Vasquez who reported his death was his grandson Hilario"
   ],
   "death": "August 19, 1935, in Cameron County, Texas",
   "parents": [
@@ -6268,9 +6312,10 @@
   "sources": [
    "Severiana’s baptism, 1867, Tula, Tamaulipas (page read), as María Luisa Hernandez",
    "Her husband was a widower when he died in 1935",
-   "Named on Severiana’s 1954 Texas death certificate (read)"
+   "Named on Severiana’s 1954 Texas death certificate (read)",
+   "Named as already dead when her daughter Isidora married at Tula, papers of September 30, 1899 (transcript)"
   ],
-  "death": "Before August 19, 1935"
+  "death": "Before September 30, 1899"
  },
  {
   "key": "doraMiller",
@@ -8179,9 +8224,11 @@
    "Frank Alonzo Littlefield"
   ],
   "sources": [
-   "A sergeant in the Union army",
    "Find a Grave and a compiled Corey family page",
-   "Rated probable"
+   "Rated probable",
+   "CONFIRMED: Company B, 10th Wisconsin Infantry; enlisted September 14, 1861, became a sergeant, discharged for disability in August 1863",
+   "Pension card (National Archives cards on Fold3, read): he claimed June 14, 1886, and his widow Rachel in 1891; both were granted (pictured in Old records)",
+   "A Nebraska burial record says he died at Stockham, close to Grafton"
   ]
  },
  {
@@ -8740,6 +8787,159 @@
    "1860 census, Greene County, with her son James S. Ball",
    "Her stone in Ball Cemetery, near Lucedale, says born 1755, which cannot be right",
    "Her parents are not known"
+  ]
+ },
+ {
+  "key": "jorgeHernandez",
+  "name": "Jorge Hernández",
+  "birth": "About 1857, in La Flechada, San Luis de la Paz, Guanajuato, Mexico",
+  "death": "After June 27, 1902",
+  "parents": [
+   "Guadalupe Hernández of La Flechada",
+   "Irenea Martínez"
+  ],
+  "spouses": [
+   "Manuela Cárdenas"
+  ],
+  "children": [
+   "Juana Hernández"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): aged 18",
+   "Marriage of Fermin Soto and Juana Hernández, San Luis de la Paz, Guanajuato, June 27, 1902 (page read): still living"
+  ]
+ },
+ {
+  "key": "manuelaCardenas",
+  "name": "Manuela Cárdenas",
+  "birth": "About 1859, in La Flechada, San Luis de la Paz, Guanajuato, Mexico",
+  "death": "After June 27, 1902",
+  "parents": [
+   "Julián Cárdenas",
+   "María Covarrubias"
+  ],
+  "spouses": [
+   "Jorge Hernández"
+  ],
+  "children": [
+   "Juana Hernández"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): aged 16",
+   "Marriage of Fermin Soto and Juana Hernández, San Luis de la Paz, Guanajuato, June 27, 1902 (page read): still living"
+  ]
+ },
+ {
+  "key": "guadalupeHernandezElder",
+  "name": "Guadalupe Hernández of La Flechada",
+  "death": "After August 4, 1875",
+  "spouses": [
+   "Irenea Martínez"
+  ],
+  "children": [
+   "Jorge Hernández"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): still living",
+   "Not the Guadalupe Hernandez who married Pedro Jimenez"
+  ]
+ },
+ {
+  "key": "ireneaMartinez",
+  "name": "Irenea Martínez",
+  "death": "After August 4, 1875",
+  "spouses": [
+   "Guadalupe Hernández of La Flechada"
+  ],
+  "children": [
+   "Jorge Hernández"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): still living"
+  ]
+ },
+ {
+  "key": "julianCardenas",
+  "name": "Julián Cárdenas",
+  "death": "After August 4, 1875",
+  "spouses": [
+   "María Covarrubias"
+  ],
+  "children": [
+   "Manuela Cárdenas"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): still living"
+  ]
+ },
+ {
+  "key": "mariaCovarrubias",
+  "name": "María Covarrubias",
+  "death": "After August 4, 1875",
+  "spouses": [
+   "Julián Cárdenas"
+  ],
+  "children": [
+   "Manuela Cárdenas"
+  ],
+  "sources": [
+   "Marriage of Jorge Hernández and Manuela Cárdenas, San Luis de la Paz, August 4, 1875 (page read): still living. Her surname is clearer in her son Narciso’s 1877 marriage (transcript)"
+  ]
+ },
+ {
+  "key": "zeferinoCruz",
+  "name": "Zeferino Cruz",
+  "death": "Before February 29, 1884",
+  "spouses": [
+   "Ruperta Granado"
+  ],
+  "children": [
+   "María Dolores Cruz"
+  ],
+  "sources": [
+   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): named as already dead",
+   "Also dead when his son Francisco married on February 29, 1884 (transcript)"
+  ]
+ },
+ {
+  "key": "rupertaGranado",
+  "name": "Ruperta Granado",
+  "death": "After November 15, 1884",
+  "spouses": [
+   "Zeferino Cruz"
+  ],
+  "children": [
+   "María Dolores Cruz"
+  ],
+  "sources": [
+   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): still living"
+  ]
+ },
+ {
+  "key": "santiagoVazquez",
+  "name": "Santiago Vázquez",
+  "death": "About 1898, in Tula, Tamaulipas, Mexico",
+  "spouses": [
+   "Severiana Rodríguez"
+  ],
+  "children": [
+   "José Hilario Vázquez"
+  ],
+  "sources": [
+   "Marriage of Francisco Tovar and Severiana Rodríguez, Tula, Tamaulipas, March 3, 1900 (page read): Severiana’s first husband, buried at Tula two years before"
+  ]
+ },
+ {
+  "key": "hilarioVazquez",
+  "name": "José Hilario Vázquez",
+  "birth": "October 21, 1886, in El Buey, Tula, Tamaulipas, Mexico",
+  "parents": [
+   "Santiago Vázquez",
+   "Severiana Rodríguez"
+  ],
+  "sources": [
+   "Baptism, Tula, Tamaulipas (transcript)",
+   "Named as a son in Severiana’s 1954 obituary (clipping read)"
   ]
  }
 ]
