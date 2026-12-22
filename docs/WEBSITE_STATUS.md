@@ -12,7 +12,7 @@ This file is a durable GitHub handoff for Claude, Yamila (Muse), Astra (ChatGPT)
 
 **Detailed handoff inside that branch:** `docs/WEBSITE_HANDOFF.md`
 
-**Files being changed:** `assets/site.css` and automated visual test tooling (`tools/visual_smoke.mjs`, `.github/workflows/visual-smoke.yml`). No genealogy data or pictures are being modified.
+**Files being changed:** `assets/site.css` (homepage, ancestor profiles, gallery, timeline and primary-source records) and automated visual test tooling (`tools/visual_smoke.mjs`, `.github/workflows/visual-smoke.yml`). No genealogy data or pictures are being modified.
 
 **Status:** PR open, review/testing underway. Do not silently overwrite or merge this branch. A Chromium workflow is being added to check mobile/desktop routes, screenshots and reading sizes. Read the PR and its workflow logs for actual pass/fail status rather than assuming tests are green.
 
