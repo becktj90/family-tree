@@ -332,9 +332,15 @@ function renderPerson(id){
 }
 
 /* ---------- Everyone, A to Z ---------- */
+/* A quoted place (for example, "Johannes Franck of ‘Illem’") is not a
+   surname: index him under Franck rather than a quotation-mark bucket. */
+function indexSurname(name){
+  var bare = name.replace(/\s+(?:of|from)\s+(?:[“"‘][^”"’]+[”"’]|\S+)\s*$/i, "");
+  return lastName(bare);
+}
 var index = Object.keys(PEOPLE).map(function(id){
   var p = PEOPLE[id], maiden = known(p.parents).filter(function(x){ return !PEOPLE[x].female; }).map(function(x){ return lastName(PEOPLE[x].name); }).join(" ");
-  return { id:id, last:lastName(p.name), name:p.name, hay:fold([p.name, p.fullName || "", maiden, lineOf(id)].join(" ")) };
+  return { id:id, last:indexSurname(p.name), name:p.name, hay:fold([p.name, p.fullName || "", maiden, lineOf(id)].join(" ")) };
 }).sort(function(a, b){ return a.last.localeCompare(b.last) || a.name.localeCompare(b.name); });
 
 function listPeople(q){
