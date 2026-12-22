@@ -315,3 +315,213 @@ html.light .pcard.me{ background:#0f2a4d; color:#fff; }
   .page{ padding:0; } .pcard{ border-color:#888; } .pcard.me{ background:#fff !important; color:#000 !important; border-width:3px; }
   .pcard, .hist-card, .film-card, .paper-words, li{ break-inside:avoid; }
 }
+
+
+/* ---------- Heritage documentary polish (Astra, Dec 2026) ----------
+   Presentation-only: no genealogical content, controls, or accessibility
+   preferences are changed. Native sizes, focus rings and touch targets remain. */
+:root{
+  --heritage-glow:rgb(214 124 56 / .11);
+  --heritage-line:rgb(245 240 230 / .09);
+  --heritage-shade:rgb(0 0 0 / .16);
+}
+html.light{
+  --heritage-glow:rgb(214 124 56 / .065);
+  --heritage-line:rgb(15 42 77 / .12);
+  --heritage-shade:rgb(15 42 77 / .035);
+}
+/* Give the opening a quiet editorial frame, not a splash screen. */
+.home .intro{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:clamp(1.25rem, 3.2vw, 2.7rem);
+  border:1px solid var(--heritage-line);
+  border-radius:clamp(12px, 1.7vw, 22px);
+  background:radial-gradient(ellipse at 88% 0%, var(--heritage-glow), transparent 66%),
+    linear-gradient(145deg, var(--raised), var(--deep));
+}
+.home .intro::before{
+  content:"";
+  position:absolute;
+  inset:0 auto 0 0;
+  width:4px;
+  background:linear-gradient(var(--german), var(--mexico), var(--britain));
+  pointer-events:none;
+}
+.home .intro h1{ max-width:16ch; }
+.home .intro > p:not(.actions){ max-width:32rem; color:var(--ink); }
+.home .threads{ margin-top:clamp(1.5rem, 3vw, 2.4rem); }
+.tcaption{
+  border-left:3px solid var(--rule);
+  padding-left:1rem;
+  transition:border-color .2s ease;
+}
+.home .feature{
+  overflow:hidden;
+  border:1px solid var(--heritage-line);
+  border-radius:16px;
+  background:linear-gradient(140deg, var(--raised), var(--deep));
+  gap:0;
+}
+.home .feature figure{ min-width:0; }
+.home .feature figure img{ aspect-ratio:16/9; object-fit:cover; }
+.home .feature figcaption{ padding:.65rem .95rem; }
+.home .feature-words{ padding:clamp(1.2rem, 2.5vw, 2.2rem); }
+.home .feature-words h2{ max-width:17ch; }
+@media (min-width:1000px){
+  .home .feature{ grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); }
+  .home .feature figure img{ height:100%; min-height:24rem; aspect-ratio:auto; }
+  .home .feature figure{ align-self:stretch; display:flex; flex-direction:column; }
+  .home .feature figcaption{ margin-top:auto; }
+}
+/* Distinct chapters and image cards suggest a curated family archive. */
+.home-story, .home-films, .home-records{
+  margin-top:clamp(3.2rem, 7vw, 5.8rem);
+}
+.home-story > h2, .home-films > h2, .home-records > h2{
+  padding-bottom:.75rem;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:1.25rem;
+}
+.journey, .poster, .slip{
+  border-radius:12px;
+  overflow:hidden;
+}
+.journey, .poster{ background:var(--deep); }
+.journey img, .poster img, .slip-pic{ border-radius:9px 9px 0 0; }
+.journey .jt, .poster .poster-t{ margin-inline:.8rem; }
+.journey .js-sub, .poster span:last-child{ display:block; margin:.3rem .8rem .95rem; }
+.slip .jt, .slip > span:not(.slip-pic){ margin-left:.75rem; margin-right:.75rem; }
+.slip{ background:var(--deep); padding-bottom:.55rem; }
+.families a{
+  padding:1.2rem 1rem 1.3rem;
+  border-radius:0 0 10px 10px;
+  background:linear-gradient(180deg, var(--heritage-shade), transparent);
+}
+.pcard, .note-card{ box-shadow:inset 0 1px 0 var(--heritage-line); }
+.top{ box-shadow:0 1px 0 var(--heritage-line); }
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .journey, .poster, .slip, .families a{ transition:background-color .2s ease, transform .2s ease; }
+  .journey:hover, .poster:hover, .slip:hover{ transform:translateY(-3px); }
+  .families a:hover{ background-color:var(--heritage-glow); }
+}
+/* No motion for reduced-motion readers, no decorative shadows when printing. */
+@media print{
+  .home .intro, .home .feature, .journey, .poster, .slip{ background:none; border:0; }
+  .home .intro::before{ display:none; }
+  .pcard, .note-card, .top{ box-shadow:none; }
+}
+
+
+/* ---------- Person pages: readable chapters and clear ancestry ---------- */
+.person-head{
+  position:relative;
+  padding:clamp(1.2rem, 3vw, 2.2rem);
+  background:radial-gradient(ellipse at top right, var(--heritage-glow), transparent 65%), var(--deep);
+  border:1px solid var(--heritage-line);
+  border-radius:14px;
+}
+.person-head h1{ max-width:24ch; overflow-wrap:anywhere; }
+.person-head .years{ font-variant-numeric:lining-nums tabular-nums; }
+.kin{
+  padding:clamp(.8rem, 2vw, 1.6rem);
+  border:1px solid var(--heritage-line);
+  border-radius:14px;
+  background:var(--heritage-shade);
+}
+.pcard{ transition:border-color .18s ease, background-color .18s ease; }
+.pcard .pname{ overflow-wrap:anywhere; }
+.record section{ min-width:0; }
+.record dl{
+  border-top:1px solid var(--rule);
+  padding-top:1rem;
+}
+.record dt{ font-weight:700; }
+.record dd{ overflow-wrap:anywhere; }
+.ancestors{
+  padding-top:1.8rem;
+  border-top:1px solid var(--rule);
+}
+.ancestors li{ overflow-wrap:anywhere; }
+/* Primary kinship links stay legible with large-letter settings. */
+@media (max-width:640px){
+  .person-head{ margin-bottom:1.2rem; }
+  .kin{ padding:.65rem; }
+  .pcard{ padding:.85rem .7rem; }
+}
+/* ---------- Photographs: the picture always leads, its provenance follows ---------- */
+.gallery{ column-gap:1.2rem; }
+.pic{
+  overflow:hidden;
+  border-radius:12px;
+  background:var(--deep);
+  padding-bottom:.8rem;
+  border:1px solid var(--heritage-line);
+}
+.pic img{ height:auto; border-radius:10px 10px 0 0; }
+.pic span, .pic small{ margin-inline:.85rem; }
+.pic span{ margin-top:.75rem; font-weight:700; }
+.pic small{ margin-top:.25rem; }
+.pic:hover{ border-color:var(--rule); }
+.viewer-words{ max-width:38rem; }
+.viewer-cap{ overflow-wrap:anywhere; }
+.viewer-close{ box-shadow:0 4px 24px rgb(0 0 0 / .35); }
+@media (max-width:860px){
+  .viewer[open]{ padding-bottom:env(safe-area-inset-bottom); }
+  .viewer-close{ top:max(.6rem, env(safe-area-inset-top)); right:max(.6rem, env(safe-area-inset-right)); }
+}
+/* Navigation remains familiar but gets a visible current-location cue. */
+.mainnav a[aria-current]{ background:var(--heritage-glow); }
+@media (max-width:860px){
+  .mainnav{ box-shadow:0 -8px 25px rgb(0 0 0 / .15); }
+  .mainnav a[aria-current]{ border-radius:6px 6px 0 0; }
+  .reading{ max-height:calc(100dvh - var(--bar) - 5.5rem); overflow-y:auto; }
+}
+/* Motion is exclusively decorative. */
+@media (prefers-reduced-motion:reduce){
+  .pcard, .tcaption, .journey, .poster, .slip, .families a{ transition:none; }
+}
+@media print{
+  .person-head, .kin, .pic{ background:none; border-color:#888; }
+  .viewer-close{ box-shadow:none; }
+}
+
+
+/* ---------- Archival timeline and primary-source documents ---------- */
+.vtimeline{
+  max-width:70rem;
+  border-top:1px solid var(--rule);
+}
+.vtimeline li{
+  border-left-color:var(--german);
+  padding-top:2rem;
+  padding-bottom:2rem;
+  border-bottom:1px solid var(--heritage-line);
+}
+.vtimeline .yr{ color:var(--link); font-variant-numeric:tabular-nums; }
+.vtimeline .thumb{ border-radius:10px; border:1px solid var(--heritage-line); }
+.vtimeline li::before{ box-shadow:0 0 0 4px var(--ground); }
+.paper{
+  padding-top:1.4rem;
+  border-top:1px solid var(--rule);
+}
+.paper h2{ max-width:28ch; }
+.paper-what{ font-size:1.07rem; }
+.paper-pic{ border-radius:9px; border:1px solid var(--rule); }
+.paper-pic.card{ border:0; }
+.paper-pic img{ display:block; }
+.kept{
+  padding:1.2rem;
+  border-radius:10px;
+  background:var(--deep);
+  border-left:4px solid var(--german);
+}
+.paper table{ width:100%; }
+.paper th, .paper td{ overflow-wrap:anywhere; }
+.paper-people a{ padding-block:.5rem; }
+@media (max-width:640px){
+  .paper-words{ gap:1.4rem; }
+  .paper th, .paper td{ padding-block:.65rem; }
+  .vtimeline li{ padding-left:1.2rem; }
+}
