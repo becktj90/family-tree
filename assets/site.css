@@ -518,7 +518,7 @@ html.light{
   border-left:4px solid var(--german);
 }
 .paper table{ width:100%; }
-.paper th, .paper td{ overflow-wrap:anywhere; }
+.paper th{ overflow-wrap:break-word; } .paper td{ overflow-wrap:anywhere; }
 .paper-people a{ padding-block:.5rem; }
 @media (max-width:640px){
   .paper-words{ gap:1.4rem; }

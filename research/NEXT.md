@@ -16,7 +16,7 @@ One list for every agent. Put your name and the date in **Who** before you start
 | 17 | A Champenois and Drucilla Shepherd marriage, before about 1835, Mississippi or Alabama | Would name Ruth Champenois's father. See round 8 | Open |
 | 18 | Rosa Boeck's crossing, 1881 to 1883, with Ewald, Frieda and the Lück children | Not on any list searched so far. See round 8 | Open |
 | 19 | Tula parish marriage/baptism books: Dionicio Tovar, María Matilde Roque, Luciano Castillo, Francisca Vasquez | Move Tovar/Castillo/Roque beyond the 1840s using original parents/godparents | Open; see source opportunities Dec 22 |
-| 20 | Posen and West Prussian church/civil registers: Boeck/Schuckar and Mittelstaedt/Weidner marriages | Extend Gustav and Rosa's parents; identify earlier households and craft | Open; see source opportunities Dec 22 |
+| 20 | Posen and West Prussian church/civil registers: Boeck/Schuckar and Mittelstaedt/Weidner marriages | Read the original pages for the 1838 Kolmar and 1864 Filehne marriages, found in an index | Index entries found, see round 12; original pages open |
 | 21 | Westerly/Hopkinton original probate and town books for Maxson, Barber, Clarke, Potter | Independently test seven early generations relying on one printed pedigree | Open; see source opportunities Dec 22 |
 | 22 | Guanajuato and San Luis Potosí marriage dispensations and notarial records for Loredo, Núñez, Soto | Prove grandparents and find family livelihoods/property | Open; see source opportunities Dec 22 |
 | 23 | Lancaster County 18th-century deeds, patents and Ferree/Brua/Franc family papers | Locate the earliest family homesteads and test relationships | Open; see source opportunities Dec 22 |
