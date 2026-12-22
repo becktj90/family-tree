@@ -151,7 +151,7 @@ For the Lancaster end, a Find a Grave entry gives Valentine Franck's birth as 12
 | 46644 index | 1730–70 (Bild 168–169) | No burial of either Johannes |
 | 46647 index | 1771–93 (Bild 123–124) | No Franck |
 
-A 1737 burial (46638 Bild 181 p. 353) names the wife of the carpenter Johannes Süß as Anna Marg. née Geiß. Süß was godfather in 1725, so she is PROBABLY the carpenter's widow, remarried.
+A 1737 burial (46638 Bild 181 p. 353) names the wife of the carpenter Johannes Süß as Anna Marg. née Geiß. This was first read as the carpenter's widow, remarried. **Withdrawn 22 December 2026:** Süß married Maria Margaretha, daughter of Wilhelm Geiß of Dreisen, on 12 November 1726 (46641 Bild 91 p. 174), so the wife buried in 1737 was most likely that woman. What became of the carpenter's widow is unknown. See `round-2-report.md`.
 
 ## Gaps and best next records
 
