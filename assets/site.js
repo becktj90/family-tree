@@ -358,7 +358,7 @@ function listPeople(q){
   /* names that begin with what was typed come first */
   function rank(e){ return words.length && fold(e.name).split(/[\s(]+/).some(function(n){ return n.indexOf(words[0]) === 0; }) ? 0 : 1; }
   if(words.length) hits.sort(function(a, b){ return rank(a) - rank(b); });
-  $("findMsg").textContent = !filtered ? "" : hits.length ? hits.length + (hits.length === 1 ? " person" : " people") : "No matches. Try clearing a filter or using a shorter name.";
+  $("findMsg").textContent = !filtered ? "" : hits.length ? hits.length + (hits.length === 1 ? " person" : " people") : "No one by that name or place matches these filters. Try clearing a filter.";
   $("letters").hidden = !!filtered;
   function rowOf(e){ return '<li><a class="' + toneOf(e.id) + '" href="#person-' + e.id + '"><span class="pname">' + esc(e.name) + '</span><span class="pdates">' + esc(PEOPLE[e.id].short) + "</span></a></li>"; }
   if(filtered){ $("peopleList").innerHTML = '<ul class="names">' + hits.map(rowOf).join("") + "</ul>"; return; }
