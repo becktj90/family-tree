@@ -74,6 +74,16 @@ function fam(parents){
 }
 for(const id of ids){ const ps = P[id].parents || []; if(ps.length) fam(ps).children.push(id); }
 for(const id of ids) for(const s of P[id].spouses || []) fam([id, s]);
+// GEDCOM marks the surname with slashes. "Esther (Ryerson) Roe" was born Ryerson; "Agnes (Nancy) Thompson" has a nickname.
+const NICKNAMES = ["Nancy", "Dolly", "Polly", "Dora"];
+const DOUBLE_SURNAMES = /^(.*) (Jimenez Hernandez|Soto Castro)$/;
+function gedName(p){
+  let n = p.name.replace(/,.*$/, "").replace(/ of .*$/, ""), suffix = "", m;
+  if((m = n.match(/^(.*) ((?:Jr|Sr)\.|I{2,3})$/))){ n = m[1]; suffix = " " + m[2]; }
+  if((m = n.match(/^(.*) \(([^)]+)\) (.+)$/)) && !NICKNAMES.includes(m[2])) return { name: m[1] + " /" + m[2] + "/" + suffix, married: m[1] + " /" + m[3] + "/" + suffix };
+  m = n.match(DOUBLE_SURNAMES) || n.match(/^(.*?) ((?:(?:[Dd]e|[Vv]an|[Vv]on|[Dd]er) )*\S+)$/);
+  return { name: m ? m[1] + " /" + m[2] + "/" + suffix : n + suffix };
+}
 const num = Object.fromEntries(ids.map((id, i) => [id, "I" + (i + 1)]));
 
 put(0, "HEAD"); put(1, "SOUR", "family.beckify.com"); put(1, "GEDC"); put(2, "VERS", "5.5.1"); put(2, "FORM", "LINEAGE-LINKED"); put(1, "CHAR", "UTF-8");
@@ -82,10 +92,14 @@ lines.push("0 @S1@ SUBM"); put(1, "NAME", "Our Family Tree");
 for(const id of ids){
   const p = P[id], living = isLiving(p);
   lines.push("0 @" + num[id] + "@ INDI");
-  put(1, "NAME", p.name); put(1, "SEX", p.female ? "F" : "M");
+  const nm = gedName(p);
+  put(1, "NAME", nm.name);
+  if(nm.married){ put(1, "NAME", nm.married); put(2, "TYPE", "married"); }
+  put(1, "SEX", p.female ? "F" : "M");
   event("BIRT", p.born, living); event("DEAT", p.died, false);
   if(!living){
     if(!p.born && p.short && /\d{4}/.test(p.short)) put(1, "NOTE", "Summary: " + p.short);
+    if(/,| of /.test(p.name)) put(1, "NOTE", "Shown on the site as: " + p.name);
     if(p.sources) for(const s of p.sources.split(" · ")) put(1, "NOTE", s);
   }
   for(const f of fams.values()){

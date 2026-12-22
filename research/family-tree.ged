@@ -8,7 +8,7 @@
 0 @S1@ SUBM
 1 NAME Our Family Tree
 0 @I1@ INDI
-1 NAME Elias Beach Mitchell
+1 NAME Elias Beach /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE 30 DEC 1839
@@ -19,7 +19,7 @@
 1 FAMC @F1@
 1 FAMS @F9@
 0 @I2@ INDI
-1 NAME Cornelia Place
+1 NAME Cornelia /Place/
 1 SEX F
 1 BIRT
 2 DATE 2 OCT 1842
@@ -32,7 +32,7 @@
 1 FAMC @F2@
 1 FAMS @F9@
 0 @I3@ INDI
-1 NAME George M. Ryerson
+1 NAME George M. /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE 10 MAR 1821
@@ -46,7 +46,7 @@
 1 FAMS @F5@
 1 FAMS @F6@
 0 @I4@ INDI
-1 NAME Sarah C. Edsall
+1 NAME Sarah C. /Edsall/
 1 SEX F
 1 BIRT
 2 DATE ABT 1823
@@ -58,7 +58,7 @@
 1 FAMC @F4@
 1 FAMS @F5@
 0 @I5@ INDI
-1 NAME Hannah Ryerson
+1 NAME Hannah /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 11 FEB 1837
@@ -68,7 +68,7 @@
 2 PLAC Huron County, Ohio
 1 FAMS @F6@
 0 @I6@ INDI
-1 NAME Elizabeth Ryerson
+1 NAME Elizabeth /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 19 FEB 1848
@@ -76,7 +76,7 @@
 2 DATE 12 JUN 1853
 1 FAMC @F5@
 0 @I7@ INDI
-1 NAME Price Venostran Ryerson
+1 NAME Price Venostran /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE 6 NOV 1851
@@ -86,7 +86,7 @@
 2 PLAC Butler County, Ohio
 1 FAMC @F5@
 0 @I8@ INDI
-1 NAME Edsall F. Ryerson
+1 NAME Edsall F. /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE 12 AUG 1853
@@ -96,7 +96,9 @@
 2 PLAC Volusia County, Florida
 1 FAMC @F5@
 0 @I9@ INDI
-1 NAME Esther (Ryerson) Roe
+1 NAME Esther /Ryerson/
+1 NAME Esther /Roe/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE 11 JAN 1856
@@ -104,14 +106,14 @@
 2 DATE 24 AUG 1944
 1 FAMC @F5@
 0 @I10@ INDI
-1 NAME George Ryerson
+1 NAME George /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE ABT 1858
 2 PLAC Ohio
 1 FAMC @F5@
 0 @I11@ INDI
-1 NAME Dora Ryerson
+1 NAME Dora /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE ABT 1861
@@ -120,28 +122,28 @@
 2 DATE 26 MAR 1940
 1 FAMC @F5@
 0 @I12@ INDI
-1 NAME Delano Ryerson
+1 NAME Delano /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE ABT 1869
 2 PLAC Ohio
 1 FAMC @F6@
 0 @I13@ INDI
-1 NAME Grace Ryerson
+1 NAME Grace /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE ABT 1870
 2 PLAC Ohio
 1 FAMC @F6@
 0 @I14@ INDI
-1 NAME Mabel Ryerson
+1 NAME Mabel /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE ABT 1873
 2 PLAC Ohio
 1 FAMC @F6@
 0 @I15@ INDI
-1 NAME Susan Agnes Ryerson
+1 NAME Susan Agnes /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 28 AUG 1880
@@ -149,19 +151,19 @@
 2 DATE 20 JUN 1937
 1 FAMC @F6@
 0 @I16@ INDI
-1 NAME Carl Mittelstaedt
+1 NAME Carl /Mittelstaedt/
 1 SEX M
 1 NOTE Named as Rosa’s father in her Kolmar baptism record
 1 NOTE Corroborated by the Poznań Project index of her 1879 Schneidemühl marriage
 1 FAMS @F8@
 0 @I17@ INDI
-1 NAME Hanna Dorothea Weidener
+1 NAME Hanna Dorothea /Weidener/
 1 SEX F
 1 NOTE Named as Rosa’s mother in her Kolmar baptism record
 1 NOTE Corroborated by the Poznań Project index of her 1879 Schneidemühl marriage, which spells the name Weidner
 1 FAMS @F8@
 0 @I18@ INDI
-1 NAME Gustav Edward Boeck
+1 NAME Gustav Edward /Boeck/
 1 SEX M
 1 BIRT
 2 DATE 17 SEP 1853
@@ -177,7 +179,7 @@
 1 FAMC @F7@
 1 FAMS @F10@
 0 @I19@ INDI
-1 NAME Rosa Mittelstaedt
+1 NAME Rosa /Mittelstaedt/
 1 SEX F
 1 BIRT
 2 DATE 21 MAR 1843
@@ -192,7 +194,7 @@
 1 FAMC @F8@
 1 FAMS @F10@
 0 @I20@ INDI
-1 NAME Freeman Place Mitchell
+1 NAME Freeman Place /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE 5 NOV 1866
@@ -203,7 +205,7 @@
 1 FAMC @F9@
 1 FAMS @F11@
 0 @I21@ INDI
-1 NAME Catherine Ryerson
+1 NAME Catherine /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 25 AUG 1865
@@ -214,7 +216,7 @@
 1 FAMC @F5@
 1 FAMS @F11@
 0 @I22@ INDI
-1 NAME Charles Robert Beck
+1 NAME Charles Robert /Beck/
 1 SEX M
 1 BIRT
 2 DATE 5 MAY 1886
@@ -225,7 +227,7 @@
 1 FAMC @F10@
 1 FAMS @F28@
 0 @I23@ INDI
-1 NAME Cornelia Joy Mitchell
+1 NAME Cornelia Joy /Mitchell/
 1 SEX F
 1 BIRT
 2 DATE 27 JAN 1900
@@ -236,7 +238,7 @@
 1 FAMC @F11@
 1 FAMS @F28@
 0 @I24@ INDI
-1 NAME William D. McClain
+1 NAME William D. /McClain/
 1 SEX M
 1 BIRT
 2 DATE DEC 1811
@@ -249,7 +251,7 @@
 1 NOTE His parents are not entered — the claim naming them is unsourced
 1 FAMS @F14@
 0 @I25@ INDI
-1 NAME Martha Ann Strickland
+1 NAME Martha Ann /Strickland/
 1 SEX F
 1 BIRT
 2 DATE 6 AUG 1815
@@ -260,7 +262,7 @@
 1 NOTE Hendricks County, Indiana marriage record, August 31, 1836
 1 FAMS @F14@
 0 @I26@ INDI
-1 NAME Edgar Brown
+1 NAME Edgar /Brown/
 1 SEX M
 1 BIRT
 2 DATE 10 APR 1847
@@ -272,7 +274,7 @@
 1 FAMC @F12@
 1 FAMS @F16@
 0 @I27@ INDI
-1 NAME Laura Ann Brown
+1 NAME Laura Ann /Brown/
 1 SEX F
 1 BIRT
 2 DATE 1 AUG 1853
@@ -283,7 +285,7 @@
 1 FAMC @F13@
 1 FAMS @F16@
 0 @I28@ INDI
-1 NAME Henry Bascomb McClain
+1 NAME Henry Bascomb /McClain/
 1 SEX M
 1 BIRT
 2 DATE 2 SEP 1851
@@ -294,7 +296,9 @@
 1 FAMC @F14@
 1 FAMS @F24@
 0 @I29@ INDI
-1 NAME Mary Florence (Lambert) McClain
+1 NAME Mary Florence /Lambert/
+1 NAME Mary Florence /McClain/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE 3 MAR 1857
@@ -307,7 +311,7 @@
 1 FAMC @F15@
 1 FAMS @F24@
 0 @I30@ INDI
-1 NAME John W. Brown Sr.
+1 NAME John W. /Brown/ Sr.
 1 SEX M
 1 BIRT
 2 DATE ABT 1882
@@ -318,7 +322,7 @@
 1 FAMC @F16@
 1 FAMS @F26@
 0 @I31@ INDI
-1 NAME Maude Calhoon Givens
+1 NAME Maude Calhoon /Givens/
 1 SEX F
 1 BIRT
 2 DATE 4 MAY 1881
@@ -332,16 +336,16 @@
 1 FAMC @F17@
 1 FAMS @F26@
 0 @I32@ INDI
-1 NAME Susanna Graves
+1 NAME Susanna /Graves/
 1 SEX F
 1 NOTE Her parents were not found in the December 2026 research
 1 FAMS @F19@
 0 @I33@ INDI
-1 NAME Jesse Allen
+1 NAME Jesse /Allen/
 1 SEX M
 1 FAMS @F20@
 0 @I34@ INDI
-1 NAME Sabrina Splawn
+1 NAME Sabrina /Splawn/
 1 SEX F
 1 NOTE Her mother is disputed in the sources, so no mother is entered
 1 NOTE She married second, Richard Wooderson, June 7, 1841, in Daviess County, Missouri
@@ -349,7 +353,7 @@
 1 FAMS @F20@
 1 FAMS @F94@
 0 @I35@ INDI
-1 NAME Merritt Givens
+1 NAME Merritt /Givens/
 1 SEX M
 1 DEAT
 2 DATE 8 JUN 1864
@@ -363,7 +367,7 @@
 1 FAMC @F19@
 1 FAMS @F22@
 0 @I36@ INDI
-1 NAME Nancy Allen
+1 NAME Nancy /Allen/
 1 SEX F
 1 DEAT
 2 DATE 25 FEB 1905
@@ -372,11 +376,11 @@
 1 FAMC @F20@
 1 FAMS @F22@
 0 @I37@ INDI
-1 NAME John Roseberry
+1 NAME John /Roseberry/
 1 SEX M
 1 FAMS @F23@
 0 @I38@ INDI
-1 NAME Rebecca Calhoon
+1 NAME Rebecca /Calhoon/
 1 SEX F
 1 BIRT
 2 DATE 10 JUN 1834
@@ -389,7 +393,7 @@
 1 FAMC @F21@
 1 FAMS @F23@
 0 @I39@ INDI
-1 NAME Isaac Givens
+1 NAME Isaac /Givens/
 1 SEX M
 1 BIRT
 2 DATE 7 NOV 1847
@@ -403,7 +407,7 @@
 1 FAMS @F17@
 1 FAMC @F22@
 0 @I40@ INDI
-1 NAME Katie Estella Roseberry
+1 NAME Katie Estella /Roseberry/
 1 SEX F
 1 BIRT
 2 DATE 8 MAY 1865
@@ -416,7 +420,7 @@
 1 FAMS @F17@
 1 FAMC @F23@
 0 @I41@ INDI
-1 NAME Charles William McClain
+1 NAME Charles William /McClain/
 1 SEX M
 1 BIRT
 2 DATE 22 AUG 1882
@@ -427,7 +431,7 @@
 1 FAMC @F24@
 1 FAMS @F27@
 0 @I42@ INDI
-1 NAME Eva Leana Stephens
+1 NAME Eva Leana /Stephens/
 1 SEX F
 1 BIRT
 2 DATE 18 SEP 1885
@@ -438,7 +442,7 @@
 1 FAMC @F25@
 1 FAMS @F27@
 0 @I43@ INDI
-1 NAME John Edgar Brown
+1 NAME John Edgar /Brown/
 1 SEX M
 1 BIRT
 2 DATE 16 JAN 1912
@@ -449,7 +453,7 @@
 1 FAMC @F26@
 1 FAMS @F29@
 0 @I44@ INDI
-1 NAME Ruby Iva McClain
+1 NAME Ruby Iva /McClain/
 1 SEX F
 1 BIRT
 2 DATE 18 JAN 1915
@@ -463,7 +467,7 @@
 1 FAMC @F27@
 1 FAMS @F29@
 0 @I45@ INDI
-1 NAME Phillip Mitchell Beck
+1 NAME Phillip Mitchell /Beck/
 1 SEX M
 1 BIRT
 2 DATE 24 FEB 1931
@@ -474,28 +478,28 @@
 1 FAMC @F28@
 1 FAMS @F30@
 0 @I46@ INDI
-1 NAME Helen Beck
+1 NAME Helen /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1936
 1 FAMC @F29@
 1 FAMS @F30@
 0 @I47@ INDI
-1 NAME James Mitchell Beck
+1 NAME James Mitchell /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1959
 1 FAMC @F30@
 1 FAMS @F32@
 0 @I48@ INDI
-1 NAME Donald Robert Beck
+1 NAME Donald Robert /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1961
 1 FAMC @F30@
 1 FAMS @F33@
 0 @I49@ INDI
-1 NAME Timothy John Beck
+1 NAME Timothy John /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1965
@@ -503,19 +507,19 @@
 1 FAMS @F34@
 1 FAMS @F95@
 0 @I50@ INDI
-1 NAME Deborah Jean Andrews
+1 NAME Deborah Jean /Andrews/
 1 SEX F
 1 BIRT
 2 DATE 1959
 1 FAMS @F32@
 0 @I51@ INDI
-1 NAME Susan Allison Bierman
+1 NAME Susan Allison /Bierman/
 1 SEX F
 1 BIRT
 2 DATE 1962
 1 FAMS @F33@
 0 @I52@ INDI
-1 NAME Kymberley Marie Cochran
+1 NAME Kymberley Marie /Cochran/
 1 SEX F
 1 BIRT
 2 DATE 1965
@@ -527,77 +531,77 @@
 1 SEX F
 1 FAMS @F95@
 0 @I54@ INDI
-1 NAME Patricia Helena Beck
+1 NAME Patricia Helena /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1987
 1 FAMC @F32@
 1 FAMS @F37@
 0 @I55@ INDI
-1 NAME Sara Joy Beck
+1 NAME Sara Joy /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1986
 1 FAMC @F33@
 0 @I56@ INDI
-1 NAME Weston Daniel Beck
+1 NAME Weston Daniel /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1990
 1 FAMC @F33@
 0 @I57@ INDI
-1 NAME Ashton Oneill Beck
+1 NAME Ashton Oneill /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1988
 1 FAMC @F34@
 1 FAMS @F38@
 0 @I58@ INDI
-1 NAME Trevor John Beck
+1 NAME Trevor John /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1990
 1 FAMC @F34@
 1 FAMS @F36@
 0 @I59@ INDI
-1 NAME Zachary Taylor Beck
+1 NAME Zachary Taylor /Beck/
 1 SEX M
 1 BIRT
 2 DATE 1992
 1 FAMC @F34@
 0 @I60@ INDI
-1 NAME Sara Raquel Beck
+1 NAME Sara Raquel /Beck/
 1 SEX F
 1 BIRT
 2 DATE 1990
 1 FAMC @F35@
 1 FAMS @F36@
 0 @I61@ INDI
-1 NAME Apollo Wolf Beck
+1 NAME Apollo Wolf /Beck/
 1 SEX M
 1 BIRT
 2 DATE 2020
 1 FAMC @F36@
 0 @I62@ INDI
-1 NAME Rocco Quirino Beck
+1 NAME Rocco Quirino /Beck/
 1 SEX M
 1 BIRT
 2 DATE 2023
 1 FAMC @F36@
 0 @I63@ INDI
-1 NAME Ezra Beck
+1 NAME Ezra /Beck/
 1 SEX M
 1 FAMC @F37@
 0 @I64@ INDI
-1 NAME Isen Beck
+1 NAME Isen /Beck/
 1 SEX M
 1 FAMC @F38@
 0 @I65@ INDI
-1 NAME Rosalyn Beck
+1 NAME Rosalyn /Beck/
 1 SEX F
 1 FAMC @F38@
 0 @I66@ INDI
-1 NAME John Alexander Cochran
+1 NAME John Alexander /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 15 DEC 1828
@@ -610,7 +614,7 @@
 1 FAMC @F39@
 1 FAMS @F41@
 0 @I67@ INDI
-1 NAME Ruth Cooley
+1 NAME Ruth /Cooley/
 1 SEX F
 1 BIRT
 2 DATE 1835
@@ -621,7 +625,7 @@
 1 FAMC @F40@
 1 FAMS @F41@
 0 @I68@ INDI
-1 NAME William Wesley Cochran
+1 NAME William Wesley /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 21 FEB 1859
@@ -638,7 +642,7 @@
 1 FAMC @F41@
 1 FAMS @F73@
 0 @I69@ INDI
-1 NAME John Daughdrill Sr.
+1 NAME John /Daughdrill/ Sr.
 1 SEX M
 1 BIRT
 2 DATE BET 1779 AND 1782
@@ -653,14 +657,14 @@
 1 FAMC @F42@
 1 FAMS @F43@
 0 @I70@ INDI
-1 NAME Winnie Harrell
+1 NAME Winnie /Harrell/
 1 SEX F
 1 BIRT
 2 DATE 1790
 2 PLAC South Carolina
 1 FAMS @F43@
 0 @I71@ INDI
-1 NAME John Daughdrill
+1 NAME John /Daughdrill/
 1 SEX M
 1 BIRT
 2 DATE 2 APR 1817
@@ -674,7 +678,7 @@
 1 FAMC @F43@
 1 FAMS @F46@
 0 @I72@ INDI
-1 NAME Sarah Breland
+1 NAME Sarah /Breland/
 1 SEX F
 1 BIRT
 2 DATE 30 JAN 1819
@@ -686,7 +690,7 @@
 1 FAMC @F44@
 1 FAMS @F46@
 0 @I73@ INDI
-1 NAME Christopher Columbus Brewer
+1 NAME Christopher Columbus /Brewer/
 1 SEX M
 1 BIRT
 2 DATE 5 JUN 1837
@@ -700,7 +704,9 @@
 1 FAMC @F45@
 1 FAMS @F80@
 0 @I74@ INDI
-1 NAME Minerva Angeline (Daughdrill) Brewer
+1 NAME Minerva Angeline /Daughdrill/
+1 NAME Minerva Angeline /Brewer/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE 8 JUL 1848
@@ -710,13 +716,13 @@
 1 FAMC @F46@
 1 FAMS @F80@
 0 @I75@ INDI
-1 NAME James Givens
+1 NAME James /Givens/
 1 SEX M
 1 NOTE Merritt Givens's father — rated probable: three converging compiled lines (Dale Givens; Givens Family Association)
 1 NOTE A Fleming County candidate, Alexander Givens, stays possible only and is not entered
 1 FAMS @F19@
 0 @I76@ INDI
-1 NAME Isaac Splawn
+1 NAME Isaac /Splawn/
 1 SEX M
 1 BIRT
 2 DATE 1779
@@ -726,7 +732,7 @@
 1 NOTE His own parents stay possible only and are not entered
 1 FAMS @F18@
 0 @I77@ INDI
-1 NAME Samuel Calhoun of East Pennsboro
+1 NAME Samuel /Calhoun/
 1 SEX M
 1 BIRT
 2 DATE 10 FEB 1721
@@ -735,13 +741,14 @@
 2 DATE DEC 1773
 2 PLAC East Pennsboro, Pennsylvania
 2 NOTE As recorded on the site: December 1773, in East Pennsboro, Pennsylvania (the 2nd or the 3rd)
+1 NOTE Shown on the site as: Samuel Calhoun of East Pennsboro
 1 NOTE Compiled genealogies (WikiTree; the Calhoun line at westerly-journeys.com)
 1 NOTE Married Mary Clendennin about 1745
 1 NOTE Rated probable; original record not seen
 1 NOTE A compiled tree makes him a son of Hugh Calhoun and Agnes McCleary (possible only)
 1 FAMS @F47@
 0 @I78@ INDI
-1 NAME Mary Clendennin
+1 NAME Mary /Clendennin/
 1 SEX F
 1 BIRT
 2 DATE 1724
@@ -751,7 +758,7 @@
 1 NOTE Rated probable; original record not seen
 1 FAMS @F47@
 0 @I79@ INDI
-1 NAME Samuel Calhoon Sr.
+1 NAME Samuel /Calhoon/ Sr.
 1 SEX M
 1 BIRT
 2 DATE JUL 1755
@@ -767,7 +774,7 @@
 1 FAMC @F47@
 1 FAMS @F48@
 0 @I80@ INDI
-1 NAME Agnes (Nancy) Thompson
+1 NAME Agnes (Nancy) /Thompson/
 1 SEX F
 1 BIRT
 2 DATE 19 FEB 1752
@@ -777,7 +784,7 @@
 1 NOTE Rated probable
 1 FAMS @F48@
 0 @I81@ INDI
-1 NAME Samuel Calhoon Jr.
+1 NAME Samuel /Calhoon/ Jr.
 1 SEX M
 1 BIRT
 2 DATE 1791
@@ -788,7 +795,7 @@
 1 FAMS @F21@
 1 FAMC @F48@
 0 @I82@ INDI
-1 NAME Margaret Burk
+1 NAME Margaret /Burk/
 1 SEX F
 1 BIRT
 2 DATE ABT 1800
@@ -797,12 +804,12 @@
 1 NOTE Rated probable
 1 FAMS @F21@
 0 @I83@ INDI
-1 NAME Richard Wooderson
+1 NAME Richard /Wooderson/
 1 SEX M
 1 NOTE Marriage to Sabrina (Splawn) Allen, June 7, 1841, Daviess County, Missouri — the record itself is confirmed
 1 FAMS @F94@
 0 @I84@ INDI
-1 NAME Joseph Stephens
+1 NAME Joseph /Stephens/
 1 SEX M
 1 BIRT
 2 DATE 26 JUL 1839
@@ -813,7 +820,7 @@
 1 FAMS @F25@
 1 FAMC @F49@
 0 @I85@ INDI
-1 NAME Sarah Jane Beaty
+1 NAME Sarah Jane /Beaty/
 1 SEX F
 1 BIRT
 2 DATE 1850
@@ -824,7 +831,7 @@
 1 NOTE Caution: if any of their children were born before May 1876, this identification must be revisited
 1 FAMS @F25@
 0 @I86@ INDI
-1 NAME James Stephens
+1 NAME James /Stephens/
 1 SEX M
 1 BIRT
 2 DATE ABT 1801
@@ -834,14 +841,14 @@
 2 PLAC Astoria, Illinois
 1 FAMS @F49@
 0 @I87@ INDI
-1 NAME Margaret Stephens
+1 NAME Margaret /Stephens/
 1 SEX F
 1 BIRT
 2 DATE ABT 1811
 2 PLAC Kentucky
 1 FAMS @F49@
 0 @I88@ INDI
-1 NAME Simon Brown
+1 NAME Simon /Brown/
 1 SEX M
 1 BIRT
 2 DATE 1783
@@ -853,7 +860,7 @@
 1 NOTE Rated probable
 1 FAMS @F50@
 0 @I89@ INDI
-1 NAME Martha Williams
+1 NAME Martha /Williams/
 1 SEX F
 1 BIRT
 2 DATE 1785
@@ -864,7 +871,7 @@
 1 NOTE Rated probable
 1 FAMS @F50@
 0 @I90@ INDI
-1 NAME William Williams Brown
+1 NAME William Williams /Brown/
 1 SEX M
 1 BIRT
 2 DATE 1823
@@ -876,7 +883,7 @@
 1 FAMS @F12@
 1 FAMC @F50@
 0 @I91@ INDI
-1 NAME Elisa Prosser
+1 NAME Elisa /Prosser/
 1 SEX F
 1 BIRT
 2 DATE 1828
@@ -886,15 +893,16 @@
 1 NOTE Some citations once attached to her — an 1848 New York arrival and London records — probably belong to a different woman
 1 FAMS @F12@
 0 @I92@ INDI
-1 NAME Johannes Franck of “Illem”
+1 NAME Johannes /Franck/
 1 SEX M
 1 NOTE Summary: Named in 1715
+1 NOTE Shown on the site as: Johannes Franck of “Illem”
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 206, p. 403) — named as father, “Gemeinsmann” (householder) at “Illem oder Illheim”, Schwarzburg territory, in his son Johannes’s marriage
 2 CONC , March 5, 1715
 1 NOTE The village has not been identified; it lies in the Schwarzburg lands of Thuringia
 1 FAMS @F52@
 0 @I93@ INDI
-1 NAME Andreas Geiß
+1 NAME Andreas /Geiß/
 1 SEX M
 1 BIRT
 2 DATE ABT 1663
@@ -907,18 +915,19 @@
 1 NOTE An Andreas Geiß, master carpenter of Dreisen, married Katharina Werner in January 1712 (Bild 84, p. 160). Whether he is this man, marrying again, or a younger namesake is not settled
 1 FAMS @F51@
 0 @I94@ INDI
-1 NAME Johann Daniel Geiß
+1 NAME Johann Daniel /Geiß/
 1 SEX M
 1 NOTE Summary: Married 1726
 1 NOTE Göllheim register, transcript copy (Archion 46641, Bild 91, p. 174) — married Anna Katharina Keller, July 16, 1726, as son of the late Andreas Geiß of Dreisen
 1 NOTE Rated probable as Anna Margaretha’s brother: same village, same father’s name, and a daughter of Daniel Geiß was godmother to Valentin Franc in 1754
 1 FAMC @F51@
 0 @I95@ INDI
-1 NAME Johannes Franck, carpenter
+1 NAME Johannes /Franck/
 1 SEX M
 1 DEAT
 2 DATE BET FEB 1728 AND MAR 1732
 1 NOTE Summary: Died by March 1732
+1 NOTE Shown on the site as: Johannes Franck, carpenter
 1 NOTE Göllheim church book, original register (Archion 46638) — master carpenter and householder at Dreisen
 1 NOTE Married (1) Engel Richter, March 5, 1715 (Bild 206, p. 403); she was buried in April 1721
 1 NOTE Married (2) Anna Margaretha Geiß, May 12, 1722 (Bild 209, p. 408)
@@ -926,7 +935,7 @@
 1 FAMC @F52@
 1 FAMS @F55@
 0 @I96@ INDI
-1 NAME Anna Margaretha Geiß
+1 NAME Anna Margaretha /Geiß/
 1 SEX F
 1 NOTE Summary: Married 1722
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 209, p. 408) — daughter of the late Andreas Geiß of Dreisen, married May 12, 1722
@@ -936,7 +945,7 @@
 1 FAMC @F51@
 1 FAMS @F55@
 0 @I97@ INDI
-1 NAME Johann Jacob Wagner
+1 NAME Johann Jacob /Wagner/
 1 SEX M
 1 DEAT
 2 DATE BEF OCT 1717
@@ -944,14 +953,14 @@
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — named as the late father of Johann Friedrich at his marriage, October 1717; of Rodenbach
 1 FAMS @F53@
 0 @I98@ INDI
-1 NAME Johann Valentin Beyer
+1 NAME Johann Valentin /Beyer/
 1 SEX M
 1 NOTE Summary: Named 1698 to 1717
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — member of the village court at Ebertsheim, named as father of the bride, October 1717
 1 NOTE Church censor at Ebertsheim in 1698, and court member too by 1700 (Bild 8 and 9), with a wife Elisabetha
 1 FAMS @F54@
 0 @I99@ INDI
-1 NAME Elisabetha Beyer
+1 NAME Elisabetha /Beyer/
 1 SEX F
 1 NOTE Summary: Named in 1698 and 1700
 1 NOTE Ebertsheim church book (Archion 53634) — named as Valentin Beyer’s wife at the baptisms of Maria Margretha, September 1698 (Bild 8), and Johannes Fridericus, December 12, 1700 (Bild 9)
@@ -959,7 +968,7 @@
 1 NOTE Her maiden name is not given
 1 FAMS @F54@
 0 @I100@ INDI
-1 NAME Johann Friedrich Wagner
+1 NAME Johann Friedrich /Wagner/
 1 SEX M
 1 NOTE Summary: Married 1717
 1 NOTE Ebertsheim church book (Archion 53634) — householder at Ebertsheim; married Anna Catharina Beyer in October 1717 (Bild 34)
@@ -967,7 +976,7 @@
 1 FAMC @F53@
 1 FAMS @F56@
 0 @I101@ INDI
-1 NAME Anna Catharina Beyer
+1 NAME Anna Catharina /Beyer/
 1 SEX F
 1 NOTE Summary: Married 1717
 1 NOTE Ebertsheim church book (Archion 53634, Bild 34) — married October 1717
@@ -975,7 +984,7 @@
 1 FAMC @F54@
 1 FAMS @F56@
 0 @I102@ INDI
-1 NAME Johannes Franck
+1 NAME Johannes /Franck/
 1 SEX M
 1 BIRT
 2 DATE 15 JUL 1725
@@ -991,7 +1000,7 @@
 1 FAMC @F55@
 1 FAMS @F57@
 0 @I103@ INDI
-1 NAME Anna Magdalena Wagner
+1 NAME Anna Magdalena /Wagner/
 1 SEX F
 1 BIRT
 2 DATE 9 NOV 1726
@@ -1004,7 +1013,7 @@
 1 FAMC @F56@
 1 FAMS @F57@
 0 @I104@ INDI
-1 NAME Johann Conrad Franck
+1 NAME Johann Conrad /Franck/
 1 SEX M
 1 NOTE Summary: Baptized July 21, 1759
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 136, p. 263) — baptized July 21, 1759, son of Johannes Franck of Dreisen; the later transcript copy puts it in August, and the original i
@@ -1012,7 +1021,7 @@
 1 NOTE Mother not named in the entry, but Johannes was then married to Anna Magdalena Wagner
 1 FAMC @F57@
 0 @I105@ INDI
-1 NAME Johann Theobald Brua
+1 NAME Johann Theobald /Brua/
 1 SEX M
 1 BIRT
 2 DATE 1698
@@ -1023,7 +1032,7 @@
 1 NOTE They disagree on his wife — Anna Margaretha Schmidt or Rhein
 1 FAMS @F59@
 0 @I106@ INDI
-1 NAME Johan Valentin Franc
+1 NAME Johan Valentin /Franc/
 1 SEX M
 1 BIRT
 2 DATE MAY 1754
@@ -1040,14 +1049,14 @@
 1 FAMC @F57@
 1 FAMS @F60@
 0 @I107@ INDI
-1 NAME Anna Maria Franck
+1 NAME Anna Maria /Franck/
 1 SEX F
 1 NOTE Summary: Baptized August 9, 1762
 1 NOTE Göllheim church book, original register (Archion 46638, Bild 140, p. 271) — baptized August 9, 1762, daughter of Johannes Franck of Dreisen
 1 NOTE Mother not named in the entry, but Johannes was then married to Anna Magdalena Wagner
 1 FAMC @F57@
 0 @I108@ INDI
-1 NAME Catherine Brua
+1 NAME Catherine /Brua/
 1 SEX F
 1 BIRT
 2 DATE EST 21 OCT 1756
@@ -1061,7 +1070,7 @@
 1 FAMC @F58@
 1 FAMS @F60@
 0 @I109@ INDI
-1 NAME Hans Jacob Brua
+1 NAME Hans Jacob /Brua/
 1 SEX M
 1 BIRT
 2 DATE 26 JUL 1722
@@ -1075,7 +1084,7 @@
 1 FAMS @F58@
 1 FAMC @F59@
 0 @I110@ INDI
-1 NAME Jenny Ferree
+1 NAME Jenny /Ferree/
 1 SEX F
 1 NOTE Summary: Married 1746
 1 NOTE Married Jacob Brua June 24, 1746 (The Brouwer Genealogy Database)
@@ -1083,18 +1092,18 @@
 2 CONC n her birth year (1726 to 1733), and her parents are not settled
 1 FAMS @F58@
 0 @I111@ INDI
-1 NAME Catherine Frank
+1 NAME Catherine /Frank/
 1 SEX F
 1 NOTE Biographical Annals of Lancaster County, 1903
 1 FAMC @F60@
 1 FAMS @F96@
 0 @I112@ INDI
-1 NAME Henry Eshleman
+1 NAME Henry /Eshleman/
 1 SEX M
 1 NOTE Biographical Annals of Lancaster County, 1903
 1 FAMS @F96@
 0 @I113@ INDI
-1 NAME John Frank
+1 NAME John /Frank/
 1 SEX M
 1 BIRT
 2 DATE 21 MAY 1789
@@ -1106,7 +1115,7 @@
 1 FAMS @F61@
 1 FAMS @F97@
 0 @I114@ INDI
-1 NAME Margaret Meyer
+1 NAME Margaret /Meyer/
 1 SEX F
 1 BIRT
 2 DATE 1788
@@ -1117,12 +1126,12 @@
 1 NOTE Her parents were not found in the December 2026 research
 1 FAMS @F61@
 0 @I115@ INDI
-1 NAME Hannah Wilson
+1 NAME Hannah /Wilson/
 1 SEX F
 1 NOTE John Frank's second wife, married 1852, after Margaret Meyer's death
 1 FAMS @F97@
 0 @I116@ INDI
-1 NAME John W. Frank
+1 NAME John W. /Frank/
 1 SEX M
 1 BIRT
 2 DATE ABT 1826
@@ -1136,7 +1145,7 @@
 1 FAMS @F13@
 1 FAMC @F61@
 0 @I117@ INDI
-1 NAME Sarah Ann Metcalf
+1 NAME Sarah Ann /Metcalf/
 1 SEX F
 1 BIRT
 2 DATE 1834
@@ -1149,7 +1158,7 @@
 1 FAMS @F13@
 1 FAMC @F62@
 0 @I118@ INDI
-1 NAME James Mitchell Sr.
+1 NAME James /Mitchell/ Sr.
 1 SEX M
 1 BIRT
 2 DATE ABT 1745
@@ -1159,7 +1168,7 @@
 1 NOTE He is the top of the Mitchell line in v9; an older chain once carried above him was unsupported and partly a different Delaware family, and was removed
 1 FAMS @F63@
 0 @I119@ INDI
-1 NAME James Mitchell
+1 NAME James /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE 17 MAY 1773
@@ -1174,7 +1183,7 @@
 1 FAMC @F63@
 1 FAMS @F64@
 0 @I120@ INDI
-1 NAME Lorena Sutton
+1 NAME Lorena /Sutton/
 1 SEX F
 1 BIRT
 2 DATE 24 DEC 1779
@@ -1185,7 +1194,7 @@
 1 NOTE Her parents were not found
 1 FAMS @F64@
 0 @I121@ INDI
-1 NAME William Nutter Mitchell
+1 NAME William Nutter /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE 1 JAN 1799
@@ -1197,7 +1206,7 @@
 1 FAMS @F1@
 1 FAMC @F64@
 0 @I122@ INDI
-1 NAME Charissa Beach
+1 NAME Charissa /Beach/
 1 SEX F
 1 BIRT
 2 DATE 6 NOV 1812
@@ -1208,7 +1217,7 @@
 1 FAMS @F1@
 1 FAMC @F65@
 0 @I123@ INDI
-1 NAME Elias Beach
+1 NAME Elias /Beach/
 1 SEX M
 1 BIRT
 2 DATE 1782
@@ -1220,13 +1229,13 @@
 1 NOTE A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)
 1 FAMS @F65@
 0 @I124@ INDI
-1 NAME Amanda (Polly) Herrick
+1 NAME Amanda (Polly) /Herrick/
 1 SEX F
 1 NOTE Kept as Elias Beach's wife on the 1909 biography tradition
 1 NOTE Dates and a Massachusetts birthplace once shown for her belong to a different Amanda Herrick and were removed in v9 — her own identity was not found
 1 FAMS @F65@
 0 @I125@ INDI
-1 NAME Thomas Place
+1 NAME Thomas /Place/
 1 SEX M
 1 BIRT
 2 DATE 20 MAR 1793
@@ -1238,7 +1247,7 @@
 1 NOTE Long Island Surnames database
 1 FAMS @F2@
 0 @I126@ INDI
-1 NAME Mandora (Dora) Barker
+1 NAME Mandora (Dora) /Barker/
 1 SEX F
 1 BIRT
 2 DATE 26 APR 1812
@@ -1251,47 +1260,47 @@
 1 NOTE Her birthplace was corrected from Tarrytown, which appears in no source
 1 FAMS @F2@
 0 @I127@ INDI
-1 NAME Gertrude Mitchell
+1 NAME Gertrude /Mitchell/
 1 SEX F
 1 BIRT
 2 DATE ABT 1874
 2 PLAC Ohio
 1 FAMC @F9@
 0 @I128@ INDI
-1 NAME Grant Mitchell
+1 NAME Grant /Mitchell/
 1 SEX M
 1 DEAT
 2 DATE 6 SEP 1864
 1 NOTE Summary: Died September 6, 1864
 1 FAMC @F9@
 0 @I129@ INDI
-1 NAME Philip Mitchell
+1 NAME Philip /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE OCT 1896
 2 PLAC Ohio
 1 FAMC @F11@
 0 @I130@ INDI
-1 NAME Donald Mitchell
+1 NAME Donald /Mitchell/
 1 SEX M
 1 BIRT
 2 DATE JAN 1894
 2 PLAC Ohio
 1 FAMC @F11@
 0 @I131@ INDI
-1 NAME Joris Jansen de Rapalje
+1 NAME Joris Jansen /de Rapalje/
 1 SEX M
 1 NOTE Compiled genealogies — his marriage and daughter are given in the published Rapalje and Ryerson accounts
 1 NOTE Rated probable; no original record seen
 1 FAMS @F66@
 0 @I132@ INDI
-1 NAME Catalina Trico
+1 NAME Catalina /Trico/
 1 SEX F
 1 NOTE Compiled genealogies
 1 NOTE Rated probable; no original record seen
 1 FAMS @F66@
 0 @I133@ INDI
-1 NAME Marten Reyerszen
+1 NAME Marten /Reyerszen/
 1 SEX M
 1 BIRT
 2 DATE 23 NOV 1637
@@ -1302,7 +1311,7 @@
 1 NOTE Rated probable; original record not seen
 1 FAMS @F67@
 0 @I134@ INDI
-1 NAME Annetje Rapalje
+1 NAME Annetje /Rapalje/
 1 SEX F
 1 BIRT
 2 DATE 8 FEB 1646
@@ -1311,7 +1320,7 @@
 1 FAMC @F66@
 1 FAMS @F67@
 0 @I135@ INDI
-1 NAME Joris Martensen Ryerson
+1 NAME Joris Martensen /Ryerson/
 1 SEX M
 1 DEAT
 2 NOTE As recorded on the site: About 1749 or 1750
@@ -1322,7 +1331,7 @@
 1 FAMC @F67@
 1 FAMS @F68@
 0 @I136@ INDI
-1 NAME Anneken Schouten
+1 NAME Anneken /Schouten/
 1 SEX F
 1 NOTE Summary: Married 1691
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
@@ -1330,7 +1339,7 @@
 1 NOTE Rated probable; original record not seen
 1 FAMS @F68@
 0 @I137@ INDI
-1 NAME Johannis Ryerson
+1 NAME Johannis /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE JUL 1694
@@ -1346,14 +1355,14 @@
 1 FAMC @F68@
 1 FAMS @F69@
 0 @I138@ INDI
-1 NAME Geertje Hessels
+1 NAME Geertje /Hessels/
 1 SEX F
 1 NOTE Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files
 1 NOTE Named as a daughter of Hessel Pieterse and Lysbeth Claes Kuyper in a compiled tree (possible only)
 1 NOTE Her death year is disputed: 1738 in one account, before 1779 in another
 1 FAMS @F69@
 0 @I139@ INDI
-1 NAME Hassel Ryerson
+1 NAME Hassel /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE 1738
@@ -1369,7 +1378,7 @@
 1 FAMS @F70@
 1 FAMS @F72@
 0 @I140@ INDI
-1 NAME Theodocia Earl
+1 NAME Theodocia /Earl/
 1 SEX F
 1 DEAT
 2 DATE ABT 1786
@@ -1380,13 +1389,13 @@
 1 NOTE Her parents were not found
 1 FAMS @F70@
 0 @I141@ INDI
-1 NAME Catrina Van Veghter
+1 NAME Catrina /Van Veghter/
 1 SEX F
 1 NOTE Marriage license, November 20, 1787
 1 NOTE She was born Van Veghter and was a Van Allen widow — the license used her married name, “Catherine Van Alen,” which earlier trees mistook for her birth name
 1 FAMS @F72@
 0 @I142@ INDI
-1 NAME Peter Ryerson
+1 NAME Peter /Ryerson/
 1 SEX M
 1 BIRT
 2 DATE 20 MAR 1784
@@ -1399,7 +1408,7 @@
 1 FAMS @F3@
 1 FAMC @F70@
 0 @I143@ INDI
-1 NAME Elizabeth Farber
+1 NAME Elizabeth /Farber/
 1 SEX F
 1 BIRT
 2 DATE 20 DEC 1793
@@ -1412,7 +1421,7 @@
 1 FAMS @F3@
 1 FAMC @F71@
 0 @I144@ INDI
-1 NAME Paul Farber
+1 NAME Paul /Farber/
 1 SEX M
 1 DEAT
 2 DATE MAR 1848
@@ -1423,7 +1432,7 @@
 1 NOTE Find a Grave gives his birth as April 21, 1765, at Morristown, not confirmed
 1 FAMS @F71@
 0 @I145@ INDI
-1 NAME Elizabeth Rude
+1 NAME Elizabeth /Rude/
 1 SEX F
 1 BIRT
 2 DATE ABT 1761
@@ -1433,14 +1442,14 @@
 1 NOTE Rockaway Records: a sister of Caleb Rude, died in 1842 aged 81 — rated probable
 1 FAMS @F71@
 0 @I146@ INDI
-1 NAME Doocie (Dolly) Ryerson
+1 NAME Doocie (Dolly) /Ryerson/
 1 SEX F
 1 BIRT
 2 DATE 9 OCT 1789
 1 NOTE Totowa Reformed Dutch Church baptism register, November 1, 1789 — confirmed
 1 FAMC @F72@
 0 @I147@ INDI
-1 NAME David Edsall
+1 NAME David /Edsall/
 1 SEX M
 1 BIRT
 2 DATE 1786
@@ -1450,14 +1459,14 @@
 1 NOTE Sarah C. Edsall's father — rated probable (Beers, 1894; DAR material)
 1 FAMS @F4@
 0 @I148@ INDI
-1 NAME Walter Bocke
+1 NAME Walter /Bocke/
 1 SEX M
 1 BIRT
 2 DATE FEB 1885
 2 PLAC Ohio
 1 FAMC @F10@
 0 @I149@ INDI
-1 NAME Frieda Boeck
+1 NAME Frieda /Boeck/
 1 SEX F
 1 BIRT
 2 DATE MAR 1881
@@ -1465,7 +1474,7 @@
 1 NOTE Caution: her existence rests on the 1900 Richmond, Virginia census alone, which is itself probably a wrong-person merge — kept with that warning in v9
 1 FAMC @F10@
 0 @I150@ INDI
-1 NAME Catherine Rose Beck
+1 NAME Catherine Rose /Beck/
 1 SEX F
 1 BIRT
 2 DATE 15 JUN 1925
@@ -1474,7 +1483,7 @@
 2 DATE 26 JUL 1990
 1 FAMC @F28@
 0 @I151@ INDI
-1 NAME Freeman Gustav Beck
+1 NAME Freeman Gustav /Beck/
 1 SEX M
 1 BIRT
 2 DATE 13 APR 1927
@@ -1483,21 +1492,21 @@
 2 DATE 6 JUN 1991
 1 FAMC @F28@
 0 @I152@ INDI
-1 NAME Carl Brown
+1 NAME Carl /Brown/
 1 SEX M
 1 BIRT
 2 DATE ABT 1904
 2 PLAC Missouri
 1 FAMC @F26@
 0 @I153@ INDI
-1 NAME James Brown
+1 NAME James /Brown/
 1 SEX M
 1 BIRT
 2 DATE ABT 1911
 2 PLAC Missouri
 1 FAMC @F26@
 0 @I154@ INDI
-1 NAME Gladys Edna Brown
+1 NAME Gladys Edna /Brown/
 1 SEX F
 1 BIRT
 2 DATE 30 JUL 1917
@@ -1507,7 +1516,7 @@
 2 PLAC Sacramento, California
 1 FAMC @F26@
 0 @I155@ INDI
-1 NAME James Earl Brown
+1 NAME James Earl /Brown/
 1 SEX M
 1 BIRT
 2 DATE 14 MAR 1938
@@ -1516,21 +1525,21 @@
 2 DATE 22 NOV 1986
 1 FAMC @F29@
 0 @I156@ INDI
-1 NAME Bertha McClain
+1 NAME Bertha /McClain/
 1 SEX F
 1 BIRT
 2 DATE ABT 1906
 2 PLAC Arkansas
 1 FAMC @F27@
 0 @I157@ INDI
-1 NAME Noris McClain
+1 NAME Noris /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1909
 2 PLAC Arkansas
 1 FAMC @F27@
 0 @I158@ INDI
-1 NAME Otis M. McClain
+1 NAME Otis M. /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1912
@@ -1539,21 +1548,21 @@
 2 DATE 2003
 1 FAMC @F27@
 0 @I159@ INDI
-1 NAME Herbert McClain
+1 NAME Herbert /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1914
 2 PLAC Arkansas
 1 FAMC @F27@
 0 @I160@ INDI
-1 NAME Earl McClain
+1 NAME Earl /McClain/
 1 SEX M
 1 BIRT
 2 DATE ABT 1916
 2 PLAC Arkansas
 1 FAMC @F27@
 0 @I161@ INDI
-1 NAME Henry Charles Cochran
+1 NAME Henry Charles /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 1800
@@ -1566,7 +1575,7 @@
 1 NOTE His parents were not found
 1 FAMS @F39@
 0 @I162@ INDI
-1 NAME Mary Breland
+1 NAME Mary /Breland/
 1 SEX F
 1 BIRT
 2 DATE 1795
@@ -1576,7 +1585,9 @@
 2 PLAC Mississippi
 1 FAMS @F39@
 0 @I163@ INDI
-1 NAME Harriet (Cowart) Cochran
+1 NAME Harriet /Cowart/
+1 NAME Harriet /Cochran/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE 17 DEC 1860
@@ -1589,7 +1600,7 @@
 1 NOTE Find a Grave gives her full name as Harriet Octavia Cowart
 1 FAMS @F73@
 0 @I164@ INDI
-1 NAME Julian James Cochran
+1 NAME Julian James /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 20 JAN 1884
@@ -1601,7 +1612,7 @@
 1 FAMC @F73@
 1 FAMS @F74@
 0 @I165@ INDI
-1 NAME Lillian Ann Rouse
+1 NAME Lillian Ann /Rouse/
 1 SEX F
 1 BIRT
 2 DATE 30 AUG 1885
@@ -1612,7 +1623,7 @@
 1 NOTE A cemetery listing gives the death of Lillie A. Cochran as February 11, 1973
 1 FAMS @F74@
 0 @I166@ INDI
-1 NAME Aubrey Anderson Cochran
+1 NAME Aubrey Anderson /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 24 NOV 1911
@@ -1622,18 +1633,18 @@
 1 FAMC @F74@
 1 FAMS @F76@
 0 @I167@ INDI
-1 NAME P. D. Hardy
+1 NAME P. D. /Hardy/
 1 SEX M
 1 NOTE Named as Katherine’s father in her obituary (George County Times, September 13, 2012) — rated probable; her Social Security application (SS-5) is the record that would settle it
 1 FAMS @F75@
 0 @I168@ INDI
-1 NAME Cordelia Worsham
+1 NAME Cordelia /Worsham/
 1 SEX F
 1 NOTE Named as Katherine’s mother in her obituary (George County Times, September 13, 2012) — rated probable
 1 NOTE A different Cordelia Hardy of Arkansas is a different person — do not merge
 1 FAMS @F75@
 0 @I169@ INDI
-1 NAME Katherine Virginia Hardy
+1 NAME Katherine Virginia /Hardy/
 1 SEX F
 1 BIRT
 2 DATE 22 JUN 1916
@@ -1644,7 +1655,7 @@
 1 FAMC @F75@
 1 FAMS @F76@
 0 @I170@ INDI
-1 NAME Aubrey Ray Cochran
+1 NAME Aubrey Ray /Cochran/
 1 SEX M
 1 BIRT
 2 DATE 18 SEP 1942
@@ -1654,7 +1665,7 @@
 1 FAMS @F31@
 1 FAMC @F76@
 0 @I171@ INDI
-1 NAME Marsha Marie Brewer
+1 NAME Marsha Marie /Brewer/
 1 SEX F
 1 BIRT
 2 DATE 21 JAN 1945
@@ -1665,13 +1676,13 @@
 1 FAMS @F31@
 1 FAMC @F77@
 0 @I172@ INDI
-1 NAME Carla Rae Cochran
+1 NAME Carla Rae /Cochran/
 1 SEX F
 1 BIRT
 2 DATE 1968
 1 FAMC @F31@
 0 @I173@ INDI
-1 NAME John A. Cooley
+1 NAME John A. /Cooley/
 1 SEX M
 1 BIRT
 2 DATE ABT 1745
@@ -1683,12 +1694,12 @@
 1 NOTE An earlier John Cooley who died in 1767 in Halifax County, North Carolina stays possible only and is not entered
 1 FAMS @F78@
 0 @I174@ INDI
-1 NAME Rachel Cooley
+1 NAME Rachel /Cooley/
 1 SEX F
 1 NOTE Named in John A. Cooley's 1793 will
 1 FAMS @F78@
 0 @I175@ INDI
-1 NAME Kinchen Cooley Sr.
+1 NAME Kinchen /Cooley/ Sr.
 1 SEX M
 1 BIRT
 2 DATE ABT 1780
@@ -1703,7 +1714,7 @@
 1 FAMS @F40@
 1 FAMC @F78@
 0 @I176@ INDI
-1 NAME Lucy Drusilla Shepherd
+1 NAME Lucy Drusilla /Shepherd/
 1 SEX F
 1 BIRT
 2 DATE 4 JAN 1804
@@ -1712,7 +1723,7 @@
 2 PLAC Mississippi
 1 FAMS @F40@
 0 @I177@ INDI
-1 NAME Osborn Brewer
+1 NAME Osborn /Brewer/
 1 SEX M
 1 BIRT
 2 DATE ABT 1790
@@ -1721,7 +1732,9 @@
 1 NOTE His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative
 1 FAMS @F45@
 0 @I178@ INDI
-1 NAME Isabell (McInnis) Brewer
+1 NAME Isabell /McInnis/
+1 NAME Isabell /Brewer/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE ABT 1803
@@ -1732,7 +1745,7 @@
 1 FAMS @F45@
 1 FAMC @F79@
 0 @I179@ INDI
-1 NAME Daniel Webster Brewer
+1 NAME Daniel Webster /Brewer/
 1 SEX M
 1 BIRT
 2 DATE JAN 1824
@@ -1745,12 +1758,12 @@
 1 FAMC @F45@
 1 FAMS @F98@
 0 @I180@ INDI
-1 NAME Harriet Elizabeth Hillman
+1 NAME Harriet Elizabeth /Hillman/
 1 SEX F
 1 NOTE Married Daniel Webster Brewer on December 22, 1853, Rapides Parish, Louisiana
 1 FAMS @F98@
 0 @I181@ INDI
-1 NAME John R. Brewer
+1 NAME John R. /Brewer/
 1 SEX M
 1 BIRT
 2 DATE ABT 1882
@@ -1760,7 +1773,9 @@
 1 FAMC @F80@
 1 FAMS @F82@
 0 @I182@ INDI
-1 NAME Francis (Ball) Brewer
+1 NAME Francis /Ball/
+1 NAME Francis /Brewer/
+2 TYPE married
 1 SEX F
 1 BIRT
 2 DATE ABT 1884
@@ -1770,7 +1785,7 @@
 1 FAMC @F81@
 1 FAMS @F82@
 0 @I183@ INDI
-1 NAME Devin Oguynn Brewer
+1 NAME Devin Oguynn /Brewer/
 1 SEX M
 1 BIRT
 2 DATE 3 AUG 1915
@@ -1781,7 +1796,7 @@
 1 FAMS @F77@
 1 FAMC @F82@
 0 @I184@ INDI
-1 NAME Helen Marie Littlefield
+1 NAME Helen Marie /Littlefield/
 1 SEX F
 1 BIRT
 2 DATE 5 MAR 1916
@@ -1792,13 +1807,13 @@
 1 NOTE Her maiden name, Littlefield, comes from her children's California Birth Index entries — rated probable
 1 FAMS @F77@
 0 @I185@ INDI
-1 NAME Gary Brewer
+1 NAME Gary /Brewer/
 1 SEX M
 1 BIRT
 2 DATE 1942
 1 FAMC @F77@
 0 @I186@ INDI
-1 NAME Henry Augustus Ball
+1 NAME Henry Augustus /Ball/
 1 SEX M
 1 BIRT
 2 DATE 10 JAN 1821
@@ -1813,7 +1828,7 @@
 1 NOTE Rated probable
 1 FAMS @F83@
 0 @I187@ INDI
-1 NAME Martha Ann Lundy
+1 NAME Martha Ann /Lundy/
 1 SEX F
 1 BIRT
 2 DATE 16 JUL 1829
@@ -1824,7 +1839,7 @@
 1 NOTE A family query names Stephen Dale Lundy as her possible father (possible only)
 1 FAMS @F83@
 0 @I188@ INDI
-1 NAME William Daniel Ball
+1 NAME William Daniel /Ball/
 1 SEX M
 1 BIRT
 2 DATE 11 FEB 1860
@@ -1835,7 +1850,7 @@
 1 FAMS @F81@
 1 FAMC @F83@
 0 @I189@ INDI
-1 NAME Cynthia J. Nelson
+1 NAME Cynthia J. /Nelson/
 1 SEX F
 1 BIRT
 2 DATE 12 MAY 1866
@@ -1845,7 +1860,7 @@
 1 NOTE Her parents were not found
 1 FAMS @F81@
 0 @I190@ INDI
-1 NAME John McInnis
+1 NAME John /McInnis/
 1 SEX M
 1 BIRT
 2 DATE 1780
@@ -1857,7 +1872,7 @@
 2 CONC d trees give other death years too. Not settled
 1 FAMS @F79@
 0 @I191@ INDI
-1 NAME Mary Margaret McIntosh
+1 NAME Mary Margaret /McIntosh/
 1 SEX F
 1 BIRT
 2 DATE 2 FEB 1773
@@ -1868,7 +1883,7 @@
 1 NOTE Compiled trees name her parents as Sir James McIntosh and Ann Fraser; no record supports it, so they are not shown
 1 FAMS @F79@
 0 @I192@ INDI
-1 NAME James Dodrill
+1 NAME James /Dodrill/
 1 SEX M
 1 BIRT
 2 DATE ABT 1750
@@ -1880,13 +1895,13 @@
 1 NOTE A 1952 family history makes him John Daughdrill's older brother rather than his father; the DAR reading is followed here and the conflict kept
 1 FAMS @F42@
 0 @I193@ INDI
-1 NAME Elizabeth Harrell
+1 NAME Elizabeth /Harrell/
 1 SEX F
 1 NOTE DAR and SAR vetted lines
 1 NOTE Bertie County, North Carolina marriage, May 1, 1778
 1 FAMS @F42@
 0 @I194@ INDI
-1 NAME Absalom Breland Sr.
+1 NAME Absalom /Breland/ Sr.
 1 SEX M
 1 BIRT
 2 DATE BET 1750 AND 1760
@@ -1899,7 +1914,7 @@
 1 NOTE His own parents, given as Abraham Breland and Jemimah Hurley, are possible only
 1 FAMS @F84@
 0 @I195@ INDI
-1 NAME Alice Jane Franklin
+1 NAME Alice Jane /Franklin/
 1 SEX F
 1 BIRT
 2 DATE ABT 1764
@@ -1910,7 +1925,7 @@
 1 NOTE Rated probable; no original record seen
 1 FAMS @F84@
 0 @I196@ INDI
-1 NAME Absalom Breland Jr.
+1 NAME Absalom /Breland/ Jr.
 1 SEX M
 1 BIRT
 2 DATE 22 JAN 1790
@@ -1925,7 +1940,7 @@
 1 FAMS @F44@
 1 FAMC @F84@
 0 @I197@ INDI
-1 NAME Elizabeth Isabelle Smith
+1 NAME Elizabeth Isabelle /Smith/
 1 SEX F
 1 BIRT
 2 DATE 1 APR 1792
@@ -1935,39 +1950,39 @@
 1 NOTE Her death year here, 1902, would make her 110 and is probably an error; no record of it has been found
 1 FAMS @F44@
 0 @I198@ INDI
-1 NAME Sofia Duarte
+1 NAME Sofia /Duarte/
 1 SEX F
 1 BIRT
 2 DATE 1934
 1 FAMS @F85@
 0 @I199@ INDI
-1 NAME Jose Ramon Duarte
+1 NAME Jose Ramon /Duarte/
 1 SEX M
 1 BIRT
 2 DATE 1956
 1 FAMS @F35@
 1 FAMC @F85@
 0 @I200@ INDI
-1 NAME Silvia Aguiar
+1 NAME Silvia /Aguiar/
 1 SEX F
 1 BIRT
 2 DATE 1954
 1 FAMC @F85@
 0 @I201@ INDI
-1 NAME Karina Maya Duarte
+1 NAME Karina Maya /Duarte/
 1 SEX F
 1 BIRT
 2 DATE 1996
 1 FAMC @F35@
 0 @I202@ INDI
-1 NAME Martha Tovar
+1 NAME Martha /Tovar/
 1 SEX F
 1 BIRT
 2 DATE 1957
 1 FAMS @F35@
 1 FAMC @F86@
 0 @I203@ INDI
-1 NAME Raul Roy Tovar
+1 NAME Raul Roy /Tovar/
 1 SEX M
 1 BIRT
 2 DATE 11 JUN 1932
@@ -1980,14 +1995,14 @@
 1 FAMS @F86@
 1 FAMC @F87@
 0 @I204@ INDI
-1 NAME Mercedes Loredo
+1 NAME Mercedes /Loredo/
 1 SEX F
 1 BIRT
 2 DATE 1933
 1 FAMS @F86@
 1 FAMC @F88@
 0 @I205@ INDI
-1 NAME Guadalupe Tovar
+1 NAME Guadalupe /Tovar/
 1 SEX M
 1 BIRT
 2 DATE ABT 1906
@@ -2003,7 +2018,7 @@
 2 CONC ill has not been read
 1 FAMS @F87@
 0 @I206@ INDI
-1 NAME Louisa Tovar
+1 NAME Louisa /Tovar/
 1 SEX F
 1 BIRT
 2 DATE ABT 1913
@@ -2011,7 +2026,7 @@
 1 NOTE 1950 U.S. Census, Cameron County, Texas, ED 31-107, read from the image — sister of the head of household, Guadalupe Tovar, 37, never married, a housekeeper in a private home
 1 NOTE Her parents are not known; she and Guadalupe are linked as siblings with no parents entered
 0 @I207@ INDI
-1 NAME Nicolasa Jimenez Hernandez
+1 NAME Nicolasa /Jimenez Hernandez/
 1 SEX F
 1 BIRT
 2 DATE 13 MAR 1908
@@ -2026,17 +2041,17 @@
 1 FAMS @F87@
 1 FAMC @F89@
 0 @I208@ INDI
-1 NAME Pedro Jimenez
+1 NAME Pedro /Jimenez/
 1 SEX M
 1 NOTE CONFIRMED — named as father in Nicolasa's Matamoros baptism index record
 1 FAMS @F89@
 0 @I209@ INDI
-1 NAME Guadalupe Hernandez
+1 NAME Guadalupe /Hernandez/
 1 SEX F
 1 NOTE CONFIRMED — named as mother in Nicolasa's Matamoros baptism index record
 1 FAMS @F89@
 0 @I210@ INDI
-1 NAME Quirino Loredo
+1 NAME Quirino /Loredo/
 1 SEX M
 1 BIRT
 2 DATE ABT 1906
@@ -2045,7 +2060,7 @@
 1 FAMS @F88@
 1 FAMC @F90@
 0 @I211@ INDI
-1 NAME Macaria Soto
+1 NAME Macaria /Soto/
 1 SEX F
 1 BIRT
 2 DATE 20 MAR 1909
@@ -2059,7 +2074,7 @@
 1 FAMS @F88@
 1 FAMC @F91@
 0 @I212@ INDI
-1 NAME Fermin Soto
+1 NAME Fermin /Soto/
 1 SEX M
 1 BIRT
 2 DATE ABT 1875
@@ -2072,11 +2087,11 @@
 1 FAMS @F91@
 1 FAMC @F92@
 0 @I213@ INDI
-1 NAME Juana Hernandez
+1 NAME Juana /Hernandez/
 1 SEX F
 1 FAMS @F91@
 0 @I214@ INDI
-1 NAME Rafael Ebaristo Soto Castro
+1 NAME Rafael Ebaristo /Soto Castro/
 1 SEX M
 1 BIRT
 2 PLAC Dolores Hidalgo, Guanajuato, Mexico
@@ -2087,56 +2102,56 @@
 1 NOTE His two 1866 marriage dates (July 1 and July 19) are unresolved — plausibly the civil and religious ceremonies
 1 FAMS @F92@
 0 @I215@ INDI
-1 NAME Tiburcia Ponce
+1 NAME Tiburcia /Ponce/
 1 SEX F
 1 NOTE Married Rafael Soto on July 19, 1866, at San Diego de la Unión, Guanajuato — her name is written “Ponse” there
 1 NOTE Named as Fermín's mother in his 1875 baptism
 1 FAMS @F92@
 0 @I216@ INDI
-1 NAME Agustin Loredo
+1 NAME Agustin /Loredo/
 1 SEX M
 1 BIRT
 2 DATE ABT 1879
 1 FAMS @F90@
 0 @I217@ INDI
-1 NAME Gregoria Rodriguez
+1 NAME Gregoria /Rodriguez/
 1 SEX F
 1 BIRT
 2 DATE ABT 1884
 1 FAMS @F90@
 0 @I218@ INDI
-1 NAME Joshua Parker
+1 NAME Joshua /Parker/
 1 SEX M
 1 DEAT
 2 DATE ABT 2021
 1 NOTE Summary: Died about 2021
 1 FAMS @F93@
 0 @I219@ INDI
-1 NAME Ashlee Marie Parker
+1 NAME Ashlee Marie /Parker/
 1 SEX F
 1 BIRT
 2 DATE 1998
 1 FAMC @F93@
 0 @I220@ INDI
-1 NAME Caleb Jacob Parker
+1 NAME Caleb Jacob /Parker/
 1 SEX M
 1 BIRT
 2 DATE 2000
 1 FAMC @F93@
 0 @I221@ INDI
-1 NAME Henry Boeck
+1 NAME Henry /Boeck/
 1 SEX M
 1 NOTE Named as Gustav's father on Gustav's 1931 Ohio death certificate (the informant was Gustav's son Charles) — rated probable
 1 FAMS @F7@
 0 @I222@ INDI
-1 NAME Henrieta Schuskan
+1 NAME Henrieta /Schuskan/
 1 SEX F
 1 NOTE Named as Gustav's mother on Gustav's 1931 Ohio death certificate — her surname is a probable reading of a faint image
 1 NOTE The Poznań marriage index spells the name Schuckas — a close variant, kept on record
 1 NOTE A similar couple in other trees, Johann Heinrich Boeck and Henrieta Augusta Schukar, is kept separate until a record links them
 1 FAMS @F7@
 0 @I223@ INDI
-1 NAME Andrew M. Lambert
+1 NAME Andrew M. /Lambert/
 1 SEX M
 1 BIRT
 2 DATE 1838
@@ -2146,7 +2161,7 @@
 1 NOTE His marriage to Martha J. Clark was searched for in the Kansas county marriage records and not found
 1 FAMS @F15@
 0 @I224@ INDI
-1 NAME Martha J. Clark
+1 NAME Martha J. /Clark/
 1 SEX F
 1 BIRT
 2 DATE 1835
@@ -2155,7 +2170,7 @@
 1 NOTE A single compiled source (WikiTree) names her as Mary Florence's mother — rated probable
 1 FAMS @F15@
 0 @I225@ INDI
-1 NAME Benjamin Franklin Metcalf
+1 NAME Benjamin Franklin /Metcalf/
 1 SEX M
 1 BIRT
 2 DATE 28 NOV 1805
@@ -2170,7 +2185,7 @@
 1 NOTE One compiled tree names his parents as Elias Metcalf and Sarah Pickett (possible only)
 1 FAMS @F62@
 0 @I226@ INDI
-1 NAME Emily Hathaway
+1 NAME Emily /Hathaway/
 1 SEX F
 1 BIRT
 2 DATE 12 SEP 1812
@@ -2184,7 +2199,7 @@
 1 NOTE Married December 13, 1831, in Bracken County (published marriage index)
 1 FAMS @F62@
 0 @I227@ INDI
-1 NAME Sarah Catherine “Sally” Perry
+1 NAME Sarah Catherine “Sally” /Perry/
 1 SEX F
 1 BIRT
 2 DATE ABT 1794
@@ -2197,7 +2212,7 @@
 1 NOTE Rated probable as Sarah C. Edsall's mother
 1 FAMS @F4@
 0 @I228@ INDI
-1 NAME Manuel Loredo
+1 NAME Manuel /Loredo/
 1 SEX M
 1 BIRT
 2 DATE 1932
