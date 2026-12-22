@@ -131,3 +131,5 @@ These were shared by other Ancestry members. **They are not copied here.** Trevo
 - **Guadalupe Tovar, Harlingen directories:** listings from 1942 to 1956, wives Rosa and Maria. Not matched to ours.
 - **Two Emporia court items about an Edgar Brown** are saved in one tree. Nothing shows he is ours, so they are left out.
 - **Not reached:** Newspapers.com blocks this browser. Fold3 needs its own sign-in. Elias Beach's land records, Henry Clay Metcalfe and Henry Cochran were not searched.
+
+*Note, round 8: the pictures named here from birth, death, draft and pension records were taken out of `research/images/`, because Ancestry and FamilySearch copies may not be republished. Trevor has them.*
