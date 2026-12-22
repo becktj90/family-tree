@@ -115,3 +115,5 @@ At Trevor's request: `#tree` (and `#tree-ID`) is a pan and zoom tree with ancest
 Trevor identified and asked for two pictures from the family album: Phillip with one of his children, and Tim Beck with his motorcycle. The child is not named and no dates are claimed.
 
 Also added on Trevor's identification: an instant photograph of Aubrey Ray Cochran with Kymberley. The baby and the older woman are not named.
+
+Three more photographs of Phillip Beck from Trevor. The babies and the woman on the sofa are not named.
