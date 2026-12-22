@@ -51,5 +51,5 @@ The new `tools/crawl_routes.mjs` walks every person, family and historical-recor
 
 The existing `node tools/check_site.js index.html research/people.json` checker still reports **8 site cards without a matching entry in the research tree** (the same count previously flagged in PR #25). It reports 0 definite privacy issues, 0 date differences, 0 ambiguous names, 0 death-place differences and 0 missing-parent issues. It also flags 1 full date in a living person's sources for human review; **this is not automatically a privacy violation**.
 
-**Owner:** Claude/research, when available. Reconcile IDs and aliases against authoritative research records, preserve uncertain relationships, and avoid adding living-person information. Do not attempt to "fix" genealogy by dropping records merely to make the checker quiet. Evidence: https://github.com/becktj90/family-tree/actions/runs/51105005811 .
+**Owner:** Claude/research, when available. Tracking issue: https://github.com/becktj90/family-tree/issues/33 . Reconcile IDs and aliases against authoritative research records, preserve uncertain relationships, and avoid adding living-person information. Do not attempt to "fix" genealogy by dropping records merely to make the checker quiet. Evidence: https://github.com/becktj90/family-tree/actions/runs/51105005811 .
 
