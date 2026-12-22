@@ -512,12 +512,13 @@ document.addEventListener("click", function(e){
   if(a.getAttribute("href") === location.hash) route();
 });
 function route(){
-  var hash = decodeURIComponent(location.hash.slice(1)) || "start", page = OLD[hash] || hash, m, title = "", nav = "";
+  var hash = decodeURIComponent(location.hash.slice(1)) || "start", page = OLD[hash] || hash, m, inner = null, title = "", nav = "";
   if(current) places[currentHash] = scrollY;
   if((m = hash.match(/^person-(\w+)$/)) && PEOPLE[m[1]]){ page = "person"; title = PEOPLE[m[1]].name; nav = "people"; }
   else if((m = hash.match(/^(?:family|branch)-(\w+)$/)) && FAMILIES[m[1]]){ page = "family"; title = FAMILIES[m[1]].label + " family"; nav = "families"; }
   else if(/^record-/.test(hash) && $(hash)) page = "records";
   else if(/^film-\d+$/.test(hash) && $(hash)) page = "films";
+  else if($(hash) && $(hash).classList.contains("hist-card")){ inner = $(hash); page = inner.closest(".page").id; }
   var sec = $(page);
   if(!sec || !sec.classList.contains("page")){ page = "start"; sec = $("start"); }
   var first = current === null;
@@ -533,7 +534,7 @@ function route(){
   nav = nav || { people:"people", branches:"families", films:"films", records:"records", pictures:"pictures", timeline:"timeline" }[page] || (CHAPTERS.some(function(c){ return c.id === page; }) ? "story" : "");
   all("[data-nav]").forEach(function(a){ var on = a.getAttribute("data-nav") === nav; if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if(!viaLink && !first){ scrollTo(0, places[hash] || 0); }
-  else if(hash === "help" || (page === "films" || page === "records") && hash !== page) $(hash).scrollIntoView();
+  else if(inner || hash === "help" || (page === "films" || page === "records") && hash !== page) $(hash).scrollIntoView();
   else scrollTo(0, 0);
   /* on a phone the sheets are wider than the screen, so start each one at the names */
   if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(!b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
