@@ -13,6 +13,20 @@ const failures = [];
 const browser = await chromium.launch({ headless: true });
 await mkdir(out, { recursive: true });
 
+async function loadVisibleImages(page, label) {
+  // Full-page screenshots do not necessarily trigger native lazy loading.
+  // Force images in the active view to load before capture, and report truly broken assets.
+  const missing = await page.evaluate(async () => {
+    const visible = [...document.images].filter(img => img.getClientRects().length && img.getAttribute('src'));
+    visible.forEach(img => { img.loading = 'eager'; });
+    await Promise.all(visible.map(img => img.decode().catch(() => null)));
+    return visible.filter(img => !img.complete || img.naturalWidth === 0)
+      .map(img => img.getAttribute('src'));
+  });
+  for (const src of missing) failures.push(`${label}: image failed to load: ${src}`);
+}
+
+
 try {
   for (const width of widths) {
     const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: 1 });
@@ -40,16 +54,16 @@ try {
         failures.push(`${width}px #${route}: horizontal overflow ${metrics.scroll} > ${metrics.viewport}`);
     }
     await page.goto(base + '/#start', { waitUntil: 'domcontentloaded' });
-    await page.screenshot({ path: join(out, `home-${width}.png`), fullPage: true });
+    await loadVisibleImages(page, `${width}px home`);\n    await page.screenshot({ path: join(out, `home-${width}.png`), fullPage: true });
     await page.goto(base + '/#people', { waitUntil: 'domcontentloaded' });
-    await page.screenshot({ path: join(out, `people-${width}.png`), fullPage: true });
+    await loadVisibleImages(page, `${width}px people`);\n    await page.screenshot({ path: join(out, `people-${width}.png`), fullPage: true });
     if (width === 390 || width === 1360) {
       await page.evaluate(() => {
         localStorage.setItem('ft-textsize', '3');
         localStorage.setItem('ft-contrast', '1');
       });
       await page.reload({ waitUntil: 'domcontentloaded' });
-      await page.screenshot({ path: join(out, `people-${width}-largest-light.png`), fullPage: true });
+      await loadVisibleImages(page, `${width}px people large/light`);\n      await page.screenshot({ path: join(out, `people-${width}-largest-light.png`), fullPage: true });
       const large = await page.evaluate(() => ({
         size: document.documentElement.dataset.textsize,
         light: document.documentElement.classList.contains('light'),
@@ -72,7 +86,7 @@ try {
   if (!profile) failures.push('Cannot find a person profile link');
   else {
     await page.goto(base + '/' + profile, { waitUntil: 'domcontentloaded' });
-    await page.screenshot({ path: join(out, 'ancestor-profile.png'), fullPage: true });
+    await loadVisibleImages(page, 'ancestor profile');\n    await page.screenshot({ path: join(out, 'ancestor-profile.png'), fullPage: true });
     const visible = await page.locator('.person-head h1').isVisible();
     if (!visible) failures.push(`Profile ${profile}: person header not visible`);
   }
