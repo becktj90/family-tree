@@ -304,11 +304,37 @@ function depthOf(id, seen){
   var ps = known(PEOPLE[id].parents);
   return ps.length ? 1 + Math.max.apply(null, ps.map(function(x){ return depthOf(x, seen.concat(id)); })) : 0;
 }
+// See research/round-7-report.md, section 7. No member images are embedded.
+var familyAlbums = [
+  [["walterMcClain"], "Walter McClain in a studio portrait", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/10259395/person/412792557922/media/fabd1792-b969-4e9e-b062-3ecc99f7a597"],
+  [["walterMcClain"], "Walter with a woman and a baby. Their names are uncertain.", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/10259395/person/412792557922/media/7d940a9d-3b77-4f49-9277-732eaba2850a"],
+  [["josephMcClain", "louizaMcClain"], "Possibly Joseph and Louisa McClain with six grown children. The group is unlabeled.", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/10259395/person/412792557598/media/eed54199-d17f-49d7-804a-49e5fa4e53bc"],
+  [["martinMaxson"], "Martin Maxson in a rocking chair, about 1885", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/43590172/person/12678564262/media/f556efc4-c7c0-43ae-ba93-47029eb5eb98"],
+  [["edgarBrown", "lauraBrown"], "Edgar and Laura Brown in the studio", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/166399449/person/252162480132/media/86819d1d-dd8a-4a6f-8f38-8c0256f1f3d8"],
+  [["edgarBrown", "lauraBrown"], "Edgar and Laura with four children and a horse outside a brick house", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/119279658/person/182014939323/media/44335e58-ab8f-471e-9257-4bec5470ce1d"],
+  [["maudeGivens"], "Maude among six women in Kidder, Missouri, October 1955", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/12595213/person/-223650881/media/995648bb-d545-4194-b959-e5024a266562"],
+  [["george"], "Portrait attributed to George M. Ryerson", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/90436202/person/200081640500/media/cfdecf18-fc68-485c-92f8-4f6c96f7b521"],
+  [["henryAugustusBall"], "Attributed to Henry Augustus Ball, holding a baby on a porch. The original source is unknown.", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/112427594/person/420102019822/media/1bc3d1cc-6376-4322-a38e-b2dad1df1b1d"],
+  [["williamDanielBall", "cynthiaNelson"], "William and Cynthia Ball together, with a handwritten caption", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/186049322/person/402433027153/media/48792bb1-36aa-45a7-9ced-ae606f7099a7"],
+  [["guadalupeTovar"], "Guadalupe Tovar · Portrait 1", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/109208903/person/290073969991/media/061f8f52-feea-4e80-9cf3-6384035962b9"],
+  [["guadalupeTovar"], "Guadalupe Tovar · Portrait 2", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/109208903/person/290073969991/media/e54ae24d-e987-403d-b500-ec5823f85e08"],
+  [["guadalupeTovar"], "Guadalupe Tovar · Portrait 3", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/109208903/person/290073969991/media/b17118bf-fef6-428e-8f1b-7ea31c08fc06"]
+];
+function portraitsFor(id){
+  const photos = pictures.filter(p => p.subject === id);
+  const links = familyAlbums.filter(entry => entry[0].includes(id));
+  if(!photos.length && !links.length) return "";
+  let h = '<section class="places"><h2>Family portraits</h2>';
+  if(photos.length) h += '<div class="gallery">'+photos.map(picButton).join("")+'</div>';
+  if(links.length) h += '<p>Shared on Ancestry by other families. A sign-in or membership may be required.</p><ul class="sources">'+
+    links.map(entry => '<li><a href="'+entry[2]+'" target="_blank" rel="noopener noreferrer">'+esc(entry[1])+'</a></li>').join("")+'</ul>';
+  return h+'</section>';
+}
 function renderPerson(id){
   var p = PEOPLE[id], fams = familiesOf(id), d = describe(id);
   var h = '<header class="person-head ' + toneOf(id) + '"><h1>' + esc(p.name) + "</h1>" +
     (p.fullName ? '<p class="fullname">Full name: ' + esc(p.fullName) + "</p>" : "") +
-    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + fieldLinks(id, false) + kinChart(id);
+    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + fieldLinks(id, false) + portraitsFor(id) + kinChart(id);
   h += '<div class="record"><section><h2>What the records say</h2><dl>' +
     "<dt>Born</dt><dd>" + esc(p.born || "Not recorded") + "</dd>" +
     "<dt>Died</dt><dd>" + esc(p.died || (isLiving(p) ? "Living, so only the birth year is shown" : "Not recorded")) + "</dd>" +
@@ -410,12 +436,21 @@ var pictures = [];
     }
   });
 });
+pictures.forEach(p => {
+  if(/^assets\/phillip-(air-force|river)\.jpg$/.test(p.src)) p.subject = "phillip";
+});
+pictures.unshift(
+  {subject:"phillip", src:"assets/phillip-uniform.webp", w:696,h:1536,alt:"Young Phillip Beck in uniform beside a jet",cap:"Phillip Beck in uniform. Detail from the family’s Air Force photograph.",tags:"Beck",made:false,story:"person-phillip",text:""},
+  {subject:"williamNutterMitchell",src:"assets/records/1879-mitchell-portrait.webp",w:460,h:550,alt:"William Nutter Mitchell with white side whiskers and bow tie",cap:"William Nutter Mitchell at 80. Engraving from History of the Fire Lands, 1879.",tags:"Mitchell",made:false,story:"person-williamNutterMitchell",text:'<a href="#record-mitchell-portrait">Read the biography and source</a>'}
+);
+$("albumNames").innerHTML = index.filter(e => familyAlbums.some(a => a[0].includes(e.id)))
+  .map(e => '<li><a href="#person-'+e.id+'">'+esc(e.name)+'</a></li>').join("");
 function shortCap(p){ return p.cap.replace(/ ?Rendering based on available data — not a photograph\./, "").replace(/An illustrated map drawn for this family page\./, "").replace(/\.$/, "").trim(); }
 function picButton(p){
   return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + esc(p.alt) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
 }
 var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
-function kindOf(p){ return picKind === "all" || (picKind === "made") === p.made; }
+function kindOf(p){ if(picKind === "faces") return !!p.subject; return picKind === "all" || (picKind === "made") === p.made; }
 function openViewer(p, set){
   showing = set && set.length ? set : [p]; at = Math.max(0, showing.indexOf(p)); fillViewer();
   if(!viewer.open) viewer.showModal();
@@ -423,7 +458,7 @@ function openViewer(p, set){
 function fillViewer(){
   var p = showing[at];
   $("vImg").src = p.src; $("vImg").alt = p.alt; $("vCap").textContent = p.cap; $("vText").innerHTML = p.text;
-  $("vStory").hidden = !p.story || current === p.story; $("vStory").href = "#" + (p.story || "our-story");
+  $("vStory").hidden = !p.story || currentHash === p.story; $("vStory").href = "#" + (p.story || "our-story");
   $("vPrev").hidden = $("vNext").hidden = showing.length < 2;
   $("vCount").textContent = showing.length < 2 ? "" : "Picture " + (at + 1) + " of " + showing.length;
   viewer.scrollTop = 0;
@@ -438,10 +473,11 @@ document.addEventListener("click", function(e){
   var b = e.target.closest("[data-pic]"); if(!b) return;
   openViewer(pictures[+b.getAttribute("data-pic")], all("[data-pic]", b.closest(".gallery")).map(function(x){ return pictures[+x.getAttribute("data-pic")]; }));
 });
-function drawGallery(){ $("gallery").innerHTML = pictures.filter(kindOf).map(picButton).join(""); }
+function drawGallery(){ $("albumLinks").hidden = picKind !== "faces"; $("gallery").innerHTML = pictures.filter(kindOf).map(picButton).join(""); }
 $("picFilter").addEventListener("click", function(e){
   var k = e.target.getAttribute("data-kind"); if(!k) return;
   picKind = k; all("button", this).forEach(function(b){ b.setAttribute("aria-pressed", String(b === e.target)); }); drawGallery();
+  if(current === "pictures" && (k === "faces" || currentHash === "portraits")){ currentHash = k === "faces" ? "portraits" : "pictures"; history.replaceState(history.state, "", "#" + currentHash); }
 });
 
 /* ---------- The old documents (RECORDS, in index.html) ---------- */
@@ -607,6 +643,8 @@ document.addEventListener("click", function(e){
 function route(){
   var hash = decodeURIComponent(location.hash.slice(1)) || "start", page = OLD[hash] || hash, m, inner = null, title = "", nav = "";
   if(current) places[currentHash] = scrollY;
+  if(hash === "portraits"){ page = "pictures"; $("picFilter").querySelector("[data-kind=faces]").click(); }
+  else if(page === "pictures" && picKind === "faces") $("picFilter").querySelector("[data-kind=all]").click();
   if(hash === "maps" || hash.startsWith("map-")){
     page = "maps"; showMap(hash.slice(4));
   }

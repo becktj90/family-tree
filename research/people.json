@@ -751,7 +751,15 @@
    "Sarah Catherine Edsall"
   ],
   "sources": [
-   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879",
+   "Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) gives 1851. Five years into retirement in North Fairfield, Price still owned his farm in Peru Township. He served as trustee and treasurer of the Methodist church.",
+   "Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)"
+  ],
+  "spouses": [
+   "Mary A. (Hinkley) Ryerson"
+  ],
+  "children": [
+   "Roxy Ryerson"
   ]
  },
  {
@@ -8980,6 +8988,33 @@
   "sources": [
    "Baptism, Tula, Tamaulipas (transcript)",
    "Named as a son in Severiana’s 1954 obituary (clipping read)"
+  ]
+ },
+ {
+  "key": "maryHinkley",
+  "name": "Mary A. (Hinkley) Ryerson",
+  "birth": "June 16, 1857, in Bronson Township, Huron County, Ohio",
+  "sources": [
+   "Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names her parents as William S. Hinkley and Lucy Snyder. Probable birth details.",
+   "Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)"
+  ],
+  "spouses": [
+   "Price Venostran Ryerson"
+  ],
+  "children": [
+   "Roxy Ryerson"
+  ]
+ },
+ {
+  "key": "roxyRyerson",
+  "name": "Roxy Ryerson",
+  "birth": "January 23, 1898",
+  "sources": [
+   "Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names Roxy as their only child at publication. Parentage and birth date probable."
+  ],
+  "parents": [
+   "Price Venostran Ryerson",
+   "Mary A. (Hinkley) Ryerson"
   ]
  }
 ]
