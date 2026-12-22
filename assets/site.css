@@ -581,3 +581,19 @@ html.light{
   html[data-textsize="3"] .home .intro > p:not(.actions){ font-size:1rem; }
 }
 .gallery .pic img[src$="phillip-uniform.webp"]{aspect-ratio:4/5;object-fit:cover;object-position:center top;}
+
+/* ---------- Clear sections: home tiles, jump buttons, pictures by family ---------- */
+.sections{ display:grid; grid-template-columns:repeat(auto-fit, minmax(14rem, 1fr)); gap:.8rem; margin:1.6rem 0 0; }
+.sections a{ display:flex; flex-direction:column; gap:.25rem; padding:1rem 1.1rem; min-height:52px; border:1px solid var(--rule); border-radius:8px; color:var(--ink); text-decoration:none; }
+.sections a:hover{ border-color:var(--german); }
+.sections b{ font-size:1.25rem; }
+.sections span{ color:var(--soft); }
+.threads-title{ font-size:2.2rem; margin:3rem 0 0; }
+.jump{ display:flex; flex-wrap:wrap; gap:.5rem; margin:1.2rem 0; }
+.jump button{ min-height:44px; padding:.35rem .9rem; border:1px solid var(--rule); border-radius:999px; background:none; color:var(--ink); font:inherit; font-weight:600; cursor:pointer; }
+.jump button:hover{ border-color:var(--german); }
+.pic-group, .family-extra section, #familyStories, #familySide{ scroll-margin-top:6rem; }
+.pic-group{ margin-top:2.6rem; }
+.family-story .feature{ grid-template-columns:1fr; margin-top:1.6rem; }
+.family-story .feature figure img{ height:auto; }
+@media (max-width:520px){ .sections{ grid-template-columns:1fr 1fr; } .sections span{ font-size:.85rem; } .threads-title{ font-size:1.8rem; } }

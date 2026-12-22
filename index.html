@@ -72,20 +72,18 @@
       <p>Follow any thread from where a family’s records begin to the family we are today. Tap a name to read its story and meet its people.</p>
       <p class="actions"><a class="btn" href="#find">Find a person</a> <a class="btn quiet" href="#people"><span>See all <span id="peopleCount"></span> people</span></a></p>
     </div>
+    <nav class="sections" aria-label="Sections of this site">
+      <a href="#people"><b>People</b><span>Look up anyone by name, place or year</span></a>
+      <a href="#branches"><b>Families</b><span>Each family’s story, photos, records and films</span></a>
+      <a href="#our-story"><b>Story</b><span>How the families crossed oceans and met</span></a>
+      <a href="#records"><b>Records</b><span>Census sheets and papers in their own hand</span></a>
+      <a href="#films"><b>Films</b><span>Short narrated family films and maps</span></a>
+      <a href="#pictures"><b>Pictures</b><span>Photographs, grouped by family</span></a>
+      <a href="#timeline"><b>Timeline</b><span>What happened, and when</span></a>
+    </nav>
+    <h2 class="threads-title">Where the families meet</h2>
     <div class="threads" id="homeThreads"></div>
 
-    <article class="feature">
-      <figure>
-        <img width="1122" height="460" decoding="async" loading="lazy" src="assets/scene-doors.webp" alt="A rendering of two small clapboard houses along a dirt road outside Combes, Texas in 1950, a great live oak between them and a period pickup truck parked under it">
-        <figcaption>Two doors apart outside Combes, Texas, 1950. Rendering based on available data — not a photograph.</figcaption>
-      </figure>
-      <div class="feature-words">
-        <h2>Two doors apart</h2>
-        <p>In the spring of <strong>1950</strong>, the census taker came down a dirt road outside <strong>Combes, Texas</strong>, and knocked at two houses almost side by side. At one — dwelling 147 on the sheet — lived <strong>Guadalupe and Nicolasa Tovar</strong> with their children, among them their son <strong>Raul</strong>. Two doors down, at dwelling 149, lived <strong>Quirino and Macaria Loredo</strong> and their daughter <strong>Mercedes</strong>, seventeen.</p>
-        <p>That December — on <strong>December 18, 1950</strong> — Raul Tovar and Mercedes Loredo married in Cameron County. The census had caught the two families on the same page, two doors apart, in the last spring before they became one family.</p>
-        <p class="actions"><a class="btn" href="#record-tovar-1950">See the handwriting</a> <a class="btn quiet" href="#family-tovar">Read the Tovar story</a></p>
-      </div>
-    </article>
 
     <section class="home-story" aria-labelledby="hsTitle">
       <h2 id="hsTitle">The journeys</h2>
@@ -333,6 +331,18 @@
       </figure>
       <h2>Stories from this branch</h2>
       <p><strong>A border family.</strong> Their son <strong>Raul Roy Tovar</strong> married <strong>Mercedes Loredo</strong> in Cameron County, Texas, on December 18, 1950 — a match the research verified carefully, after an earlier confusion placed Mercedes with the wrong generation. Guadalupe was baptized in <strong>Tula, Tamaulipas</strong>, on December 12, 1904, the son of <strong>Francisco Tovar</strong> and <strong>Severiana Rodríguez</strong>. His Texas death record names the same parents. They had married at Tula on March 3, 1900. Severiana was a widow, and her first husband was <strong>Santiago Vázquez</strong>. Francisco and Severiana came to Texas too. Both died at San Marcos Ranch in Cameron County in 1954, less than a month apart, and their death certificates name their own parents: <strong>Crescencio Tovar</strong> and <strong>Felicitas Castillo</strong>, <strong>Macario Rodríguez</strong> and <strong>Luisa Hernández</strong>. The church books of Tula and Guadalcázar go further. Crescencio and Felicitas married at Tula in 1867; his parents, <strong>Dionicio Tovar</strong> and <strong>Matilde Roque</strong>, married at Guadalcázar in 1844; and Dionicio's parents, <strong>Francisco Antonio Tovar</strong> and <strong>María Dolores Elías</strong>, asked to marry in 1802. An old puzzle, two men of his name who died in November 1967, now looks like one man recorded twice: the baptism gives his birthday as November 15, the same as the second record. In 1942 he signed a draft card at Combes, giving his own birthplace as Tula. He farmed at San Marcos Ranch and named Nicolasa as the person who would always know where he was. He died at Lamesa, Texas, on November 29, 1967, and was buried at Sebastian. Their descendant Sara carries their story into the Beck family; her sons Apollo and Rocco are their great-great-grandchildren.</p>
+          <div class="feature">
+      <figure>
+        <img width="1122" height="460" decoding="async" loading="lazy" src="assets/scene-doors.webp" alt="A rendering of two small clapboard houses along a dirt road outside Combes, Texas in 1950, a great live oak between them and a period pickup truck parked under it">
+        <figcaption>Two doors apart outside Combes, Texas, 1950. Rendering based on available data — not a photograph.</figcaption>
+      </figure>
+      <div class="feature-words">
+        <h2>Two doors apart</h2>
+        <p>In the spring of <strong>1950</strong>, the census taker came down a dirt road outside <strong>Combes, Texas</strong>, and knocked at two houses almost side by side. At one — dwelling 147 on the sheet — lived <strong>Guadalupe and Nicolasa Tovar</strong> with their children, among them their son <strong>Raul</strong>. Two doors down, at dwelling 149, lived <strong>Quirino and Macaria Loredo</strong> and their daughter <strong>Mercedes</strong>, seventeen.</p>
+        <p>That December — on <strong>December 18, 1950</strong> — Raul Tovar and Mercedes Loredo married in Cameron County. The census had caught the two families on the same page, two doors apart, in the last spring before they became one family.</p>
+        <p class="actions"><a class="btn" href="#record-tovar-1950">See the handwriting</a> </p>
+      </div>
+    </div>
     </article>
       </div>
       <aside id="familySide"></aside>
@@ -1037,9 +1047,11 @@
       <button type="button" data-kind="all" aria-pressed="true">All pictures</button>
       <button type="button" data-kind="faces" aria-pressed="false">Family portraits</button>
       <button type="button" data-kind="old" aria-pressed="false">Old pictures and maps</button>
+      <button type="button" data-kind="docs" aria-pressed="false">Records and documents</button>
       <button type="button" data-kind="made" aria-pressed="false">Made for this page</button>
     </div>
-    <div class="gallery" id="gallery"></div>
+    <nav class="jump" id="picJump" aria-label="Jump to a family"></nav>
+    <div id="gallery"></div>
     <section id="albumLinks" hidden><h2>More photographs in family albums</h2>
       <p>These photographs are held by other families on Ancestry. Choose a name to see the descriptions and links. Ancestry may require a sign-in or membership.</p>
       <ul class="names" id="albumNames"></ul>

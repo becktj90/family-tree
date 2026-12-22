@@ -101,3 +101,7 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 - Trevor asked for all the family photographs to be put on the site. 33 portraits and gravestone pictures are in `assets/photos/`, listed with their credits in `assets/photos.js`.
 - They were shared by other people on Ancestry, FamilySearch and Find a Grave. If one of those people asks, take their picture down.
 - Cleanup only: tone, noise, scratches and size. No face was redrawn or generated.
+
+## Clear sections and photos by family (December 22, 2026, Claude)
+
+At Trevor's request: the home page opens with a tile for each section; "Two doors apart" moved from the home page to the Tovar family page; family pages have jump buttons (Story, People, Photos, Records, Films, Scenes) with real photos first; the Pictures page is grouped by family and includes the record images, with a "Records and documents" filter.
