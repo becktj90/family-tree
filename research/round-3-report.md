@@ -22,6 +22,8 @@
 
 Conflicts: Andrés's birth works out anywhere from 1872 to 1885. A child Andrés with the same parents died in August 1890 aged about 4. María Núñez, wife of Andrés Loredo and daughter of the same parents, died in December 1913 and is probably Benigna. A Benigna with these parents is also indexed marrying Fortino Almaguer in November 1900.
 
+The 1950 census head "Lupe" Loredo is PROBABLY Quirino: a son in that house fits, by name and age, a son in the 1930 Cárdenas household (1950 image viewed; 1930 index).
+
 ## Tovar
 
 - José Guadalupe Tovar baptized 12 December 1904, Tula, Tamaulipas; parents Francisco Tovar and Severiana Rodríguez. 6ZNH-P56F, image viewed; birthday "quince de Noviembre" as indexed.
