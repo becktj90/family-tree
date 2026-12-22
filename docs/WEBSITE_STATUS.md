@@ -86,4 +86,4 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 
 ## Films — December 22, 2026
 
-**Owner:** Claude. The Tovar and Beck films were remade from the finished research and have new file names (`assets/films/tovar-line.*`, `beck-line.*`, and the map `tovar-road.*`). The old files were removed. The Franc film (`franc-line.*`) follows in its own pull request. Only `index.html` and `assets/films/` change; no CSS or family data.
+**Owner:** Claude. The Tovar and Beck films were remade from the finished research and have new file names (`assets/films/tovar-line.*`, `beck-line.*`, and the map `tovar-road.*`). The old files were removed. The Franc film (`franc-line.*`) was remade the same way. Only `index.html` and `assets/films/` change; no CSS or family data.
