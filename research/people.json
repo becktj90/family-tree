@@ -233,7 +233,8 @@
    "María Dolores Cruz"
   ],
   "children": [
-   "Andrés Loredo"
+   "Andrés Loredo",
+   "Agustín Loredo"
   ],
   "sources": [
    "Baptized José Asención de Jesús, August 18, 1865, at Dolores Hidalgo, son of Anastasio Loredo and Lugarda Almendares",
@@ -255,17 +256,31 @@
    "Ascención Loredo"
   ],
   "children": [
-   "Andrés Loredo"
+   "Andrés Loredo",
+   "Agustín Loredo"
   ],
   "sources": [
    "Named as a parent in the marriage inquiry of August 6, 1906, at San Diego de la Unión (page read)",
    "Written “M Dolores” in the index",
-   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): aged 19, daughter of Zeferino Cruz and Ruperta Granado"
+   "Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): aged 19, daughter of Zeferino Cruz and Ruperta Granado",
+   "Named as still living at her son Agustín’s wedding, October 29, 1926 (page read)"
   ],
   "birth": "About 1865, in San Isidro, San Luis de la Paz, Guanajuato, Mexico",
   "parents": [
    "Zeferino Cruz",
    "Ruperta Granado"
+  ]
+ },
+ {
+  "key": "agustinLoredo",
+  "name": "Agustín Loredo",
+  "birth": "About 1891, at Vetania, Guanajuato, Mexico",
+  "parents": [
+   "Ascención Loredo",
+   "María Dolores Cruz"
+  ],
+  "sources": [
+   "San Diego de la Unión marriage register, entry 162, October 29, 1926 (page read): born at Vetania, about 35, widower of Romana Torres, son of J. Ascención Loredo and María Dolores Cruz. He married María Patrocinio Sánchez"
   ]
  },
  {
@@ -1221,7 +1236,8 @@
    "Isaac's 1915 probate names Myrtle, Effie and Virgil, not Maude",
    "Adoption rated probable; her birth parents are not known",
    "Married John W. W. Brown on July 3, 1905, in Jackson County, Missouri, as Maude H. Givens (index)",
-   "Dale Givens genealogy"
+   "Dale Givens genealogy",
+   "Death notice, The Sacramento Union, December 14, 1972 (page read): died December 12, aged 91, buried at Sunset Lawn Cemetery, Sacramento; it calls Effie Scott of Kidder, Missouri, and Virgil Givens of Kansas City her sister and brother. It names no parents, so the Givens family is shown as her adoptive family"
   ]
  },
  {
