@@ -554,7 +554,7 @@ $("familyIndex").innerHTML = ALPHA.map(function(k){
   var f = FAMILIES[k], n = known(LINES[k].people).length;
   return '<li><a class="from-' + f.from + '" href="#family-' + k + '"><span class="fname">' + esc(f.label) + '</span><span class="fsub">' + esc(f.sub) + '</span><span class="fcount">' + n + " people</span></a></li>";
 }).join("");
-$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title) && !f.video.parentElement.dataset.lines; }).map(posterLink).join("");
+$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title) && (!f.video.parentElement.dataset.lines || f.video.parentElement.dataset.people === "phillip"); }).map(posterLink).join("");
 $("journeys").innerHTML = CHAPTERS.map(function(c){
   var p = pictures.filter(function(x){ return x.src === c.pic; })[0];
   return '<a class="journey" href="#' + c.id + '"><img loading="lazy" decoding="async" src="' + c.pic + '"' + (p ? ' width="' + p.w + '" height="' + p.h + '"' : "") + ' alt=""><span class="jt">' + esc(c.t) + '</span><span class="js-sub">' + esc(c.s) + "</span></a>";
@@ -617,7 +617,7 @@ function showYears(){
 }
 $("timeLine").onchange = $("century").onchange = showYears;
 showYears();
-const shorts = films.filter(f => f.video.parentElement.dataset.lines);
+const shorts = films.filter(f => f.video.parentElement.classList.contains("field-short"));
 fieldFilms.forEach(([key,title,lines],i) => {
   $("mapChoice").add(new Option(fieldFamilyNames(lines)+" — "+title,key));
   $("shortIndex").insertAdjacentHTML("beforeend",'<a href="#'+shorts[i].id+'">'+fieldFamilyNames(lines)+'</a>');
