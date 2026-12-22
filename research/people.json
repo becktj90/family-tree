@@ -404,7 +404,8 @@
   "sources": [
    "Census index, New Mexico, 1910 and 1920 — rated probable, with Put D. Hardy as P. D. Hardy",
    "1940 draft card index",
-   "Buried at Brunson Memorial Cemetery, Eunice (Find a Grave index)"
+   "Buried at Brunson Memorial Cemetery, Eunice (Find a Grave index)",
+   "The 1940 draft card has now been read: Box 557, Eunice, the same box as his brother Neval Sherfield Hardy; no employer; 5 feet 8, hazel eyes; signed P. D. Hardy"
   ]
  },
  {
@@ -418,7 +419,9 @@
   ],
   "sources": [
    "Census index, New Mexico, 1910 and 1920 — rated probable, with Put D. Hardy as P. D. Hardy",
-   "California Death Index"
+   "California Death Index",
+   "Named as brother, Box 557, Eunice, on Percy Hardy’s 1940 draft card (image read), which supports the family shown here",
+   "Married Alice Mae Hunt, February 19, 1938, Eddy County, New Mexico (index)"
   ]
  },
  {
@@ -902,6 +905,10 @@
    "Catherine Rose Beck",
    "Freeman Gustav Beck",
    "Phillip Mitchell Beck"
+  ],
+  "sources": [
+   "Married Cornelia Mitchell on February 5, 1921, in Huron County, Ohio (county marriage index, which names his parents as Gustov E. Beck and Rose Middleton)",
+   "Marriage notice, Norwalk Reflector-Herald, February 5, 1921 (index; article not read)"
   ]
  },
  {
@@ -920,6 +927,9 @@
    "Catherine Rose Beck",
    "Freeman Gustav Beck",
    "Phillip Mitchell Beck"
+  ],
+  "sources": [
+   "Conflict: the California Death Index gives her death as August 18, 1983, in Los Angeles County, and her birth as January 27, 1901, each one year off the dates here. Not settled"
   ]
  },
  {
@@ -1246,10 +1256,13 @@
   "children": [
    "Bertha McClain",
    "Noris McClain",
-   "Otis M. McClain",
+   "Otis Miller McClain",
    "Herbert McClain",
    "Ruby Iva McClain",
    "Earl McClain"
+  ],
+  "sources": [
+   "1942 draft card (image read), signed April 27, 1942: born August 22, 1882, in Linn County, Kansas; a farmer for himself at Centerville; nearest contact Ruby Bratton of Oklahoma City, who is probably his daughter Ruby Irene, born in Kansas and not the same woman as Helen’s mother Ruby Iva; 5 feet 9½, blue eyes"
   ]
  },
  {
@@ -1267,7 +1280,7 @@
   "children": [
    "Bertha McClain",
    "Noris McClain",
-   "Otis M. McClain",
+   "Otis Miller McClain",
    "Herbert McClain",
    "Ruby Iva McClain",
    "Earl McClain"
@@ -1288,6 +1301,10 @@
   "children": [
    "Helen Beck",
    "James Earl Brown"
+  ],
+  "sources": [
+   "1940 draft card (image read), signed October 16, 1940: born January 16, 1912, at Emporia; living at 736 Pacific Avenue, Bellflower, with his wife Ruby; working for J. W. Smith in Artesia; gray eyes, brown hair",
+   "The California Death Index gives January 15"
   ]
  },
  {
@@ -1309,7 +1326,8 @@
   "sources": [
    "Arkansas birth record located (FamilySearch)",
    "Family knowledge — Helen's mother",
-   "One compiled tree lists a different woman, Ruby Irene McClain, as Charles and Eva's daughter; the family's own records name Ruby Iva"
+   "One compiled tree lists a different woman, Ruby Irene McClain, as Charles and Eva's daughter; the family's own records name Ruby Iva",
+   "UNDER REVIEW, December 2026: her parents are probably not Charles and Eva Stephens but Walter Clingman McClain and Eva Mary Maxson of Benton County, Arkansas. The 1920 and 1930 censuses there list Ruby, born in Arkansas about 1915, as their daughter (index), while Charles and Eva’s Ruby was born in Kansas and married George Bratton. See the round 5 report"
   ]
  },
  {
@@ -1328,6 +1346,9 @@
    "James Mitchell Beck",
    "Donald Robert Beck",
    "Timothy John Beck"
+  ],
+  "sources": [
+   "1950 census, Long Beach, California (image read), April 21, 1950: Philip M., 19, single, living with his brother Freeman at 41 Roswell and working 48 hours a week as a checker in a grocery store"
   ]
  },
  {
@@ -2991,11 +3012,17 @@
  {
   "key": "freemanGustavBeck",
   "name": "Freeman Gustav Beck",
-  "birth": "April 13, 1927, in Ohio",
-  "death": "June 6, 1991",
+  "birth": "April 13, 1927, in Elyria, Ohio",
+  "death": "June 11, 1991, in Orange County, California",
   "parents": [
    "Charles Robert Beck",
    "Cornelia Joy Mitchell"
+  ],
+  "sources": [
+   "Army enlistment index: enlisted at Fort Myer, Virginia, June 24, 1946, as a private first class, for the Panama Canal Department; trade listed under tinsmiths, coppersmiths and sheet metal workers; four years of high school",
+   "Arrived in New York on the ship Mormacwave in 1947, aged 19 (passenger index)",
+   "1950 census, Long Beach, California (image read): 23, single, sharing a home at 41 Roswell with his brother Phillip",
+   "Three indexes give his death as June 11, 1991; this page said June 6 before"
   ]
  },
  {
@@ -3056,12 +3083,17 @@
  },
  {
   "key": "otisMcClain",
-  "name": "Otis M. McClain",
-  "birth": "About 1912, in Kansas",
-  "death": "2003",
+  "name": "Otis Miller McClain",
+  "birth": "April 16, 1912, in Linn County, Kansas",
+  "death": "April 10, 2003, in Topeka, Kansas",
   "parents": [
    "Charles William McClain",
    "Eva Leana Stephens"
+  ],
+  "sources": [
+   "1940 draft card (image read), signed October 16, 1940: Otis Miller McClain, born April 16, 1912, in Linn County; a farmer for himself at Centerville; contact his father, Charles William McClain; 6 feet, gray eyes",
+   "Drafted into the Army as a private at Fort Leavenworth, April 22, 1943 (enlistment index)",
+   "Death date from the Social Security and Find a Grave indexes"
   ]
  },
  {
@@ -3149,7 +3181,8 @@
    "Aubrey Anderson Cochran"
   ],
   "sources": [
-   "His birth month is disputed — January 20 in the tree and Breland, February 20 on his stone; his WWI draft card is the tiebreaker"
+   "His birthday was disputed: January 20 in the tree and Breland, February 20 on his stone. His World War I draft card (image read), signed September 12, 1918, gives January 20, 1884, which settles it",
+   "The same card: a farmer working for himself at Lucedale, wife Lillie, medium height and build, dark brown eyes, black hair"
   ]
  },
  {
@@ -3170,7 +3203,7 @@
  {
   "key": "aubreyAndersonCochran",
   "name": "Aubrey Anderson Cochran",
-  "birth": "November 24, 1911",
+  "birth": "November 24, 1911, in Lucedale, Mississippi",
   "death": "March 16, 1987",
   "parents": [
    "Julian James Cochran",
@@ -3183,7 +3216,10 @@
    "Aubrey Ray Cochran"
   ],
   "sources": [
-   "Headstone dates — confirmed"
+   "Headstone dates — confirmed",
+   "1940 draft card (image read), signed October 16, 1940: born at Lucedale; home R.F.D. 3, Lucedale; out of work; contact Virginia Cathrine Cochran",
+   "He lived in Lucedale but registered in Lea County, New Mexico, the county where the Hardy brothers lived",
+   "Marriage notice to Miss Virginia Hardy, Biloxi Daily Herald, January 24, 1936 (index; article not read)"
   ]
  },
  {
@@ -3251,7 +3287,9 @@
   "sources": [
    "Her obituary (George County Times, September 13, 2012) names her parents as P. D. Hardy and Cordelia (Worsham) Hardy — rated probable",
    "Her SS-5 application is the record that would settle her parentage",
-   "Probably the Virginia Hardy, 13, born in New Mexico, with Cordelia in Mobile County, Alabama, in the 1930 census (index)"
+   "Probably the Virginia Hardy, 13, born in New Mexico, with Cordelia in Mobile County, Alabama, in the 1930 census (index)",
+   "In October 1940 her husband registered for the draft in Lea County, New Mexico, where Percy and Neval Hardy lived, which supports the Hardy family shown here",
+   "Marriage notice, Biloxi Daily Herald, January 24, 1936 (index; article not read)"
   ]
  },
  {
@@ -3432,7 +3470,7 @@
  {
   "key": "johnRBrewer",
   "name": "John R. Brewer",
-  "birth": "About 1882, in Mississippi",
+  "birth": "About 1881, in Mississippi",
   "death": "June 6, 1920",
   "parents": [
    "Christopher Columbus Brewer",
@@ -3443,6 +3481,10 @@
   ],
   "children": [
    "Devin Oguynn Brewer"
+  ],
+  "sources": [
+   "World War I draft card (image read), signed September 12, 1918: John R. Brewer of Leakesville, Greene County, 37, running his own sawmill; gray eyes, black hair. He did not know his birthday, only the year, 1881. Rated probable that this is our John: the name, place and age fit, but his wife is not named",
+   "1920 census, Leaf, Greene County (index): John R. and Francis Brewer with Rex, Avia, Jessie, Dan, Hermon, Devan and Willie D."
   ]
  },
  {
@@ -3464,7 +3506,7 @@
  {
   "key": "devinBrewer",
   "name": "Devin Oguynn Brewer",
-  "birth": "August 3, 1915, in Leakesville, Mississippi",
+  "birth": "August 3, 1916, in Leakesville, Mississippi",
   "death": "August 5, 1998, in California",
   "parents": [
    "John R. Brewer",
@@ -3476,6 +3518,12 @@
   "children": [
    "Gary Brewer",
    "Marsha Marie Brewer"
+  ],
+  "sources": [
+   "1940 draft card (image read), signed October 16, 1940: Devan Oguynn Brewer, born August 3, 1916, at Leakesville; he worked at Bowey’s in Vernon, California; his wife Helen Marie was written in later",
+   "Social Security index gives the same date and names his parents as Francis Ball and Jack R. Brewer",
+   "This page said 1915 before; the 1920 census index (about 1915) is the only record found that supports it",
+   "He signed his name Devan"
   ]
  },
  {
@@ -3830,7 +3878,7 @@
  {
   "key": "guadalupeTovar",
   "name": "Guadalupe Tovar",
-  "birth": "November 15, 1904, in Tula, Tamaulipas, Mexico (probable)",
+  "birth": "1904, in Tula, Tamaulipas, Mexico (August 4 by his own draft card, November 15 by his baptism)",
   "death": "November 29, 1967, in Lamesa, Texas",
   "parents": [
    "Francisco Tovar",
@@ -3847,7 +3895,9 @@
    "Texas death record: Guadalupe R. Tovar, died November 29, 1967, Lamesa, with the same parents (index); it gives his birth as August 4, 1904",
    "A Social Security entry for a Guadalupe Tovar born November 15, 1904, died November 1967, was once kept as a rival man at El Mirage, Arizona. The matching birthday makes it probable that both are the same man",
    "Buried at Sebastian, Texas (Find a Grave index)",
-   "The 1950 census (Cameron County, ED 31-107) was read from the image: 'Lupe' Tovar, 44, a farm hand, with Nicolasa and seven children, and his sister Louisa; it gives his birthplace as Texas, which the baptism contradicts"
+   "The 1950 census (Cameron County, ED 31-107) was read from the image: 'Lupe' Tovar, 44, a farm hand, with Nicolasa and seven children, and his sister Louisa; it gives his birthplace as Texas, which the baptism contradicts",
+   "His own 1942 draft card (image read), signed March 16, 1942: born August 4, 1904, at Tula, Tamaulipas; a farmer at San Marcos Ranch, Combes, for Joe Ballinger of San Benito; mail to Box 34, Sebastian; nearest contact Mrs. Nicolasa Jimenez Tovar",
+   "So his birthplace is confirmed. His birthday is not: he gave August 4 himself, and his death record agrees, while the baptism index and the Social Security entry read November 15"
   ]
  },
  {
