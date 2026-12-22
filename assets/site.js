@@ -411,11 +411,11 @@ var CHAPTERS = [
   { id:"even-earlier", t:"Even Earlier", s:"New Amsterdam, and a boy of 16 in 1770", pic:"assets/scene-sally.webp" }
 ];
 var pictures = [];
-["scenes","start"].concat(CHAPTERS.map(function(c){ return c.id; })).forEach(function(sid){
+["scenes","branch-tovar"].concat(CHAPTERS.map(function(c){ return c.id; })).forEach(function(sid){
   var sec = $(sid); if(!sec) return;
   all("figure", sec).forEach(function(fig){
     var img = fig.querySelector("img"); if(!img) return;
-    var src = img.getAttribute("src"), story = CHAPTERS.some(function(c){ return c.id === sid; }) ? sid : sid === "start" ? "family-tovar" : "";
+    var src = img.getAttribute("src"), story = CHAPTERS.some(function(c){ return c.id === sid; }) ? sid : sid === "branch-tovar" ? "family-tovar" : "";
     var had = pictures.filter(function(p){ return p.src === src; })[0];
     if(had){ if(!had.story) had.story = story; }
     else {
@@ -424,7 +424,7 @@ var pictures = [];
         src:src, alt:img.alt, w:img.getAttribute("width"), h:img.getAttribute("height"), story:story,
         cap:cap ? cap.textContent.trim() : "",
         text:box ? all("p", box).filter(function(p){ return !p.querySelector(".branch-tag, .btn"); }).map(function(p){ return p.outerHTML; }).join("") : "",
-        tags:box ? all(".branch-tag", box).map(function(t){ return t.textContent; }).join(" ") : "",
+        tags:sid === "branch-tovar" ? "Tovar" : box ? all(".branch-tag", box).map(function(t){ return t.textContent; }).join(" ") : "",
         made:src.includes("field-f46978/") || /scene-|img-(01|10)\./.test(src)
       });
       had = pictures[pictures.length - 1];
@@ -456,7 +456,7 @@ function picButton(p){
   return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + (p.alt.replace(/\.$/, "") === shortCap(p) ? "" : esc(p.alt)) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
 }
 var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
-function kindOf(p){ if(picKind === "faces") return !!p.subject && !p.place; return picKind === "all" || (picKind === "made") === p.made; }
+function kindOf(p){ if(picKind === "faces") return !!p.subject && !p.place; if(picKind === "docs") return !!p.doc; return picKind === "all" || (picKind === "made" ? p.made : !p.made && !p.doc); }
 function openViewer(p, set){
   showing = set && set.length ? set : [p]; at = Math.max(0, showing.indexOf(p)); fillViewer();
   if(!viewer.open) viewer.showModal();
@@ -479,7 +479,32 @@ document.addEventListener("click", function(e){
   var b = e.target.closest("[data-pic]"); if(!b) return;
   openViewer(pictures[+b.getAttribute("data-pic")], all("[data-pic]", b.closest(".gallery")).map(function(x){ return pictures[+x.getAttribute("data-pic")]; }));
 });
-function drawGallery(){ $("albumLinks").hidden = picKind !== "faces"; $("gallery").innerHTML = pictures.filter(kindOf).map(picButton).join(""); }
+function familyKey(k){ return fold(FAMILIES[k].label).split(" ")[0]; }
+/* Each picture is listed once, under the first family of the person in it, or the first family it is tagged with. */
+function homeFamily(p){
+  var own = p.subject ? familiesOf(p.subject)[0] : null; if(own) return own;
+  var tags = fold(p.tags), found = ALPHA.map(function(k){ return { k:k, i:tags.indexOf(familyKey(k)) }; }).filter(function(x){ return x.i !== -1; }).sort(function(a, b){ return a.i - b.i; })[0];
+  return found ? found.k : "";
+}
+function drawGallery(){
+  $("albumLinks").hidden = picKind !== "faces";
+  var groups = {};
+  pictures.filter(kindOf).forEach(function(p){ var k = homeFamily(p); (groups[k] = groups[k] || []).push(p); });
+  var keys = ALPHA.filter(function(k){ return groups[k]; }).concat(groups[""] ? [""] : []);
+  function name(k){ return k ? FAMILIES[k].label : "Other places and times"; }
+  $("picJump").innerHTML = keys.map(function(k){ return '<button type="button" data-jump="pics-' + (k || "other") + '">' + esc(name(k)) + "</button>"; }).join("");
+  $("gallery").innerHTML = keys.map(function(k){
+    return '<section class="pic-group" id="pics-' + (k || "other") + '"><h2>' + esc(name(k)) + "</h2>" + (k ? '<p><a href="#family-' + k + '">Go to the ' + esc(FAMILIES[k].label) + " family page</a></p>" : "") +
+      '<div class="gallery">' + groups[k].map(picButton).join("") + "</div></section>";
+  }).join("");
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest("[data-jump]"); if(!b) return;
+  var t = $(b.getAttribute("data-jump")); if(!t) return;
+  var h = t.querySelector("h2") || t;
+  t.scrollIntoView({ behavior:calm() ? "auto" : "smooth" });
+  h.tabIndex = -1; h.focus({ preventScroll:true });
+});
 $("picFilter").addEventListener("click", function(e){
   var k = e.target.getAttribute("data-kind"); if(!k) return;
   picKind = k; all("button", this).forEach(function(b){ b.setAttribute("aria-pressed", String(b === e.target)); }); drawGallery();
@@ -510,6 +535,17 @@ function slip(r){
   var pic = r.img ? '<span class="slip-pic"><img style="width:' + zoom * 100 + "%;margin-left:-" + left * 100 + "%;margin-top:-" + (r.top || 0) * zoom * r.h / r.w * 100 + '%" loading="lazy" decoding="async" src="' + r.img + '" alt=""></span>' : "";
   return '<a class="slip" href="#record-' + r.id + '">' + pic + '<span class="jt">' + esc(r.title) + '</span><span class="js-sub">' + esc(r.what) + "</span></a>";
 }
+papers.forEach(function(r){
+  if(!r.img) return;
+  [r].concat(r.more || []).forEach(function(pg, i){
+    if(pictures.some(function(p){ return p.src === pg.img; })) return;
+    pictures.push({ src:pg.img, w:pg.w, h:pg.h, doc:true, made:false,
+      cap:r.title + (i ? ", page " + (i + 1) : ""), alt:r.alt || r.title + ": " + r.what,
+      tags:r.lines.filter(function(k){ return FAMILIES[k]; }).map(function(k){ return FAMILIES[k].label; }).join(" "),
+      story:"record-" + r.id, text:"<p>" + esc(r.what) + ". " + esc(r.when) + ". " + esc(r.where) + '.</p><p><a href="#record-' + r.id + '">Read what it says and where it is kept</a></p>' });
+  });
+});
+pictures.sort(function(a, b){ function n(p){ return p.made ? 2 : p.doc ? 1 : 0; } return n(a) - n(b); });
 $("recordList").innerHTML = papers.map(function(r){ return recordCard(r, "h2"); }).join("");
 $("homeRecords").innerHTML = papers.slice(0, 3).map(slip).join("");
 
@@ -540,9 +576,16 @@ function renderFamily(k){
   var extra = document.querySelector(".family-extra"); if(extra) extra.remove();
   var d = document.createElement("div"); d.className = "family-extra";
   var myPapers = papers.filter(function(r){ return r.lines.indexOf(k) !== -1; });
-  d.innerHTML = (myPapers.length ? '<h2>In the old records</h2><div class="slips">' + myPapers.map(slip).join("") + "</div>" : "") + (myFilms.length ? '<h2>Watch</h2><div class="posters">' + myFilms.map(posterLink).join("") + "</div>" : "") +
-    (mine.length ? '<h2>Pictures</h2><div class="gallery">' + mine.map(picButton).join("") + "</div>" : "") +
+  var photos = mine.filter(function(p){ return !p.made && !p.doc; }), scenes = mine.filter(function(p){ return p.made; });
+  function part(id, title, body){ return body ? '<section id="fam-' + id + '"><h2>' + title + "</h2>" + body + "</section>" : ""; }
+  function grid(list){ return list.length ? '<div class="gallery">' + list.map(picButton).join("") + "</div>" : ""; }
+  d.innerHTML = part("photos", "Photos of this family", grid(photos)) +
+    part("records", "Records and historical documents", myPapers.length ? '<p>Tap one to see the whole page and what it says.</p><div class="slips">' + myPapers.map(slip).join("") + "</div>" : "") +
+    part("films", "Watch", myFilms.length ? '<div class="posters">' + myFilms.map(posterLink).join("") + "</div>" : "") +
+    part("scenes", "Scenes made for this page", grid(scenes)) +
     '<p class="onward"><a class="btn quiet" href="#branches">All families</a> <a class="btn" href="#family-' + next + '">Next: ' + esc(FAMILIES[next].label) + "</a></p>";
+  var jumps = [["familyStories","Story",true], ["familySide","People",true], ["fam-photos","Photos",photos.length], ["fam-records","Records",myPapers.length], ["fam-films","Films",myFilms.length], ["fam-scenes","Scenes",scenes.length]];
+  $("familyTop").querySelector(".family-head").insertAdjacentHTML("afterend", '<nav class="jump" aria-label="On this page">' + jumps.filter(function(j){ return j[2]; }).map(function(j){ return '<button type="button" data-jump="' + j[0] + '">' + j[1] + "</button>"; }).join("") + "</nav>");
   $("family").appendChild(d);
 }
 
