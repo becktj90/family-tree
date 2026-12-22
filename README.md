@@ -2,7 +2,7 @@
 
 The site at [family.beckify.com](https://family.beckify.com). GitHub Pages serves it straight from `main`. There is no build step.
 
-**Agents: read [AGENTS.md](AGENTS.md) first.** It has the rules on privacy, ratings and merging, and it wins if this page disagrees.
+**Agents: read [AGENTS.md](AGENTS.md) first.** It has the rules on privacy, ratings and merging, and it wins if this page disagrees. Before editing, also read the [current website handoff](docs/WEBSITE_STATUS.md) and check open pull requests so Claude, Muse and ChatGPT don't overwrite each other's work.
 
 ## What is here
 
