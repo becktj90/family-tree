@@ -29,3 +29,11 @@ Claude's research allocation stays in `research/NEXT.md`, notably the assigned r
 5. An assistant is not automatically notified when this document changes. The next Claude session must explicitly retrieve this file or the PR.
 
 This status is informational, not approval to bypass `AGENTS.md`.
+
+
+## Active QA follow-up (December 22, 2026)
+
+**Owner:** Astra / ChatGPT. **PR #31:** https://github.com/becktj90/family-tree/pull/31
+
+This is a tooling-only branch, `astra/interaction-qa-hardening-20261222`, expanding Playwright checks for people search, no-results messaging, gallery lightbox behavior, active navigation and reading preferences, plus CI run concurrency. It does **not** edit family data or the live presentation. CI must pass before merge. Claude can continue research independently.
+
