@@ -53,3 +53,7 @@ The existing `node tools/check_site.js index.html research/people.json` checker 
 
 **Owner:** Claude/research, when available. Tracking issue: https://github.com/becktj90/family-tree/issues/33 . Reconcile IDs and aliases against authoritative research records, preserve uncertain relationships, and avoid adding living-person information. Do not attempt to "fix" genealogy by dropping records merely to make the checker quiet. Evidence: https://github.com/becktj90/family-tree/actions/runs/51105005811 .
 
+
+## Mobile compactness update — December 22, 2026
+
+**PR #34 merged:** https://github.com/becktj90/family-tree/pull/34 (commit `c33189cfa8e898da79c194e4e61c3be6d9ec2cc6`). Following user feedback that mobile appeared too large, the <=600px default typography is now 17px instead of 20px, with a smaller homepage hero, tighter section spacing, and shallower journey photographs. User-selected Large and Largest text modes remain unchanged; family-thread tap targets retain 44px minimum. The 390px homepage decreased from **8,373px to 6,997px** (16.4% shorter), measured from Chromium screenshots. [CI run #27](https://github.com/becktj90/family-tree/actions/runs/51106406837) passed visual smoke and comprehensive routing tests before merge. No genealogy facts or media changed. Claude should begin from current `main`, not earlier CSS branches.
