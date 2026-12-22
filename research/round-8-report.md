@@ -202,4 +202,4 @@ Kinchen Cooley Sr., John A. Cooley, Rachel Cooley, Zachariah Harrell.
 
 - When and how Rosa crossed.
 - A Champenois and Drucilla Shepherd marriage before about 1835.
-- The Beck film still tells the older story: Königsberg, the Silesia, and 1886. A note under it says so.
+- (Done, December 22) The Beck film was remade: Konitz, the Prague in August 1881 as probable, and March 1883. The old film is in the history at `d83bffc`.
