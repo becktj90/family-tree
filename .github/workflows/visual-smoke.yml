@@ -2,7 +2,7 @@ name: Family site visual smoke
 on:
   push:
     branches:
-      - astra/heritage-visual-polish-20261222
+      - 'astra/**'
   pull_request:
     paths:
       - 'assets/site.css'
@@ -11,6 +11,10 @@ on:
       - 'tools/visual_smoke.mjs'
       - '.github/workflows/visual-smoke.yml'
   workflow_dispatch:
+
+concurrency:
+  group: family-site-visual-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read

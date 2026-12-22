@@ -100,6 +100,41 @@ try {
   const letterBucket = await franckCard.locator('xpath=ancestor::section[contains(@class,"letter")]').getAttribute('id');
   if (letterBucket !== 'letter-F')
     failures.push(`A–Z grouping: Johannes Franck of Illem is in ${letterBucket}, expected letter-F`);
+
+  // Search/filter must preserve maiden-name discovery and announce zero results.
+  const finder = page.locator('#find');
+  await finder.fill('Franck');
+  if (await page.locator('#letters').isVisible()) failures.push('Search: A–Z shortcuts still visible while filtered');
+  if (await page.locator('#peopleList a').count() < 1) failures.push('Search: expected matching Franck entries');
+  await finder.fill('notarealfamilynamezzzz');
+  if (!((await page.locator('#findMsg').innerText()).includes('No one by that name')))
+    failures.push('Search: missing clear no-results message');
+  await finder.fill('');
+  if (!(await page.locator('#letters').isVisible())) failures.push('Search: A–Z shortcuts did not return after clearing');
+
+  // Navigation and the picture lightbox are core family-site interactions.
+  await page.locator('[data-nav="pictures"]').click();
+  // Hash routing is asynchronous; wait until the router has committed its page.
+  await page.waitForFunction(() => document.querySelector('#pictures')?.classList.contains('open'));
+  if (!(await page.locator('#pictures').isVisible())) failures.push('Navigation: Pictures page did not open');
+  if (await page.locator('[data-nav="pictures"]').getAttribute('aria-current') !== 'page')
+    failures.push('Navigation: Pictures active state not announced');
+  const picture = page.locator('#gallery .pic').first();
+  if (await picture.count()) {
+    await picture.click();
+    if (!(await page.locator('#viewer').evaluate(el => el.open))) failures.push('Gallery: viewer failed to open');
+    await page.keyboard.press('Escape');
+    if (await page.locator('#viewer').evaluate(el => el.open)) failures.push('Gallery: Escape failed to close viewer');
+  } else failures.push('Gallery: missing picture cards');
+
+  await page.goto(base + '/#people', { waitUntil: 'domcontentloaded' });
+  await page.locator('#readingBtn').click();
+  if (await page.locator('#readingBtn').getAttribute('aria-expanded') !== 'true')
+    failures.push('Reading preferences: trigger did not open');
+  await page.keyboard.press('Escape');
+  if (await page.locator('#readingBtn').getAttribute('aria-expanded') !== 'false')
+    failures.push('Reading preferences: Escape did not close');
+
   await page.close();
 } finally {
   await browser.close();
