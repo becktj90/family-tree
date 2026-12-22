@@ -453,7 +453,7 @@ $("albumNames").innerHTML = index.filter(e => familyAlbums.some(a => a[0].includ
   .map(e => '<li><a href="#person-'+e.id+'">'+esc(e.name)+'</a></li>').join("");
 function shortCap(p){ return p.cap.replace(/ ?Rendering based on available data — not a photograph\./, "").replace(/An illustrated map drawn for this family page\./, "").replace(/\.$/, "").trim(); }
 function picButton(p){
-  return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + esc(p.alt) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
+  return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + (p.alt.replace(/\.$/, "") === shortCap(p) ? "" : esc(p.alt)) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
 }
 var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
 function kindOf(p){ if(picKind === "faces") return !!p.subject && !p.place; return picKind === "all" || (picKind === "made") === p.made; }
@@ -518,7 +518,7 @@ var films = all("#films .film-card").map(function(c, i){
   c.id = "film-" + (i + 1);
   var v = c.querySelector("video");
   v.addEventListener("play", function(){ all("video").forEach(function(o){ if(o !== v) o.pause(); }); });
-  return { id:c.id, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("poster") };
+  return { id:c.id, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("data-poster") };
 });
 function posterLink(f){ return '<a class="poster" href="#' + f.id + '"><img loading="lazy" decoding="async" width="1280" height="720" src="' + f.poster + '" alt=""><span class="poster-t">' + esc(f.title) + "</span><span>" + esc(f.time) + "</span></a>"; }
 
@@ -667,6 +667,7 @@ function route(){
   if(viewer.open) viewer.close();
   all(".page").forEach(function(s){ s.classList.toggle("open", s === sec); });
   current = page; currentHash = hash;
+  all("video[data-poster]", sec).forEach(function(v){ v.poster = v.dataset.poster; });
   if(page === "person") renderPerson(m[1]);
   if(page === "family") renderFamily(m[1]);
   if(page === "start") drawThreads($("homeThreads"));
