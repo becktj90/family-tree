@@ -1,0 +1,31 @@
+# Shared website work status — 2026-12-22
+
+This file is a durable GitHub handoff for Claude, Yamila (Muse), Astra (ChatGPT), and any other assistant working on the family website. Check the open pull requests and latest `main` before editing. The existing `AGENTS.md` rules still govern privacy, research, design approval and merging.
+
+## Active visual work
+
+**Owner:** Astra / ChatGPT
+
+**Branch:** `astra/heritage-visual-polish-20261222`
+
+**Pull request:** https://github.com/becktj90/family-tree/pull/30
+
+**Detailed handoff inside that branch:** `docs/WEBSITE_HANDOFF.md`
+
+**Files being changed:** `assets/site.css` and automated visual test tooling (`tools/visual_smoke.mjs`, `.github/workflows/visual-smoke.yml`). No genealogy data or pictures are being modified.
+
+**Status:** PR open, review/testing underway. Do not silently overwrite or merge this branch. A Chromium workflow is being added to check mobile/desktop routes, screenshots and reading sizes. Read the PR and its workflow logs for actual pass/fail status rather than assuming tests are green.
+
+## Claude's work
+
+Claude's research allocation stays in `research/NEXT.md`, notably the assigned remaining Ancestry trial research. Do not treat #30 as a research change. If Claude needs to modify overlapping layout code, inspect the PR's newest commits first and coordinate changes through the GitHub PR comments.
+
+## Coordination protocol
+
+1. Check `AGENTS.md`, `research/NEXT.md`, this status and all open PRs before editing.
+2. Keep family facts and their proof synchronized in the canonical sources; never add unsourced facts or exposing living-person details.
+3. Post what changed, changed paths, tests actually run and incomplete checks in the appropriate PR.
+4. Read the latest shared handoff again before merging overlapping work.
+5. An assistant is not automatically notified when this document changes. The next Claude session must explicitly retrieve this file or the PR.
+
+This status is informational, not approval to bypass `AGENTS.md`.
