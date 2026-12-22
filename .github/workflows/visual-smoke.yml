@@ -7,6 +7,7 @@ on:
     paths:
       - 'assets/site.css'
       - 'assets/site.js'
+      - 'assets/photos.js'
       - 'index.html'
       - 'tools/visual_smoke.mjs'
       - 'tools/crawl_routes.mjs'
@@ -32,6 +33,7 @@ jobs:
       - name: Validate site data and JavaScript
         run: |
           node --check assets/site.js
+          node --check assets/photos.js
           node --check tools/visual_smoke.mjs
           node --check tools/crawl_routes.mjs
           node tools/check_site.js index.html research/people.json

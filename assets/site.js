@@ -321,7 +321,7 @@ var familyAlbums = [
   [["guadalupeTovar"], "Guadalupe Tovar · Portrait 3", "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/109208903/person/290073969991/media/b17118bf-fef6-428e-8f1b-7ea31c08fc06"]
 ];
 function portraitsFor(id){
-  const photos = pictures.filter(p => p.subject === id);
+  const photos = pictures.filter(p => p.subject === id || (p.also || []).includes(id));
   const links = familyAlbums.filter(entry => entry[0].includes(id));
   if(!photos.length && !links.length) return "";
   let h = '<section class="places"><h2>' + (photos.every(p => p.place) ? "Family places" : "Family portraits") + '</h2>';
@@ -444,6 +444,11 @@ pictures.unshift(
   {subject:"johannisRyerson",place:true,src:"assets/records/habs-ryerson-house.webp",w:872,h:603,alt:"Stone Dutch farmhouse with a porch and side wing",cap:"The Ryerson house at Goffle, New Jersey, in the 1930s. Historic American Buildings Survey, Library of Congress.",tags:"Ryerson",made:false,story:"person-johannisRyerson",text:'<a href="#record-ryerson-house">Read about the house and its source</a>'},
   {subject:"williamNutterMitchell",src:"assets/records/1879-mitchell-portrait.webp",w:460,h:550,alt:"William Nutter Mitchell with white side whiskers and bow tie",cap:"William Nutter Mitchell at 80. Engraving from History of the Fire Lands, 1879.",tags:"Mitchell",made:false,story:"person-williamNutterMitchell",text:'<a href="#record-mitchell-portrait">Read the biography and source</a>'}
 );
+PHOTOS.forEach(p => {
+  p.tags = [p.subject].concat(p.also).reduce((t, id) => t.concat(familiesOf(id).map(k => FAMILIES[k].label)), []).join(" ");
+});
+pictures.push(...PHOTOS);
+pictures.sort((a, b) => !!a.made - !!b.made);
 $("albumNames").innerHTML = index.filter(e => familyAlbums.some(a => a[0].includes(e.id)))
   .map(e => '<li><a href="#person-'+e.id+'">'+esc(e.name)+'</a></li>').join("");
 function shortCap(p){ return p.cap.replace(/ ?Rendering based on available data — not a photograph\./, "").replace(/An illustrated map drawn for this family page\./, "").replace(/\.$/, "").trim(); }
