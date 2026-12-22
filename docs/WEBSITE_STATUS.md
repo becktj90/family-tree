@@ -83,3 +83,10 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 ## Films — December 22, 2026
 
 **Owner:** Claude. The Tovar and Beck films were remade from the finished research and have new file names (`assets/films/tovar-line.*`, `beck-line.*`, and the map `tovar-road.*`). The old files were removed. The Franc film (`franc-line.*`) was remade the same way. Only `index.html` and `assets/films/` change; no CSS or family data.
+
+## Finishing check — December 22, 2026
+
+- Compared the site with the master file (version .12). Added two collateral notes that were still missing: Henry C. Cochran (probable brother of John Alexander) and Francisco Cruz (brother of Dolores).
+- `tools/check_site.js`: the 8 unmatched cards were name spellings only; the aliases now match the tree exactly, and the check reports 0 unmatched (issue 33).
+- Typing `#person` or `#family` with no name now opens the start page instead of raising a script error.
+- Walked every page address at desktop, tablet and phone widths, with large text and high contrast: no dead internal links, sideways overflow or missing asset files.
