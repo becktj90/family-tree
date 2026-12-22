@@ -39,6 +39,7 @@
 <header class="top">
   <a class="wordmark" href="#start"><img src="assets/emblem/seal.webp" width="192" height="192" alt="">Our Family Tree</a>
   <nav class="mainnav" aria-label="Main">
+    <a href="#tree" data-nav="tree"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg>Tree</a>
     <a href="#people" data-nav="people"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9c0 4-7 3-7 8M12 9c0 4 7 3 7 8M12 9v8"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></svg>People</a>
     <a href="#branches" data-nav="families"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c9 0 8 7 18 7M3 12h18M3 19c9 0 8-7 18-7"/></svg>Families</a>
     <a href="#our-story" data-nav="story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg>Story</a>
@@ -73,6 +74,7 @@
       <p class="actions"><a class="btn" href="#find">Find a person</a> <a class="btn quiet" href="#people"><span>See all <span id="peopleCount"></span> people</span></a></p>
     </div>
     <nav class="sections" aria-label="Sections of this site">
+      <a href="#tree"><b>Family tree</b><span>Drag around the tree and tap anyone</span></a>
       <a href="#people"><b>People</b><span>Look up anyone by name, place or year</span></a>
       <a href="#branches"><b>Families</b><span>Each family’s story, photos, records and films</span></a>
       <a href="#our-story"><b>Story</b><span>How the families crossed oceans and met</span></a>
@@ -108,6 +110,25 @@
       <p>A phone photo of an old picture, or a short note, is fine. Nothing is too small: one corrected date can fix a whole branch.</p>
       <p class="actions"><a class="btn" href="mailto:trevorjohnbeck@gmail.com?subject=Family%20tree">Email Trevor</a> <span class="addr">trevorjohnbeck@gmail.com</span></p>
     </section>
+  </section>
+
+  <section class="page" id="tree">
+    <h1>Family tree</h1>
+    <div class="tree-bar">
+      <label for="treeFind">Find a person</label>
+      <input id="treeFind" list="treeNames" type="search" autocomplete="off" placeholder="Start typing a name"><datalist id="treeNames"></datalist>
+      <label>Generations back <select id="treeGens"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option><option value="40">All</option></select></label>
+    </div>
+    <p id="treeName" role="status"></p>
+    <div class="tree-frame">
+      <div id="treeView" tabindex="0" role="group" aria-label="Family tree. Drag to move; arrow keys move, plus and minus zoom."><div id="treeWorld"></div></div>
+      <div class="tree-tools">
+        <button type="button" id="treeIn" aria-label="Zoom in">+</button>
+        <button type="button" id="treeOut" aria-label="Zoom out">−</button>
+        <button type="button" id="treeFit">Fit all</button>
+        <button type="button" id="treeHome">Centre</button>
+      </div>
+    </div>
   </section>
 
   <section class="page" id="people">

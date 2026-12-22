@@ -334,7 +334,7 @@ function renderPerson(id){
   var p = PEOPLE[id], fams = familiesOf(id), d = describe(id);
   var h = '<header class="person-head ' + toneOf(id) + '"><h1>' + esc(p.name) + "</h1>" +
     (p.fullName ? '<p class="fullname">Full name: ' + esc(p.fullName) + "</p>" : "") +
-    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + fieldLinks(id, false) + portraitsFor(id) + kinChart(id);
+    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + '<p class="actions"><a class="btn" href="#tree-' + id + '">See ' + esc(firstName(id)) + ' in the family tree</a></p>' + fieldLinks(id, false) + portraitsFor(id) + kinChart(id);
   h += '<div class="record"><section><h2>What the records say</h2><dl>' +
     "<dt>Born</dt><dd>" + esc(p.born || "Not recorded") + "</dd>" +
     "<dt>Died</dt><dd>" + esc(p.died || (isLiving(p) ? "Living, so only the birth year is shown" : "Not recorded")) + "</dd>" +
@@ -679,6 +679,155 @@ function showMap(query){
     ids.split(" ").map(id=>'<a href="#record-'+id+'">'+esc(papers.find(r=>r.id===id).title)+'</a>').join("")+'</div>';
 }
 
+/* ---------- The family tree you can drag around ----------
+   Ancestors above the chosen person, brothers and sisters beside them, husbands, wives and children below. */
+var TW = 176, TH = 76, TG = 18, TV = 54;
+var tree = { id:"trevor", x:0, y:0, s:1, w:0, h:0, up:innerWidth < 700 ? 2 : 3, down:3 };
+$("treeGens").value = String(tree.up);
+var tView = $("treeView"), tWorld = $("treeWorld");
+function layoutTree(focus){
+  var cards = [], lines = [];
+  function put(id, x, row, cls){ cards.push({ id:id, x:x, y:row * (TH + TV), cls:cls || "" }); }
+  function line(x1, y1, x2, y2){ var my = (y1 + y2) / 2; lines.push("M" + x1 + " " + y1 + "V" + my + "H" + x2 + "V" + y2); }
+
+  /* Below: a person with husbands or wives in one row, their children under them. */
+  function downWidth(id, gen, seen){
+    var sp = known(PEOPLE[id].spouses), own = (1 + sp.length) * TW + sp.length * 8;
+    var kids = gen < tree.down && seen.indexOf(id) === -1 ? known(PEOPLE[id].children) : [];
+    var sub = kids.map(function(k){ return downWidth(k, gen + 1, seen.concat(id)); });
+    var total = sub.reduce(function(a, b){ return a + b.w; }, 0) + Math.max(0, kids.length - 1) * TG;
+    return { id:id, sp:sp, own:own, kids:sub, total:total, w:Math.max(own, total) };
+  }
+  function downPlace(n, left, gen){
+    var start = left + (n.w - n.own) / 2;
+    [n.id].concat(n.sp).forEach(function(p, i){
+      put(p, start + i * (TW + 8), gen, gen === 0 && i === 0 ? "me" : i ? "spouse" : "");
+      if(i) lines.push("M" + (start + i * (TW + 8) - 8) + " " + (gen * (TH + TV) + TH / 2) + "h8");
+    });
+    var at = left + (n.w - n.total) / 2;
+    n.kids.forEach(function(k){
+      var kx = downPlace(k, at, gen + 1);
+      line(start + TW / 2, gen * (TH + TV) + TH, kx, (gen + 1) * (TH + TV));
+      at += k.w + TG;
+    });
+    return start + TW / 2;
+  }
+  var down = downWidth(focus, 0, []), me = downPlace(down, 0, 0);
+
+  /* Above: each person sits midway under their own parents. */
+  function upWidth(id, gen, seen){
+    var pa = gen < tree.up && seen.indexOf(id) === -1 ? parentsOf(id) : {};
+    var ps = [pa.f, pa.m].filter(Boolean).map(function(p){ return upWidth(p, gen + 1, seen.concat(id)); });
+    var w = ps.reduce(function(a, b){ return a + b.w; }, 0) + Math.max(0, ps.length - 1) * TG;
+    return { id:id, ps:ps, w:Math.max(TW, w), more:!ps.length && known(PEOPLE[id].parents).length > 0 };
+  }
+  function upCenter(n){
+    if(!n.ps.length) return n.w / 2;
+    var at = 0, cs = n.ps.map(function(p){ var c = at + upCenter(p); at += p.w + TG; return c; });
+    return (cs[0] + cs[cs.length - 1]) / 2;
+  }
+  function upPlace(n, left, gen){
+    var c = left + upCenter(n);
+    if(gen) put(n.id, c - TW / 2, -gen, n.more ? "more" : "");
+    var at = left;
+    n.ps.forEach(function(p){
+      var pc = upPlace(p, at, gen + 1);
+      line(pc, -(gen + 1) * (TH + TV) + TH, c, -gen * (TH + TV));
+      at += p.w + TG;
+    });
+    return c;
+  }
+  var up = upWidth(focus, 0, []), shift = me - upCenter(up);
+  upPlace(up, shift, 0);
+
+  /* Brothers and sisters, to the left of the chosen person. */
+  var sibs = [];
+  known(PEOPLE[focus].parents).forEach(function(x){ known(PEOPLE[x].children).forEach(function(c){ if(c !== focus && sibs.indexOf(c) === -1) sibs.push(c); }); });
+  var first = (down.w - down.own) / 2;
+  sibs.slice().reverse().forEach(function(id, i){
+    var x = first - (i + 1) * (TW + TG) - TG;
+    put(id, x, 0, "sib");
+    if(up.ps.length) lines.push("M" + me + " " + (-TV / 2) + "H" + (x + TW / 2) + "V0");
+  });
+  return { cards:cards, lines:lines };
+}
+function moveTree(){ tWorld.style.transform = "translate(" + tree.x + "px," + tree.y + "px) scale(" + tree.s + ")"; }
+function zoomTree(f, cx, cy){
+  if(cx === undefined){ cx = tView.clientWidth / 2; cy = tView.clientHeight / 2; }
+  var s = Math.min(1.8, Math.max(.05, tree.s * f)); f = s / tree.s; tree.s = s;
+  tree.x = cx - (cx - tree.x) * f; tree.y = cy - (cy - tree.y) * f; moveTree();
+}
+function centreTree(){
+  tree.s = tView.clientWidth < 600 ? .85 : 1;
+  tree.x = tView.clientWidth / 2 - (tree.mx + TW / 2) * tree.s;
+  tree.y = tView.clientHeight * (tView.clientWidth < 600 ? .48 : .55) - (TH / 2) * tree.s; moveTree();
+}
+function fitTree(){
+  var b = tree.box, s = Math.min(1, (tView.clientWidth - 24) / (b.r - b.l), (tView.clientHeight - 24) / (b.b - b.t));
+  tree.s = Math.max(.05, s);
+  tree.x = tView.clientWidth / 2 - (b.l + b.r) / 2 * tree.s; tree.y = tView.clientHeight / 2 - (b.t + b.b) / 2 * tree.s; moveTree();
+}
+function renderTree(id){
+  if(id) tree.id = id;
+  var t = layoutTree(tree.id), box = { l:1e9, t:1e9, r:-1e9, b:-1e9 };
+  t.cards.forEach(function(c){ box.l = Math.min(box.l, c.x); box.t = Math.min(box.t, c.y); box.r = Math.max(box.r, c.x + TW); box.b = Math.max(box.b, c.y + TH); if(c.cls === "me") tree.mx = c.x; });
+  tree.box = box;
+  var svg = '<svg width="1" height="1" aria-hidden="true"><path d="' + t.lines.join("") + '"/></svg>';
+  tWorld.innerHTML = svg + t.cards.map(function(c){
+    var p = PEOPLE[c.id], me = c.cls === "me";
+    var face = pictures.filter(function(x){ return x.subject === c.id && !x.place && !x.doc && !x.made && !/grave|stone|marker/i.test(x.src + " " + x.cap); })[0];
+    var mum = known(PEOPLE[tree.id].parents), own = known(p.parents);
+    var note = probableSchuckar(c.id) ? "Probable link" : c.cls === "sib" && mum.length > 1 && own.length > 1 && own.some(function(x){ return mum.indexOf(x) === -1; }) ? (p.female ? "Half sister" : "Half brother") : "";
+    var inner = (face ? '<img src="' + face.src + '" alt="" loading="lazy" decoding="async" draggable="false">' : "") +
+      '<span class="tx"><span class="pname">' + esc(p.name) + '</span><span class="pdates">' + esc(p.short) + "</span>" + (note ? '<span class="pdates">' + note + "</span>" : "") +
+      (me ? '<span class="open">Open page</span>' : "") + (c.cls === "more" ? '<span class="open">More parents ↑</span>' : "") + "</span>";
+    var at = ' class="tcard ' + c.cls + " " + toneOf(c.id) + '" style="left:' + c.x + "px;top:" + c.y + 'px"';
+    return me ? "<a" + at + ' href="#person-' + c.id + '" aria-label="' + esc(p.name) + ', open their page" draggable="false">' + inner + "</a>"
+      : "<a" + at + ' href="#tree-' + c.id + '" draggable="false">' + inner + "</a>";
+  }).join("");
+  $("treeName").textContent = "Centred on " + PEOPLE[tree.id].name + ". Tap anyone to move the tree to them.";
+  centreTree();
+}
+(function(){
+  var pts = new Map(), moved = 0;
+  function mid(){ var a = Array.from(pts.values()); return { x:(a[0].x + a[1].x) / 2, y:(a[0].y + a[1].y) / 2, d:Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) }; }
+  tView.addEventListener("pointerdown", function(e){ if(e.button) return; if(!pts.size) moved = 0; pts.set(e.pointerId, { x:e.clientX, y:e.clientY }); });
+  addEventListener("pointermove", function(e){
+    var p = pts.get(e.pointerId); if(!p) return;
+    var was = pts.size > 1 ? mid() : null, dx = e.clientX - p.x, dy = e.clientY - p.y;
+    moved += Math.abs(dx) + Math.abs(dy); p.x = e.clientX; p.y = e.clientY;
+    if(was){ var now = mid(), r = tView.getBoundingClientRect(); tree.x += now.x - was.x; tree.y += now.y - was.y; zoomTree(now.d / (was.d || 1), now.x - r.left, now.y - r.top); }
+    else { tree.x += dx; tree.y += dy; moveTree(); }
+  });
+  function end(e){ pts.delete(e.pointerId); }
+  addEventListener("pointerup", end); addEventListener("pointercancel", end);
+  /* a drag must not also count as a tap on a person */
+  tView.addEventListener("click", function(e){ if(moved > 8){ e.preventDefault(); e.stopPropagation(); } moved = 0; }, true);
+  tView.addEventListener("wheel", function(e){ e.preventDefault(); var r = tView.getBoundingClientRect(); zoomTree(Math.exp(-e.deltaY * .0015), e.clientX - r.left, e.clientY - r.top); }, { passive:false });
+  tView.addEventListener("keydown", function(e){
+    var k = { ArrowLeft:[60, 0], ArrowRight:[-60, 0], ArrowUp:[0, 60], ArrowDown:[0, -60] }[e.key];
+    if(k){ e.preventDefault(); tree.x += k[0]; tree.y += k[1]; moveTree(); }
+    else if(e.key === "+" || e.key === "="){ zoomTree(1.2); } else if(e.key === "-"){ zoomTree(1 / 1.2); }
+  });
+  /* bring a person reached with the keyboard into view */
+  tWorld.addEventListener("focusin", function(e){
+    var c = e.target.closest(".tcard"); if(!c || pts.size) return;
+    var r = c.getBoundingClientRect(), v = tView.getBoundingClientRect();
+    if(r.left < v.left || r.right > v.right || r.top < v.top || r.bottom > v.bottom){ tree.x += v.left + v.width / 2 - r.left - r.width / 2; tree.y += v.top + v.height / 2 - r.top - r.height / 2; moveTree(); }
+  });
+  $("treeIn").addEventListener("click", function(){ zoomTree(1.25); });
+  $("treeOut").addEventListener("click", function(){ zoomTree(1 / 1.25); });
+  $("treeFit").addEventListener("click", fitTree);
+  $("treeHome").addEventListener("click", centreTree);
+  $("treeGens").addEventListener("change", function(){ tree.up = +this.value; renderTree(); });
+  var names = {};
+  index.slice().sort(function(a, b){ return a.name.localeCompare(b.name); }).forEach(function(e){
+    var label = e.name + " (" + PEOPLE[e.id].short + ")"; names[label] = e.id;
+    $("treeNames").appendChild(new Option(label, label));
+  });
+  $("treeFind").addEventListener("change", function(){ var id = names[this.value]; if(id){ this.value = ""; this.blur(); go("tree-" + id); } });
+})();
+
 /* ---------- Moving around ---------- */
 var OLD = { "family-tree":"people", scenes:"pictures", "featured-story":"start", explore:"start", find:"people", help:"start" };
 var current = null, currentHash = "", viaLink = false, places = {};
@@ -699,6 +848,7 @@ function route(){
   }
   if(hash.startsWith("record-") && $(hash)?.hidden) clearPapers();
   if((m = hash.match(/^person-(\w+)$/)) && PEOPLE[m[1]]){ page = "person"; title = PEOPLE[m[1]].name; nav = "people"; }
+  else if((m = hash.match(/^tree(?:-(\w+))?$/)) && (!m[1] || PEOPLE[m[1]])){ page = "tree"; title = "Family tree"; nav = "tree"; }
   else if((m = hash.match(/^(?:family|branch)-(\w+)$/)) && FAMILIES[m[1]]){ page = "family"; title = FAMILIES[m[1]].label + " family"; nav = "families"; }
   else if(/^record-/.test(hash) && $(hash)) page = "records";
   else if(/^film-\d+$/.test(hash) && $(hash)) page = "films";
@@ -713,6 +863,7 @@ function route(){
   all("video[data-poster]", sec).forEach(function(v){ v.poster = v.dataset.poster; });
   if(page === "person") renderPerson(m[1]);
   if(page === "family") renderFamily(m[1]);
+  if(page === "tree") renderTree(m[1]);
   if(page === "start") drawThreads($("homeThreads"));
   var h1 = sec.querySelector("h1");
   document.title = (page === "start" ? "" : (title || h1.textContent) + " · ") + "Our Family Tree";

@@ -105,3 +105,7 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 ## Clear sections and photos by family (December 22, 2026, Claude)
 
 At Trevor's request: the home page opens with a tile for each section; "Two doors apart" moved from the home page to the Tovar family page; family pages have jump buttons (Story, People, Photos, Records, Films, Scenes) with real photos first; the Pictures page is grouped by family and includes the record images, with a "Records and documents" filter.
+
+## Draggable family tree (December 22, 2026, Claude)
+
+At Trevor's request: `#tree` (and `#tree-ID`) is a pan and zoom tree with ancestors above, brothers and sisters beside, and partners and children below the chosen person. Code is in `assets/site.js` (`layoutTree`, `renderTree`); it uses the same `PEOPLE` data.
