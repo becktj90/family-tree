@@ -16,7 +16,7 @@
   "sources": [
    "Named as Rufus Worsham on Cordelia’s 1938 death certificate (read)",
    "1880 census, Beat 4, Leflore County, Mississippi (index) — rated probable, as R. G. Worsham, 50",
-   "A Rufus G. Worsham in Mississippi Confederate service records is possible only"
+   "PROBABLE: R. G. Worsham, Company A, 6th Mississippi Infantry (12 cards read). Enlisted August 24, 1861, at Grenada, wagon master by 1862, captured in Alabama in January 1865, and held at Camp Chase, Ohio, until he signed the oath on June 13, 1865. The name and state fit, but the ages on the cards point to a birth about 1833 and no card names his wife"
   ]
  },
  {
@@ -1978,7 +1978,7 @@
  {
   "key": "samuelCalhoonSr",
   "name": "Samuel Calhoon Sr.",
-  "birth": "July 1755, in East Pennsboro, Pennsylvania (the 29th or the 31st)",
+  "birth": "July 29, 1755, in Pennsylvania",
   "death": "September 4, 1847, in North Jackson, Ohio",
   "parents": [
    "Samuel Calhoun of East Pennsboro",
@@ -1994,7 +1994,7 @@
    "History of Mahoning County, 1882: the first settler of Jackson Township, Ohio, in 1803",
    "Revolutionary War pension S2413; DAR ancestor A018307",
    "Find a Grave and compiled genealogies for the dates",
-   "Rated probable"
+   "CONFIRMED: his own sworn account, October 1, 1832 (pension file S2413, National Archives on Fold3, read). He was born July 29, 1755, volunteered in the fall of 1776, was in the battle at Trenton on December 26, 1776, and served three tours, seven months in all. He was granted $23.33 a year"
   ]
  },
  {
@@ -3639,7 +3639,7 @@
  {
   "key": "osbornBrewer",
   "name": "Osborn Brewer",
-  "birth": "About 1790, in Alabama",
+  "birth": "About 1795, in Alabama",
   "spouses": [
    "Isabell (McInnis) Brewer"
   ],
@@ -3650,14 +3650,17 @@
   "sources": [
    "1830 and 1870 Greene County, Mississippi censuses",
    "His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative",
-   "PROBABLE: a private Osborn Brewer served six months from April 23, 1814, in Nixon’s Regiment, Mississippi Territory Militia, at Fort Claiborne on the Alabama River (National Archives cards on Fold3, read); the rare name and the region fit, but the cards give no age. The rolls end before the Battle of New Orleans"
-  ]
+   "His service cards (National Archives on Fold3, read) show him at Fort Claiborne on the Alabama River in October 1814",
+   "CONFIRMED service: his War of 1812 pension file, 129 pages (National Archives on Fold3, 32 pages read). He claimed in 1876, aged 81, with his son Christopher as a witness: six months in Captain Thompson’s Company, Nixon’s Regiment, Mississippi Territory Militia, in skirmishes but no general battle, and stationed at Fort Mims after its capture",
+   "His widow’s 1884 declaration gives his death, says he was a farmer, 6 feet tall, with a fair complexion and blue eyes, and gives their marriage in February 1824 near Morgan’s Ferry"
+  ],
+  "death": "January 12, 1883, in Leakesville, Mississippi"
  },
  {
   "key": "isabellBrewer",
   "name": "Isabell (McInnis) Brewer",
   "birth": "About 1803, in South Carolina",
-  "death": "1885, in Greene County, Mississippi",
+  "death": "Before June 1890",
   "parents": [
    "John McInnis",
    "Mary Margaret McIntosh"
@@ -3668,6 +3671,11 @@
   "children": [
    "Daniel Webster Brewer",
    "Christopher Columbus Brewer"
+  ],
+  "sources": [
+   "CONFIRMED maiden name: her own widow’s declaration of January 28, 1884, aged 80, says she was Isabel McInnis, and that she and Osborn married in February 1824 near Morgan’s Ferry, Greene County (National Archives on Fold3, read). A second declaration says the wedding was at the house of John McInnis",
+   "The pension office was told in June 1890 that she was dead, and rejected her claim in 1892 because she died before proving it",
+   "Her parents are not yet proved"
   ]
  },
  {
@@ -8102,7 +8110,7 @@
  {
   "key": "marionLittlefield",
   "name": "Marion Charles Littlefield",
-  "birth": "July 24, 1887, in Nebraska",
+  "birth": "July 24, 1887, in Grafton or Sutton, Nebraska",
   "death": "August 20, 1971, in Los Angeles County, California",
   "parents": [
    "Frank Alonzo Littlefield",
@@ -8117,7 +8125,8 @@
   "sources": [
    "Named on Helen’s Los Angeles marriage record, January 25, 1941 (index)",
    "Married Marie Roehlen at Rexford, Montana, April 6, 1915, which names all four parents",
-   "Censuses of 1920 and 1930, Musselshell County, Montana"
+   "Censuses of 1920 and 1930, Musselshell County, Montana",
+   "Draft cards of June 5, 1917, at Eureka, Montana, and April 27, 1942, at Roundup, Montana (both read): in 1917 he named Sutton, Nebraska, as his birthplace, and in 1942 the next town, Grafton. In 1942 he worked for the Republic Coal Company"
   ]
  },
  {
@@ -8649,13 +8658,14 @@
   "key": "isabelLoredo",
   "name": "María Isabel Loredo",
   "birth": "About 1911",
-  "death": "February 1934, in Ciudad Valles, San Luis Potosí, Mexico",
+  "death": "January 31, 1934, in Rascón, Ciudad Valles, San Luis Potosí, Mexico",
   "parents": [
    "Andrés Loredo",
    "Benigna Núñez"
   ],
   "sources": [
-   "Death registered at Ciudad Valles, February 5, 1934, aged 23 (index)"
+   "Death registered at Ciudad Valles, February 5, 1934, aged 23 (index)",
+   "Her death act (read): she died at Rascón on January 31, 1934, and her father Andrés, a trader there, reported it"
   ]
  },
  {

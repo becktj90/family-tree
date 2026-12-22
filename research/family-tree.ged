@@ -15,7 +15,8 @@
 2 PLAC Georgia
 1 NOTE Named as Rufus Worsham on Cordelia’s 1938 death certificate (read)
 1 NOTE 1880 census, Beat 4, Leflore County, Mississippi (index) — rated probable, as R. G. Worsham, 50
-1 NOTE A Rufus G. Worsham in Mississippi Confederate service records is possible only
+1 NOTE PROBABLE: R. G. Worsham, Company A, 6th Mississippi Infantry (12 cards read). Enlisted August 24, 1861, at Grenada, wagon master by 1862, captured in Alabama in January 1865, and held at Camp Chase, O
+2 CONC hio, until he signed the oath on June 13, 1865. The name and state fit, but the ages on the cards point to a birth about 1833 and no card names his wife
 1 FAMS @F1@
 1 FAMS @F2@
 0 @I2@ INDI
@@ -1650,16 +1651,16 @@
 1 NAME Samuel /Calhoon/ Sr.
 1 SEX M
 1 BIRT
-2 DATE JUL 1755
-2 PLAC East Pennsboro, Pennsylvania
-2 NOTE As recorded on the site: July 1755, in East Pennsboro, Pennsylvania (the 29th or the 31st)
+2 DATE 29 JUL 1755
+2 PLAC Pennsylvania
 1 DEAT
 2 DATE 4 SEP 1847
 2 PLAC North Jackson, Ohio
 1 NOTE History of Mahoning County, 1882: the first settler of Jackson Township, Ohio, in 1803
 1 NOTE Revolutionary War pension S2413; DAR ancestor A018307
 1 NOTE Find a Grave and compiled genealogies for the dates
-1 NOTE Rated probable
+1 NOTE CONFIRMED: his own sworn account, October 1, 1832 (pension file S2413, National Archives on Fold3, read). He was born July 29, 1755, volunteered in the fall of 1776, was in the battle at Trenton on De
+2 CONC cember 26, 1776, and served three tours, seven months in all. He was granted $23.33 a year
 1 FAMC @F78@
 1 FAMS @F79@
 0 @I147@ INDI
@@ -2733,12 +2734,17 @@
 1 NAME Osborn /Brewer/
 1 SEX M
 1 BIRT
-2 DATE ABT 1790
+2 DATE ABT 1795
 2 PLAC Alabama
+1 DEAT
+2 DATE 12 JAN 1883
+2 PLAC Leakesville, Mississippi
 1 NOTE 1830 and 1870 Greene County, Mississippi censuses
 1 NOTE His parents were not found — the 1850 Greene County census reading that might name them could not be completed, so this is a gap, not a negative
-1 NOTE PROBABLE: a private Osborn Brewer served six months from April 23, 1814, in Nixon’s Regiment, Mississippi Territory Militia, at Fort Claiborne on the Alabama River (National Archives cards on Fold3, r
-2 CONC ead); the rare name and the region fit, but the cards give no age. The rolls end before the Battle of New Orleans
+1 NOTE His service cards (National Archives on Fold3, read) show him at Fort Claiborne on the Alabama River in October 1814
+1 NOTE CONFIRMED service: his War of 1812 pension file, 129 pages (National Archives on Fold3, 32 pages read). He claimed in 1876, aged 81, with his son Christopher as a witness: six months in Captain Thomps
+2 CONC on’s Company, Nixon’s Regiment, Mississippi Territory Militia, in skirmishes but no general battle, and stationed at Fort Mims after its capture
+1 NOTE His widow’s 1884 declaration gives his death, says he was a farmer, 6 feet tall, with a fair complexion and blue eyes, and gives their marriage in February 1824 near Morgan’s Ferry
 1 FAMS @F76@
 0 @I242@ INDI
 1 NAME Isabell /McInnis/
@@ -2749,8 +2755,11 @@
 2 DATE ABT 1803
 2 PLAC South Carolina
 1 DEAT
-2 DATE 1885
-2 PLAC Greene County, Mississippi
+2 DATE BEF JUN 1890
+1 NOTE CONFIRMED maiden name: her own widow’s declaration of January 28, 1884, aged 80, says she was Isabel McInnis, and that she and Osborn married in February 1824 near Morgan’s Ferry, Greene County (Natio
+2 CONC nal Archives on Fold3, read). A second declaration says the wedding was at the house of John McInnis
+1 NOTE The pension office was told in June 1890 that she was dead, and rejected her claim in 1892 because she died before proving it
+1 NOTE Her parents are not yet proved
 1 FAMS @F76@
 1 FAMC @F114@
 0 @I243@ INDI
@@ -4234,13 +4243,15 @@
 1 SEX M
 1 BIRT
 2 DATE 24 JUL 1887
-2 PLAC Nebraska
+2 PLAC Grafton or Sutton, Nebraska
 1 DEAT
 2 DATE 20 AUG 1971
 2 PLAC Los Angeles County, California
 1 NOTE Named on Helen’s Los Angeles marriage record, January 25, 1941 (index)
 1 NOTE Married Marie Roehlen at Rexford, Montana, April 6, 1915, which names all four parents
 1 NOTE Censuses of 1920 and 1930, Musselshell County, Montana
+1 NOTE Draft cards of June 5, 1917, at Eureka, Montana, and April 27, 1942, at Roundup, Montana (both read): in 1917 he named Sutton, Nebraska, as his birthplace, and in 1942 the next town, Grafton. In 194
+2 CONC 2 he worked for the Republic Coal Company
 1 FAMS @F118@
 1 FAMC @F146@
 0 @I381@ INDI
@@ -4574,9 +4585,10 @@
 1 BIRT
 2 DATE ABT 1911
 1 DEAT
-2 DATE FEB 1934
-2 PLAC Ciudad Valles, San Luis Potosí, Mexico
+2 DATE 31 JAN 1934
+2 PLAC Rascón, Ciudad Valles, San Luis Potosí, Mexico
 1 NOTE Death registered at Ciudad Valles, February 5, 1934, aged 23 (index)
+1 NOTE Her death act (read): she died at Rascón on January 31, 1934, and her father Andrés, a trader there, reported it
 1 FAMC @F129@
 0 @I415@ INDI
 1 NAME Anastasio /Loredo/
