@@ -87,6 +87,8 @@ function familiesOf(id){
 function toneOf(id){ var f = familiesOf(id)[0]; return f ? "from-" + FAMILIES[f].from : "from-none"; }
 
 var DESC_OVERRIDE = {
+  martinSchuckar:"Probable father of Henriette Schuckar",
+  dorotheaAndres:"Probable mother of Henriette Schuckar",
   isaacGivens:"Adoptive father of Maude (probable)",
   katieRoseberry:"Adoptive mother of Maude (probable)",
   maudeGivens:"Adopted daughter of Isaac and Katie (probable)"
@@ -244,7 +246,9 @@ var PLACE_PICS = [
   { keys:["Cárdenas"], src:"assets/scene-cardenas.webp" }, { keys:["Göllheim","Dreisen"], src:"assets/scene-gollheim.webp" },
   { keys:["Greene County, Miss"], src:"assets/scene-greene.webp" }, { keys:["Bracken County"], src:"assets/scene-bracken.webp" }
 ];
+function probableSchuckar(id){ return id === "martinSchuckar" || id === "dorotheaAndres"; }
 function card(id, role, me){
+  if(role && !me && probableSchuckar(id)) role = "Probable " + role.toLowerCase();
   var p = PEOPLE[id];
   var inner = (role ? '<span class="role">' + esc(role) + "</span>" : "") + '<span class="pname">' + esc(p.name) + '</span><span class="pdates">' + esc(p.short) + "</span>";
   return me ? '<div class="pcard me ' + toneOf(id) + '" aria-current="true">' + inner + "</div>" : '<a class="pcard ' + toneOf(id) + '" href="#person-' + id + '">' + inner + "</a>";
@@ -292,7 +296,7 @@ function ancestors(id, gen, seen){
   var pa = parentsOf(id), list = [pa.f, pa.m].filter(Boolean);
   if(!list.length) return "";
   return "<ul>" + list.map(function(x){
-    return '<li class="' + toneOf(x) + '"><a href="#person-' + x + '">' + esc(PEOPLE[x].name) + "</a> <span>" + esc(PEOPLE[x].short) + "</span>" + ancestors(x, gen + 1, seen.concat(id)) + "</li>";
+    return '<li class="' + toneOf(x) + '"><a href="#person-' + x + '">' + esc(PEOPLE[x].name) + "</a> <span>" + esc(PEOPLE[x].short) + (probableSchuckar(x) ? " · Probable link" : "") + "</span>" + ancestors(x, gen + 1, seen.concat(id)) + "</li>";
   }).join("") + "</ul>";
 }
 function depthOf(id, seen){
@@ -304,7 +308,7 @@ function renderPerson(id){
   var p = PEOPLE[id], fams = familiesOf(id), d = describe(id);
   var h = '<header class="person-head ' + toneOf(id) + '"><h1>' + esc(p.name) + "</h1>" +
     (p.fullName ? '<p class="fullname">Full name: ' + esc(p.fullName) + "</p>" : "") +
-    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + kinChart(id);
+    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + fieldLinks(id, false) + kinChart(id);
   h += '<div class="record"><section><h2>What the records say</h2><dl>' +
     "<dt>Born</dt><dd>" + esc(p.born || "Not recorded") + "</dd>" +
     "<dt>Died</dt><dd>" + esc(p.died || (isLiving(p) ? "Living, so only the birth year is shown" : "Not recorded")) + "</dd>" +
@@ -340,19 +344,24 @@ function indexSurname(name){
 }
 var index = Object.keys(PEOPLE).map(function(id){
   var p = PEOPLE[id], maiden = known(p.parents).filter(function(x){ return !PEOPLE[x].female; }).map(function(x){ return lastName(PEOPLE[x].name); }).join(" ");
-  return { id:id, last:indexSurname(p.name), name:p.name, hay:fold([p.name, p.fullName || "", maiden, lineOf(id)].join(" ")) };
+  return { id:id, last:indexSurname(p.name), name:p.name, hay:fold([p.name, p.fullName || "", maiden, lineOf(id), p.died ? p.born : "", p.died || ""].join(" ")) };
 }).sort(function(a, b){ return a.last.localeCompare(b.last) || a.name.localeCompare(b.name); });
 
 function listPeople(q){
   var words = fold(q || "").trim().split(/\s+/).filter(Boolean);
-  var hits = index.filter(function(e){ return words.every(function(w){ return e.hay.indexOf(w) !== -1; }); });
+  var family = $("personLine").value, withPaper = $("hasPaper").checked;
+  var filtered = words.length || family || withPaper;
+  var hits = index.filter(function(e){
+    if(family && !familiesOf(e.id).includes(family)) return false;
+    if(withPaper && !papers.some(r => r.people.includes(e.id))) return false;
+    return words.every(function(w){ return e.hay.indexOf(w) !== -1; }); });
   /* names that begin with what was typed come first */
   function rank(e){ return words.length && fold(e.name).split(/[\s(]+/).some(function(n){ return n.indexOf(words[0]) === 0; }) ? 0 : 1; }
   if(words.length) hits.sort(function(a, b){ return rank(a) - rank(b); });
-  $("findMsg").textContent = !words.length ? "" : hits.length ? hits.length + (hits.length === 1 ? " person" : " people") : "No one by that name yet. Try only a first name, or only a last name.";
-  $("letters").hidden = !!words.length;
+  $("findMsg").textContent = !filtered ? "" : hits.length ? hits.length + (hits.length === 1 ? " person" : " people") : "No one by that name or place matches these filters. Try clearing a filter.";
+  $("letters").hidden = !!filtered;
   function rowOf(e){ return '<li><a class="' + toneOf(e.id) + '" href="#person-' + e.id + '"><span class="pname">' + esc(e.name) + '</span><span class="pdates">' + esc(PEOPLE[e.id].short) + "</span></a></li>"; }
-  if(words.length){ $("peopleList").innerHTML = '<ul class="names">' + hits.map(rowOf).join("") + "</ul>"; return; }
+  if(filtered){ $("peopleList").innerHTML = '<ul class="names">' + hits.map(rowOf).join("") + "</ul>"; return; }
   var by = {}, letters = [];
   hits.forEach(function(e){ var l = fold(e.last).charAt(0).toUpperCase(); if(!by[l]){ by[l] = []; letters.push(l); } by[l].push(e); });
   $("letters").innerHTML = letters.map(function(l){ return '<button type="button" data-l="' + l + '">' + l + "</button>"; }).join("");
@@ -390,7 +399,7 @@ var pictures = [];
         cap:cap ? cap.textContent.trim() : "",
         text:box ? all("p", box).filter(function(p){ return !p.querySelector(".branch-tag, .btn"); }).map(function(p){ return p.outerHTML; }).join("") : "",
         tags:box ? all(".branch-tag", box).map(function(t){ return t.textContent; }).join(" ") : "",
-        made:/scene-|img-(01|10)\./.test(src)
+        made:src.includes("field-f46978/") || /scene-|img-(01|10)\./.test(src)
       });
       had = pictures[pictures.length - 1];
     }
@@ -479,9 +488,10 @@ function renderFamily(k){
   if(h1) h1.hidden = true;
   var sub = t[1] ? t[1].charAt(0).toUpperCase() + t[1].slice(1) : f.sub;
   $("familyTop").innerHTML = '<header class="family-head from-' + f.from + '"><h1>' + esc(t[0]) + '</h1><p class="lede">' + esc(sub) + '</p></header><div class="threads mini" id="miniThreads" aria-hidden="true"></div>';
+  $("familyTop").insertAdjacentHTML("beforeend", fieldLinks(k, true));
   drawThreads($("miniThreads"), { only:k });
   var mine = pictures.filter(function(p){ return fold(p.tags).indexOf(key) !== -1; });
-  var myFilms = films.filter(function(x){ return fold(x.title + " " + x.video.getAttribute("aria-label")).indexOf(key) !== -1; });
+  var myFilms = films.filter(function(x){ return x.video.parentElement.dataset.lines ? x.video.parentElement.dataset.lines.split(" ").includes(k) : fold(x.title + " " + x.video.getAttribute("aria-label")).indexOf(key) !== -1; });
   var i = ALPHA.indexOf(k), next = ALPHA[(i + 1) % ALPHA.length];
   $("familySide").innerHTML = "<h2>People in this family</h2><ul class=\"names\">" + known(LINES[k].people).map(function(id){
       return '<li><a class="' + toneOf(id) + '" href="#person-' + id + '"><span class="pname">' + esc(PEOPLE[id].name) + '</span><span class="pdates">' + esc(PEOPLE[id].short) + "</span></a></li>"; }).join("") + "</ul>";
@@ -502,7 +512,7 @@ $("familyIndex").innerHTML = ALPHA.map(function(k){
   var f = FAMILIES[k], n = known(LINES[k].people).length;
   return '<li><a class="from-' + f.from + '" href="#family-' + k + '"><span class="fname">' + esc(f.label) + '</span><span class="fsub">' + esc(f.sub) + '</span><span class="fcount">' + n + " people</span></a></li>";
 }).join("");
-$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title); }).map(posterLink).join("");
+$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title) && !f.video.parentElement.dataset.lines; }).map(posterLink).join("");
 $("journeys").innerHTML = CHAPTERS.map(function(c){
   var p = pictures.filter(function(x){ return x.src === c.pic; })[0];
   return '<a class="journey" href="#' + c.id + '"><img loading="lazy" decoding="async" src="' + c.pic + '"' + (p ? ' width="' + p.w + '" height="' + p.h + '"' : "") + ' alt=""><span class="jt">' + esc(c.t) + '</span><span class="js-sub">' + esc(c.s) + "</span></a>";
@@ -519,6 +529,71 @@ CHAPTERS.concat({ id:"timeline", t:"Timeline" }).forEach(function(c, i, list){
 });
 listPeople(""); drawGallery();
 
+/* Document filters and short film navigation */
+const familyChoices = '<option value="">All families</option>' + ALPHA.map(k =>
+  '<option value="'+k+'">'+esc(FAMILIES[k].label)+'</option>').join("");
+["personLine","paperLine","timeLine"].forEach(id => $(id).innerHTML = familyChoices);
+["personLine","hasPaper"].forEach(id => $(id).onchange = () => listPeople($("find").value));
+$("clearPeople").onclick = () => {
+  $("find").value = $("personLine").value = ""; $("hasPaper").checked = false;
+  listPeople(""); $("find").focus();
+};
+function fieldLinks(key, family){
+  const linked = films.filter(f => (f.video.parentElement.dataset[family ? "lines" : "people"] || "").split(" ").includes(key));
+  const records = papers.filter(r => (family ? r.lines : r.people).includes(key));
+  if(!linked.length && !records.length) return "";
+  const list = records.map(r => '<a href="#record-'+r.id+'">'+esc(r.title)+'</a>').join("")+
+    linked.map(f => '<a href="#'+f.id+'">Watch '+esc(f.title)+'</a>').join("");
+  const group = '<div class="field-links">'+list+'</div>';
+  return records.length > 2 ? '<details class="field-time"><summary>'+records.length+' records'+(linked.length ? ' and films' : '')+'</summary>'+group+'</details>' : group;
+}
+function filterPapers(){
+  const family = $("paperLine").value, words = fold($("paperQuery").value).trim().split(/\s+/);
+  let count = 0;
+  papers.forEach(r => {
+    const card = $("record-"+r.id);
+    const hay = fold(card.textContent+" "+r.lines.join(" "));
+    card.hidden = Boolean((family && !r.lines.includes(family)) || !words.every(w=>hay.includes(w)));
+    if(!card.hidden) count++;
+  });
+  $("paperCount").textContent = count ? count+" of "+papers.length+" records" : "No matching records. Try clearing a filter.";
+}
+function clearPapers(){
+  $("paperQuery").value = $("paperLine").value = ""; filterPapers();
+}
+$("paperQuery").oninput = $("paperLine").onchange = filterPapers;
+$("clearPapers").onclick = clearPapers;
+filterPapers();
+const dated = papers.map(r=>({r,year:yearOf(r.when)})).filter(e=>e.year).sort((a,b)=>a.year-b.year);
+[...new Set(dated.map(e=>Math.floor(e.year/100)*100))].forEach(y=>$("century").add(new Option(y+"s",y)));
+function showYears(){
+  const line = $("timeLine").value, start = Number($("century").value);
+  $("paperYears").innerHTML = dated.filter(({r,year}) => (!line || r.lines.includes(line)) &&
+    (!start || (year >= start && year < start+100))).map(({r,year}) =>
+      '<li><strong>'+year+'</strong> <a href="#record-'+r.id+'">'+esc(r.title)+'</a><br>'+esc(r.where)+'</li>'
+    ).join("") || "<li>No records for these filters.</li>";
+}
+$("timeLine").onchange = $("century").onchange = showYears;
+showYears();
+const shorts = films.filter(f => f.video.parentElement.dataset.lines);
+fieldFilms.forEach(([key,title,lines],i) => {
+  $("mapChoice").add(new Option(fieldFamilyNames(lines)+" — "+title,key));
+  $("shortIndex").insertAdjacentHTML("beforeend",'<a href="#'+shorts[i].id+'">'+fieldFamilyNames(lines)+'</a>');
+});
+$("mapChoice").onchange = () => go("map-"+$("mapChoice").value);
+function showMap(query){
+  let i = fieldFilms.findIndex(row=>row[0]===query);
+  if(i<0) i=0;
+  const [key,title,lines,people,ids] = fieldFilms[i];
+  $("mapChoice").value = key;
+  const img = fieldDir+key+"-map.png";
+  $("mapStory").innerHTML = '<h2>'+esc(title)+'</h2><p>'+esc(fieldPlaces[i])+'</p>'+
+    '<a href="'+img+'"><img src="'+img+'" width="1280" height="720" alt="Open full map of '+esc(fieldPlaces[i])+'"></a>'+
+    '<div class="field-links"><a href="#'+shorts[i].id+'">Watch the film</a>'+
+    lines.split(" ").map(k=>'<a href="#family-'+k+'">'+esc(FAMILIES[k].label)+' family</a>').join("")+
+    ids.split(" ").map(id=>'<a href="#record-'+id+'">'+esc(papers.find(r=>r.id===id).title)+'</a>').join("")+'</div>';
+}
+
 /* ---------- Moving around ---------- */
 var OLD = { "family-tree":"people", scenes:"pictures", "featured-story":"start", explore:"start", find:"people", help:"start" };
 var current = null, currentHash = "", viaLink = false, places = {};
@@ -532,6 +607,10 @@ document.addEventListener("click", function(e){
 function route(){
   var hash = decodeURIComponent(location.hash.slice(1)) || "start", page = OLD[hash] || hash, m, inner = null, title = "", nav = "";
   if(current) places[currentHash] = scrollY;
+  if(hash === "maps" || hash.startsWith("map-")){
+    page = "maps"; showMap(hash.slice(4));
+  }
+  if(hash.startsWith("record-") && $(hash)?.hidden) clearPapers();
   if((m = hash.match(/^person-(\w+)$/)) && PEOPLE[m[1]]){ page = "person"; title = PEOPLE[m[1]].name; nav = "people"; }
   else if((m = hash.match(/^(?:family|branch)-(\w+)$/)) && FAMILIES[m[1]]){ page = "family"; title = FAMILIES[m[1]].label + " family"; nav = "families"; }
   else if(/^record-/.test(hash) && $(hash)) page = "records";
@@ -551,14 +630,14 @@ function route(){
   document.title = (page === "start" ? "" : (title || h1.textContent) + " · ") + "Our Family Tree";
   nav = nav || { people:"people", branches:"families", films:"films", records:"records", pictures:"pictures", timeline:"timeline" }[page] || (CHAPTERS.some(function(c){ return c.id === page; }) ? "story" : "");
   all("[data-nav]").forEach(function(a){ var on = a.getAttribute("data-nav") === nav; if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  if(!viaLink && !first){ scrollTo(0, places[hash] || 0); }
+  if(!viaLink && !first && Object.hasOwn(places, hash)){ scrollTo(0, places[hash] || 0); }
   else if(inner || hash === "help" || (page === "films" || page === "records") && hash !== page) $(hash).scrollIntoView();
   else scrollTo(0, 0);
   /* on a phone the sheets are wider than the screen, so start each one at the names */
   if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(b && !b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
   if(hash === "find") $("find").focus({ preventScroll:true });
   else if(!first && viaLink){ h1.tabIndex = -1; h1.focus({ preventScroll:true }); }
-  if(viaLink && /^film-/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }
+  if(viaLink && page === "films" && /^film-\d+$/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }
   viaLink = false;
 }
 if("scrollRestoration" in history) history.scrollRestoration = "manual";

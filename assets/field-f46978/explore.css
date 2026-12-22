@@ -1,0 +1,30 @@
+.field-links,.field-controls{display:flex;flex-wrap:wrap;gap:.55rem;align-items:end;margin:1rem 0}
+.field-links a,.field-controls select,.field-controls input:not([type=checkbox]),.field-time summary,.field-short summary{
+  color:var(--ink);background:var(--raised);border:1px solid var(--rule);border-radius:.45rem;
+  font:inherit;line-height:1.35;min-height:48px;padding:.55rem .75rem;max-width:100%;overflow-wrap:anywhere
+}
+.field-links a{color:var(--link);text-underline-offset:.16em}
+.field-links a:hover, .field-short summary:hover,.field-time summary:hover{border-color:var(--link)}
+.field-controls label{min-width:0;max-width:100%;display:block}
+.field-controls label:has(input[type=checkbox]){padding:.55rem 0}
+.field-controls input[type=checkbox]{width:1em;height:1em;vertical-align:middle}
+.field-controls select,.field-controls input:not([type=checkbox]){display:block;width:100%;margin-top:.25rem}
+.field-time,.field-short details{max-width:42rem;margin:1rem 0;overflow-wrap:anywhere}
+.field-time summary,.field-short summary{cursor:pointer;color:var(--link);margin-bottom:.8rem}
+.field-time li,.field-short li{margin-block:.65rem}
+#mapStory{max-width:56rem;margin:1.5rem 0}
+#mapStory img,.field-short video{display:block;width:100%;height:auto}
+#recordList [hidden]{display:none}
+.field-short>*{min-width:0}
+.field-short video{align-self:start}
+.field-short details[open]{grid-column:1/-1}
+#person .field-links,#familyTop .field-links{justify-content:center}
+@media(max-width:899px){
+  .field-short{gap:.5rem}
+  .field-controls label{flex:1 1 14rem}
+  .field-short h2{font-size:1.55rem}
+  .field-links a{flex:1 1 auto}
+}
+@media(min-width:900px){
+  .field-short{grid-template-rows:auto auto auto 1fr}
+}
