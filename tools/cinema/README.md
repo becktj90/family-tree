@@ -1,0 +1,5 @@
+# Cinema remaster (December 2026)
+
+The archived Python production scripts document the exact narration, score synthesis, motion graphics and edits used for this release. They were run with FFmpeg, Piper (LJ Speech high voice), NumPy, SciPy and cairocffi. On the build machine a working folder called cinema sat beside the site checkout, with the previous edition's MP4s in cinema/source. Some input/output paths assume this arrangement. The base originals remain in Git history, and the eight generated tribute art panels are stored under assets/remastered/art. The two original image-generation sheets were cropped to obtain those panels. To rerender with the saved panels, point the hero script at those panels (skip its sheet-crop step). The source voice model must be obtained separately, as must any runtime dependencies.
+
+The public site plays remastered longer films via HLS with locally hosted hls.js. Original progressive MP4s remain fallback files. Short films and Phillip's tribute are ordinary MP4s. Captions are WebVTT, with timing retained across existing edits. This is an annotated production archive, not a one-command portable build.

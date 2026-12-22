@@ -1,0 +1,12 @@
+# Film collection remaster
+
+Astra, December 22, 2026. No changes to genealogy or to the PEOPLE, GEDCOM or master research JSON.
+
+- Beck: Added the 1838 Kolmar Protestant marriage index, Poznan Project entry 49, with the proposed grandfathers Johann Mittelstaedt and Martin Weidener and the conflict in the bride's given names. The original register has not been read. Family Air Force and river photographs of Phillip replace two illustrated shots.
+- Franc: Added Anna Magdalena Wagner's marked 1726 baptism (Archion Ebertsheim 53634), the unresolved identity of the 1750 bride and the absence of an earlier burial found in the existing search. Added the credited Edgar and Laura Brown family photograph.
+- Tovar: Added the February 19, 1954 Harlingen obituary and Texas death certificate 5781 (read in research round 7); they name Hilario Vasquez and Severiana's parents. Added portraits of Crescencio, Felicitas, Guadalupe and Nicolasa. Shared through FamilySearch, as credited in the photo inventory authorized for the site.
+- Duarte: Explained the wrong baptism citation (Ancestry collection 60982, record 56907) and the separate civil-registration collection 1916086. José's paternity remains unknown. No unverified father or migration itinerary added.
+- Nine original shorts: new grade, music and audio limiting. Ruby's credited photograph is incorporated. The three animated scenes/maps also received music.
+- New tribute: Phillip Beck (1931–2024), 82 seconds, 1920×1080, 30 fps. Includes the actual Air Force group and portrait, river photograph, and cleared 1940 census excerpt. The 1950 grocery job comes from the census (page read in earlier research); his 1957 marriage and Southern California drafting career come from prior sourced research and the family account. No specific aerojet engine or project asserted; turbine drawing and machine shots are illustrative. The new illustrations use the owner-approved likeness; all reconstructed scenes are marked.
+- Original score generated procedurally for this collection. Narration additions synthesized with Piper LJ Speech. Photographs carry on-screen source credit or family attribution. The images from the family album inventory were previously authorized for publication by Trevor; see docs/WEBSITE_STATUS.md.
+- Original documentary files retained as fallbacks; HLS editions permit streaming across modern browsers without having to transfer the full film before playback. No generated photos represented as original.
