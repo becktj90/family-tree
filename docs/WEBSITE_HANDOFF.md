@@ -10,7 +10,7 @@
 
 ## What #30 changes
 
-Presentation-only CSS in `assets/site.css`:
+Visual CSS in `assets/site.css`, plus a small A–Z surname indexing fix in `assets/site.js`:
 
 1. Navy-and-copper editorial treatment for the homepage opening and its family-thread accent.
 2. Unified Combes / "Two doors apart" illustration-and-story card.
@@ -18,18 +18,22 @@ Presentation-only CSS in `assets/site.css`:
 4. Clearer person headers, kinship cards and ancestors section, without changing lineage data.
 5. Photo-gallery card styling, caption legibility, viewer close-button visibility and mobile navigation current-state cue.
 6. Archive timeline and primary-source record-page styling for clearer historic documents.\n7. Respect for existing reading-size preferences, light color mode, reduced motion and print.
+8. A–Z index surname bug fix (presentation behavior, not genealogy data).
 
-No changes to `index.html`, `assets/site.js`, `PEOPLE`, `LINE_OF`, `LINES`, `research/people.json`, pictures, films or genealogical sources.
+No changes to `index.html`, `PEOPLE`, `LINE_OF`, `LINES`, `research/people.json`, pictures, films or genealogical sources. `assets/site.js` now strips quoted-place qualifiers for A–Z grouping (e.g., Johannes Franck of “Illem” belongs under F, not a quotation-mark bucket).
 
 ## Verification ledger
 
 - [x] CSS edits committed to a separate branch and PR #30.
 - [x] CSS opening/closing brace counts balanced in connector-fetched content.\n- [x] GitHub Actions Node syntax check and genealogy checker passed in first run (browser dependency setup still underway at last check).\n- [x] Computed static foreground/background contrast of eight core palette combinations: all at least 6.15:1.
 - [x] No change to the genealogy source of truth.
-- [ ] Test rendered pages at 360, 390, 768 and 1360 CSS pixels.
+- [x] Initial Chromium smoke passed at 360, 390, 768 and 1360px, eight routes, reading modes and one person profile: https://github.com/becktj90/family-tree/actions/runs/51102030917 .
+- [x] Follow-up CI loaded lazy images before screenshot and checked broken visible images: https://github.com/becktj90/family-tree/actions/runs/51103346392 .
+- [ ] Re-run CI after index surname fix and review the regression result.
 - [ ] Test `data-textsize=3` (largest letters), light mode, keyboard focus, portrait and landscape.
-- [ ] Run `node tools/check_site.js index.html research/people.json` and browser smoke checks.
-- [ ] Evaluate contrast, overflow, cropped illustrations and the 860px bottom menu.
+- [x] `node tools/check_site.js index.html research/people.json` and JavaScript syntax checks passed in CI.
+- [x] Smoke found no horizontal overflow or JavaScript errors; initial screenshots visually reviewed. Blank offscreen lazy images in the initial screenshots were a screenshot-capture artifact, fixed in the follow-up capture.
+- [ ] Full mobile tap/keyboard and focus audit.
 - [ ] Obtain explicit merge approval / confirm current authorized approval and check no intervening conflicting changes before merging.
 
 Do **not** describe unchecked items as passed. The current runtime has only GitHub connector static reads/writes; browser screenshot and Node test results are not yet available.
