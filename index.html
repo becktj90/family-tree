@@ -97,7 +97,7 @@
   button{ min-height:56px; cursor:pointer; }
   :focus-visible{ outline:5px solid var(--focus); outline-offset:3px; border-radius:8px; }
 
-  .wrap{ max-width:1120px; margin:0 auto; padding:1rem 1rem 2rem; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:.9rem 1rem 1.7rem; }
 
   /* ---------- Welcome ---------- */
   .welcome{ padding:1.2rem 0 .2rem; max-width:46rem; }
@@ -114,10 +114,10 @@
   .welcome p strong{ color:var(--ink); }
 
   /* ---------- Explore overview ---------- */
-  .explore{ margin-top:1.4rem; }
+  .explore{ margin-top:1.15rem; }
   .explore h2{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.8rem; color:var(--green-deep); margin:0 0 .8rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
   .explore p{ font-size:1.15rem; color:var(--ink-soft); margin:0 0 1rem; max-width:44rem; }
-  .explore-grid{ display:grid; gap:.8rem; }
+  .explore-grid{ display:grid; gap:.7rem; }
   @media (min-width:700px){ .explore-grid{ grid-template-columns:1fr 1fr; } }
   .explore-btn{
     display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
@@ -171,14 +171,6 @@
   /* ---------- Chart ---------- */
   .chart-head{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; justify-content:space-between; margin-top:.8rem; }
   .chart-head h2{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.8rem; color:var(--green-deep); margin:0; }
-  .gen{ margin-top:1.3rem; }
-  .gen-label{
-    display:flex; align-items:center; gap:.7rem; margin:0 0 .7rem;
-    font-weight:700; font-size:1.2rem; color:var(--green-deep);
-  }
-  .gen-label::after{ content:""; flex:1; height:3px; background:var(--line); border-radius:2px; }
-  .connector{ width:4px; height:30px; background:var(--line); margin:.9rem auto 0; border-radius:2px; }
-  .gen-cards{ display:flex; flex-wrap:wrap; gap:.9rem; justify-content:center; }
 
   .person{
     text-align:left; width:min(330px, 100%); max-width:100%;
@@ -258,24 +250,16 @@
   .list-row .lr-sub{ color:var(--ink-soft); font-size:1.05rem; display:block; margin-top:.15rem; }
   .list-row .lr-arrow{ margin-left:auto; font-size:1.8rem; color:var(--green); font-weight:700; }
 
-  /* ---------- History navigation ---------- */
-  .hist-nav{ display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.1rem; }
-  .hist-nav a{
-    display:inline-flex; align-items:center; min-height:60px;
-    border:3px solid var(--gold); background:var(--gold-soft); color:var(--ink);
-    border-radius:999px; padding:.6rem 1.4rem; font-weight:700; font-size:1.2rem; text-decoration:none;
-  }
-
   /* ---------- History sections ---------- */
-  .hist{ margin-top:2.8rem; }
+  .hist{ margin-top:2.3rem; }
   .hist > h2{ font-family:"Exo 2", Georgia, sans-serif; font-size:2.1rem; color:var(--green-deep); margin:0 0 .6rem; padding-bottom:.35rem; border-bottom:3px solid var(--gold); }
-  .hist > .lede{ font-size:1.2rem; color:var(--ink-soft); margin:0 0 1.2rem; max-width:44rem; }
+  .hist > .lede{ font-size:1.2rem; color:var(--ink-soft); margin:0 0 1rem; max-width:44rem; }
   .hist-card{
     background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
-    padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
+    padding:1.1rem; margin-bottom:1rem; box-shadow:var(--shadow);
   }
   .hist-card h3{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.6rem; color:var(--green-deep); margin:0 0 .6rem; }
-  .hist-card p{ font-size:1.2rem; margin:0 0 .9rem; max-width:44rem; }
+  .hist-card p{ font-size:1.2rem; margin:0 0 .75rem; max-width:44rem; }
   .hist-card p:last-child{ margin-bottom:0; }
   .hist-card figure{ margin:0 0 1rem; }
   .hist-card img{
@@ -283,27 +267,11 @@
   }
   .hist-card figcaption{ font-size:1.1rem; font-weight:700; margin-top:.55rem; }
   @media (min-width:820px){
-    .hist-card.with-pic{ display:grid; grid-template-columns:1fr 1fr; gap:1.4rem; }
+    .hist-card.with-pic{ display:grid; grid-template-columns:1fr 1fr; gap:1.15rem; }
     .hist-card.with-pic figure{ margin:0; }
   }
-  .journey{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:stretch; margin-top:1rem; }
-  .journey .step{
-    flex:1 1 150px; background:var(--green-soft); border:2px solid var(--green); border-radius:16px;
-    padding:.9rem 1rem; text-align:center;
-  }
-  .journey .step .place{ font-weight:700; font-size:1.3rem; display:block; }
-  .journey .step .how{ font-size:1.05rem; color:var(--ink-soft); display:block; margin-top:.2rem; }
-  .journey .arrow{ align-self:center; font-size:1.8rem; font-weight:700; color:var(--gold); }
-  .timeline{ list-style:none; margin:0; padding:0; display:grid; gap:.7rem; }
-  .timeline li{
-    background:var(--surface); border:2px solid var(--line); border-radius:16px;
-    padding:1rem 1.2rem; font-size:1.2rem; display:flex; gap:1rem; align-items:baseline; flex-wrap:wrap;
-    box-shadow:var(--shadow);
-  }
-  .timeline .yr{ font-family:"Exo 2", Georgia, sans-serif; font-weight:700; font-size:1.5rem; color:var(--gold); min-width:5.2em; }
-  html.contrast .timeline .yr{ color:var(--gold); }
 
-  footer{ margin-top:2.4rem; border-top:2px solid var(--line); padding-top:1rem; font-size:1.05rem; color:var(--ink-soft); max-width:46rem; }
+  footer{ margin-top:2rem; border-top:2px solid var(--line); padding-top:1rem; font-size:1.05rem; color:var(--ink-soft); max-width:46rem; }
 
   /* ---------- Site header & top navigation ---------- */
   html{ scroll-behavior:smooth; }
@@ -337,7 +305,7 @@
   /* ---------- Journey map ---------- */
   .map-card{
     background:var(--surface); border:3px solid var(--gold); border-radius:var(--radius);
-    padding:1.3rem; margin-bottom:1.2rem; box-shadow:var(--shadow);
+    padding:1.1rem; margin-bottom:1rem; box-shadow:var(--shadow);
   }
   .map-card h3{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.7rem; color:var(--green-deep); margin:0 0 .8rem; }
   .map-wrap{ position:relative; }
@@ -368,19 +336,6 @@
   /* ---------- Photo credits ---------- */
   .credit{ display:block; font-size:.95rem; font-weight:400; color:var(--ink-soft); margin-top:.2rem; }
 
-  /* ---------- Pictures gallery ---------- */
-  .gallery-grid{ display:grid; gap:1rem; }
-  @media (min-width:700px){ .gallery-grid{ grid-template-columns:1fr 1fr; } }
-  @media (min-width:1000px){ .gallery-grid{ grid-template-columns:1fr 1fr 1fr; } }
-  .gal-item{
-    background:var(--surface); border:2px solid var(--line); border-radius:var(--radius);
-    padding:.8rem; text-align:left; color:var(--ink); width:100%; box-shadow:var(--shadow);
-  }
-  .gal-item:hover{ border-color:var(--green); box-shadow:var(--shadow-lg); }
-  .gal-item img{ width:100%; height:auto; display:block; border-radius:12px; border:2px solid var(--line); }
-  .gal-item .gal-cap{ display:block; font-size:1.1rem; font-weight:700; margin-top:.55rem; }
-  .gal-item .gal-open{ display:block; font-size:1rem; color:var(--green-deep); font-weight:700; margin-top:.25rem; }
-
   /* ---------- Lightbox ---------- */
   .lightbox{
     position:fixed; inset:0; z-index:100; background:rgba(10,14,10,.94);
@@ -404,7 +359,7 @@
   .lb-btn.ghost{ background:transparent; color:#fff; }
 
   /* ---------- Family branches ---------- */
-  .branch-grid{ display:grid; gap:.8rem; }
+  .branch-grid{ display:grid; gap:.7rem; }
   @media (min-width:700px){ .branch-grid{ grid-template-columns:1fr 1fr; } }
   .branch-btn{
     display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; text-align:left;
@@ -417,12 +372,12 @@
   .branch-btn .bb-sub{ font-size:1.1rem; color:var(--ink-soft); }
   .branch-page{
     background:var(--surface); border:3px solid var(--green); border-radius:var(--radius);
-    padding:1.4rem; margin-top:1.4rem; box-shadow:var(--shadow-lg);
+    padding:1.15rem; margin-top:1.15rem; box-shadow:var(--shadow-lg);
   }
   .branch-page h3{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.9rem; color:var(--green-deep); margin:0 0 .8rem; }
   .branch-page h4{
     font-family:"Exo 2", Georgia, sans-serif; font-size:1.4rem; color:var(--gold);
-    margin:1.3rem 0 .4rem;
+    margin:1.05rem 0 .35rem;
   }
   html.contrast .branch-page h4{ color:var(--gold); }
   .branch-page p{ font-size:1.2rem; margin:0 0 .8rem; max-width:44rem; }
@@ -432,31 +387,19 @@
   }
   @media (min-width:820px){ .branch-page figure{ max-width:560px; } }
   .branch-page figcaption{ font-size:1.1rem; font-weight:700; margin-top:.55rem; }
-  .story-tag{
-    display:inline-block; background:var(--gold-soft); border:2px solid var(--gold);
-    color:var(--ink); font-weight:700; font-size:1rem;
-    padding:.15rem .7rem; border-radius:999px; margin-bottom:.4rem;
-  }
-
-  /* ---------- Timeline thumbnails ---------- */
-  .timeline li{ align-items:center; }
-  .timeline .thumb{
-    width:96px; height:72px; object-fit:cover; flex:0 0 auto;
-    border-radius:10px; border:2px solid var(--line);
-  }
 
   /* ---------- Gentle transitions ---------- */
-  .person, .list-row, .explore-btn, .branch-btn, .gal-item, .pill{ transition:border-color .18s ease, background-color .18s ease, box-shadow .18s ease; }
+  .person, .list-row, .explore-btn, .branch-btn, .pill{ transition:border-color .18s ease, background-color .18s ease, box-shadow .18s ease; }
   section{ scroll-margin-top:1rem; }
 
   /* ---------- Print ---------- */
   @media print{
-    .backbar, .controls, .hist-nav, .site-nav, .explore, .lightbox, .branch-back-row{ display:none !important; }
+    .controls, .site-nav, .explore, .lightbox, .branch-back-row{ display:none !important; }
     body{ padding-bottom:0; background:#fff; color:#000; }
     *{ box-shadow:none !important; }
     .branch-panel.hidden{ display:block !important; }
     .hist-card, .branch-page, .map-card{ break-inside:avoid; border-color:#666; }
-    .timeline li, .person, .list-row{ break-inside:avoid; }
+    .person, .list-row{ break-inside:avoid; }
     a{ color:#000; text-decoration:none; }
   }
 
@@ -476,10 +419,6 @@
   .couple{ display:flex; align-items:stretch; gap:0; position:relative; flex-wrap:wrap; justify-content:center; max-width:100%; }
   .couple .join{ align-self:center; flex:0 0 26px; height:4px; background:var(--gold); border-radius:2px; }
   .tree-vline{ width:4px; height:34px; background:var(--line); margin:0 auto; border-radius:2px; }
-  .tree-split{ display:grid; gap:1rem; }
-  @media (min-width:820px){ .tree-split{ grid-template-columns:1fr 1fr; } }
-  .tree-side{ min-width:0; border:2px solid var(--line); border-radius:var(--radius); padding:1rem; background:var(--surface-2); }
-  .tree-side h3{ font-family:"Exo 2", Georgia, sans-serif; color:var(--green-deep); margin:.1rem 0 .8rem; font-size:1.35rem; text-align:center; }
   .person.center-person{ border-color:var(--gold); border-width:4px; background:var(--gold-soft); }
   .branch-nav{ display:none; }
   @media (max-width:760px){
@@ -511,7 +450,7 @@
   /* ---------- Vertical timeline ---------- */
   .vtimeline{ list-style:none; margin:0; padding:0 0 0 1.1rem; position:relative; }
   .vtimeline::before{ content:""; position:absolute; left:.45rem; top:.4rem; bottom:.4rem; width:4px; background:var(--line); border-radius:2px; }
-  .vtimeline li{ position:relative; background:var(--surface); border:2px solid var(--line); border-radius:16px; padding:1rem 1.1rem; margin:0 0 .9rem 1rem; box-shadow:var(--shadow); display:flex; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
+  .vtimeline li{ position:relative; background:var(--surface); border:2px solid var(--line); border-radius:16px; padding:.85rem 1rem; margin:0 0 .75rem 1rem; box-shadow:var(--shadow); display:flex; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
   .vtimeline li::before{ content:""; position:absolute; left:-1.85rem; top:1.4rem; width:18px; height:18px; border-radius:50%; background:var(--gold); border:3px solid var(--surface); }
   .vtimeline .yr{ font-family:"Exo 2", Georgia, sans-serif; font-weight:700; font-size:1.6rem; color:var(--green-deep); display:block; line-height:1.1; }
   .vtimeline .vtext{ flex:1 1 220px; font-size:1.15rem; }
@@ -520,7 +459,7 @@
   .branch-tag{ display:inline-block; background:var(--gold-soft); border:2px solid var(--gold); color:var(--ink); font-weight:700; font-size:.95rem; padding:.1rem .65rem; border-radius:999px; margin-top:.35rem; }
   .note-card{ background:var(--gold-soft); border:2px solid var(--gold); border-radius:var(--radius); padding:1rem 1.2rem; font-size:1.15rem; margin-bottom:1.2rem; }
   .pic-links{ list-style:none; margin:0; padding:0; display:grid; gap:.6rem; }
-  .pic-links a{ display:flex; justify-content:space-between; gap:1rem; align-items:center; background:var(--surface); border:2px solid var(--line); border-radius:14px; padding:.9rem 1.1rem; color:var(--ink); text-decoration:none; font-size:1.15rem; font-weight:700; min-height:56px; box-shadow:var(--shadow); }
+  .pic-links a{ display:flex; justify-content:space-between; gap:1rem; align-items:center; background:var(--surface); border:2px solid var(--line); border-radius:14px; padding:.8rem 1rem; color:var(--ink); text-decoration:none; font-size:1.15rem; font-weight:700; min-height:56px; box-shadow:var(--shadow); }
   .pic-links a span:last-child{ color:var(--green-deep); white-space:nowrap; }
   @media print{
     .topbtn, .modal, .controls, .site-nav, .branch-nav .bn-row{ display:none !important; }
@@ -536,12 +475,11 @@
   .pic-links a span{ min-width:0; overflow-wrap:break-word; }
   .pic-links a span:last-child{ white-space:normal; }
   .map-stops li{ min-width:0; overflow-wrap:break-word; }
-  .journey .step{ min-width:0; }
   img{ max-width:100%; }
   /* ---------- Family lines directory ---------- */
   .lines-head{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.5rem; color:var(--green-deep); margin:1.2rem 0 .3rem; }
   .lines-sub{ font-size:1.1rem; color:var(--ink-soft); margin:0 0 .8rem; max-width:44rem; }
-  .line-grid{ display:grid; gap:.8rem; }
+  .line-grid{ display:grid; gap:.7rem; }
   @media (min-width:700px){ .line-grid{ grid-template-columns:1fr 1fr; } }
   @media (min-width:1000px){ .line-grid{ grid-template-columns:1fr 1fr 1fr; } }
   .line-btn{
@@ -560,7 +498,6 @@
   }
   .focal-bar .fb-text{ font-weight:700; color:var(--green-deep); }
   .focal-bar .fb-btns{ display:flex; flex-wrap:wrap; gap:.5rem; }
-  .tree-note{ font-size:1.1rem; color:var(--ink-soft); max-width:44rem; }
   .line-people{ margin-top:1rem; }
   .line-people h5{ font-family:"Exo 2", Georgia, sans-serif; font-size:1.25rem; color:var(--green-deep); margin:.6rem 0 .3rem; }
   .hidden{ display:none !important; }
@@ -573,23 +510,23 @@
   /* ---------- Modern dashboard polish ---------- */
   .welcome{
     background:var(--surface); border:2px solid var(--line); border-radius:24px;
-    padding:1.6rem 1.5rem 1.4rem; box-shadow:var(--shadow-lg); margin-top:1.2rem; max-width:none;
+    padding:1.3rem 1.3rem 1.15rem; box-shadow:var(--shadow-lg); margin-top:1rem; max-width:none;
   }
-  .dash-stats{ display:grid; gap:.7rem; margin-top:1.2rem; grid-template-columns:1fr 1fr; }
+  .dash-stats{ display:grid; gap:.6rem; margin-top:1rem; grid-template-columns:1fr 1fr; }
   @media (min-width:760px){ .dash-stats{ grid-template-columns:repeat(4, 1fr); } }
   .stat{
     background:var(--surface-2); border:2px solid var(--line); border-radius:16px;
-    padding:.85rem 1rem; text-align:center;
+    padding:.7rem .9rem; text-align:center;
   }
   .stat-num{ display:block; font-family:"Exo 2", Georgia, sans-serif; font-weight:700; font-size:1.65rem; color:var(--green-deep); line-height:1.1; }
   .stat-label{ display:block; font-size:1rem; color:var(--ink-soft); font-weight:700; margin-top:.2rem; }
   .explore{
     background:var(--surface); border:2px solid var(--line); border-radius:24px;
-    padding:1.3rem 1.4rem 1.5rem; box-shadow:var(--shadow);
+    padding:1.1rem 1.2rem 1.25rem; box-shadow:var(--shadow);
   }
   .controls{
     background:var(--surface); border:2px solid var(--line); border-radius:20px;
-    padding:1rem 1.1rem; box-shadow:var(--shadow);
+    padding:.85rem 1rem; box-shadow:var(--shadow);
   }
   .line-btn{ flex-direction:row; align-items:center; gap:.95rem; border-radius:20px; }
   .line-btn .lb-text{ display:flex; flex-direction:column; gap:.15rem; min-width:0; }
@@ -608,17 +545,10 @@
   .person{ border-radius:20px; }
   .focal-bar{ border-radius:16px; box-shadow:var(--shadow); }
   .site-nav{ backdrop-filter:saturate(1.1); }
-  .tree-side{ border-radius:20px; }
   .bn-card{ border-radius:20px !important; }
 
   /* ============================================================
-     BECKIFY REDESIGN — dark navy glass dashboard, cyan + orange
-     (modeled on beckify.com / shop.beckify.com)
-     ============================================================ */
-  .welcome h1, .explore h2, .lines-head, .chart-head h2, .hist > h2, .hist-card h3,
-  .map-card h3, .branch-page h3, .branch-page h4, .detail h2, .modal-card h2,
-  .site-title, .stat-num, .lb-mono, .avatar, .detail .d-avatar, .timeline .yr,
-  .vtimeline .yr, .tree-side h3, .branch-nav h3, .line-people h5{
+     BECKIFY REDESIGN — dark navy glass dashboard, .explore h2, .lines-head, .chart-head h2, .hist > h2, .hist-card h3, .map-card h3, .branch-page h3, .branch-page h4, .detail h2, .modal-card h2, .site-title, .stat-num, .lb-mono, .avatar, .detail .d-avatar, .vtimeline .yr, .branch-nav h3, .line-people h5{
     font-family:"Exo 2", "Sora", Verdana, sans-serif;
     letter-spacing:-0.015em;
   }
@@ -633,7 +563,7 @@
   /* Header: clean glass bar with a cyan-to-orange rule */
   .site-head{
     background:var(--surface); color:var(--ink);
-    border-bottom:1px solid var(--line); position:relative; padding:1rem 1rem .95rem;
+    border-bottom:1px solid var(--line); position:relative; padding:.8rem 1rem .75rem;
   }
   .site-head::after{
     content:""; position:absolute; left:0; right:0; bottom:-1px; height:3px;
@@ -672,7 +602,7 @@
   html.contrast .welcome{ background:#000000; border-color:#5a6b7f; }
   html.contrast .welcome .stat-num{ color:#7dd3fc; }
   /* Hairline glass cards everywhere */
-  .person, .list-row, .hist-card, .gal-item, .pic-links a, .vtimeline li, .map-stops li{ border:1px solid var(--line); }
+  .person, .list-row, .hist-card, .pic-links a, .vtimeline li, .map-stops li{ border:1px solid var(--line); }
   .explore-btn, .branch-btn, .line-btn{ border:1px solid var(--line); position:relative; overflow:hidden; }
   .line-btn::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--green); }
   .line-grid .line-btn:nth-child(3n+2)::before{ background:var(--gold); }
@@ -682,13 +612,12 @@
   .branch-grid .branch-btn:nth-child(3n+2)::before{ background:var(--gold); }
   .branch-grid .branch-btn:nth-child(3n)::before{ background:var(--green-deep); }
   @media (prefers-color-scheme: dark){ .branch-grid .branch-btn:nth-child(3n)::before{ background:#7dd3fc; } }
-  .person:hover, .list-row:hover, .gal-item:hover{ border-color:var(--green); }
+  .person:hover, .list-row:hover{ border-color:var(--green); }
   .detail{ border:1px solid var(--line); }
   .modal-card{ border:1px solid var(--line); }
   .map-card{ border:1px solid var(--line); }
   .branch-page{ border:1px solid var(--line); }
   .branch-nav .bn-card{ border:1px solid var(--line) !important; }
-  .tree-side{ border:1px solid var(--line); background:var(--surface); }
   .ctl-group{ border:1px solid var(--line); box-shadow:none; }
   .note-card, .focus-note{ border:1px solid var(--gold); }
   .focal-bar{ border:1px solid var(--line); background:var(--surface); }
@@ -699,12 +628,10 @@
   .big-btn{ border:1.5px solid var(--green); }
   .bn-btn{ border:1.5px solid var(--green); }
   .link-chip{ border:1.5px solid var(--green); }
-  .hist-nav a{ border:1.5px solid var(--gold); }
   .searchbar input{ border:1.5px solid var(--line); background:var(--surface); }
   .searchbar input:focus{ border-color:var(--green); }
   .topbtn{ border:1.5px solid var(--line); color:var(--green); background:var(--surface); }
   .map-stop{ border:1.5px solid var(--green); }
-  .journey .step{ border:1px solid var(--line); background:var(--surface-2); }
   /* Text on accent fills — dark navy on bright cyan in dark mode */
   @media (prefers-color-scheme: dark){
     .pill[aria-pressed="true"], .find-btn, .big-btn, .bn-btn.primary, .avatar{ color:#06283d; }
@@ -724,14 +651,14 @@
   .explore h2{ border-bottom:2px solid var(--line); }
   .couple .join{ background:var(--gold); }
   .vtimeline li::before{ border-color:var(--surface); }
-  .gal-item img, .hist-card img, .map-wrap img{ border:1px solid var(--line); }
+  .hist-card img, .map-wrap img{ border:1px solid var(--line); }
   /* Mobile: compact 3-over-2 grid bar, not a tall oval */
   @media (max-width:640px){
     .site-nav{ padding:.55rem .6rem 0; }
     .site-nav .nav-in{ display:grid; grid-template-columns:repeat(3, 1fr); border-radius:18px; padding:.35rem; gap:.3rem; }
     .site-nav a, .site-nav button{ min-height:48px; font-size:.98rem; padding:.35rem .3rem; justify-content:center; text-align:center; }
-    .welcome{ padding:1.25rem 1.1rem 1.1rem; }
-    .explore{ padding:1.1rem 1rem 1.2rem; }
+    .welcome{ padding:1.05rem 1rem .95rem; }
+    .explore{ padding:.95rem .9rem 1.05rem; }
   }
 
   /* ---------- Mode switch ---------- */
@@ -750,7 +677,7 @@
   .picker-row select, .picker-row input{ flex:1 1 220px; min-height:60px; font-size:1.1rem; padding:.6rem .9rem; border:2px solid var(--line); border-radius:14px; background:var(--surface); color:var(--ink); }
   .gen-controls{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:1rem; }
   .gen-controls .gen-status{ font-weight:700; font-size:1.1rem; }
-  .pedigree-scroll{ margin-top:1rem; background:var(--surface); border:2px solid var(--line); border-radius:20px; padding:1.2rem; box-shadow:var(--shadow); overflow-x:auto; }
+  .pedigree-scroll{ margin-top:1rem; background:var(--surface); border:2px solid var(--line); border-radius:20px; padding:1rem; box-shadow:var(--shadow); overflow-x:auto; }
   .pedigree{ display:flex; gap:0; min-width:640px; align-items:stretch; }
   .ped-col{ flex:1 1 0; display:flex; flex-direction:column; justify-content:space-around; gap:.7rem; position:relative; padding:0 .9rem; }
   .ped-col + .ped-col{ border-left:none; }
@@ -847,7 +774,7 @@
   .film-controls{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin:1rem 0 .4rem; }
 .film-controls .film-now{ flex-basis:100%; font-size:1.15rem; font-weight:700; margin:.2rem 0 0; }
 .film-card.now{ outline:3px solid var(--copper, #B87D4B); outline-offset:3px; }
-.film-grid{ display:grid; gap:1rem; margin-top:1rem; }
+.film-grid{ display:grid; gap:.85rem; margin-top:.85rem; }
   @media (min-width:900px){ .film-grid{ grid-template-columns:1fr 1fr; } }
   .film-card{
     background:var(--surface); border:1px solid var(--line); border-radius:20px;
@@ -898,7 +825,7 @@
     <svg class="mast-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="19" r="14" fill="currentColor"/><circle cx="17" cy="29" r="9.5" fill="currentColor"/><circle cx="47" cy="29" r="9.5" fill="currentColor"/><rect x="29" y="31" width="6" height="25" rx="2" fill="currentColor" opacity=".55"/></svg>
     <div class="mast-text">
       <p class="site-title">Our Family Tree</p>
-      <p class="site-sub">Many family lines — Beck, Brown, Duarte, Ryerson, Tovar and more — from Prussia, Holland, Scotland and Mexico to America, told in big, clear letters.</p>
+      <p class="site-sub">Many family lines — Beck, Brown, Duarte, Ryerson, Tovar and more — from Prussia, Holland, Scotland and Mexico to America, in big, clear letters.</p>
     </div>
   </div>
 </header>
@@ -917,7 +844,7 @@
   <section class="welcome" id="start">
     <h1>Welcome to the family</h1>
     <p class="tapline">Whatever your last name — or your grandmother's — your line is here.</p>
-    <p>This tree is made of <strong>many families</strong>: Beck and Boeck, Brown, McClain, Givens, Cochran, Brewer, Ball, Daughdrill, Mitchell, Ryerson, Franc and Frank, Duarte, Tovar, Loredo, Soto, and more. Every line has its own story, its own crossing, and its own people. <strong>Start with your own line below</strong>, or walk the tree from any person — tap a name, then tap “Walk the tree from here,” and the chart re-centers on them, with their parents above and their children below. Everything is written in large, clear letters.</p>
+    <p>This tree is made of <strong>many families</strong> — Beck, Brown, McClain, Givens, Cochran, Brewer, Ball, Daughdrill, Mitchell, Ryerson, Franc, Duarte, Tovar, and more — and every line has its own story and its own people. <strong>Start with your own line below</strong>, or walk the tree from any person: tap a name, then “Walk the tree from here,” and the chart re-centers on them, parents above, children below.</p>
     <div class="dash-stats" aria-label="The family tree at a glance">
       <div class="stat"><span class="stat-num">15</span><span class="stat-label">family lines</span></div>
       <div class="stat"><span class="stat-num" id="statPeople">—</span><span class="stat-label">people in the tree</span></div>
@@ -928,9 +855,9 @@
 
   <section class="explore" aria-label="Explore the family tree">
     <h2>Where would you like to start?</h2>
-    <p>Tap a big button to go straight to that part. You can come back here any time with the small “↑ Top” button in the corner.</p>
+    <p>Tap a button to go straight to that part — the “↑ Top” button in the corner brings you back here.</p>
     <h3 class="lines-head">Find your family line</h3>
-    <p class="lines-sub">Every family that joined this tree has a button here. Tap your line to read its story and meet its people — no line comes first; they are in alphabetical order.</p>
+    <p class="lines-sub">Tap your line to read its story and meet its people. The lines are in alphabetical order — no line comes first.</p>
     <div class="line-grid" id="lineGrid">
       <button class="line-btn" type="button" data-line="ball"><span class="lb-name">Ball</span><span class="lb-sub">From London to South Carolina, then Mississippi and Texas</span></button>
       <button class="line-btn" type="button" data-line="beck"><span class="lb-name">Beck / Boeck</span><span class="lb-sub">From Prussia in 1883 to Ohio</span></button>
@@ -950,13 +877,13 @@
     </div>
     <h3 class="lines-head">Or explore the whole story</h3>
     <div class="explore-grid">
-      <button class="explore-btn" id="exploreTreeModeBtn" type="button"><span class="eb-title">Simple Tree — the classic chart</span><span class="eb-sub">Like Ancestry: one person on the left, parents, grandparents and great-grandparents branching to the right</span></button>
-      <button class="explore-btn" id="exploreDeepBtn" type="button"><span class="eb-title">Explore — see more details</span><span class="eb-sub">Full profiles with every fact, sources, pictures, family links and a life timeline — plus explore by family line</span></button>
-      <button class="explore-btn" id="exploreMainBtn" type="button"><span class="eb-title">Walk the tree — start with any person</span><span class="eb-sub">Pick anyone at all, and the chart centers on them: their parents above, their children below</span></button>
-      <button class="explore-btn" id="exploreChartBtn" type="button"><span class="eb-title">The family chart</span><span class="eb-sub">Go to the chart and walk from person to person, branch to branch</span></button>
+      <button class="explore-btn" id="exploreTreeModeBtn" type="button"><span class="eb-title">Simple Tree — the classic chart</span><span class="eb-sub">Like Ancestry: one person on the left, ancestors branching to the right</span></button>
+      <button class="explore-btn" id="exploreDeepBtn" type="button"><span class="eb-title">Explore — see more details</span><span class="eb-sub">Full profiles: every fact, sources, pictures and a life timeline</span></button>
+      <button class="explore-btn" id="exploreMainBtn" type="button"><span class="eb-title">Walk the tree — start with any person</span><span class="eb-sub">Pick anyone, and the chart centers on them — parents above, children below</span></button>
+      <button class="explore-btn" id="exploreChartBtn" type="button"><span class="eb-title">The family chart</span><span class="eb-sub">Walk the chart from person to person</span></button>
       <a class="explore-btn" href="#our-story"><span class="eb-title">Our family history</span><span class="eb-sub">Our Story, The Crossing, The Old Country, and more</span></a>
       <a class="explore-btn" href="#branches"><span class="eb-title">Family branches</span><span class="eb-sub">Every branch of the family — where they came from and how they got to America</span></a>
-      <a class="explore-btn" href="#pictures"><span class="eb-title">Pictures</span><span class="eb-sub">All the pictures in one place — the ship, the old towns, the maps, and more</span></a>
+      <a class="explore-btn" href="#pictures"><span class="eb-title">Pictures</span><span class="eb-sub">All the pictures in one place</span></a>
       <button class="explore-btn" id="exploreListBtn" type="button"><span class="eb-title">Family list, A to Z</span><span class="eb-sub">Every person in alphabetical order — easy to find a name</span></button>
       <button class="explore-btn" id="exploreSearchBtn" type="button"><span class="eb-title">Find a person</span><span class="eb-sub">Type a first name to find someone quickly</span></button>
       <a class="explore-btn" href="#help"><span class="eb-title">Help us fill in the story</span><span class="eb-sub">Send a photo, a correction, or a memory — every bit helps</span></a>
@@ -969,10 +896,10 @@
     <h2>Help us fill in the story</h2>
     <p class="lede">This family story is still growing, and you may hold a piece of it.</p>
     <div class="hist-card">
-      <p>Do you have a <strong>photo</strong> we have not seen? A <strong>date or name</strong> on this page that does not look right? A <strong>memory</strong> — of grandparents, of the old houses, of family gatherings — that should be written down before it fades?</p>
-      <p>Please send it to Trevor. A phone photo of an old picture is fine. A short note is fine. Nothing is too small: one corrected date can fix a whole branch of the tree.</p>
+      <p>Do you have a <strong>photo</strong> we have not seen, a <strong>date or name</strong> that does not look right, or a <strong>memory</strong> — of grandparents, of the old houses, of family gatherings — that should be written down before it fades?</p>
+      <p>Please send it to Trevor — a phone photo of an old picture, or a short note, is fine. Nothing is too small: one corrected date can fix a whole branch.</p>
       <p><a class="big-btn" href="mailto:trevorjohnbeck@gmail.com?subject=Family%20tree" style="display:inline-flex;align-items:center;min-height:60px;text-decoration:none">Email Trevor</a></p>
-      <p style="font-size:1.05rem;color:var(--ink-soft)">Tap the button and a new email to Trevor will open, with “Family tree” already written as the subject. Just add your photo, correction, or memory and press send.</p>
+      <p style="font-size:1.05rem;color:var(--ink-soft)">The button opens a new email to Trevor with “Family tree” already as the subject — just add your photo, correction, or memory and press send.</p>
     </div>
   </section>
 
@@ -1007,7 +934,7 @@
     <div id="searchResults" class="search-results" aria-live="polite"></div>
     <div class="mode-bar" role="group" aria-label="Choose how to look at the family tree">
       <span class="mode-label">How would you like to look at the tree?</span>
-      <button class="mode-btn" type="button" data-mode="chart" aria-pressed="true">Walk<small>One person at a time, parents above, children below</small></button>
+      <button class="mode-btn" type="button" data-mode="chart" aria-pressed="true">Walk<small>Parents above, children below</small></button>
       <button class="mode-btn" type="button" data-mode="tree" aria-pressed="false">Simple Tree<small>Classic pedigree chart, like Ancestry</small></button>
       <button class="mode-btn" type="button" data-mode="explore" aria-pressed="false">Explore<small>Full details, sources, pictures &amp; timelines</small></button>
       <button class="mode-btn" type="button" data-mode="list" aria-pressed="false">A–Z List<small>Everyone in alphabetical order</small></button>
@@ -1016,7 +943,7 @@
     <div class="chart-head">
       <h2 id="chartTitle">The family tree</h2>
     </div>
-    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">This chart walks from <strong>one person at a time</strong> — whoever you choose. Their parents are above them and their children below. Tap any name to see a big card about that person, then tap <strong>“Walk the tree from here”</strong> on the card and the whole chart re-centers on them. Start from your own line: use the family-line buttons at the top of the page, the search box above, or the A-to-Z list. On a phone, use the Parents and Children buttons to walk through one branch at a time — no need to pinch or zoom.</p>
+    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">This chart walks from <strong>one person at a time</strong> — parents above, children below. Tap any name for a big card about that person, then tap <strong>“Walk the tree from here”</strong> and the chart re-centers on them. Start from your own line with the buttons at the top of the page, the search box, or the A-to-Z list. On a phone, the Parents and Children buttons walk one branch at a time — no pinching or zooming.</p>
     <div id="focalBar" class="focal-bar" aria-live="polite"></div>
     <div id="focusNote" class="focus-note hidden"></div>
     <div id="treeWrap" class="tree-wrap"></div>
@@ -1035,7 +962,7 @@
     <div class="chart-head">
       <h2>Simple Tree</h2>
     </div>
-    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">The classic pedigree chart. The person you choose sits on the <strong>left</strong>. Their father branches up and to the right, their mother down and to the right — then grandparents, then great-grandparents. <strong>Tap any box</strong> to make that person the new start of the chart.</p>
+    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">The classic pedigree chart: the person you choose sits on the <strong>left</strong>, father branching up and to the right, mother down and to the right, then grandparents and great-grandparents. <strong>Tap any box</strong> to make that person the new start.</p>
     <div class="picker-row">
       <label for="treePicker">Whose tree?</label>
       <select id="treePicker" aria-label="Choose whose tree to show"></select>
@@ -1063,7 +990,7 @@
     <div class="chart-head">
       <h2>Explore — more details</h2>
     </div>
-    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">This is where the detail lives. Pick any person to see everything the family records hold about them — every known fact, the sources behind it, their family, pictures of their places, and a timeline of their life. Or explore a whole family line further down.</p>
+    <p style="font-size:1.15rem;color:var(--ink-soft);max-width:44rem">Pick any person to see everything the family records hold about them — every fact, its sources, their family, pictures of their places, and a timeline of their life. Or explore a whole family line further down.</p>
     <div class="picker-row">
       <label for="explorePicker">Explore a person</label>
       <select id="explorePicker" aria-label="Choose a person to explore"></select>
@@ -1073,7 +1000,7 @@
     <p class="search-msg" id="exploreMsg" role="status" aria-live="polite"></p>
     <div id="exploreProfile" aria-live="polite"></div>
     <h3 style="font-family:'Exo 2',Verdana,sans-serif;font-size:1.7rem;color:var(--green-deep);margin:2rem 0 .3rem">Explore by line</h3>
-    <p style="font-size:1.12rem;color:var(--ink-soft);max-width:44rem;margin:0 0 .8rem">Pick a family line to see its full story, all its people, its places and its key dates in one long view.</p>
+    <p style="font-size:1.12rem;color:var(--ink-soft);max-width:44rem;margin:0 0 .8rem">Pick a line to see its full story, people, places and key dates in one view.</p>
     <div class="line-grid" id="exploreLineGrid"></div>
     <div id="exploreLineDetail" aria-live="polite"></div>
   </main>
@@ -1086,7 +1013,7 @@
 
   <section class="hist" id="featured-story">
     <p class="eyebrow">Featured Story</p>
-    <h2>Featured Story — Two Doors Apart</h2>
+    <h2>Two Doors Apart</h2>
     <p class="lede">How the Tovar and Loredo families became one family — a story the 1950 census tells in two doorways.</p>
     <div class="hist-card with-pic">
       <figure>
@@ -1095,7 +1022,7 @@
       </figure>
       <div>
         <h3>Two doors apart</h3>
-        <p>In the spring of <strong>1950</strong>, the census taker came down a dirt road outside <strong>Combes, Texas</strong>, and knocked at two houses almost side by side. At one — dwelling 147 on his sheet — lived <strong>Guadalupe and Nicolasa Tovar</strong> with their children, among them their son <strong>Raul</strong>. Two doors down, at dwelling 149, lived <strong>Quirino and Macaria Loredo</strong> — and their daughter <strong>Mercedes</strong>, seventeen years old.</p>
+        <p>In the spring of <strong>1950</strong>, the census taker came down a dirt road outside <strong>Combes, Texas</strong>, and knocked at two houses almost side by side. At one — dwelling 147 on his sheet — lived <strong>Guadalupe and Nicolasa Tovar</strong> with their children, among them their son <strong>Raul</strong>. Two doors down, at dwelling 149, lived <strong>Quirino and Macaria Loredo</strong> and their daughter <strong>Mercedes</strong>, seventeen.</p>
         <p>That December — on <strong>December 18, 1950</strong> — Raul Tovar and Mercedes Loredo married in Cameron County. The census had caught the two families on the same page, two doors apart, in the last spring before they became one family.</p>
         <p><button class="big-btn branch-btn" type="button" data-branch="tovar">Read the story — the Tovar line</button></p>
       </div>
@@ -1118,35 +1045,22 @@
           <span class="map-stop" style="left:13%;top:59%"><span class="ms-name">CALIFORNIA</span><span class="ms-line">where many lines put down roots</span></span>
           <span class="map-stop" style="left:40%;top:84%"><span class="ms-name">FLORIDA</span><span class="ms-line">the family’s newest chapter</span></span>
         </div>
-        <figcaption style="font-size:1.1rem;font-weight:700;margin-top:.55rem">Follow the red dashed line — that is the road the Beck line traveled, from Prussia all the way to Florida. Every line in this tree made a journey of its own; the Branches directory tells each one.<span class="credit">An illustrated map drawn for this family page.</span></figcaption>
+        <figcaption style="font-size:1.1rem;font-weight:700;margin-top:.55rem">Follow the red dashed line — the road the Beck line traveled, from Prussia to Florida. Every line made a journey of its own; the Branches directory tells each one.<span class="credit">An illustrated map drawn for this family page.</span></figcaption>
       </figure>
       <ul class="map-stops">
         <li><span class="ms-place">1. Prussia</span>Königsberg and Kolmar, the towns Gustav and Rosa came from — in Poland today.</li>
-        <li><span class="ms-place">2. Hamburg</span>The great German port. The family's story says the family boarded the ship Silesia here on January 31, 1883.</li>
+        <li><span class="ms-place">2. Hamburg</span>The great German port — the family's story says they boarded the Silesia here on January 31, 1883.</li>
         <li><span class="ms-place">3. New York</span>Across the Atlantic Ocean — about two weeks at sea — arriving February 19, 1883.</li>
         <li><span class="ms-place">4. Ohio</span>The family's first home in America. Charles Beck was born in Dennison, Ohio, in 1886.</li>
-        <li><span class="ms-place">5. California</span>Many lines settled in California — Helen Beck was born in Dinuba in 1936, and later generations were raised there.</li>
-        <li><span class="ms-place">6. Florida</span>The newest chapter of the family story begins in Florida.</li>
+        <li><span class="ms-place">5. California</span>Many lines settled here — Helen Beck was born in Dinuba in 1936.</li>
+        <li><span class="ms-place">6. Florida</span>The family’s newest chapter.</li>
       </ul>
     </div>
-    <div class="note-card"><strong>About the name Beck:</strong> In Prussia the family name was spelled <strong>Boeck</strong>. After Gustav and Rosa settled in America, the name was written the simpler American way — <strong>Beck</strong>. On this page we use Boeck for the years in the old country, and Beck after the family came to America.</div>
+    <div class="note-card"><strong>About the name Beck:</strong> In Prussia the family name was spelled <strong>Boeck</strong>; in America it was written the simpler way — <strong>Beck</strong>. On this page, Boeck is used for the old-country years, Beck after the family came to America.</div>
     <div class="hist-card">
-      <p>The Boeck family came from Prussia, in what is now Poland. Gustav and Rosa Boeck sailed from Hamburg and arrived in New York on <strong>February 19, 1883</strong>, aboard the ship <strong>Silesia</strong>, and settled in Ohio — so the family's story tells it. The Silesia did make that crossing; the passenger-list lines naming Gustav and Rosa have not yet been viewed, so their being aboard is still to be verified.</p>
+      <p>Gustav and Rosa Boeck sailed from Hamburg and arrived in New York on <strong>February 19, 1883</strong>, aboard the ship <strong>Silesia</strong>, and settled in Ohio — so the family's story tells it. The Silesia did make that crossing, but the passenger-list lines naming Gustav and Rosa have not yet been viewed, so their being aboard is still to be verified.</p>
       <p>Other lines came other ways: the Browns and the McClains through Kansas and Arkansas to California; the Ryersons from Holland in the 1600s; the Franc family from Germany in 1770; the Cochrans, Brewers, and Daughdrills through the South; and the Duarte, Tovar, Loredo, and Soto families from Mexico and the Texas border country.</p>
-      <p>Line by line, marriage by marriage, they joined into one family — one that now reaches from California all the way to Florida, where Apollo and Rocco are the newest generation.</p>
-      <div class="journey" aria-label="The family's journey">
-        <div class="step"><span class="place">Prussia</span><span class="how">where Gustav and Rosa began</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step"><span class="place">Hamburg</span><span class="how">the great port they sailed from</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step"><span class="place">New York</span><span class="how">aboard the Silesia, 1883 (family story)</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step"><span class="place">Ohio</span><span class="how">the family's first American home</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step"><span class="place">California</span><span class="how">where many lines put down roots</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step"><span class="place">Florida</span><span class="how">the family’s newest chapter</span></div>
-      </div>
+      <p>Line by line, marriage by marriage, they joined into one family — now reaching from California to Florida, where Apollo and Rocco are the newest generation.</p>
     </div>
     <div class="hist-card with-pic">
       <figure>
@@ -1155,7 +1069,7 @@
       </figure>
       <div>
         <h3>Greene County, Mississippi, 1850s</h3>
-        <p>The Southern lines’ country — the Brewer, Cochran, and Daughdrill families were rooted in Greene County’s piney woods, on log-house farms like this one. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>The Southern lines’ country — Brewer, Cochran, and Daughdrill families rooted in Greene County’s piney woods, on log-house farms like this one. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Brewer · Cochran · Daughdrill</span></p>
       </div>
     </div>
@@ -1166,7 +1080,7 @@
       </figure>
       <div>
         <h3>Cárdenas, San Luis Potosí, 1850s</h3>
-        <p>The Loredo line runs through Cárdenas — baptisms and marriages in its parish church across the 1800s. This rendering shows the town’s plaza in those years. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>The Loredo line runs through Cárdenas — baptisms and marriages in its parish church across the 1800s. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Loredo</span></p>
       </div>
     </div>
@@ -1177,7 +1091,7 @@
       </figure>
       <div>
         <h3>Guanajuato, early 1800s</h3>
-        <p>Branches of the Soto and Loredo families reach back into Guanajuato’s silver country. This rendering shows a mining town there in the early 1800s, when those lines were forming. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>Branches of the Soto and Loredo families reach back into Guanajuato’s silver country, shown here in the early 1800s, when those lines were forming. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Soto · Loredo</span></p>
       </div>
     </div>
@@ -1199,7 +1113,7 @@
       </figure>
       <div>
         <h3>A baptism at Matamoros, 1908</h3>
-        <p><strong>Nicolasa Jimenez Hernandez</strong> was baptized at <strong>Matamoros</strong> on <strong>August 19, 1908</strong> — her baptism record names her parents, Pedro Jimenez and Guadalupe Hernandez. This rendering imagines that morning at the font.</p>
+        <p>This rendering imagines that morning at the font, with the family gathered around the baby Nicolasa.</p>
         <p><span class="branch-tag">Tovar · Jimenez</span></p>
       </div>
     </div>
@@ -1221,7 +1135,7 @@
       </figure>
       <div>
         <h3>Crossing the Rio Grande by boat</h3>
-        <p>Before the bridge, and beside it for years after, the river was crossed the old way — a small boat, the family's bundles, and the trees of the far bank. Generations of the border families made that short crossing in both directions: born on one bank, baptized on the other.</p>
+        <p>Before the bridge — and beside it for years after — the river was crossed the old way: a small boat, the family's bundles, and the trees of the far bank.</p>
         <p><span class="branch-tag">Tovar</span></p>
       </div>
     </div>
@@ -1232,7 +1146,7 @@
       </figure>
       <div>
         <h3>Harlingen, Texas, 1940s</h3>
-        <p>The Rio Grande Valley town next to <strong>Combes</strong>, where the 1950 census found the Tovar and Loredo households two doors apart. This rendering shows Harlingen’s main street and citrus country as those families knew it.</p>
+        <p>The Rio Grande Valley town next to <strong>Combes</strong>, where the 1950 census found the Tovar and Loredo households two doors apart.</p>
         <p><span class="branch-tag">Tovar · Loredo</span></p>
       </div>
     </div>
@@ -1243,7 +1157,7 @@
       </figure>
       <div>
         <h3>Peoria, Arizona, 1960s</h3>
-        <p>The desert suburb west of Phoenix, at the far end of the family’s road west — <strong>Nicolasa Tovar</strong> was living in <strong>Peoria</strong> in 1971. This rendering shows a Peoria street of those years, citrus tree in the yard and the mountains behind.</p>
+        <p>The desert suburb west of Phoenix, at the far end of the family’s road west — <strong>Nicolasa Tovar</strong> was living in <strong>Peoria</strong> in 1971.</p>
         <p><span class="branch-tag">Tovar</span></p>
       </div>
     </div>
@@ -1254,14 +1168,9 @@
       </figure>
       <div>
         <h3>San José del Cabo, 1956</h3>
-        <p>The Duarte family’s town at the tip of Baja California — Jose Ramon Duarte’s baptism belongs to its mission church in <strong>November 1956</strong>. This rendering shows the plaza as the family would have seen it. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>The Duarte family’s town at the tip of Baja California — Jose Ramon Duarte’s baptism belongs to its mission church in <strong>November 1956</strong>. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Duarte</span></p>
       </div>
-    </div>
-    <div class="hist-card">
-      <h3>Know something we don&rsquo;t?</h3>
-      <p>If a name, date, or story here brings back a memory — or if something looks wrong — please tell us. That is how this story gets better.</p>
-      <p><a class="big-btn secondary" href="#help" style="display:inline-flex;align-items:center;min-height:56px;text-decoration:none">Help us fill in the story</a></p>
     </div>
   </section>
 
@@ -1277,7 +1186,7 @@
       <div>
         <h3>Leaving Hamburg</h3>
         <p>Gustav and Rosa Boeck left Hamburg on <strong>January 31, 1883</strong>, and reached New York on <strong>February 19</strong>, aboard the steamship <strong>Silesia</strong>. (The family's story gives these dates; the passenger list itself has not yet been viewed.)</p>
-        <p>Hamburg was Europe's great emigrant port. Most families traveled in steerage, down in the lower decks, for about two weeks at sea.</p>
+        <p>Hamburg was Europe's great emigrant port, and most families traveled in steerage, down in the lower decks.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1287,8 +1196,7 @@
       </figure>
       <div>
         <h3>Waiting at the Hamburg docks</h3>
-        <p>Before a ship sailed, the docks at Hamburg were crowded with families and everything they owned — trunks, baskets, and bundles tied up in cloth.</p>
-        <p>Families waited for their names to be called, then climbed the steep gangway to the ship. For many, it was the last time they would ever see Germany.</p>
+        <p>Before a ship sailed, the docks were crowded with families and everything they owned — trunks, baskets, and bundles tied up in cloth. They waited for their names to be called, climbed the steep gangway, and for many it was the last sight of Germany.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1299,7 +1207,7 @@
       <div>
         <h3>The ship Silesia</h3>
         <p>The Silesia belonged to the Hamburg-America Line. She carried a smokestack and two masts, so she could travel by steam and by sail.</p>
-        <p>Picture Gustav and Rosa as the family's story tells it — standing at her rail in February 1883, watching America come into view.</p>
+        
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1310,7 +1218,7 @@
       <div>
         <h3>Life on board, in steerage</h3>
         <p>Steerage was the cheapest way to cross. Families slept in bunks in the lower decks and spent their days on deck when the weather was kind.</p>
-        <p>The crossing took about two weeks. Passengers passed the time talking, mending clothes, watching the sea, and dreaming about the new country.</p>
+        <p>The crossing took about two weeks, passed talking, mending clothes, and watching the sea.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1321,7 +1229,7 @@
       <div>
         <h3>Arriving at Castle Garden</h3>
         <p>In 1883, new arrivals in New York were processed at <strong>Castle Garden</strong>, because Ellis Island did not open until 1892.</p>
-        <p>From New York, the family made their way to Ohio and settled there. Their daughter Frieda had been born in Germany in 1881, and their son Walter was born in Ohio in 1885 — so Ohio is where the family's American story begins.</p>
+        <p>From New York the family made their way to Ohio: Frieda had been born in Germany in 1881, and Walter was born in Ohio in 1885.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1332,7 +1240,7 @@
       <div>
         <h3>The Hamburg-America Line</h3>
         <p>The Silesia's company was the Hamburg-America Line, the biggest shipping company in Germany. Its posters and advertisements promised a safe, steady crossing to the New World.</p>
-        <p>Over the years, its ships carried hundreds of thousands of emigrants across the Atlantic — and the family's story places our family among them.</p>
+        <p>Its ships carried hundreds of thousands of emigrants across the Atlantic — the family's story places ours among them.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1342,7 +1250,7 @@
       </figure>
       <div>
         <h3>Boarding the Silesia, Hamburg, 1883</h3>
-        <p>The Hamburg-America Line emigrant dock as it looked in the Becks’ day — the ship, the line, the port, and the year come from the records; the scene itself is imagined. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>The Hamburg-America Line emigrant dock as it looked in the Becks’ day — ship, line, port, and year from the records; the scene itself is imagined. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Beck / Boeck</span></p>
       </div>
     </div>
@@ -1380,8 +1288,7 @@
       </figure>
       <div>
         <h3>Schneidemühl, where they married</h3>
-        <p>Schneidemühl was a railway town, busy with trains coming and going. It was a fitting place for two young people to begin a life that would soon carry them across the ocean.</p>
-        <p>Four years after their wedding, Gustav and Rosa were on a ship to America.</p>
+        <p>Schneidemühl was a busy railway town. Four years after their 1879 wedding here, Gustav and Rosa were on a ship to America.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1392,7 +1299,7 @@
       <div>
         <h3>Potsdam, the last home</h3>
         <p>When Gustav sailed in 1883, his papers named <strong>Potsdam</strong> as his last home. Potsdam, near Berlin, was famous for Sanssouci, the palace of the Prussian kings.</p>
-        <p>From Potsdam, Gustav and Rosa traveled to Hamburg and — as the family's story tells it — boarded the Silesia, leaving the old country behind for good.</p>
+        
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1412,8 +1319,8 @@
       </figure>
       <div>
         <h3>Farming in the old country</h3>
-        <p>Most families in Prussia lived from the land. The year's great work was the grain harvest, when everyone — grandparents and children alike — went out to the fields.</p>
-        <p>It was a hard life, and one reason so many families dreamed of farmland of their own in America.</p>
+        <p>Most families in Prussia lived from the land; the year's great work was the grain harvest, when everyone — grandparents and children alike — went out to the fields.</p>
+        <p>It was a hard life — one reason so many families dreamed of farmland of their own in America.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1450,7 +1357,7 @@
       </figure>
       <div>
         <h3>Elyria, Ohio</h3>
-        <p>Gustav spent his last years in Lorain County, in northern Ohio, and died in Oberlin, next door to Elyria, in 1931. That same year, his grandson Phillip — Helen's husband — was born in Elyria.</p>
+        <p>Gustav spent his last years in Lorain County, and died at Oberlin in 1931 — the year his grandson Phillip, Helen's husband, was born in Elyria.</p>
         <p>Phillip later went west to California, where he and Helen raised their family.</p>
       </div>
     </div>
@@ -1461,7 +1368,7 @@
       </figure>
       <div>
         <h3>The Coppersmith — an animated rendering</h3>
-        <p>Gustav Boeck’s Ohio death record names his trade: <strong>retired coppersmith</strong>. This short silent animation imagines him at the bench — the trade itself comes from the record; the scene is a rendering, and no likeness of Gustav survives. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>Gustav Boeck’s Ohio death record names his trade: <strong>retired coppersmith</strong>. This short silent animation imagines him at the bench; no likeness of Gustav survives. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Beck / Boeck</span></p>
       </div>
     </div>
@@ -1473,7 +1380,7 @@
       <div>
         <h3>Dinuba, California</h3>
         <p>Helen Beck was born in Dinuba, California, in 1936, in the farming country of the San Joaquin Valley.</p>
-        <p>Her father, of the Brown line, was born in Emporia, Kansas, and her mother, of the McClain line, in Cave Springs, Arkansas. Like so many families, the Browns and McClains came west, and California became home.</p>
+        <p>Her father (Brown line) was born in Emporia, Kansas; her mother (McClain line) in Cave Springs, Arkansas. Both families came west, and California became home.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1483,7 +1390,7 @@
       </figure>
       <div>
         <h3>Emporia, Kansas</h3>
-        <p>Helen's father, John Edgar Brown, was born in Emporia, Kansas, in 1912. His own father, Edgar Brown, had come to Kansas from Illinois, and Emporia was the Browns' Kansas home.</p>
+        <p>Helen's father, John Edgar Brown, was born in Emporia in 1912; his father Edgar had come to Kansas from Illinois.</p>
         <p>Helen's grandparents on her mother's side were Kansas farming people too, in Linn County.</p>
       </div>
     </div>
@@ -1495,7 +1402,7 @@
       <div>
         <h3>Cave Springs &amp; Benton County, Arkansas</h3>
         <p>Helen's mother, Ruby McClain, was born in Cave Springs, in Benton County, Arkansas, in 1915. The McClains were a Kansas family who lived in Arkansas for a few years before returning to Kansas.</p>
-        <p>Benton County, in the Ozark hills of northwest Arkansas, was farming country — apples, timber, and small towns like Cave Springs.</p>
+        <p>Benton County, in the Ozark hills of northwest Arkansas, was farming country — apples, timber, and small towns.</p>
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1505,8 +1412,8 @@
       </figure>
       <div>
         <h3>Farming in the San Joaquin Valley</h3>
-        <p>Dinuba sits in the San Joaquin Valley, California's great farming valley. When Helen was born there in 1936, the valley was already famous for grapes, melons, and orchards.</p>
-        <p>Generations of families — including ours — came to the valley to work the land and make a new home.</p>
+        <p>Dinuba sits in California's great farming valley; when Helen was born there in 1936 it was already famous for grapes, melons, and orchards.</p>
+        
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1516,7 +1423,7 @@
       </figure>
       <div>
         <h3>Dennison, Ohio, about 1900</h3>
-        <p>The railroad town where the Becks first settled — Charles Beck was born here in 1886, and Rosa died here in 1907. This rendering shows the Dennison depot in its heyday. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
+        <p>The railroad town where the Becks first settled — Charles Beck was born here in 1886, and Rosa died here in 1923. <a class="pic-link" href="#scenes">See all the renderings →</a></p>
         <p><span class="branch-tag">Beck</span></p>
       </div>
     </div>
@@ -1538,7 +1445,7 @@
       </figure>
       <div>
         <h3>Kansas, late 1800s</h3>
-        <p>Kansas was the family’s plains stop on the way west — the Becks farmed there after Ohio, on the road to California, and the Brown line’s John Edgar Brown was born in <strong>Emporia, Kansas</strong>, in 1912. This rendering shows the wheat country those families knew.</p>
+        <p>Kansas was the plains stop on the way west — the Becks farmed here after Ohio, and the Brown line’s John Edgar Brown was born in <strong>Emporia</strong> in 1912.</p>
         <p><span class="branch-tag">Beck · Brown</span></p>
       </div>
     </div>
@@ -1554,7 +1461,7 @@
       </figure>
       <div>
         <h3>An earlier arrival, 1770</h3>
-        <p>More than a hundred years before the Silesia, another ancestor from Germany made the crossing. Johan Valentin Franc reached Philadelphia aboard the ship <strong>Sally</strong> in <strong>October 1770</strong>, at just 16 years old.</p>
+        <p>More than a hundred years before the Silesia, Johan Valentin Franc reached Philadelphia aboard the ship <strong>Sally</strong> in <strong>October 1770</strong>, at just 16 years old.</p>
         <p>He was one of the Palatine Germans who settled in Lancaster County, Pennsylvania.</p>
       </div>
     </div>
@@ -1562,7 +1469,7 @@
       <div>
         <h3>The ships of the 1700s</h3>
         <p>A hundred years before steamships, emigrants crossed the ocean under sail. The voyage could take two months or more, in crowded ships at the mercy of the wind.</p>
-        <p>Valentin Franc made that crossing in 1770, at only 16 years old.</p>
+        
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1572,7 +1479,7 @@
       </figure>
       <div>
         <h3>Lancaster County, Pennsylvania</h3>
-        <p>Valentin Franc settled in Lancaster County, the rich farming country of Pennsylvania. German families — the “Pennsylvania Dutch” — made it some of the finest farmland in America.</p>
+        <p>Valentin settled in Lancaster County, whose German “Pennsylvania Dutch” farms were among the finest in America.</p>
         <p>Franc's descendants carried the name Frank as the family spread across the new country.</p>
       </div>
     </div>
@@ -1584,7 +1491,7 @@
       <div>
         <h3>The Dutch line, the 1600s</h3>
         <p>The earliest of all: Phillip's Ryerson ancestors came from Amsterdam to New Netherland — the Dutch colony at Brooklyn — in the 1600s.</p>
-        <p>They were among the earliest settlers of what became New York.</p>
+        
       </div>
     </div>
     <div class="hist-card with-pic">
@@ -1616,7 +1523,7 @@
       </figure>
       <div>
         <h3>Lancaster County, Pennsylvania, late 1700s</h3>
-        <p>After landing at Philadelphia in 1770, <strong>Valentin Franc</strong> settled in the Pennsylvania German farm country of <strong>Lancaster County</strong> — the world of stone farmhouses, big barns, and German-speaking farm families that the Franc line first called home in America.</p>
+        <p>Valentin settled in Lancaster County’s Pennsylvania German farm country — stone farmhouses, big barns, and German-speaking families.</p>
         <p><span class="branch-tag">Franc / Frank</span></p>
       </div>
     </div>
@@ -1625,7 +1532,7 @@
   <section class="hist" id="branches">
     <p class="eyebrow">Family Lines</p>
     <h2>Family Branches — Every Line</h2>
-    <p class="lede">Our family is made of many families, and every one of them belongs here equally. This is the directory of lines: tap any name to read that line's story — where they came from, how they got to America, and who its people are. The lines are in alphabetical order; no line comes first. Where the old records do not tell us something, we say so plainly.</p>
+    <p class="lede">Our family is made of many families, and every one belongs here equally. Tap any line to read its story — where they came from, how they got to America, and who its people are. The lines are alphabetical; no line comes first. Where the records do not tell us something, we say so plainly.</p>
     <div class="branch-grid" id="branchGrid">
       <button class="branch-btn" type="button" data-branch="ball"><span class="bb-title">Ball</span><span class="bb-sub">From London to South Carolina, then Mississippi and Texas</span></button>
       <button class="branch-btn" type="button" data-branch="beck"><span class="bb-title">Beck / Boeck</span><span class="bb-sub">From Prussia, 1883, to Ohio</span></button>
@@ -1647,51 +1554,51 @@
 
     <article class="branch-page branch-panel hidden" id="branch-beck">
       <h3>Beck / Boeck — from Prussia</h3>
-      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures in the Pictures list</a></p>
+      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures</a></p>
       <h4>Where they came from</h4>
-      <p>The Boeck family came from Prussia, in what is now Poland. Gustav was baptized in Königsberg in East Prussia in 1853. Rosa Mittelstaedt came from Kolmar in Posen. They married in Schneidemühl in 1879, and Gustav's last home before sailing was Potsdam.</p>
+      <p>The Boeck family came from Prussia, in what is now Poland: Gustav baptized in Königsberg, East Prussia, in 1853; Rosa Mittelstaedt from Kolmar in Posen. They married in Schneidemühl in 1879, and Gustav's last home before sailing was Potsdam.</p>
       <h4>How they got to America</h4>
-      <p>Gustav and Rosa sailed from Hamburg on January 31, 1883, and arrived in New York on February 19, aboard the steamship Silesia — as the family story tells it; the passenger-list lines that would confirm them aboard have not yet been viewed. Their whole journey is told in its own part of this page:</p>
+      <p>They sailed from Hamburg on January 31, 1883, and arrived in New York on February 19, aboard the steamship Silesia — as the family story tells it; the passenger-list lines that would confirm them aboard have not yet been viewed. Their whole journey has its own part of this page:</p>
       <p><a class="big-btn" href="#the-crossing" style="display:inline-block;text-decoration:none">Read The Crossing, 1883</a></p>
       <h4>Stories from this branch</h4>
-      <p><strong>Gustav and Rosa's crossing.</strong> They left everything they knew with a baby daughter, Frieda, born in Germany in 1881 — though her record rests on a single, doubtful census, as her card explains. In America they settled in Ohio, where their son Walter was born in 1885 and their son Charles in Dennison in 1886. Gustav died in Oberlin, Ohio, in 1931, and was buried at Uhrichsville; Rosa had died in Dennison in 1923. His death certificate gives his parents' names: <strong>Henry Boeck</strong> and <strong>Henrieta Schuskan</strong>.</p>
-      <p><strong>Phillip and Helen.</strong> Gustav's grandson Phillip — the youngest of Charles and Cornelia's children, after Catherine Rose and Freeman Gustav — was born in Elyria in 1931 and went west to California. There he and Helen (of the Brown and McClain lines) raised their three sons — James, Donald, and Timothy. Phillip died in 2024. Helen, born in 1936, is among the family's eldest generation.</p>
+      <p><strong>Gustav and Rosa's crossing.</strong> They left everything they knew with a baby daughter, Frieda, born in Germany in 1881 — though her record rests on a single, doubtful census, as her card explains. In Ohio, Walter was born in 1885 and Charles in Dennison in 1886. Gustav died in Oberlin in 1931 and was buried at Uhrichsville; Rosa had died in Dennison in 1923. His death certificate names his parents: <strong>Henry Boeck</strong> and <strong>Henrieta Schuskan</strong>.</p>
+      <p><strong>Phillip and Helen.</strong> Gustav's grandson Phillip — youngest of Charles and Cornelia's children, after Catherine Rose and Freeman Gustav — was born in Elyria in 1931 and went west to California, where he and Helen (of the Brown and McClain lines) raised their three sons: James, Donald, and Timothy. Phillip died in 2024; Helen, born in 1936, is among the family's eldest generation.</p>
       <p><strong>The newest Becks.</strong> Phillip and Helen's grandson Trevor served in the United States Navy aboard the aircraft carrier USS Ronald Reagan. He is an electrical engineer, and he and his wife Sara (of the Duarte and Tovar lines) are raising the family’s newest generation — their sons Apollo and Rocco — clear across the continent from Prussia.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-ryerson">
       <h3>Ryerson — from Holland</h3>
-      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures in the Pictures list</a></p>
+      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures</a></p>
       <h4>Where they came from</h4>
       <p>The Ryersons were a Dutch family from Amsterdam, in Holland.</p>
       <h4>How they got to America</h4>
-      <p>The Ryersons reached New Netherland — the Dutch colony at Brooklyn — in the 1600s. They were among the earliest settlers of what became New York. Later generations lived in New Jersey, and then in Ohio.</p>
+      <p>The Ryersons reached New Netherland — the Dutch colony at Brooklyn — in the 1600s, among the earliest settlers of what became New York. Later generations lived in New Jersey, then Ohio.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Catherine Ryerson</strong> was born in Ohio in 1865. She married Freeman Mitchell, and their daughter Cornelia married Charles Beck — which is how this old Dutch family joined the Becks. George M. Ryerson, Catherine's father, had been born in New Jersey in 1821.</p>
-      <p><strong>George's father and grandfather.</strong> George's father was <strong>Peter Ryerson</strong> (1784–1862), baptized at the Totowa Reformed Dutch Church, and his mother was <strong>Elizabeth Farber</strong>, whose father Paul Farber's will names her. Peter's father was <strong>Hassel Ryerson</strong>, who married first <strong>Theodocia Earl</strong> and second <strong>Catrina Van Veghter</strong> — a Van Allen widow whose married name earlier trees mistook for her birth name.</p>
-      <p><strong>George's two families.</strong> George's first wife was <strong>Sarah C. Edsall</strong> (about 1823–1877), daughter of <strong>David Edsall</strong> and, probably, <strong>Sally Perry</strong>; they married in New Jersey on January 14, 1847. She was the mother of his children born from 1848 to 1865: Elizabeth, Price, Edsall, Esther, George, Dora, and Catherine. George's second wife, <strong>Hannah</strong>, had come from England. Her children were Delano, Grace, Mabel, and Susan Agnes. Earlier copies of this page named Hannah as Catherine's mother — the old records show it was Sarah.</p>
+      <p><strong>Catherine Ryerson</strong> was born in Ohio in 1865. She married Freeman Mitchell, and their daughter Cornelia married Charles Beck — how this old Dutch family joined the Becks. Catherine's father, George M. Ryerson, had been born in New Jersey in 1821.</p>
+      <p><strong>George's father and grandfather.</strong> George's father was <strong>Peter Ryerson</strong> (1784–1862), baptized at the Totowa Reformed Dutch Church; his mother was <strong>Elizabeth Farber</strong>, named in her father Paul Farber's will. Peter's father was <strong>Hassel Ryerson</strong>, who married first <strong>Theodocia Earl</strong> and second <strong>Catrina Van Veghter</strong> — a Van Allen widow whose married name earlier trees mistook for her birth name.</p>
+      <p><strong>George's two families.</strong> George's first wife was <strong>Sarah C. Edsall</strong> (about 1823–1877), daughter of <strong>David Edsall</strong> and, probably, <strong>Sally Perry</strong>; they married in New Jersey on January 14, 1847. Her children, born 1848 to 1865: Elizabeth, Price, Edsall, Esther, George, Dora, and Catherine. George's second wife, <strong>Hannah</strong>, had come from England; her children were Delano, Grace, Mabel, and Susan Agnes. Earlier copies named Hannah as Catherine's mother — the records show it was Sarah.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-mitchell">
       <h3>Mitchell &amp; Place — from England</h3>
       <h4>Where they came from</h4>
-      <p>The Mitchell line in v9 begins with <strong>James Mitchell Sr.</strong> (about 1745 – about 1781), a Revolutionary War soldier said to have fought at Trenton. The Places were a New York family: <strong>Thomas Place</strong> of Hempstead and his wife <strong>Mandora (Dora) Barker</strong> of New York City.</p>
+      <p>This line begins with <strong>James Mitchell Sr.</strong> (about 1745 – about 1781), a Revolutionary War soldier said to have fought at Trenton. The Places were a New York family: <strong>Thomas Place</strong> of Hempstead and his wife <strong>Mandora (Dora) Barker</strong> of New York City.</p>
       <h4>How they got to America</h4>
-      <p>How these families first crossed the ocean is not recorded in our family's documents. One honest correction: an older Mitchell chain once carried above James Mitchell Sr. — running back through Delaware and Elizabethtown — was found unsupported in the December 2026 research, and partly belonged to a different Delaware family altogether. It was removed, and James Mitchell Sr. is now the top of this line. The account of him rests on a single source, Baughman's 1909 History of Huron County, and is labeled accordingly on his card.</p>
+      <p>How these families first crossed is not recorded in our family's documents. One honest correction: an older Mitchell chain once carried above James Mitchell Sr. — through Delaware and Elizabethtown — was found unsupported in the December 2026 research, and partly belonged to a different Delaware family. It was removed; James Mitchell Sr. is now the top of this line, and the account of him rests on a single source, Baughman's 1909 History of Huron County, labeled accordingly on his card.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>James Mitchell</strong> (1773–1844) came to Huron County, Ohio; his son <strong>William Nutter Mitchell</strong> married <strong>Charissa Beach</strong>, whose parents were <strong>Elias Beach</strong> and <strong>Amanda (Polly) Herrick</strong> — Amanda's own identity was not found, and dates once shown for her belonged to a different woman. William and Charissa's son <strong>Elias Beach Mitchell</strong> was born in North Fairfield, Ohio, in 1839, and lived a long life, dying in 1925. Elias's wife was <strong>Cornelia Place</strong>, Thomas and Mandora's daughter. Their son Freeman married Catherine Ryerson, and Freeman and Catherine's daughter Cornelia — Phillip's mother — was born in North Fairfield in 1900.</p>
+      <p><strong>James Mitchell</strong> (1773–1844) came to Huron County, Ohio; his son <strong>William Nutter Mitchell</strong> married <strong>Charissa Beach</strong>, whose parents were <strong>Elias Beach</strong> and <strong>Amanda (Polly) Herrick</strong> — Amanda's own identity was not found, and dates once shown for her belonged to a different woman. William and Charissa's son <strong>Elias Beach Mitchell</strong> (1839–1925) was born in North Fairfield, Ohio. His wife was <strong>Cornelia Place</strong>, Thomas and Mandora's daughter. Their son Freeman married Catherine Ryerson, and Freeman and Catherine's daughter Cornelia — Phillip's mother — was born in North Fairfield in 1900.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-brown">
       <h3>Brown — through Kentucky and Illinois</h3>
-      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures in the Pictures list</a></p>
+      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures</a></p>
       <h4>Where they came from</h4>
-      <p>The Brown line runs through Ohio, Illinois, and Kansas. Edgar Brown was born in Bond County, Illinois, in 1847, and died in Emporia, Kansas, in 1932. His parents were <strong>William Williams Brown</strong> and <strong>Elisa Prosser</strong>, of Ohio and Bond County, Illinois. Edgar's wife, Laura Ann, was the daughter of <strong>John W. Frank</strong> and <strong>Sarah Ann Metcalf</strong>, who married in Bracken County, Kentucky, in 1852. Sarah Ann's parents were probably <strong>Benjamin Franklin Metcalf</strong> and <strong>Emily Hathaway</strong> — she is “Sallie, 16” in their home in the 1850 census. Their great-granddaughter is Helen Beck, whose card you can find in the family list.</p>
+      <p>The Brown line runs through Ohio, Illinois, and Kansas. Edgar Brown was born in Bond County, Illinois, in 1847, and died in Emporia, Kansas, in 1932; his parents were <strong>William Williams Brown</strong> and <strong>Elisa Prosser</strong>, of Ohio and Bond County. Edgar's wife, Laura Ann, was the daughter of <strong>John W. Frank</strong> and <strong>Sarah Ann Metcalf</strong>, who married in Bracken County, Kentucky, in 1852. Sarah Ann's parents were probably <strong>Benjamin Franklin Metcalf</strong> and <strong>Emily Hathaway</strong> — she is “Sallie, 16” in their home in the 1850 census. Their great-granddaughter is Helen Beck, in the family list.</p>
       <h4>How they got to America</h4>
-      <p>The Browns' earlier origins are not yet documented in our family's records. What we know begins in Kentucky, Ohio, and Illinois in the 1800s, and the family is still researching what came before.</p>
+      <p>The Browns' earlier origins are not yet documented; what we know begins in Kentucky, Ohio, and Illinois in the 1800s.</p>
       <h4>Stories from this branch</h4>
       <p><strong>Edgar and Laura Ann</strong> made their home in Kansas, in Emporia, where Laura Ann died in 1945. Their son John W. Brown Sr. was Helen's grandfather, and his son John Edgar Brown — born in Emporia in 1912 — was Helen's father.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
@@ -1699,14 +1606,14 @@
 
     <article class="branch-page branch-panel hidden" id="branch-mcclain">
       <h3>McClain — from Kentucky to Kansas</h3>
-      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures in the Pictures list</a></p>
+      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures</a></p>
       <h4>Where they came from</h4>
       <p>The McClain line runs from Kentucky westward. William D. McClain was born in Madison County, Kentucky, in 1811. The family moved west through Iowa to Kansas, and by the 1860s they were farming in Linn County, Kansas.</p>
       <h4>How they got to America</h4>
-      <p>The McClains' ocean crossing is not recorded in our family's documents. The records pick this family up in Kentucky by 1811; how they crossed is not recorded. Their American journey — Kentucky, Iowa, Kansas — is the part we know.</p>
+      <p>The McClains' ocean crossing is not recorded. Their American journey — Kentucky, Iowa, Kansas — is the part we know.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Ruby's Arkansas years.</strong> Charles William McClain, Helen's grandfather, took his family from Kansas to Benton County, Arkansas, for a few years. His daughter Ruby — Helen's mother — was born in Cave Springs, Arkansas, in 1915. The family later returned to Kansas, and Ruby lived a very long life, dying in Palm Springs, California, in 2014, at 99 years old.</p>
-      <p><strong>Eva's parents, named.</strong> Charles's wife Eva was a Stephens: her parents were <strong>Joseph Stephens</strong> and <strong>Sarah Jane Beaty</strong>, who married in Fulton County, Illinois, on May 18, 1876 — Sarah's maiden name, Beaty, was recovered in the December 2026 research. On the McClain side, the last missing name has been found: Charles's mother was born <strong>Mary Florence Lambert</strong>. Her marriage record shows she married Henry B. McClain in Linn County, Kansas, on October 19, 1879. Her parents were probably <strong>Andrew M. Lambert</strong> and <strong>Martha J. Clark</strong> — a single compiled source names them, so they are rated probable.</p>
+      <p><strong>Ruby's Arkansas years.</strong> Charles William McClain, Helen's grandfather, took his family from Kansas to Benton County, Arkansas, for a few years; his daughter Ruby — Helen's mother — was born in Cave Springs in 1915. The family later returned to Kansas, and Ruby died in Palm Springs, California, in 2014, at 99.</p>
+      <p><strong>Eva's parents, named.</strong> Charles's wife Eva was a Stephens: her parents were <strong>Joseph Stephens</strong> and <strong>Sarah Jane Beaty</strong>, who married in Fulton County, Illinois, on May 18, 1876 — Sarah's maiden name, Beaty, recovered in the December 2026 research. Charles's mother was born <strong>Mary Florence Lambert</strong>; her marriage record shows she married Henry B. McClain in Linn County, Kansas, on October 19, 1879. Her parents were probably <strong>Andrew M. Lambert</strong> and <strong>Martha J. Clark</strong> — a single compiled source names them, so they are rated probable.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -1715,11 +1622,11 @@
       <h4>Where they came from</h4>
       <p>The Givens line runs through Maude Givens and her family. Merritt Givens was an early settler of Daviess County, Missouri, when that country was still frontier.</p>
       <h4>How they got to America</h4>
-      <p>How the Givens family first reached America is not recorded in our family's documents. The records we have begin in Missouri with Merritt Givens, his mother <strong>Susanna Graves</strong>, and — newly named in the December 2026 research — his father, <strong>James Givens</strong> (probable, from three converging compiled lines).</p>
+      <p>How the Givens family first reached America is not recorded. The records begin in Missouri with Merritt, his mother <strong>Susanna Graves</strong>, and — newly named in the December 2026 research — his father, <strong>James Givens</strong> (probable, from three converging compiled lines).</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Merritt Givens, the pioneer.</strong> Merritt settled in Daviess County, Missouri, when that country was still frontier. His mother was <strong>Susanna Graves</strong>. Merritt served as a captain in the Missouri militia during the Civil War, and he was killed in the fighting on <strong>June 8, 1864</strong>. Earlier copies of this page said 1862 — the old records give 1864.</p>
-      <p><strong>Merritt's wife, Nancy Allen.</strong> Merritt married Nancy Allen. Her parents were <strong>Jesse Allen</strong> and <strong>Sabrina Splawn</strong>; Sabrina's father was <strong>Isaac Splawn</strong>, and after Jesse's death Sabrina married <strong>Richard Wooderson</strong> in 1841. Merritt and Nancy's son Isaac carried the line on.</p>
-      <p><strong>Isaac and Katie.</strong> Isaac Givens (1847–1915) married <strong>Katie Estella Roseberry</strong> (1865–1952). Her parents were <strong>John Roseberry</strong> and <strong>Rebecca Calhoon</strong>, and Rebecca's parents — <strong>Samuel Calhoon Jr.</strong> and <strong>Margaret Burk</strong> — were added in the December 2026 research. Isaac and Katie raised Maude as their daughter. The family's research rates Maude as their <strong>adopted</strong> daughter (probable): Isaac's 1915 probate and an 1882 biography name his children as Myrtle, Effie, and Virgil, and Maude appears to have been a young relative of Katie's through the Calhoon family. Her biological parents are not known. Maude married John W. Brown Sr. — Helen's grandmother in every way that mattered to the family.</p>
+      <p><strong>Merritt Givens, the pioneer.</strong> Merritt served as a captain in the Missouri militia during the Civil War, and was killed in the fighting on <strong>June 8, 1864</strong> — earlier copies of this page said 1862; the records give 1864.</p>
+      <p><strong>Merritt's wife, Nancy Allen.</strong> Nancy's parents were <strong>Jesse Allen</strong> and <strong>Sabrina Splawn</strong>; Sabrina's father was <strong>Isaac Splawn</strong>, and after Jesse's death Sabrina married <strong>Richard Wooderson</strong> in 1841. Merritt and Nancy's son Isaac carried the line on.</p>
+      <p><strong>Isaac and Katie.</strong> Isaac Givens (1847–1915) married <strong>Katie Estella Roseberry</strong> (1865–1952). Her parents were <strong>John Roseberry</strong> and <strong>Rebecca Calhoon</strong>; Rebecca's parents — <strong>Samuel Calhoon Jr.</strong> and <strong>Margaret Burk</strong> — were added in the December 2026 research. Isaac and Katie raised Maude as their daughter; the research rates her their <strong>adopted</strong> daughter (probable): Isaac's 1915 probate and an 1882 biography name his children as Myrtle, Effie, and Virgil, and Maude appears to have been a young relative of Katie's through the Calhoon family. Her biological parents are not known. Maude married John W. Brown Sr.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -1728,58 +1635,57 @@
       <h4>Where they came from</h4>
       <p>The Cochran line runs from South Carolina to Mississippi. Henry Charles Cochran was born in Orangeburg, South Carolina, in 1800.</p>
       <h4>How they got to America</h4>
-      <p>The family's earlier crossing is not recorded in our family's documents. What we know is the move west: Henry Charles Cochran left South Carolina and settled in Mississippi, where he is said to have died at Corinth in 1862 — a detail the family's research could not verify. The family has been in Mississippi ever since, around Jackson and George Counties.</p>
+      <p>The family's earlier crossing is not recorded. What we know is the move west: Henry Charles Cochran left South Carolina for Mississippi, where he is said to have died at Corinth in 1862 — a detail the research could not verify. The family has been in Mississippi ever since, around Jackson and George Counties.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>John Alexander and Ruth.</strong> Henry Charles Cochran's son was <strong>John Alexander Cochran</strong> (1828–1896); his mother was <strong>Mary Breland</strong>. For a long time this page did not have John's wife's name. The old records now give it: his wife was <strong>Ruth Cooley</strong>, daughter of <strong>Kinchen Cooley Sr.</strong> and <strong>Lucy Drusilla Shepherd</strong>. They married in 1853.</p>
-      <p><strong>William Wesley Cochran.</strong> John Alexander and Ruth's son was William Wesley Cochran (died July 5, 1929). He was born on February 21, and the 1860 census, which lists him as a one-year-old, puts the year at <strong>1859</strong>. His gravestone reads 1851, which cannot fit his parents' 1853 marriage, so the tree follows the census (rated probable). His wife was identified for the first time in the December 2026 research: <strong>Harriet (Cowart) Cochran</strong> (1860–1946), buried immediately beside him at Crossroads UMC Cemetery in George County. Their marriage record has now been read: they married in Jackson County on April 11, 1878, and it gives her maiden name as <strong>Cowart</strong>.</p>
-      <p><strong>A Mississippi family.</strong> Generation after generation of Cochrans stayed in Mississippi: William Wesley's son <strong>Julian James Cochran</strong>, his son <strong>Aubrey Anderson Cochran</strong> and his wife <strong>Katherine Virginia Hardy</strong>, and their son <strong>Aubrey Ray Cochran</strong>. Aubrey Ray married <strong>Marsha Marie Brewer</strong>, of the Brewer line, and their daughter <strong>Kymberley Cochran</strong> was born in Los Angeles in 1965 — she married Timothy Beck, joining the Cochran line to the Beck line.</p>
+      <p><strong>John Alexander and Ruth.</strong> Henry Charles Cochran's son was <strong>John Alexander Cochran</strong> (1828–1896); his mother was <strong>Mary Breland</strong>. For a long time this page did not have John's wife's name; the records now give it: <strong>Ruth Cooley</strong>, daughter of <strong>Kinchen Cooley Sr.</strong> and <strong>Lucy Drusilla Shepherd</strong>. They married in 1853.</p>
+      <p><strong>William Wesley Cochran.</strong> Their son was William Wesley Cochran (died July 5, 1929). He was born on February 21; the 1860 census, listing him as a one-year-old, puts the year at <strong>1859</strong>. His gravestone reads 1851, which cannot fit his parents' 1853 marriage, so the tree follows the census (rated probable). His wife was identified in the December 2026 research: <strong>Harriet (Cowart) Cochran</strong> (1860–1946), buried beside him at Crossroads UMC Cemetery in George County. Their marriage record has been read: Jackson County, April 11, 1878, her maiden name given as <strong>Cowart</strong>.</p>
+      <p><strong>A Mississippi family.</strong> Generation after generation stayed in Mississippi: William Wesley's son <strong>Julian James Cochran</strong>; his son <strong>Aubrey Anderson Cochran</strong> and wife <strong>Katherine Virginia Hardy</strong>; and their son <strong>Aubrey Ray Cochran</strong>, who married <strong>Marsha Marie Brewer</strong>, of the Brewer line. Their daughter <strong>Kymberley Cochran</strong> was born in Los Angeles in 1965 and married Timothy Beck, joining the Cochran line to the Beck line.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-brewer">
       <h3>Brewer — Mississippi families</h3>
       <h4>Where they came from</h4>
-      <p>The Brewers are one of the Mississippi lines in this tree. Osborn Brewer was born about 1790. The Brewer line joins the Ball line and the Daughdrill line in Mississippi — each has its own page in this directory.</p>
+      <p>The Brewers are one of the Mississippi lines in this tree. Osborn Brewer was born about 1790.</p>
       <h4>How they got to America</h4>
       <p>The Brewers' own crossing is not recorded in our family's documents; the records pick them up in the South by about 1790.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Christopher Columbus Brewer</strong> (1837–1900), Osborn's son by <strong>Isabell (McInnis) Brewer</strong>, served in Company A of the 24th Mississippi Infantry in the Civil War. His wife Minerva — a Daughdrill — filed for a widow's pension in 1916, and that pension paper is one of the records that keeps their story alive. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi.</p>
-      <p><strong>A son the tree had missed.</strong> The December 2026 research restored a whole branch: <strong>Daniel Webster Brewer</strong> (1824–1907), another of Osborn's sons, whom the old tree had omitted entirely. He served the Confederacy in Louisiana, and his wife was <strong>Harriet Elizabeth Hillman</strong>. Christopher's own line runs on through his son <strong>John R. Brewer</strong> and John's wife <strong>Francis (Ball) Brewer</strong>, of the Ball line, to their son <strong>Devin Oguynn Brewer</strong> and his wife <strong>Helen Marie Littlefield</strong>. Devin and Helen's daughter <strong>Marsha Marie Brewer</strong> married Aubrey Ray Cochran — which is how the Brewer line reaches the Becks.</p>
-      <p><strong>Minerva's parents.</strong> Minerva's full name was Minerva Angeline Daughdrill. Her father was <strong>John Daughdrill</strong> (1817–1904), a Baptist minister in Mississippi whom people called <strong>“Uncle Jackie.”</strong> Her mother was <strong>Sarah Breland</strong>. Minerva was one of their ten children. John's own parents — Minerva's grandparents — were <strong>John Daughdrill</strong> and <strong>Winnie Harrell</strong>. You can find John and Sarah in the family list on this page, shown as Minerva's parents.</p>
+      <p><strong>Christopher Columbus Brewer</strong> (1837–1900), Osborn's son by <strong>Isabell (McInnis) Brewer</strong>, served in Company A of the 24th Mississippi Infantry in the Civil War. His wife Minerva — a Daughdrill — filed for a widow's pension in 1916, a paper that keeps their story alive. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi.</p>
+      <p><strong>A son the tree had missed.</strong> The December 2026 research restored a whole branch: <strong>Daniel Webster Brewer</strong> (1824–1907), another of Osborn's sons, omitted from the old tree entirely. He served the Confederacy in Louisiana, and his wife was <strong>Harriet Elizabeth Hillman</strong>. Christopher's line runs on through his son <strong>John R. Brewer</strong> and John's wife <strong>Francis (Ball) Brewer</strong>, of the Ball line, to their son <strong>Devin Oguynn Brewer</strong> and his wife <strong>Helen Marie Littlefield</strong>. Their daughter <strong>Marsha Marie Brewer</strong> married Aubrey Ray Cochran — how the Brewer line reaches the Becks.</p>
+      <p><strong>Minerva's parents.</strong> Minerva Angeline Daughdrill was a daughter of <strong>John Daughdrill</strong> (1817–1904) — the Baptist minister called <strong>“Uncle Jackie”</strong> — and <strong>Sarah Breland</strong>, one of their ten children; John's parents are on the Daughdrill page.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-ball">
       <h3>Ball — from London to the South</h3>
       <h4>Where they came from</h4>
-      <p>The Balls trace back to William Ball, called “the Immigrant,” who was born in London in 1678 and settled in South Carolina. His family later reached Mississippi and Texas.</p>
+      <p>The Balls trace back to William Ball, called “the Immigrant,” born in London in 1678 and settled in South Carolina; his family later reached Mississippi and Texas.</p>
       <h4>How they got to America</h4>
-      <p>William Ball crossed from London and settled in South Carolina in the early days of the colonies — one of the earliest crossings in this whole tree.</p>
+      <p>William Ball crossed from London in the colonial days — one of the earliest crossings in this whole tree.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>An early immigrant.</strong> William Ball's crossing in the colonial days makes the Ball line one of the oldest in this directory, alongside the Dutch Ryersons. Generation by generation the family moved south and west, into Mississippi and Texas, where the Ball name joins the Brewer and Daughdrill families.</p>
-      <p><strong>The Mississippi Balls.</strong> The line this page follows runs through <strong>Henry Augustus Ball</strong> (1821–1915) of Greene County, Mississippi, and his wife <strong>Martha Ann Lundy</strong>. Their son <strong>William Daniel Ball</strong> married <strong>Cynthia J. Nelson</strong> on September 2, 1883 — her maiden name, Nelson, was recovered from the Greene County marriage index in the December 2026 research. William Daniel and Cynthia's daughter <strong>Francis</strong> married John R. Brewer, joining the Ball line to the Brewer line.</p>
+            <p><strong>The Mississippi Balls.</strong> The line this page follows runs through <strong>Henry Augustus Ball</strong> (1821–1915) of Greene County, Mississippi, and his wife <strong>Martha Ann Lundy</strong>. Their son <strong>William Daniel Ball</strong> married <strong>Cynthia J. Nelson</strong> on September 2, 1883 — her maiden name recovered from the Greene County marriage index in the December 2026 research. William Daniel and Cynthia's daughter <strong>Francis</strong> married John R. Brewer, joining the Ball line to the Brewer line.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-daughdrill">
       <h3>Daughdrill — Mississippi</h3>
       <h4>Where they came from</h4>
-      <p>The Daughdrills are a Mississippi family. John Daughdrill (1817–1904) was a Baptist minister in Mississippi whom people called “Uncle Jackie.” His wife was <strong>Sarah Breland</strong> (1819–1900), daughter of <strong>Absalom Breland Jr.</strong> and <strong>Elizabeth Isabelle Smith</strong>. John's own parents were John Daughdrill and Winnie Harrell, and behind them the DAR-vetted lines name <strong>James Dodrill</strong> (about 1750–1806) and <strong>Elizabeth Harrell</strong> — though a 1952 family history makes James John's older brother rather than his grandfather, and that conflict is kept, not hidden.</p>
+      <p>John Daughdrill (1817–1904) was a Mississippi Baptist minister whom people called “Uncle Jackie.” His wife was <strong>Sarah Breland</strong> (1819–1900), daughter of <strong>Absalom Breland Jr.</strong> and <strong>Elizabeth Isabelle Smith</strong>. John's own parents were John Daughdrill and Winnie Harrell, and behind them the DAR-vetted lines name <strong>James Dodrill</strong> (about 1750–1806) and <strong>Elizabeth Harrell</strong> — though a 1952 family history makes James John's older brother rather than his grandfather, and that conflict is kept, not hidden.</p>
       <h4>How they got to America</h4>
-      <p>The family's earlier crossing is not recorded in our family's documents. The records we have begin with the Daughdrills in the South, in South Carolina and Mississippi.</p>
+      <p>The family's earlier crossing is not recorded; the records begin with the Daughdrills in the South, in South Carolina and Mississippi.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>“Uncle Jackie” and Sarah.</strong> John and Sarah Daughdrill had ten children. One of them, Minerva Angeline Daughdrill, married Christopher Columbus Brewer. After Christopher's death, Minerva filed for a widow's pension in 1916, and that pension paper is one of the records that keeps their story alive. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi. You can find John and Sarah in the family list on this page, shown as Minerva's parents. One small mystery stays open: John's death day. The tree follows a headstone survey, <strong>May 2, 1904</strong>; the family history and DAR lines read July 2, 1904. A photograph of the stone settles it.</p>
+      <p><strong>“Uncle Jackie” and Sarah.</strong> John and Sarah had ten children; one of them, Minerva Angeline Daughdrill, married Christopher Columbus Brewer. Christopher, Minerva, and their family rest at Hillman Cemetery in Mississippi. One small mystery stays open: John's death day. The tree follows a headstone survey, <strong>May 2, 1904</strong>; the family history and DAR lines read July 2, 1904. A photograph of the stone settles it.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-loredo">
       <h3>Loredo — Texas border country</h3>
       <h4>Where they came from</h4>
-      <p>The Loredo family is one of the Texas border lines in this tree — and it is the San Luis Potosí line: its roots are in Cárdenas, San Luis Potosí, in Mexico. Mercedes Loredo was born in Texas in 1933. The Loredo name belongs with the Tovar and Soto families of the border country.</p>
+      <p>The Loredo family is a Texas border line with its roots in Cárdenas, San Luis Potosí, in Mexico. Mercedes Loredo was born in Texas in 1933. The name belongs with the Tovar and Soto families of the border country.</p>
       <h4>How they got to America</h4>
-      <p>Like the Tovars, these families lived on both sides of the border for generations — born in Texas, baptized in Matamoros, rooted in San Luis Potosí. The border country was one homeland to them, long before it was two.</p>
+      <p>Like the Tovars, these families lived on both sides of the border for generations, rooted in San Luis Potosí.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>How the Loredos join the tree.</strong> The December 2026 research filled in this line: <strong>Quirino Loredo</strong>, son of <strong>Agustín Loredo</strong> and <strong>Gregoria Rodríguez</strong>, married <strong>Macaria Soto</strong>, of the Soto line. Their daughter <strong>Mercedes Loredo</strong>, born in Texas in 1933, married Raul Roy Tovar in 1950 — which is how the Loredo name joins the Tovar, Soto, and Beck families. If your family holds more Loredo names, dates, or photographs, please share them through “Help us fill in the story” at the top of this page.</p>
+      <p><strong>How the Loredos join the tree.</strong> The December 2026 research filled in this line: <strong>Quirino Loredo</strong>, son of <strong>Agustín Loredo</strong> and <strong>Gregoria Rodríguez</strong>, married <strong>Macaria Soto</strong>, of the Soto line. Their daughter <strong>Mercedes Loredo</strong>, born in Texas in 1933, married Raul Roy Tovar in 1950 — how the Loredo name joins the Tovar, Soto, and Beck families. If your family holds more Loredo names, dates, or photographs, please share them — see “Help us fill in the story” at the top.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -1788,9 +1694,9 @@
       <h4>Where they came from</h4>
       <p>The Soto name belongs to the same border-country families as Tovar and Loredo, but its Mexican roots are in Guanajuato — the Dolores Hidalgo area, where the records name Fermín Soto and Rafael Ebaristo Soto Castro — and in Texas.</p>
       <h4>How they got to America</h4>
-      <p>These families lived on both sides of the border for generations. The Soto line's own records — baptisms, marriages, and border crossings — are still being gathered.</p>
+      <p>These families lived on both sides of the border for generations. The Soto line's own records are still being gathered.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>How the Sotos join the tree.</strong> The line runs from <strong>Rafael Soto</strong>, who married Tiburcia Ponce at San Diego de la Unión in 1866 — possibly the Rafael Ebaristo Soto Castro born in Dolores Hidalgo, Guanajuato, in 1843 — through his son <strong>Fermín Soto</strong> to Fermín's daughter <strong>Macaria Soto</strong> (1909–1998), who married Quirino Loredo. One flag stays on Macaria's card rather than being quietly fixed: her baptism is dated February 28, 1909, before the March 20, 1909 birth date her record carries — one of the two is a transcription error, and the baptism image settles it. If Soto is your line, anything you can share — a name, a town, a photograph — will help this branch grow.</p>
+      <p><strong>How the Sotos join the tree.</strong> The line runs from <strong>Rafael Soto</strong>, who married Tiburcia Ponce at San Diego de la Unión in 1866 — possibly the Rafael Ebaristo Soto Castro born in Dolores Hidalgo, Guanajuato, in 1843 — through his son <strong>Fermín Soto</strong> to Fermín's daughter <strong>Macaria Soto</strong> (1909–1998), who married Quirino Loredo. One flag stays on Macaria's card: her baptism is dated February 28, 1909, before the March 20, 1909 birth date her record carries — one of the two is a transcription error, and the baptism image settles it. If Soto is your line, anything you can share — a name, a town, a photograph — will help this branch grow.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
@@ -1801,32 +1707,31 @@
       <h4>How they got to America</h4>
       <p>John and Mary crossed the Atlantic from Scotland and came to Mississippi. The ship they sailed on, and the year they crossed, are not recorded in our family's documents.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Isabell McInnis</strong>, their daughter, married Osborn Brewer — joining the Scots of this branch to the Brewers of Mississippi.</p>
-      <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
+            <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-franc">
       <h3>Franc / Frank — from Germany, 1770</h3>
-      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures in the Pictures list</a></p>
+      <p style="font-size:1.05rem"><a href="#pictures">See this branch’s pictures</a></p>
       <h4>Where they came from</h4>
       <p>Johan Valentin Franc came from the Palatinate, in Germany — one of the many German families, the Palatines, who left for America in the 1700s.</p>
       <h4>How they got to America</h4>
-      <p>Valentin sailed across the Atlantic under sail and landed in Philadelphia aboard the ship Sally on October 29, 1770 — his arrival is verified from the passenger list itself, with his own signature. He settled in Lancaster County, Pennsylvania, and the family name became Frank in America. (An old note placing a same-name entry on a “Minerva list” did not hold up and was deleted.)</p>
+      <p>Valentin sailed under sail and landed in Philadelphia aboard the Sally on October 29, 1770 — his arrival verified from the passenger list itself, with his own signature. He settled in Lancaster County, and the name became Frank in America. (An old note placing a same-name entry on a “Minerva list” did not hold up and was deleted.)</p>
       <h4>Stories from this branch</h4>
-      <p><strong>A boy of 16, alone.</strong> Valentin was only 16 years old when he stepped off the Sally in Philadelphia in 1770 — more than a hundred years before Gustav and Rosa made their own crossing. Whatever he carried, he carried it himself, and he built a life in a new country from nothing.</p>
-      <p><strong>Valentin's wife, Catherine.</strong> Valentin married <strong>Catherine Brua</strong>, daughter of <strong>Hans Jacob Brua</strong> and <strong>Jenny Ferree</strong>. In the old tree Catherine existed only inside a note; she is a person in her own right now, with her daughter <strong>Catherine Frank</strong>, who married Henry Eshleman, beside her in the family list.</p>
-      <p><strong>A second marriage, 1852.</strong> John Frank, the father of John W. Frank, was married first to Margaret Meyer, John W.'s mother. After Margaret died, John married again, in 1852, to <strong>Hannah Wilson</strong>. John W.'s family later joined the Browns of Kentucky.</p>
+      <p><strong>A boy of 16, alone.</strong> Valentin was 16 when he stepped off the Sally in 1770 — more than a hundred years before Gustav and Rosa's crossing — and built a life in a new country from nothing.</p>
+      <p><strong>Valentin's wife, Catherine.</strong> Valentin married <strong>Catherine Brua</strong>, daughter of <strong>Hans Jacob Brua</strong> and <strong>Jenny Ferree</strong>. In the old tree Catherine existed only inside a note; she is a person in her own right now, with her daughter <strong>Catherine Frank</strong> — who married Henry Eshleman — beside her in the family list.</p>
+      <p><strong>A second marriage, 1852.</strong> John Frank, father of John W. Frank, was married first to Margaret Meyer, John W.'s mother; after her death he married again, in 1852, to <strong>Hannah Wilson</strong>. John W.'s family later joined the Browns of Kentucky.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
 
     <article class="branch-page branch-panel hidden" id="branch-duarte">
       <h3>Duarte — from Mexico</h3>
       <h4>Where they came from</h4>
-      <p>The Duartes are Sara's father's family, from San José del Cabo, in Baja California Sur, Mexico, at the tip of the Baja peninsula. Jose Ramon Duarte was born there in 1956, and his mother was Sofia Duarte.</p>
+      <p>The Duartes are Sara's father's family, from San José del Cabo, Baja California Sur, at the tip of the Baja peninsula. Jose Ramon Duarte was born there in 1956; his mother was Sofia Duarte.</p>
       <h4>How they got to America</h4>
-      <p>The Duartes are a Mexican family whose story begins in Baja California. Jose's daughter Sara was born in Oakland, California, in 1990, and married Trevor Beck — joining the Duarte family to the Becks. The family's earlier story in Mexico is still being researched.</p>
+      <p>Jose's daughter Sara was born in Oakland, California, in 1990, and married Trevor Beck — joining the Duarte family to the Becks. The family's earlier story in Mexico is still being researched.</p>
       <h4>Stories from this branch</h4>
-      <p><strong>Jose Ramon Duarte</strong> was born in San José del Cabo in 1956. His grandchildren, Apollo and Rocco Beck, carry the Duarte family's story forward in Florida.</p>
+      <p><strong>Jose Ramon Duarte</strong>'s grandchildren, Apollo and Rocco Beck, carry the Duarte family's story forward in Florida.</p>
       <p><strong>The record that holds the answer.</strong> Jose's father is not named on this page, because he is not yet known. Two men once suggested were removed in the December 2026 research: Daniel Carillo, who would have been about 13 in 1956, and Andres Gil Acosta, who is possible at best and probably wrong. The answer is expected in Jose's November 1956 San José del Cabo baptism record — it is indexed (Ancestry collection 60982, record 56907; FamilySearch collection 1506640) and should name his father and his mother Sofia's full name, but it has not yet been read. Sofia's own parents, once entered from an unsourced stub, were removed for the same reason. Sofia's daughter <strong>Silvia Aguiar</strong>, Jose's half-sister, is in the family list.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
@@ -1834,7 +1739,7 @@
     <article class="branch-page branch-panel hidden" id="branch-tovar">
       <h3>Tovar — Mexico and Texas</h3>
       <h4>Where they came from</h4>
-      <p>The Tovar family comes from the Texas border country — born in Texas, baptized just across the river in Matamoros, Tamaulipas. Guadalupe Tovar was born in Texas about 1906. His wife was <strong>Nicolasa Jimenez Hernandez</strong>, baptized in Matamoros on August 19, 1908 — her full name and her parents, <strong>Pedro Jimenez</strong> and <strong>Guadalupe Hernandez</strong>, are confirmed from the baptism record itself, read directly in the December 2026 research. The Tovar line joins the Loredo and Soto lines — each has its own page in this directory. The 1950 census, read from the image in December 2026, shows the Tovar and Loredo households two doors apart outside Combes, Texas — Raul on one side, Mercedes on the other, months before their December wedding.</p>
+      <p>The Tovar family comes from the Texas border country — born in Texas, baptized just across the river in Matamoros, Tamaulipas. Guadalupe Tovar was born in Texas about 1906. His wife, <strong>Nicolasa Jimenez Hernandez</strong>, was baptized in Matamoros on August 19, 1908 — her full name and her parents, <strong>Pedro Jimenez</strong> and <strong>Guadalupe Hernandez</strong>, confirmed from the baptism record itself. The Tovar line joins the Loredo and Soto lines, each with its own page here. The 1950 census, read from the image, shows the two families two doors apart outside Combes — the Featured Story near the top of this page tells it.</p>
       <h4>How they got to America</h4>
       <p>These families lived on both sides of the border for generations — born in Texas, baptized in Matamoros, rooted on both banks of the Rio Grande. The border country was one homeland to them, long before it was two.</p>
       <figure style="margin:1rem 0">
@@ -1842,7 +1747,7 @@
         <figcaption style="font-size:1.05rem;font-weight:700;margin-top:.45rem">The Road West — an animated map of the family’s journey: Matamoros, Brownsville, Harlingen, and west to Peoria, Arizona. Silent, 20 seconds.</figcaption>
       </figure>
       <h4>Stories from this branch</h4>
-      <p><strong>A border family.</strong> Guadalupe and Nicolasa's family story is written in records from both countries — a Texas birth here, a Matamoros baptism there. Their son <strong>Raul Roy Tovar</strong> married <strong>Mercedes Loredo</strong> in Cameron County, Texas, on December 18, 1950 — a match the research verified carefully, after an earlier confusion placed Mercedes with the wrong generation. One question stays open: Guadalupe's death. A Texas certificate says he died in Lamesa on November 29, 1967; an SSDI record points to a man of the same name who died the same month at El Mirage, Arizona, next door to Peoria, where Nicolasa was living in 1971. Both are kept on his card. Their descendant Sara carries their names and their story into the Beck family, and her sons Apollo and Rocco are their great-great-grandchildren.</p>
+      <p><strong>A border family.</strong> Their son <strong>Raul Roy Tovar</strong> married <strong>Mercedes Loredo</strong> in Cameron County, Texas, on December 18, 1950 — a match the research verified carefully, after an earlier confusion placed Mercedes with the wrong generation. One question stays open: Guadalupe's death. A Texas certificate says he died in Lamesa on November 29, 1967; an SSDI record points to a man of the same name who died the same month at El Mirage, Arizona, next door to Peoria, where Nicolasa was living in 1971. Both are kept on his card. Their descendant Sara carries their story into the Beck family; her sons Apollo and Rocco are their great-great-grandchildren.</p>
       <p class="branch-back-row"><button class="big-btn secondary" type="button" data-back-branches>Back to all branches</button></p>
     </article>
   </section>
@@ -1851,7 +1756,7 @@
     <p class="eyebrow">Family Films</p>
     <h2>Family Films</h2>
     <p class="lede">Short documentary films about the family’s lines — the places, the journeys, and the people, narrated over paintings, renderings, and animated maps made from the records.</p>
-    <p style="font-size:1.15rem;max-width:44rem">Tap a film to watch it right here on the page. The scenes in the films are renderings based on the family’s records — not photographs — and the films say so, just as the pictures on this page do.</p>
+    <p style="font-size:1.15rem;max-width:44rem">Tap a film to watch it here. The scenes are renderings based on the family’s records — not photographs — and the films say so.</p>
     <div class="film-controls" role="group" aria-label="Film viewer controls">
       <button class="big-btn secondary" id="filmPrev" type="button">&larr; Previous film</button>
       <button class="big-btn" id="filmPause" type="button">Pause</button>
@@ -1862,7 +1767,7 @@
       <article class="film-card">
         <video controls preload="none" poster="assets/films/franc-flagship.jpg" src="assets/films/franc-flagship.mp4" aria-label="The Franc Line — Flagship, a narrated film about the Franc and Frank family line"><track kind="subtitles" srclang="en" label="English" src="assets/films/franc-flagship.en.vtt"></video>
         <h3>The Franc Line — Flagship</h3>
-        <p>From <strong>Göllheim</strong> in the Palatinate, down the Rhine and across the Atlantic on the <strong>Sally</strong> in 1770, to Lancaster County and Bracken County, Kentucky — the Franc line becomes the Frank family in America.</p>
+        <p>From <strong>Göllheim</strong> in the Palatinate, down the Rhine and across the Atlantic on the <strong>Sally</strong> in 1770, to Lancaster County and Bracken County, Kentucky — the Franc line becomes the Frank family.</p>
         <span class="film-meta">Running time 5:18 · Narrated</span>
       </article>
       <article class="film-card">
@@ -1886,7 +1791,7 @@
       <article class="film-card">
         <video controls preload="none" poster="assets/films/tovar-road-west.jpg" src="assets/films/tovar-road-west.mp4" aria-label="The Road West, an animated map of the Tovar family’s journey from Matamoros to Arizona"></video>
         <h3>The Road West — Animated Map</h3>
-        <p>A short animated map of the journey the Tovar film tells: <strong>Matamoros</strong> across the Rio Grande to Brownsville and Harlingen, then west across Texas to Peoria, Arizona. Silent — the map tells the story. It also appears on the <strong>Tovar branch page</strong>.</p>
+        <p>An animated map of the Tovar journey: <strong>Matamoros</strong> across the Rio Grande to Brownsville and Harlingen, then west across Texas to Peoria, Arizona. It also appears on the <strong>Tovar branch page</strong>.</p>
         <span class="film-meta">Running time 0:20 · Silent · Animated map</span>
       </article>
     </div>
@@ -1896,54 +1801,53 @@
     <p class="eyebrow">Pictures</p>
     <h2>Pictures</h2>
     <p class="lede">Every picture on this page, listed once. Tap a picture’s name to jump to where it appears in the story.</p>
-    <p style="font-size:1.15rem;max-width:44rem">Each picture appears once on this page, in the part of the story it belongs to. Tap a name below to jump straight to that picture.</p>
-    <ul class="pic-links">
-      <li><a href="#featured-story"><span>Two doors apart — two clapboard houses outside Combes, Texas, 1950</span><span>See it in the Featured Story →</span></a></li>
-      <li><a href="#scenes"><span>Crossing the Rio Grande by boat</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#our-story"><span>The family's journey, on one map — from Prussia to Florida</span><span>See it in Our Story →</span></a></li>
-      <li><a href="#the-crossing"><span>German families boarding a steamship at Hamburg</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#the-crossing"><span>Emigrants at the Hamburg docks, 1874</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#the-crossing"><span>The steamship Silesia — Gustav and Rosa's ship, 1883</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#the-crossing"><span>“Coming South” (1886) — a similar emigrant voyage, to Australia</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#the-crossing"><span>Castle Garden, New York — arrivals in 1883</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#the-crossing"><span>A Hamburg-American Line poster</span><span>See it in The Crossing →</span></a></li>
-      <li><a href="#old-country"><span>Königsberg Cathedral — where Gustav was baptized</span><span>See it in The Old Country →</span></a></li>
-      <li><a href="#old-country"><span>Kolmar market square — Rosa's home town</span><span>See it in The Old Country →</span></a></li>
-      <li><a href="#old-country"><span>A Prussian railway town like Schneidemühl</span><span>See it in The Old Country →</span></a></li>
-      <li><a href="#old-country"><span>Sanssouci Palace, Potsdam</span><span>See it in The Old Country →</span></a></li>
-      <li><a href="#old-country"><span>A map of Prussia in the 1880s</span><span>See it in The Old Country →</span></a></li>
-      <li><a href="#old-country"><span>Gathering the grain harvest in the old country</span><span>See it in The Old Country →</span></a></li>
+        <ul class="pic-links">
+      <li><a href="#featured-story"><span>Two doors apart — Combes, Texas, 1950</span><span>Featured Story →</span></a></li>
+      <li><a href="#scenes"><span>Crossing the Rio Grande by boat</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#our-story"><span>The family's journey, on one map — from Prussia to Florida</span><span>Our Story →</span></a></li>
+      <li><a href="#the-crossing"><span>German families boarding a steamship at Hamburg</span><span>The Crossing →</span></a></li>
+      <li><a href="#the-crossing"><span>Emigrants at the Hamburg docks, 1874</span><span>The Crossing →</span></a></li>
+      <li><a href="#the-crossing"><span>The steamship Silesia — Gustav and Rosa's ship, 1883</span><span>The Crossing →</span></a></li>
+      <li><a href="#the-crossing"><span>“Coming South” (1886) — a similar emigrant voyage, to Australia</span><span>The Crossing →</span></a></li>
+      <li><a href="#the-crossing"><span>Castle Garden, New York — arrivals in 1883</span><span>The Crossing →</span></a></li>
+      <li><a href="#the-crossing"><span>A Hamburg-American Line poster</span><span>The Crossing →</span></a></li>
+      <li><a href="#old-country"><span>Königsberg Cathedral — where Gustav was baptized</span><span>The Old Country →</span></a></li>
+      <li><a href="#old-country"><span>Kolmar market square — Rosa's home town</span><span>The Old Country →</span></a></li>
+      <li><a href="#old-country"><span>A Prussian railway town like Schneidemühl</span><span>The Old Country →</span></a></li>
+      <li><a href="#old-country"><span>Sanssouci Palace, Potsdam</span><span>The Old Country →</span></a></li>
+      <li><a href="#old-country"><span>A map of Prussia in the 1880s</span><span>The Old Country →</span></a></li>
+      <li><a href="#old-country"><span>Gathering the grain harvest in the old country</span><span>The Old Country →</span></a></li>
       <li><a href="#ohio-california"><span>The railroad depot at Dennison, Ohio</span><span>See it in Ohio & California →</span></a></li>
       <li><a href="#ohio-california"><span>Main Street, Elyria, Ohio</span><span>See it in Ohio & California →</span></a></li>
       <li><a href="#ohio-california"><span>The melon harvest at Dinuba, California</span><span>See it in Ohio & California →</span></a></li>
       <li><a href="#ohio-california"><span>Commercial Street, Emporia, Kansas</span><span>See it in Ohio & California →</span></a></li>
       <li><a href="#ohio-california"><span>The Monte Ne resort, Benton County, Arkansas</span><span>See it in Ohio & California →</span></a></li>
       <li><a href="#ohio-california"><span>Haymaking in the San Joaquin Valley</span><span>See it in Ohio & California →</span></a></li>
-      <li><a href="#even-earlier"><span>Palatine families setting out for America, 1700s</span><span>See it in Even Earlier →</span></a></li>
-      <li><a href="#even-earlier"><span>A farm in Lancaster County, Pennsylvania</span><span>See it in Even Earlier →</span></a></li>
-      <li><a href="#even-earlier"><span>New Amsterdam in the 1600s</span><span>See it in Even Earlier →</span></a></li>
-      <li><a href="#scenes"><span>The Sally reaches Philadelphia, 1770 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Rosa’s old country: Kolmar, Posen, 1840s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Boarding the Silesia, Hamburg, 1883 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Dennison, Ohio, about 1900 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Dinuba, California, about 1920 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Greene County, Mississippi, 1850s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Bracken County, Kentucky, 1852 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Cárdenas, San Luis Potosí, 1850s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Guanajuato, early 1800s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Matamoros, 1908 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>San José del Cabo, 1956 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Göllheim, the Palatinate, 1700s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Lancaster County, Pennsylvania, late 1700s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Königsberg, East Prussia, 1850s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>The coppersmith’s bench — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Kansas, late 1800s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>A baptism at Matamoros, 1908 — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Crossing the Rio Grande at Brownsville — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Harlingen, Texas, 1940s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#scenes"><span>Peoria, Arizona, 1960s — rendering</span><span>See it in Scenes &amp; Renderings →</span></a></li>
-      <li><a href="#films"><span>The family films — Franc, Beck and Tovar, plus the animated Road West map</span><span>See them in Family Films →</span></a></li>
-      <li><a href="#ohio-california"><span>The Coppersmith — a short animated rendering</span><span>See it in Ohio &amp; California →</span></a></li>
+      <li><a href="#even-earlier"><span>Palatine families setting out for America, 1700s</span><span>Even Earlier →</span></a></li>
+      <li><a href="#even-earlier"><span>A farm in Lancaster County, Pennsylvania</span><span>Even Earlier →</span></a></li>
+      <li><a href="#even-earlier"><span>New Amsterdam in the 1600s</span><span>Even Earlier →</span></a></li>
+      <li><a href="#scenes"><span>The Sally reaches Philadelphia, 1770 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Rosa’s old country: Kolmar, Posen, 1840s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Boarding the Silesia, Hamburg, 1883 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Dennison, Ohio, about 1900 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Dinuba, California, about 1920 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Greene County, Mississippi, 1850s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Bracken County, Kentucky, 1852 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Cárdenas, San Luis Potosí, 1850s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Guanajuato, early 1800s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Matamoros, 1908 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>San José del Cabo, 1956 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Göllheim, the Palatinate, 1700s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Lancaster County, Pennsylvania, late 1700s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Königsberg, East Prussia, 1850s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>The coppersmith’s bench — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Kansas, late 1800s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>A baptism at Matamoros, 1908 — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Crossing the Rio Grande at Brownsville — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Harlingen, Texas, 1940s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#scenes"><span>Peoria, Arizona, 1960s — rendering</span><span>Scenes &amp; Renderings →</span></a></li>
+      <li><a href="#films"><span>The family films and the animated Road West map</span><span>Family Films →</span></a></li>
+      <li><a href="#ohio-california"><span>The Coppersmith — a short animated rendering</span><span>Ohio &amp; California →</span></a></li>
     </ul>
   </section>
 
@@ -1951,7 +1855,7 @@
     <p class="eyebrow">Renderings</p>
     <h2>Scenes &amp; Renderings</h2>
     <p class="lede">The places of this family’s story, as artists’ renderings.</p>
-    <p style="font-size:1.15rem;max-width:44rem">For some places and moments in our story, no photograph or picture from the time survives in the family records. These scenes were made for this page from the records themselves — the ship, the port, the town, and the year are real; the picture is an artist’s rendering, and it says so in tiny letters in its corner: <em>“Rendering based on available data — not a photograph.”</em> You will also meet them in the story sections above, always with the rendering note on the picture — never mixed in as if they were photographs.</p>
+    <p style="font-size:1.15rem;max-width:44rem">For some places in our story, no picture from the time survives in the family records. These scenes were made for this page from the records themselves — the ship, the port, the town, and the year are real; the picture is an artist’s rendering, and it says so in its corner: <em>“Rendering based on available data — not a photograph.”</em> You will also meet them in the story sections above.</p>
     <div class="hist-card with-pic">
       <figure>
         <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/scene-gollheim.webp" alt="A rendering of Göllheim in the Palatinate in the 1700s, a German farming village of half-timbered houses and a church spire, families at work in the fields">
@@ -1959,7 +1863,7 @@
       </figure>
       <div>
         <h3>Göllheim, the Palatinate, 1700s</h3>
-        <p><strong>Göllheim</strong> is the village <strong>Valentin Franc</strong> left as a teenager before sailing for America in 1770. This rendering shows a Palatinate farming village of his day — church spire, half-timbered houses, and the fields the village lived from.</p>
+        <p><strong>Göllheim</strong> is the village <strong>Valentin Franc</strong> left as a teenager before sailing for America in 1770 — a Palatinate farming village of church spire, half-timbered houses, and fields.</p>
         <p><span class="branch-tag">Franc / Frank</span></p>
       </div>
     </div>
@@ -1970,7 +1874,7 @@
       </figure>
       <div>
         <h3>The Sally reaches Philadelphia, 1770</h3>
-        <p>Valentin Franc, age 16, landed at Philadelphia on <strong>October 29, 1770</strong>, aboard the <strong>Sally</strong> — his arrival is verified in the published passenger lists. This rendering imagines that morning on the Delaware waterfront.</p>
+        <p>Valentin Franc, age 16, landed at Philadelphia on <strong>October 29, 1770</strong>, aboard the <strong>Sally</strong> — his arrival verified in the published passenger lists.</p>
         <p><span class="branch-tag">Franc / Frank</span></p>
       </div>
     </div>
@@ -1981,7 +1885,7 @@
       </figure>
       <div>
         <h3>Rosa’s old country: Kolmar, Posen, 1840s</h3>
-        <p>Rosa Mittelstaedt was born about <strong>1843</strong> near <strong>Kolmar (Chodzież)</strong> in Prussian Posen. No picture of her village survives in the family records, so this rendering shows the Kolmar countryside as it would have looked in her childhood.</p>
+        <p>Rosa Mittelstaedt was born about <strong>1843</strong> near <strong>Kolmar (Chodzież)</strong> in Prussian Posen — the countryside as it would have looked in her childhood.</p>
         <p><span class="branch-tag">Mittelstaedt · Beck / Boeck</span></p>
       </div>
     </div>
@@ -1992,7 +1896,7 @@
       </figure>
       <div>
         <h3>Boarding the Silesia, Hamburg, 1883</h3>
-        <p>The family’s story says Gustav and Rosa Boeck sailed from Hamburg aboard the <strong>Silesia</strong> in <strong>1883</strong>. This rendering shows the Hamburg-America Line emigrant dock as it looked in those years — the ship, the line, the port, and the year come from the records; the scene itself is imagined.</p>
+        <p>The family’s story says Gustav and Rosa Boeck sailed from Hamburg aboard the <strong>Silesia</strong> in <strong>1883</strong> — the Hamburg-America Line emigrant dock as it looked in those years.</p>
         <p><span class="branch-tag">Beck / Boeck</span></p>
       </div>
     </div>
@@ -2003,7 +1907,7 @@
       </figure>
       <div>
         <h3>Königsberg, East Prussia, 1850s</h3>
-        <p><strong>Gustav Boeck</strong> was baptized at <strong>Königsberg</strong> in <strong>October 1853</strong>. This rendering shows the cathedral city on the Pregel river as it looked in his childhood years — the Prussian east the Boeck family came from.</p>
+        <p><strong>Gustav Boeck</strong> was baptized at <strong>Königsberg</strong> in <strong>October 1853</strong> — the cathedral city on the Pregel as it looked in his childhood.</p>
         <p><span class="branch-tag">Beck / Boeck</span></p>
       </div>
     </div>
@@ -2025,7 +1929,7 @@
       </figure>
       <div>
         <h3>Dennison, Ohio, about 1900</h3>
-        <p>The Becks settled in <strong>Dennison, Ohio</strong>, a Pennsylvania Railroad town, after arriving in America. Charles Beck was born there in 1886, and Rosa died there in 1907. This rendering shows the Dennison depot in its railroad heyday.</p>
+        <p>The Becks settled in <strong>Dennison, Ohio</strong>, a Pennsylvania Railroad town, after arriving in America. Charles Beck was born there in 1886, and Rosa died there in 1923.</p>
         <p><span class="branch-tag">Beck</span></p>
       </div>
     </div>
@@ -2036,7 +1940,7 @@
       </figure>
       <div>
         <h3>Dinuba, California, about 1920</h3>
-        <p>After Ohio and Kansas, the family farmed near <strong>Dinuba</strong> in California’s San Joaquin Valley — raisin grapes and orchards under the Sierra foothills. Helen Beck was born there in 1936. This rendering shows a Dinuba harvest as it would have looked in the family’s first California years.</p>
+        <p>After Ohio and Kansas, the family farmed near <strong>Dinuba</strong> in California’s San Joaquin Valley — raisin grapes and orchards under the Sierra foothills. Helen Beck was born there in 1936.</p>
         <p><span class="branch-tag">Beck · Brown · McClain</span></p>
       </div>
     </div>
@@ -2047,7 +1951,7 @@
       </figure>
       <div>
         <h3>Greene County, Mississippi, 1850s</h3>
-        <p>The Brewer, Cochran, and Daughdrill lines were rooted in <strong>Greene County, Mississippi</strong> — piney-woods farms, log houses, and small country churches. This rendering shows that country as those families would have known it.</p>
+        <p>The Brewer, Cochran, and Daughdrill lines were rooted in <strong>Greene County, Mississippi</strong> — piney-woods farms, log houses, and small country churches.</p>
         <p><span class="branch-tag">Brewer · Cochran · Daughdrill</span></p>
       </div>
     </div>
@@ -2058,7 +1962,7 @@
       </figure>
       <div>
         <h3>Bracken County, Kentucky, 1852</h3>
-        <p>John W. Frank and Sarah Ann Metcalf married in <strong>Bracken County, Kentucky</strong>, in <strong>1852</strong> — the Frank and Metcalf lines meet there, in Ohio River farm country. This rendering shows the county as it looked in their day.</p>
+        <p>John W. Frank and Sarah Ann Metcalf married in <strong>Bracken County, Kentucky</strong>, in <strong>1852</strong> — the Frank and Metcalf lines meet there, in Ohio River farm country.</p>
         <p><span class="branch-tag">Franc / Frank · Metcalf</span></p>
       </div>
     </div>
@@ -2069,7 +1973,7 @@
       </figure>
       <div>
         <h3>Cárdenas, San Luis Potosí, 1850s</h3>
-        <p>The Loredo line runs through <strong>Cárdenas, San Luis Potosí</strong>. This rendering shows the town’s plaza and parish church as they would have looked in the mid-1800s, when those families were baptizing and marrying there.</p>
+        <p>The Loredo line runs through <strong>Cárdenas, San Luis Potosí</strong> — its plaza and parish church in the mid-1800s, when those families were baptizing and marrying there.</p>
         <p><span class="branch-tag">Loredo</span></p>
       </div>
     </div>
@@ -2080,7 +1984,7 @@
       </figure>
       <div>
         <h3>Guanajuato, early 1800s</h3>
-        <p>Branches of the Soto and Loredo families reach back into <strong>Guanajuato</strong>, the silver country of colonial Mexico. This rendering shows a Guanajuato mining town in the early 1800s, when those lines were forming.</p>
+        <p>Branches of the Soto and Loredo families reach back into <strong>Guanajuato</strong>, the silver country of colonial Mexico, in the early 1800s, when those lines were forming.</p>
         <p><span class="branch-tag">Soto · Loredo</span></p>
       </div>
     </div>
@@ -2091,7 +1995,7 @@
       </figure>
       <div>
         <h3>Matamoros, 1908</h3>
-        <p>Nicolasa Jimenez Hernandez was baptized at <strong>Matamoros, Tamaulipas</strong>, on <strong>August 19, 1908</strong> — her baptism record names her parents, Pedro Jimenez and Guadalupe Hernandez. This rendering shows the Refugio church plaza that year.</p>
+        <p>Nicolasa Jimenez Hernandez was baptized at <strong>Matamoros, Tamaulipas</strong>, on <strong>August 19, 1908</strong> — her baptism record names her parents, Pedro Jimenez and Guadalupe Hernandez.</p>
         <p><span class="branch-tag">Tovar · Jimenez</span></p>
       </div>
     </div>
@@ -2113,24 +2017,24 @@
     <h2>Timeline</h2>
     <p class="lede">Our family's story, year by year.</p>
     <ul class="vtimeline">
-      <li><img width="1400" height="732" class="thumb" loading="lazy" decoding="async" src="assets/img-22.jpg" alt="Painting of New Amsterdam in the 1600s, a small Dutch town with gabled houses and sailing ships in the harbour"><span class="vtext"><span class="yr">1630s</span>The Ryersons reach New Netherland from Amsterdam. <a class="pic-link" href="#even-earlier">See the picture for this entry in the story →</a><br><span class="branch-tag">Ryerson</span></span></li>
-      <li><img width="590" height="274" class="thumb" loading="lazy" decoding="async" src="assets/img-20.jpg" alt="Old picture of Palatine families from Germany gathered by sailing ships, setting out for America"><span class="vtext"><span class="yr">1770</span>Valentin Franc lands in Philadelphia aboard the Sally, age 16. <a class="pic-link" href="#even-earlier">See the picture for this entry in the story →</a><br><span class="branch-tag">Franc / Frank</span></span></li>
-      <li><img width="375" height="450" class="thumb" loading="lazy" decoding="async" src="assets/img-08.jpg" alt="Old picture of Königsberg Cathedral, a tall brick church with a clock tower"><span class="vtext"><span class="yr">October 1853</span>Gustav Boeck is baptized October 1853, Königsberg. <a class="pic-link" href="#old-country">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
-      <li><img width="1200" height="900" class="thumb" loading="lazy" decoding="async" src="assets/img-10.webp" alt="Artist’s picture of a Prussian railway station in the 1880s, with a steam train arriving"><span class="vtext"><span class="yr">1879</span>Gustav Boeck and Rosa Mittelstaedt marry in Schneidemühl. <a class="pic-link" href="#old-country">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
-      <li><img width="768" height="544" class="thumb" loading="lazy" decoding="async" src="assets/img-02.jpg" alt="Old engraving of German families boarding a steamship at Hamburg, carrying bundles and baskets up the gangway"><span class="vtext"><span class="yr">31 Jan 1883</span>Gustav and Rosa leave Hamburg aboard the Silesia (family story — the passenger list has not yet been viewed). <a class="pic-link" href="#the-crossing">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
-      <li><img width="736" height="437" class="thumb" loading="lazy" decoding="async" src="assets/img-06.jpg" alt="Old engraving of Castle Garden in New York, the round building where arriving emigrants were welcomed"><span class="vtext"><span class="yr">19 Feb 1883</span>They arrive at Castle Garden, New York. From here the family name is written Beck. <a class="pic-link" href="#the-crossing">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
-      <li><img width="1400" height="788" class="thumb" loading="lazy" decoding="async" src="assets/img-14.jpg" alt="The old railroad depot at Dennison, Ohio, a long brick station building beside the tracks"><span class="vtext"><span class="yr">1886</span>Charles Beck is born in Dennison, Ohio. <a class="pic-link" href="#ohio-california">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck</span></span></li>
-      <li><img width="1400" height="891" class="thumb" loading="lazy" decoding="async" src="assets/img-17.jpg" alt="Old postcard of Commercial Street in Emporia, Kansas, with brick shops and horse-drawn carriages"><span class="vtext"><span class="yr">1912</span>John Edgar Brown is born in Emporia, Kansas, in the Brown line. <a class="pic-link" href="#ohio-california">See the picture for this entry in the story →</a><br><span class="branch-tag">Brown</span></span></li>
-      <li><img width="1000" height="231" class="thumb" loading="lazy" decoding="async" src="assets/img-18.jpg" alt="Wide old photograph of the Monte Ne resort hotel in Benton County, Arkansas, with early cars in front"><span class="vtext"><span class="yr">1915</span>Ruby McClain is born in Benton County, Arkansas, in the McClain line. <a class="pic-link" href="#ohio-california">See the picture for this entry in the story →</a><br><span class="branch-tag">McClain</span></span></li>
-      <li><img width="1184" height="817" class="thumb" loading="lazy" decoding="async" src="assets/img-15.jpg" alt="Old postcard looking down Main Street in Elyria, Ohio, with shops, early cars, and a theatre"><span class="vtext"><span class="yr">1931</span>Phillip Beck is born in Elyria, Ohio. <a class="pic-link" href="#ohio-california">See the picture for this entry in the story →</a><br><span class="branch-tag">Beck</span></span></li>
-      <li><img width="810" height="512" class="thumb" loading="lazy" decoding="async" src="assets/img-16.jpg" alt="Old postcard of a melon harvest at Dinuba, California, with melons spread across a wide field"><span class="vtext"><span class="yr">1936</span>Helen Beck is born in Dinuba, California. <a class="pic-link" href="#ohio-california">See the picture for this entry in the story →</a><br><span class="branch-tag">Brown · McClain</span></span></li>
+      <li><img width="1400" height="732" class="thumb" loading="lazy" decoding="async" src="assets/img-22.jpg" alt="Painting of New Amsterdam in the 1600s, a small Dutch town with gabled houses and sailing ships in the harbour"><span class="vtext"><span class="yr">1630s</span>The Ryersons reach New Netherland from Amsterdam. <a class="pic-link" href="#even-earlier">See the picture →</a><br><span class="branch-tag">Ryerson</span></span></li>
+      <li><img width="590" height="274" class="thumb" loading="lazy" decoding="async" src="assets/img-20.jpg" alt="Old picture of Palatine families from Germany gathered by sailing ships, setting out for America"><span class="vtext"><span class="yr">1770</span>Valentin Franc lands in Philadelphia aboard the Sally, age 16. <a class="pic-link" href="#even-earlier">See the picture →</a><br><span class="branch-tag">Franc / Frank</span></span></li>
+      <li><img width="375" height="450" class="thumb" loading="lazy" decoding="async" src="assets/img-08.jpg" alt="Old picture of Königsberg Cathedral, a tall brick church with a clock tower"><span class="vtext"><span class="yr">October 1853</span>Gustav Boeck is baptized October 1853, Königsberg. <a class="pic-link" href="#old-country">See the picture →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
+      <li><img width="1200" height="900" class="thumb" loading="lazy" decoding="async" src="assets/img-10.webp" alt="Artist’s picture of a Prussian railway station in the 1880s, with a steam train arriving"><span class="vtext"><span class="yr">1879</span>Gustav Boeck and Rosa Mittelstaedt marry in Schneidemühl. <a class="pic-link" href="#old-country">See the picture →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
+      <li><img width="768" height="544" class="thumb" loading="lazy" decoding="async" src="assets/img-02.jpg" alt="Old engraving of German families boarding a steamship at Hamburg, carrying bundles and baskets up the gangway"><span class="vtext"><span class="yr">31 Jan 1883</span>Gustav and Rosa leave Hamburg aboard the Silesia (family story — the passenger list has not yet been viewed). <a class="pic-link" href="#the-crossing">See the picture →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
+      <li><img width="736" height="437" class="thumb" loading="lazy" decoding="async" src="assets/img-06.jpg" alt="Old engraving of Castle Garden in New York, the round building where arriving emigrants were welcomed"><span class="vtext"><span class="yr">19 Feb 1883</span>They arrive at Castle Garden, New York. From here the family name is written Beck. <a class="pic-link" href="#the-crossing">See the picture →</a><br><span class="branch-tag">Beck / Boeck</span></span></li>
+      <li><img width="1400" height="788" class="thumb" loading="lazy" decoding="async" src="assets/img-14.jpg" alt="The old railroad depot at Dennison, Ohio, a long brick station building beside the tracks"><span class="vtext"><span class="yr">1886</span>Charles Beck is born in Dennison, Ohio. <a class="pic-link" href="#ohio-california">See the picture →</a><br><span class="branch-tag">Beck</span></span></li>
+      <li><img width="1400" height="891" class="thumb" loading="lazy" decoding="async" src="assets/img-17.jpg" alt="Old postcard of Commercial Street in Emporia, Kansas, with brick shops and horse-drawn carriages"><span class="vtext"><span class="yr">1912</span>John Edgar Brown is born in Emporia, Kansas, in the Brown line. <a class="pic-link" href="#ohio-california">See the picture →</a><br><span class="branch-tag">Brown</span></span></li>
+      <li><img width="1000" height="231" class="thumb" loading="lazy" decoding="async" src="assets/img-18.jpg" alt="Wide old photograph of the Monte Ne resort hotel in Benton County, Arkansas, with early cars in front"><span class="vtext"><span class="yr">1915</span>Ruby McClain is born in Benton County, Arkansas, in the McClain line. <a class="pic-link" href="#ohio-california">See the picture →</a><br><span class="branch-tag">McClain</span></span></li>
+      <li><img width="1184" height="817" class="thumb" loading="lazy" decoding="async" src="assets/img-15.jpg" alt="Old postcard looking down Main Street in Elyria, Ohio, with shops, early cars, and a theatre"><span class="vtext"><span class="yr">1931</span>Phillip Beck is born in Elyria, Ohio. <a class="pic-link" href="#ohio-california">See the picture →</a><br><span class="branch-tag">Beck</span></span></li>
+      <li><img width="810" height="512" class="thumb" loading="lazy" decoding="async" src="assets/img-16.jpg" alt="Old postcard of a melon harvest at Dinuba, California, with melons spread across a wide field"><span class="vtext"><span class="yr">1936</span>Helen Beck is born in Dinuba, California. <a class="pic-link" href="#ohio-california">See the picture →</a><br><span class="branch-tag">Brown · McClain</span></span></li>
       <li><img width="800" height="600" class="thumb" loading="lazy" decoding="async" src="assets/img-23.jpg" alt="Painted illustration of a small child’s wooden building blocks and toy rocket on a rug — a new generation begins in 2020"><span class="vtext"><span class="yr">2020</span>Apollo Beck is born — the newest generation of the Beck and Duarte lines.<br><span class="branch-tag">Beck · Duarte</span></span></li>
       <li><img width="800" height="600" class="thumb" loading="lazy" decoding="async" src="assets/img-24.jpg" alt="Painted illustration of a small wooden toy train on a playroom floor — another great-grandson arrives in 2023"><span class="vtext"><span class="yr">2023</span>Rocco Beck is born — another new leaf on the Beck and Duarte lines.<br><span class="branch-tag">Beck · Duarte</span></span></li>
     </ul>
   </section>
 
   <footer>
-    <p>Made with love for every branch of this family — every line, every name, from the eldest generation to the newest. Names, dates, and places come from the family's records and the verified family research of December 2026 (the v9 tree, built from nine line-by-line research reports). Where the records disagree, the disagreement is shown on the person's card, not hidden.</p>
+    <p>Made with love for every branch of this family. Names, dates, and places come from the family's records and the verified family research of December 2026 (the v9 tree, built from nine line-by-line research reports). Where the records disagree, the disagreement is shown on the person's card, not hidden.</p>
     <p><strong>Our Family Tree</strong> · Many lines, one family · 2026</p>
   </footer>
 </div>
