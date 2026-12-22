@@ -30,3 +30,9 @@ The original registers may be at the Poznań State Archive, Piła branch. They c
 ## Added later the same day
 
 Elias Beach Mitchell is on the Union draft list for Ohio's 9th district, June 1863: 23, farmer, married, at Greenfield. National Archives, Consolidated Lists of Civil War Draft Registrations (Ancestry collection 1666, image 33, line 18), list image read. CONFIRMED. It is a registration, not service, and no picture is published.
+
+### Newspaper and land finds
+
+- John A. Cochran and Ruth married January 18, 1854. The Pascagoula Democrat-Star, October 30, 1896, page 3, Library of Congress (page read). CONFIRMED. The same obituary names his unit, Company A, 7th Mississippi Battalion. The print spells her name Champnois. The page image is public domain and is now on the site. The Ancestry copy was never published.
+- Celia Y. Littlefield was granted 120 acres in Flathead County, Montana, on August 19, 1907. BLM General Land Office Records, certificate 1839. PROBABLE that she is Celia Young Thompson.
+- W. D. Ball in the Greene County Herald, 1908: a coffee mill, and $33.25 for repairing a bridge on Big Creek. PROBABLE that he is William Daniel Ball; read from machine-read text.
