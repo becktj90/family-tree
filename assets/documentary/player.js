@@ -1,6 +1,177 @@
 // Keep the original media available. Alternate narrations use the same timeline.
 (() => {
  if(new URLSearchParams(location.search).has('originalFilms'))return;
+ const inserts={
+ "phillip": [
+  [
+   46,
+   58,
+   "diagram.mp4"
+  ]
+ ],
+ "beck-line": [
+  [
+   12,
+   21,
+   "inserts/beck-line-12.mp4"
+  ],
+  [
+   80,
+   92,
+   "inserts/beck-line-80.mp4"
+  ],
+  [
+   115,
+   124,
+   "inserts/beck-line-115.mp4"
+  ],
+  [
+   144,
+   155,
+   "inserts/beck-line-144.mp4"
+  ],
+  [
+   163,
+   173,
+   "inserts/beck-line-163.mp4"
+  ]
+ ],
+ "coppersmith-animated": [
+  [
+   8,
+   17,
+   "inserts/coppersmith-animated-8.mp4"
+  ]
+ ],
+ "tovar-line": [
+  [
+   71,
+   81,
+   "inserts/tovar-line-71.mp4"
+  ],
+  [
+   121,
+   131,
+   "inserts/tovar-line-121.mp4"
+  ],
+  [
+   169,
+   179,
+   "inserts/tovar-line-169.mp4"
+  ]
+ ],
+ "duarte-line": [
+  [
+   115,
+   129,
+   "inserts/duarte-line-115.mp4"
+  ],
+  [
+   249,
+   263,
+   "inserts/duarte-line-249.mp4"
+  ]
+ ],
+ "franc-line": [
+  [
+   40,
+   50,
+   "inserts/franc-line-40.mp4"
+  ],
+  [
+   61,
+   71,
+   "inserts/franc-line-61.mp4"
+  ],
+  [
+   163,
+   175,
+   "inserts/franc-line-163.mp4"
+  ],
+  [
+   204,
+   214,
+   "inserts/franc-line-204.mp4"
+  ]
+ ],
+ "before": [
+  [
+   13,
+   23,
+   "inserts/before-13.mp4"
+  ]
+ ],
+ "parish": [
+  [
+   33,
+   44,
+   "inserts/parish-33.mp4"
+  ]
+ ],
+ "ruby": [
+  [
+   12,
+   23,
+   "inserts/ruby-12.mp4"
+  ]
+ ],
+ "draft": [
+  [
+   29,
+   40,
+   "inserts/draft-29.mp4"
+  ]
+ ],
+ "ball": [
+  [
+   19,
+   31,
+   "inserts/ball-19.mp4"
+  ]
+ ],
+ "brewer": [
+  [
+   9,
+   21,
+   "inserts/brewer-9.mp4"
+  ]
+ ],
+ "givens": [
+  [
+   19,
+   30,
+   "inserts/givens-19.mp4"
+  ]
+ ],
+ "ohio": [
+  [
+   33,
+   44,
+   "inserts/ohio-33.mp4"
+  ]
+ ],
+ "daughdrill": [
+  [
+   38,
+   48,
+   "inserts/daughdrill-38.mp4"
+  ]
+ ],
+ "tovar-road": [
+  [
+   5,
+   12,
+   "inserts/tovar-road-5.mp4"
+  ]
+ ],
+ "crossing-map-1881": [
+  [
+   11,
+   19,
+   "inserts/crossing-map-1881-11.mp4"
+  ]
+ ]
+};
  const base='assets/documentary/';
  for(const v of document.querySelectorAll('#films .film-card video')){
   const key=v.getAttribute('src').split('/').pop().replace(/\.mp4$/,'');
@@ -34,25 +205,43 @@
   const saved=[...v.querySelectorAll('track')].map(t=>t.cloneNode(true));
   const original=()=>select.value==='original';
   let sequence=0,overlay;
-  if(key==='phillip'){
+  const cues=inserts[key]||[];
+  let active=null;
+  if(cues.length){
    overlay=document.createElement('video');
-   overlay.src=base+'diagram.mp4';
-   overlay.muted=true; overlay.playsInline=true;overlay.preload='none';
-   overlay.style.cssText='position:absolute;object-fit:contain;pointer-events:none;z-index:1;background:#0b1b2b;display:none';
+   overlay.className='historical-detail';
+   overlay.setAttribute('aria-hidden','true');
+   overlay.muted=true;
+   overlay.playsInline=true;
+   overlay.preload='auto';
+   overlay.style.cssText='position:absolute;object-fit:contain;pointer-events:none;z-index:1;background:#0b1b2b;display:none;mask-image:linear-gradient(black 83%,transparent 99%)';
    const card=v.closest('article');
-   card.style.position='relative';card.append(overlay);
+   card.style.position='relative';
+   card.append(overlay);
    const size=()=>Object.assign(overlay.style,{left:v.offsetLeft+'px',top:v.offsetTop+'px',width:v.offsetWidth+'px',height:v.offsetHeight+'px'});
    new ResizeObserver(size).observe(v);
+   overlay.addEventListener('loadeddata',diagram);
    v.addEventListener('timeupdate',size);
   }
   function diagram(){
    if(!overlay)return;
-   const visible=!original()&&v.currentTime>=46&&v.currentTime<58;
-   overlay.style.display=visible?'block':'none';
-   if(!visible){overlay.pause();return;}
-   if(Math.abs(overlay.currentTime-v.currentTime+46)>.2)overlay.currentTime=v.currentTime-46;
+   const pos=v.currentTime;
+   const cue=!original()&&cues.find(([start,end])=>pos>=start-1.5&&pos<end);
+   if(cue&&active!==cue){
+    active=cue;
+    overlay.src=base+cue[2];
+   }
+   if(!cue||pos<cue[0]||overlay.readyState<2){
+    overlay.style.display='none';
+    overlay.pause();
+    return;
+   }
+   const offset=pos-cue[0];
+   if(Math.abs(overlay.currentTime-offset)>.24)overlay.currentTime=offset;
    overlay.playbackRate=v.playbackRate;
-   if(!v.paused&&overlay.paused)overlay.play().catch(()=>{});
+   overlay.style.display='block';
+   overlay.style.opacity=String(Math.max(0,Math.min(1,offset/.36,(cue[1]-pos)/.4)));
+   if(!v.paused&&!v.seeking&&overlay.paused)overlay.play().catch(()=>{overlay.style.display='none';});
   }
   function pause(){audio.pause();if(overlay)overlay.pause();}
   function fallback(){
