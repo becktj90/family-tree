@@ -11,19 +11,19 @@
 var FAMILIES = {
   ryerson:   { label:"Ryerson",            from:"britain", sub:"From Holland in the 1600s, among New York’s first settlers" },
   mitchell:  { label:"Mitchell & Place",   from:"britain", sub:"Colonial families of New England and New York, then Ohio" },
-  beck:      { label:"Beck / Boeck",       from:"german",  sub:"From Prussia to Ohio in 1883" },
+  beck:      { label:"Beck / Boeck",       from:"german",  sub:"From Prussia to Ohio in the 1880s" },
   franc:     { label:"Franc / Frank",      from:"german",  sub:"From Germany in 1770, a boy of 16" },
-  brown:     { label:"Brown",              from:"america", sub:"Kentucky and Illinois to Kansas, then California" },
-  givens:    { label:"Givens",             from:"america", sub:"Pioneers of Missouri" },
+  brown:     { label:"Brown",              from:"america", sub:"Pennsylvania and Illinois to Kansas, then California" },
+  givens:    { label:"Givens",             from:"america", sub:"Maude’s adoptive family, pioneers of Missouri" },
   mcclain:   { label:"McClain",            from:"america", sub:"Georgia and Alabama to Arkansas, then California" },
   cochran:   { label:"Cochran",            from:"america", sub:"From South Carolina to Mississippi" },
   mcinnis:   { label:"McInnis & McIntosh", from:"britain", sub:"From Scotland to Mississippi" },
   brewer:    { label:"Brewer",             from:"america", sub:"Mississippi, and a Civil War soldier’s line" },
   daughdrill:{ label:"Daughdrill",         from:"america", sub:"Mississippi, the “Uncle Jackie” family" },
-  ball:      { label:"Ball",               from:"britain", sub:"From London to South Carolina, then Mississippi and Texas" },
+  ball:      { label:"Ball",               from:"america", sub:"From Georgia to Mississippi in 1811" },
   soto:      { label:"Soto",               from:"mexico",  sub:"Guanajuato and the Texas border, still being traced" },
   loredo:    { label:"Loredo",             from:"mexico",  sub:"Guanajuato, San Luis Potosí, and the Texas border" },
-  tovar:     { label:"Tovar",              from:"mexico",  sub:"Matamoros and the Texas border country" },
+  tovar:     { label:"Tovar",              from:"mexico",  sub:"From San Luis Potosí and Tula to the Texas border" },
   duarte:    { label:"Duarte",             from:"mexico",  sub:"San José del Cabo, Baja California Sur" }
 };
 Object.keys(LINES).forEach(function(k){
@@ -233,8 +233,8 @@ function drawThreads(box, opts){
 
 /* ---------- A person's page ---------- */
 var PLACE_PICS = [
-  { keys:["Königsberg"], src:"assets/img-08.jpg" }, { keys:["Kolmar","Chodzie"], src:"assets/img-09.jpg" },
-  { keys:["Potsdam"], src:"assets/img-11.jpg" }, { keys:["Dennison"], src:"assets/img-14.jpg" },
+  { keys:["Kolmar","Chodzie"], src:"assets/img-09.jpg" },
+  { keys:["Dennison"], src:"assets/img-14.jpg" },
   { keys:["Elyria"], src:"assets/img-15.jpg" }, { keys:["Dinuba"], src:"assets/img-16.jpg" },
   { keys:["Emporia"], src:"assets/img-17.jpg" }, { keys:["Cave Springs","Benton County, Ark"], src:"assets/img-18.jpg" },
   { keys:["Matamoros"], src:"assets/scene-matamoros.webp" }, { keys:["San José del Cabo"], src:"assets/scene-sanjose.webp" },
@@ -361,7 +361,7 @@ $("letters").addEventListener("click", function(e){
 /* ---------- Pictures: gathered from the stories, so each one is described in one place ---------- */
 var CHAPTERS = [
   { id:"our-story", t:"Our Story", s:"How many families became one", pic:"assets/scene-crossing.webp" },
-  { id:"the-crossing", t:"The Crossing, 1883", s:"The Becks sail from Hamburg to New York", pic:"assets/scene-silesia.webp" },
+  { id:"the-crossing", t:"The Crossing, 1881", s:"Gustav Boeck leaves Hamburg for New York", pic:"assets/scene-silesia.webp" },
   { id:"old-country", t:"The Old Country", s:"The Prussian towns Gustav and Rosa came from", pic:"assets/scene-konigsberg.webp" },
   { id:"ohio-california", t:"Ohio & California", s:"Where the family put down roots", pic:"assets/scene-dennison.webp" },
   { id:"even-earlier", t:"Even Earlier", s:"New Amsterdam, and a boy of 16 in 1770", pic:"assets/scene-sally.webp" }
@@ -428,9 +428,17 @@ $("picFilter").addEventListener("click", function(e){
 
 /* ---------- The old documents (RECORDS, in index.html) ---------- */
 var papers = typeof RECORDS === "undefined" ? [] : RECORDS;
+function paperPics(r){
+  if(!r.img) return "";
+  var pages = [r].concat(r.more || []);
+  return pages.map(function(pg, i){
+    var alt = r.alt || (pages.length > 1 ? "Picture " + (i + 1) + " of " + pages.length + ", " : "Handwritten lines from the ") + r.what + ". What it says is written out below.";
+    return '<div class="paper-pic' + (r.card ? " card" : "") + '" tabindex="0" role="region" aria-label="' + esc(r.title) + ", the original page" + (pages.length > 1 ? " " + (i + 1) : "") + '"><img loading="lazy" decoding="async" width="' + pg.w + '" height="' + pg.h + '" src="' + pg.img + '" alt="' + esc(alt) + '"></div>';
+  }).join("");
+}
 function recordCard(r, tag){
   return '<article class="paper" id="record-' + r.id + '"><' + tag + ">" + esc(r.title) + "</" + tag + '><p class="paper-what">' + esc(r.what) + ". " + esc(r.when) + ". " + esc(r.where) + ".</p>" +
-    '<div class="paper-pic' + (r.card ? " card" : "") + '" tabindex="0" role="region" aria-label="' + esc(r.title) + ', the original page"><img loading="lazy" decoding="async" width="' + r.w + '" height="' + r.h + '" src="' + r.img + '" alt="Handwritten lines from the ' + esc(r.what) + ". What they say is written out below.\"></div>" +
+    paperPics(r) +
     '<div class="paper-words"><div>' + (r.says.length ? '<table><caption>What it says</caption><tbody>' + r.says.map(function(l){
       return '<tr><th scope="row">' + esc(l[0]) + "</th><td>" + esc(l[1]) + "</td></tr>"; }).join("") + "</tbody></table>" : "") +
     (r.note ? "<p>" + esc(r.note) + "</p>" : "") + '</div><div><p class="kept"><b>Where it is kept</b>' + esc(r.kept) + ".</p>" +
@@ -438,8 +446,9 @@ function recordCard(r, tag){
     '<p class="paper-people">' + known(r.people).map(function(id){ return '<a class="' + toneOf(id) + '" href="#person-' + id + '">' + esc(PEOPLE[id].name) + "</a>"; }).join("") + "</p></div></div></article>";
 }
 function slip(r){
-  var zoom = Math.max(2.1, r.w / r.h / 3), left = Math.min(r.names * zoom, zoom - 1);
-  return '<a class="slip" href="#record-' + r.id + '"><span class="slip-pic"><img style="width:' + zoom * 100 + "%;margin-left:-" + left * 100 + '%" loading="lazy" decoding="async" src="' + r.img + '" alt=""></span><span class="jt">' + esc(r.title) + '</span><span class="js-sub">' + esc(r.what) + "</span></a>";
+  var zoom = r.card ? 1.25 : Math.max(2.1, r.w / r.h / 3), left = Math.min(r.names * zoom, zoom - 1);
+  var pic = r.img ? '<span class="slip-pic"><img style="width:' + zoom * 100 + "%;margin-left:-" + left * 100 + "%;margin-top:-" + (r.top || 0) * zoom * r.h / r.w * 100 + '%" loading="lazy" decoding="async" src="' + r.img + '" alt=""></span>' : "";
+  return '<a class="slip" href="#record-' + r.id + '">' + pic + '<span class="jt">' + esc(r.title) + '</span><span class="js-sub">' + esc(r.what) + "</span></a>";
 }
 $("recordList").innerHTML = papers.map(function(r){ return recordCard(r, "h2"); }).join("");
 $("homeRecords").innerHTML = papers.slice(0, 3).map(slip).join("");
@@ -537,7 +546,7 @@ function route(){
   else if(inner || hash === "help" || (page === "films" || page === "records") && hash !== page) $(hash).scrollIntoView();
   else scrollTo(0, 0);
   /* on a phone the sheets are wider than the screen, so start each one at the names */
-  if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(!b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
+  if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(b && !b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
   if(hash === "find") $("find").focus({ preventScroll:true });
   else if(!first && viaLink){ h1.tabIndex = -1; h1.focus({ preventScroll:true }); }
   if(viaLink && /^film-/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }

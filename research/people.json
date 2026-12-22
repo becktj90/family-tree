@@ -4,7 +4,7 @@
   "name": "Rufus G. Worsham",
   "birth": "About 1830, in Georgia",
   "spouses": [
-   "Josephine Worsham"
+   "Josephine Garnett"
   ],
   "children": [
    "John S. Worsham",
@@ -14,14 +14,14 @@
    "Cordelia Lenora Worsham"
   ],
   "sources": [
-   "Named as Rufus on Cordelia’s 1938 death record (index)",
+   "Named as Rufus Worsham on Cordelia’s 1938 death certificate (read)",
    "1880 census, Beat 4, Leflore County, Mississippi (index) — rated probable, as R. G. Worsham, 50",
    "A Rufus G. Worsham in Mississippi Confederate service records is possible only"
   ]
  },
  {
   "key": "josephineWorsham",
-  "name": "Josephine Worsham",
+  "name": "Josephine Garnett",
   "birth": "About 1850, in Alabama",
   "spouses": [
    "Rufus G. Worsham"
@@ -32,7 +32,7 @@
   ],
   "sources": [
    "1880 census, Beat 4, Leflore County, Mississippi (index) — rated probable",
-   "At 30 she is too young to be the mother of the two eldest children; her maiden name is not known"
+   "At 30 she is too young to be the mother of the two eldest children; her maiden name, Garnett, is on Cordelia’s 1938 death certificate"
   ]
  },
  {
@@ -76,7 +76,7 @@
   "birth": "About 1873, in Mississippi",
   "parents": [
    "Rufus G. Worsham",
-   "Josephine Worsham"
+   "Josephine Garnett"
   ],
   "sources": [
    "1880 census, Beat 4, Leflore County, Mississippi (index) — rated probable"
@@ -87,8 +87,8 @@
   "name": "Carl Herrmann Boeck",
   "birth": "December 27, 1847, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable"
@@ -99,8 +99,8 @@
   "name": "Auguste Amalie Boeck",
   "birth": "October 5, 1849, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable"
@@ -111,8 +111,8 @@
   "name": "Robert Adolf Boeck",
   "birth": "August 26, 1852, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable",
@@ -124,8 +124,8 @@
   "name": "Therese Emma Boeck",
   "birth": "January 28, 1855, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable"
@@ -136,8 +136,8 @@
   "name": "Elisabeth Amalie Boeck",
   "birth": "January 9, 1857, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable"
@@ -148,8 +148,8 @@
   "name": "Auguste Henriette Boeck",
   "birth": "August 28, 1861, in Konitz, West Prussia",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "sources": [
    "Baptism index, Konitz, West Prussia (FamilySearch) — rated probable"
@@ -164,51 +164,61 @@
    "Rosa Mittelstaedt"
   ],
   "sources": [
-   "Ohio county birth index, Tuscarawas County (FamilySearch)"
+   "Ohio county birth index, Tuscarawas County (FamilySearch)",
+   "Not found after her birth"
   ]
  },
  {
   "key": "andresLoredo",
   "name": "Andrés Loredo",
-  "birth": "About 1878, in Guanajuato, Mexico",
+  "birth": "About 1885, in San Elías, San Diego de la Unión, Guanajuato, Mexico",
   "parents": [
    "Ascención Loredo",
    "María Dolores Cruz"
   ],
   "spouses": [
-   "Benigna Núñez"
+   "Benigna Núñez",
+   "María Ramírez"
   ],
   "children": [
-   "Quirino Loredo"
+   "Quirino Loredo",
+   "Bruna Loredo",
+   "María Isabel Loredo"
   ],
   "sources": [
-   "Quirino’s 1907 baptism, read from the image",
-   "Marriage intent with Benigna Núñez, August 6, 1906, San Diego de la Unión, which names his parents (index)",
-   "1930 census, Cárdenas, aged 52 (index)",
-   "His age varies: records put his birth anywhere from 1872 to 1885",
-   "A child Andrés with the same parents died in 1890, so the link to them is rated probable"
-  ]
+   "Quirino’s 1907 baptism (page read)",
+   "Marriage inquiry with Benigna Núñez, San Diego de la Unión, August 6, 1906 (page read), which names his parents and says he was 21",
+   "CONFIRMED as Quirino’s father: on May 6, 1930, at Cárdenas, he reported the death of his grandson Benjamín, son of Quirino Loredo and Macaria Soto (page read)",
+   "Reported his own father Ascención’s death in 1924",
+   "Death record, Ciudad Valles, 1969 (read), aged 82 — rated probable",
+   "His age varies: records put his birth anywhere from 1872 to 1887"
+  ],
+  "death": "December 15, 1969, in Ciudad Valles, San Luis Potosí, Mexico (probable)"
  },
  {
   "key": "benignaNunez",
   "name": "Benigna Núñez",
-  "birth": "About 1885, in Guanajuato, Mexico",
-  "death": "December 1913, in San Miguel de Allende, Guanajuato, Mexico (probable)",
+  "birth": "February 1885, near Dolores Hidalgo, Guanajuato, Mexico",
+  "death": "December 12, 1913, in San Miguel de Allende, Guanajuato, Mexico",
   "parents": [
    "Felipe Núñez",
    "María Guadalupe Flores"
   ],
   "spouses": [
+   "Fortino Almaguer",
    "Andrés Loredo"
   ],
   "children": [
-   "Quirino Loredo"
+   "Quirino Loredo",
+   "Bruna Loredo",
+   "María Isabel Loredo"
   ],
   "sources": [
-   "Quirino’s 1907 baptism, read from the image",
-   "Marriage intent, August 6, 1906 (index)",
-   "A María Núñez, wife of Andrés Loredo, with the same parents, has a death registered December 13, 1913 — probably Benigna (index)",
-   "An index also shows a Benigna Núñez with these parents marrying Fortino Almaguer in 1900"
+   "Baptized María Benigna, February 14, 1885, at Dolores Hidalgo, a few days old",
+   "Quirino’s 1907 baptism (page read)",
+   "Marriage inquiry, August 6, 1906 (page read): a widow of 21",
+   "First married Fortino Almaguer, 1900 (index)",
+   "Death record, December 13, 1913 (read): died the day before, after childbirth, aged 28"
   ]
  },
  {
@@ -221,7 +231,15 @@
    "Andrés Loredo"
   ],
   "sources": [
-   "Named as a parent in the August 6, 1906 marriage intent at San Diego de la Unión (index) — rated probable"
+   "Baptized José Asención de Jesús, August 18, 1865, at Dolores Hidalgo, son of Anastasio Loredo and Lugarda Almendares",
+   "Death record, August 26, 1924 (read), reported by his son Andrés",
+   "Marriage inquiry of his son, August 6, 1906 (page read)"
+  ],
+  "birth": "August 1865, in Dolores Hidalgo, Guanajuato, Mexico",
+  "death": "August 25, 1924, in San Diego de la Unión, Guanajuato, Mexico",
+  "parents": [
+   "Anastasio Loredo",
+   "Lugarda Almendares"
   ]
  },
  {
@@ -234,7 +252,7 @@
    "Andrés Loredo"
   ],
   "sources": [
-   "Named as a parent in the August 6, 1906 marriage intent at San Diego de la Unión (index) — rated probable",
+   "Named as a parent in the marriage inquiry of August 6, 1906, at San Diego de la Unión (page read)",
    "Written “M Dolores” in the index"
   ]
  },
@@ -248,8 +266,10 @@
    "Benigna Núñez"
   ],
   "sources": [
-   "Named as a parent in the August 6, 1906 marriage intent at San Diego de la Unión (index) — rated probable"
-  ]
+   "Named as a parent in the marriage inquiry of August 6, 1906, at San Diego de la Unión (page read)",
+   "Living when his daughter’s death was recorded in December 1913"
+  ],
+  "death": "After December 13, 1913"
  },
  {
   "key": "guadalupeFlores",
@@ -261,9 +281,11 @@
    "Benigna Núñez"
   ],
   "sources": [
-   "Named as a parent in the August 6, 1906 marriage intent at San Diego de la Unión (index) — rated probable",
-   "Her name is given in full in later index entries"
-  ]
+   "Named as a parent in the marriage inquiry of August 6, 1906, at San Diego de la Unión (page read)",
+   "Her name is given in full in later index entries",
+   "Her daughter’s 1913 death record says she had died"
+  ],
+  "death": "Before December 13, 1913"
  },
  {
   "key": "aureliaLoredo",
@@ -282,14 +304,14 @@
  {
   "key": "benjaminLoredo",
   "name": "Benjamín Loredo",
-  "birth": "1930, in Cárdenas, San Luis Potosí, Mexico",
-  "death": "May 1930, in Cárdenas, San Luis Potosí, Mexico",
+  "birth": "April 1930, in Cárdenas, San Luis Potosí, Mexico",
+  "death": "May 6, 1930, in Cárdenas, San Luis Potosí, Mexico",
   "parents": [
    "Quirino Loredo",
    "Macaria Soto"
   ],
   "sources": [
-   "Civil death registration, Cárdenas, May 6, 1930 — he died in infancy (index)"
+   "Civil death record 111, Cárdenas, May 6, 1930 (read): aged one month, reported by his grandfather Andrés Loredo"
   ]
  },
  {
@@ -305,13 +327,15 @@
   ],
   "sources": [
    "Texas death certificate 10906 (image read): Francisco Tobar, farmer, widowed, died at San Marcos Ranch, Cameron County, March 14, 1954; born in Mexico in March 1875; parents Cresencio Tovar and Felicitas Castillo; told by Guadalupe Tovar; buried at El Pie Cemetery. It gives his age as 70, which does not fit 1875",
-   "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record"
+   "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record",
+   "Baptized Francisco Marcelo at Tula, January 1872 (page read), son of Crescencio Tovar and Felicitas Castillo. The church book outweighs the March 1875 on his death certificate",
+   "1930 census, Willacy County, Texas, aged 58, with his wife, Guadalupe and Luisa"
   ],
-  "birth": "March 1875, in Mexico",
+  "birth": "January 16, 1872, in Tula, Tamaulipas, Mexico",
   "death": "March 14, 1954, at San Marcos Ranch, Cameron County, Texas",
   "parents": [
-   "Cresencio Tovar",
-   "Felicitas Castillo"
+   "Crescencio Tovar",
+   "María Felicitas Castillo"
   ]
  },
  {
@@ -328,9 +352,10 @@
   "sources": [
    "Texas death certificate 5781 (image read): Severiana Rodriguez Tobar died at San Marcos Ranch, Cameron County, February 17, 1954, aged about 90; born in Mexico; parents Macario Rodriguez and Luisa Hernandez; told by Raul Tovar; buried at El Pie Cemetery",
    "Obituary, Harlingen, February 19, 1954 (clipping read): survived by her husband Francisco, sons Guadalupe Tovar and Hilario Vasquez, daughter Luisa Tovar, and a sister, Isidora Rodriguez de Guerrero",
-   "Named in Guadalupe’s 1904 baptism"
+   "Named in Guadalupe’s 1904 baptism",
+   "Baptized María Severiana at Tula, March 17, 1867 (page read), daughter of Macario Rodriguez and María Luisa Hernandez. She was 87 when she died, not 90"
   ],
-  "birth": "About 1864, in Mexico",
+  "birth": "February 11, 1867, in Tula, Tamaulipas, Mexico",
   "death": "February 17, 1954, at San Marcos Ranch, Cameron County, Texas",
   "parents": [
    "Macario Rodríguez",
@@ -387,10 +412,10 @@
  },
  {
   "key": "rufusHardy",
-  "name": "Rufus L. Hardy",
+  "name": "Rufus Lanier Hardy",
   "birth": "About 1901, in Mississippi",
   "parents": [
-   "P. D. Hardy",
+   "Putnam Darden Hardy",
    "Cordelia Lenora Worsham"
   ],
   "sources": [
@@ -399,10 +424,10 @@
  },
  {
   "key": "felixHardy",
-  "name": "Felix G. Hardy",
+  "name": "Felix Garrett Hardy",
   "birth": "About 1905, in Mississippi",
   "parents": [
-   "P. D. Hardy",
+   "Putnam Darden Hardy",
    "Cordelia Lenora Worsham"
   ],
   "sources": [
@@ -415,7 +440,7 @@
   "birth": "March 24, 1911, in Eunice, New Mexico",
   "death": "1981",
   "parents": [
-   "P. D. Hardy",
+   "Putnam Darden Hardy",
    "Cordelia Lenora Worsham"
   ],
   "sources": [
@@ -431,7 +456,7 @@
   "birth": "May 10, 1914, in New Mexico",
   "death": "July 21, 1975, in Orange County, California",
   "parents": [
-   "P. D. Hardy",
+   "Putnam Darden Hardy",
    "Cordelia Lenora Worsham"
   ],
   "sources": [
@@ -477,7 +502,7 @@
   "name": "Jane (Beach) Barker",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -488,7 +513,7 @@
   "name": "Sarah (Beach) Wheeler",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)",
@@ -500,7 +525,7 @@
   "name": "Emily (Beach) Farley",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -511,7 +536,7 @@
   "name": "Flora (Beach) Brown",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -522,7 +547,7 @@
   "name": "Miles Beach",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -533,7 +558,7 @@
   "name": "Milton Beach",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -544,7 +569,7 @@
   "name": "Marshall Beach",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
@@ -557,7 +582,7 @@
   "death": "April 18, 1912, in Bronson, Ohio",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)",
@@ -568,7 +593,7 @@
   "key": "elias",
   "name": "Elias Beach Mitchell",
   "birth": "December 30, 1839, in North Fairfield, Ohio",
-  "death": "December 15, 1925, in Huron County, Ohio",
+  "death": "December 16, 1925, in North Fairfield, Ohio",
   "parents": [
    "William Nutter Mitchell",
    "Charissa Beach"
@@ -579,13 +604,16 @@
   "children": [
    "Grant Mitchell",
    "Freeman Place Mitchell",
-   "Gertrude Mitchell"
+   "Bertha (Gertrude) Mitchell"
+  ],
+  "sources": [
+   "Norwalk Reflector Herald, December 16, 1925, page 1: died at home in North Fairfield early that Wednesday, aged 86. This page used to say December 15"
   ]
  },
  {
   "key": "corneliaPlace",
   "name": "Cornelia Place",
-  "birth": "October 2, 1842, in New York",
+  "birth": "November 26, 1843, in New York City",
   "death": "October 10, 1883, in North Fairfield, Ohio",
   "parents": [
    "Thomas Place",
@@ -597,11 +625,12 @@
   "children": [
    "Grant Mitchell",
    "Freeman Place Mitchell",
-   "Gertrude Mitchell"
+   "Bertha (Gertrude) Mitchell"
   ],
   "sources": [
-   "Long Island Surnames database",
-   "Baughman, History of Huron County, 1909 — her birth date is given three ways in the sources"
+   "Gravestone, Day Cemetery (transcript): died October 10, 1883, aged 39 years, 10 months and 14 days, which gives November 26, 1843. Her husband’s 1909 biography gives the same date (Baughman, History of Huron County)",
+   "This page used to say October 2, 1842, which has no support",
+   "Long Island Surnames database"
   ]
  },
  {
@@ -614,7 +643,7 @@
    "Elizabeth Farber"
   ],
   "spouses": [
-   "Sarah C. Edsall",
+   "Sarah Catherine Edsall",
    "Hannah (Harrison) Ryerson"
   ],
   "children": [
@@ -638,7 +667,7 @@
  },
  {
   "key": "sarahEdsall",
-  "name": "Sarah C. Edsall",
+  "name": "Sarah Catherine Edsall",
   "birth": "May 25, 1823 (the year is probable)",
   "death": "July 4, 1877",
   "parents": [
@@ -690,7 +719,7 @@
   "death": "June 12, 1853",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): born March 8, 1848, against February 19 here"
@@ -703,7 +732,7 @@
   "death": "December 9, 1940, in Butler County, Ohio",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879"
@@ -716,7 +745,7 @@
   "death": "March 6, 1924, in Volusia County, Florida",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ]
  },
  {
@@ -726,7 +755,7 @@
   "death": "August 24, 1944",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ]
  },
  {
@@ -736,7 +765,7 @@
   "death": "March 14, 1943, in Huron County, Ohio",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Exact dates from an Ancestry record listing for George E. Ryerson, rated probable"
@@ -749,7 +778,7 @@
   "death": "March 26, 1940",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Beers, Huron and Lorain counties, 1894 — Dora Elzie, wife of Fred Mitchell of Bronson Township",
@@ -762,7 +791,7 @@
   "birth": "March 10, 1863, in Ohio",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Beers, Huron and Lorain counties, 1894, which writes his name Delno P. and lists him among Sarah Edsall’s children; earlier versions of this page placed him with Hannah",
@@ -775,7 +804,7 @@
   "birth": "February 1870 or 1871, in Ohio",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Beers, Huron and Lorain counties, 1894 — Sarah Edsall’s youngest child; earlier versions of this page placed her with Hannah",
@@ -807,81 +836,97 @@
  },
  {
   "key": "carl",
-  "name": "Carl Mittelstaedt",
+  "name": "Carl Ludwig Mittelstaedt",
   "spouses": [
-   "Hanna Dorothea Weidener"
+   "Hanna Dorothea Weidner"
   ],
   "children": [
-   "Rosa Mittelstaedt"
+   "Rosa Mittelstaedt",
+   "Johann August Mittelstaedt"
   ],
   "sources": [
-   "Named as Rosa’s father in her Kolmar baptism record",
-   "Corroborated by the Poznań Project index of her 1879 Schneidemühl marriage"
-  ]
+   "Named as Rosa’s father in her Kolmar baptism record and on her 1923 death certificate",
+   "Rosa’s marriage record, October 25, 1879 (page read): a meadow master who had died at Driesen",
+   "His full name is on the 1839 baptism of Johann August, probably Rosa’s brother (index)"
+  ],
+  "death": "Before October 25, 1879, in Driesen, Brandenburg, Prussia"
  },
  {
   "key": "hanna",
-  "name": "Hanna Dorothea Weidener",
+  "name": "Hanna Dorothea Weidner",
   "spouses": [
-   "Carl Mittelstaedt"
+   "Carl Ludwig Mittelstaedt"
   ],
   "children": [
-   "Rosa Mittelstaedt"
+   "Rosa Mittelstaedt",
+   "Johann August Mittelstaedt"
   ],
   "sources": [
    "Named as Rosa’s mother in her Kolmar baptism record",
-   "Corroborated by the Poznań Project index of her 1879 Schneidemühl marriage, which spells the name Weidner"
-  ]
+   "Rosa’s marriage record, October 25, 1879 (page read): Hanna Dorothea, born Weidner, then living at Kahlstaedt in the Kolmar district"
+  ],
+  "death": "After October 25, 1879"
  },
  {
   "key": "gustav",
   "name": "Gustav Edward Boeck",
-  "birth": "September 17, 1853, in Konitz, West Prussia (probable)",
+  "birth": "September 17, 1853, in Konitz, West Prussia",
   "death": "October 3, 1931, in Oberlin, Ohio",
   "parents": [
-   "Henry Boeck",
-   "Henrieta Schuskan"
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
   ],
   "spouses": [
    "Rosa Mittelstaedt"
   ],
   "children": [
-   "Frieda Boeck",
-   "Walter Bocke",
+   "Frieda Emma Boeck",
+   "Walter Boeck",
    "Charles Robert Beck",
-   "Emma Boeck"
+   "Emma Boeck",
+   "Ewald Heinrich Boeck"
   ],
   "sources": [
-   "Baptized October 2, 1853 — two indexes of the same baptism disagree on the place: Konitz, West Prussia (FamilySearch NVBM-178), and Königsberg, East Prussia. Konitz is rated probable: the 1920 census gives West Prussia, his siblings are indexed at Konitz, and searches of six Königsberg parishes found nothing. The church book has not been read",
-   "Schneidemühl civil marriage, 1879 — index entry viewed (Poznań Project); the original entry has not yet been read",
-   "Ohio death certificate, 1931, read in December 2026: he died October 3 at Oberlin and was buried October 6 at Uhrichsville; it names his parents as Henry Boeck and Henrieta Schuskan (the mother's surname is a probable reading of a faint image)",
-   "Silesia, arrived New York February 19, 1883: the passenger list names a Gustav Boeck, 31, from Prussia (page viewed December 2026) — rated probable; his age is about two years too high",
-   "Hamburg departure list, January 31, 1883 (image read): Gustav Boeck, 31, from Potsdam, a seaman, in steerage, alone. The job and age do not fit well, so this stays probable",
-   "Worked in Richmond, Virginia, in 1900 and 1901: the census has him there as a coppersmith, and the Dennison News Democrat of December 31, 1901, reports his visit"
+   "Baptism, read in the original church book, entry 34 for 1853: Gustav Eduard, born September 17 at five in the morning, baptized October 2 at Konitz, son of the foot gendarme Heinrich Böck and Henriette Schucker. The book was kept for the garrison church at Königsberg, which is where the old Königsberg birthplace came from",
+   "Marriage, Schneidemühl registry office, October 25, 1879, number 70 (page read): a coppersmith, born at Konitz, marrying the widow Rosalie Lück, born Mittelstaedt. Both signed",
+   "Hamburg departure list, August 16, 1881 (image read): Gustav Bock, 27, a locksmith from Schneidemühl, alone, on the steamer Prague to Leith, then by Glasgow to New York — rated probable",
+   "1910 census, Dennison: came in 1881, naturalized, a tinner with his own shop",
+   "This page used to name the ship Silesia, 1883. That passenger was 31, a seaman from Potsdam, and is no longer thought to be him",
+   "Worked in Richmond, Virginia, in 1900 and 1901: the census has him there as a coppersmith, and the Dennison News Democrat of December 31, 1901, reports his visit",
+   "1930 census, Elyria, with his son Charles",
+   "Ohio death certificate, 1931 (read): died October 3 at Oberlin and buried October 6 at Uhrichsville"
   ]
  },
  {
   "key": "rosa",
   "name": "Rosa Mittelstaedt",
-  "birth": "March 21, 1843, in Kolmar, Posen, Prussia",
-  "death": "1923, in Dennison, Ohio",
+  "birth": "March 24, 1843, in Kolmar, Posen, Prussia",
+  "death": "August 27, 1923, in Dennison, Ohio",
   "parents": [
-   "Carl Mittelstaedt",
-   "Hanna Dorothea Weidener"
+   "Carl Ludwig Mittelstaedt",
+   "Hanna Dorothea Weidner"
   ],
   "spouses": [
+   "Albert Lück",
    "Gustav Edward Boeck"
   ],
   "children": [
-   "Frieda Boeck",
-   "Walter Bocke",
+   "Frieda Emma Boeck",
+   "Walter Boeck",
    "Charles Robert Beck",
-   "Emma Boeck"
+   "Emma Boeck",
+   "Alma Lück",
+   "Lydia Alwine Clara Lück",
+   "Georg Albert Ferdinand Lück",
+   "Arthur Willy Gustav Lück",
+   "Ewald Heinrich Boeck"
   ],
   "sources": [
-   "Baptism record, Kolmar, 1843",
-   "Schneidemühl civil marriage, 1879 (Poznań Project index): her full name was Rosalie Henriette Auguste, and she was a widow — her first husband was a Lück — when she married Gustav; the index gives her birth year as about 1845, which conflicts with her 1843 baptism, and the baptism is kept",
-   "Silesia sailing: family story — the page naming Gustav does not show her beside him, and the rest of the list has not been checked"
+   "Baptism, Kolmar: Rosalie Henriette Auguste, born March 24, 1843, baptized April 2 (index)",
+   "Ohio death certificate, 1923 (read): Mrs. Rosa Boeck, 417 Grant Street, Dennison, died August 27; it gives her birthday as March 21 and her parents as Carl Mittelstaed and Dorthy Weidner",
+   "Marriage to Gustav, Schneidemühl, October 25, 1879 (page read): she was the widow of a Lück, and gave her birth year as 1845",
+   "1910 census, Dennison: mother of 17 children, 6 of them living",
+   "Four children with her first husband, Albert Lück, were baptized at Nakel, 1866 to 1871 (index)"
   ]
  },
  {
@@ -898,11 +943,14 @@
   ],
   "children": [
    "Donald William Mitchell",
-   "Philip Mitchell",
+   "Clare Philip Mitchell",
    "Cornelia Joy Mitchell"
   ],
   "sources": [
-   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): married Catherine Ryerson November 21, 1888"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): married Catherine Ryerson November 21, 1888",
+   "Ohio death certificate, 1913 (read)",
+   "Norwalk Reflector Herald, September 30, 1913, page 1",
+   "His own sketch in Baughman’s 1909 county history: he farmed the home place in Greenfield and served 15 years on the school board"
   ]
  },
  {
@@ -912,31 +960,34 @@
   "death": "May 17, 1921, in North Fairfield, Ohio",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "spouses": [
    "Freeman Place Mitchell"
   ],
   "children": [
    "Donald William Mitchell",
-   "Philip Mitchell",
+   "Clare Philip Mitchell",
    "Cornelia Joy Mitchell"
   ],
   "sources": [
-   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): married Freeman Place Mitchell November 21, 1888"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): married Freeman Place Mitchell November 21, 1888",
+   "Ohio death certificate, 1921 (read): born August 25, 1865; died May 17, 1921, at 2:30 in the afternoon"
   ]
  },
  {
   "key": "charles",
   "name": "Charles Robert Beck",
-  "birth": "May 5, 1886, in Dennison, Ohio",
-  "death": "August 2, 1961, in Santa Ana, California",
+  "birth": "March 24, 1883, in Dennison, Ohio",
+  "death": "August 2, 1962, in Santa Ana, California",
   "parents": [
    "Gustav Edward Boeck",
    "Rosa Mittelstaedt"
   ],
   "spouses": [
-   "Cornelia Joy Mitchell"
+   "Stella Stanley Oliver",
+   "Cornelia Joy Mitchell",
+   "Verna Eliza (Aby) Barth"
   ],
   "children": [
    "Catherine Rose Beck",
@@ -944,8 +995,10 @@
    "Phillip Mitchell Beck"
   ],
   "sources": [
-   "Married Cornelia Mitchell on February 5, 1921, in Huron County, Ohio (county marriage index, which names his parents as Gustov E. Beck and Rose Middleton)",
-   "Marriage notice, Norwalk Reflector-Herald, February 5, 1921 (index; article not read)",
+   "Tuscarawas County birth register, number 600, recorded July 12, 1883 (read): Charles Boeck, born March 24, 1883, at Dennison, son of Gustavus Boeck and Rosey Mettstaed. He gave a later birthday all his life, and this page used to say May 5, 1886",
+   "California Death Index: died August 2, 1962, Orange County; the Social Security index agrees. This page used to say 1961",
+   "World War I draft card, September 12, 1918: Charles Robert Boeck of Elyria, a streetcar conductor; gray eyes, black hair",
+   "Married first Stella Stanley Oliver, Columbus, May 28, 1906; second Cornelia Mitchell, Huron County, February 5, 1921; third Verna Aby Barth, Fullerton, California, November 29, 1942 (records read)",
    "1900 census, Richmond, Virginia, as Carl, 12 (index)"
   ]
  },
@@ -953,7 +1006,7 @@
   "key": "corneliaJoy",
   "name": "Cornelia Joy Mitchell",
   "birth": "January 27, 1900, in North Fairfield, Ohio",
-  "death": "August 18, 1984, in Upland, California",
+  "death": "August 18, 1983, in Los Angeles County, California",
   "parents": [
    "Freeman Place Mitchell",
    "Catherine Ryerson"
@@ -968,7 +1021,8 @@
   ],
   "sources": [
    "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Cornelia Joy, born January 27, 1900. That settles her birth year: the California Death Index has 1901",
-   "Death still open: the California Death Index gives August 18, 1983, in Los Angeles County; this page has 1984"
+   "California Death Index: died August 18, 1983, Los Angeles County; the Social Security index agrees, last home Upland. This page used to say 1984",
+   "Buried at Eternal Hills Memorial Park, Oceanside, California"
   ]
  },
  {
@@ -1647,29 +1701,29 @@
   "key": "johnAlexanderCochran",
   "name": "John Alexander Cochran",
   "birth": "December 15, 1828, in Greene County, Mississippi",
-  "death": "September 9, 1896, in Lucedale, Mississippi",
+  "death": "September 9, 1896, in Greene County, Mississippi",
   "parents": [
    "Henry Charles Cochran",
    "Mary Breland"
   ],
   "spouses": [
-   "Ruth Cooley"
+   "Ruth Champenois"
   ],
   "children": [
    "William Wesley Cochran"
   ],
   "sources": [
    "Headstone dates — confirmed in the December 2026 research",
-   "Records also spell the name Cockran or Cockren"
+   "Records also spell the name Cockran or Cockren",
+   "Obituary, Pascagoula, October 30, 1896 (read): a farmer and Methodist, died at home near where he was born; his widow, six children and twenty-four grandchildren survived him"
   ]
  },
  {
   "key": "ruthCooley",
-  "name": "Ruth Cooley",
+  "name": "Ruth Champenois",
   "birth": "1835, in Alabama",
   "death": "1908",
   "parents": [
-   "Kinchen Cooley Sr.",
    "Lucy Drusilla Shepherd"
   ],
   "spouses": [
@@ -1679,17 +1733,19 @@
    "William Wesley Cochran"
   ],
   "sources": [
-   "Her parentage — Kinchen Cooley and Lucy Shepherd — is rated probable in the December 2026 research"
+   "CORRECTED December 2026: she was Ruth Champenois, not Ruth Cooley. Her husband’s 1896 obituary (read) says he married Miss Ruth Champenois in January 1854, and their son William Wesley’s 1929 death certificate (read) gives his mother as Ruth Champanoy",
+   "Drucilla Cooley, a widow of 76, was in their house in the 1880 census as John’s mother-in-law. The best reading is that Ruth was her child by an earlier husband named Champenois; that marriage has not been found",
+   "Rated probable"
   ]
  },
  {
   "key": "williamWesleyCochran",
   "name": "William Wesley Cochran",
-  "birth": "February 21, 1859 (the year from the 1860 census; his gravestone reads 1851)",
+  "birth": "February 21, 1859, in Jackson County, Mississippi",
   "death": "July 5, 1929, in George County, Mississippi",
   "parents": [
    "John Alexander Cochran",
-   "Ruth Cooley"
+   "Ruth Champenois"
   ],
   "spouses": [
    "Harriet (Cowart) Cochran"
@@ -1700,10 +1756,10 @@
   "sources": [
    "Crossroads UMC Cemetery transcription",
    "Breland genealogy",
-   "The 1860 Greene County census lists him as a one-year-old, so the tree uses 1859 (probable); his gravestone's 1851 cannot fit his parents' 1853 marriage",
+   "CONFIRMED: death certificate, 1929 (read): born February 21, 1859; son of John A. Cochran and Ruth Champanoy. His gravestone's 1851 is wrong",
    "He married Harriet Cowart on April 11, 1878, in Jackson County",
    "A younger William Wesley “Willie W.” Cochran (1888–1961) is a different man",
-   "Two published indexes date the marriage April 3, 1878, against April 11 in the record read; both are kept here"
+   "The license is dated April 3, 1878, and the wedding April 11; indexes give the license date. He signed with a mark"
   ]
  },
  {
@@ -1735,9 +1791,6 @@
   "name": "Winnie Harrell",
   "birth": "1790, in South Carolina",
   "death": "After 1861",
-  "parents": [
-   "Zachariah Harrell"
-  ],
   "spouses": [
    "John Daughdrill Sr."
   ],
@@ -1745,7 +1798,8 @@
    "John Daughdrill"
   ],
   "sources": [
-   "Daughdrill: A Family History (rootsweb) — married John in Barnwell District in the fall of 1810 or 1811 by her own later statement, claimed bounty land for his War of 1812 service, probably married John Bradford Vaughn about 1839, and lived to see the Civil War with her daughter Winnie Turner"
+   "Daughdrill: A Family History (rootsweb) — married John in Barnwell District in the fall of 1810 or 1811 by her own later statement, claimed bounty land for his War of 1812 service, probably married John Bradford Vaughn about 1839, and lived to see the Civil War with her daughter Winnie Turner",
+   "Her father is not known. Zachariah Harrell, shown here before, is only a possibility: the 1952 family history says no more than that two families may have lived near each other"
   ]
  },
  {
@@ -1807,7 +1861,9 @@
    "Civil War service record, Company A, 24th Mississippi Infantry",
    "Widow's pension paper, 1916",
    "His sonship to Osborn Brewer is rated probable (1870 census household)",
-   "Color Corporal of Company A — appointed January 1, 1862 to carry the regimental colors, served to the surrender at Citronelle, and died in 1900 “of old wounds” (Huffman, Greene County Confederate Burials — rated probable)"
+   "Color Corporal of Company A — appointed January 1, 1862 to carry the regimental colors, served to the surrender at Citronelle, and died in 1900 “of old wounds” (Huffman, Greene County Confederate Burials — rated probable)",
+   "His own pension application, September 1, 1900 (pages read; pictured in Old records): aged 63, wounded in the head and hand, lived in Mississippi all his life",
+   "Pension receipt, February 16, 1891, for $23.36 (pictured)"
   ]
  },
  {
@@ -1827,7 +1883,8 @@
   ],
   "sources": [
    "Widow's pension paper, filed 1916",
-   "Daughdrill: A Family History (rootsweb) names her as a daughter of John and Sarah and wife of Christopher C. Brewer, and says both are buried at Unity Cemetery near Neely, while this page has Hillman Cemetery; not settled"
+   "Daughdrill: A Family History (rootsweb) names her as a daughter of John and Sarah and wife of Christopher C. Brewer, and says both are buried at Unity Cemetery near Neely, while this page has Hillman Cemetery; not settled",
+   "Widow’s pension application, August 7, 1916 (pages read; pictured in Old records): married in 1869, owned nothing and lived with her children. She signed with her mark. Her age, 72, points to about 1844"
   ]
  },
  {
@@ -2043,8 +2100,8 @@
  {
   "key": "simonBrown",
   "name": "Simon Brown",
-  "birth": "1783, in Virginia",
-  "death": "December 1864",
+  "birth": "May 18, 1780, in Pennsylvania",
+  "death": "November 28, 1864, in Bond County, Illinois",
   "spouses": [
    "Martha Williams"
   ],
@@ -2052,16 +2109,22 @@
    "William Williams Brown"
   ],
   "sources": [
-   "History of Bond County, Illinois, 1882, chapter 9 — it names “Thomas M., W. W. and McCune” as sons of Simon Brown and gives his birth as 1783 in Virginia; WeRelate says 1780",
+   "History of Bond County, Illinois, 1882, chapter 9 — it names “Thomas M., W. W. and McCune” as sons of Simon Brown ; it gives his birth as 1783 in Virginia, but his gravestone and the 1860 census outweigh it",
    "A millwright and farmer; married Martha Williams on March 15, 1804",
-   "Rated probable"
+   "Gravestone, Robinson Cemetery, Pocahontas, Illinois: May 18, 1780, to November 28, 1864",
+   "1860 census, Bond County, aged 81, born in Pennsylvania",
+   "Deed of August 8, 1845, to William Williams Brown (read)"
+  ],
+  "parents": [
+   "Simon Brown the elder",
+   "Sarah Brown"
   ]
  },
  {
   "key": "marthaWilliams",
   "name": "Martha Williams",
-  "birth": "1785",
-  "death": "1860",
+  "birth": "August 28, 1785, in Pennsylvania",
+  "death": "November 20, 1860, in Bond County, Illinois",
   "spouses": [
    "Simon Brown"
   ],
@@ -2071,7 +2134,9 @@
   "sources": [
    "WeRelate; the 1882 Bond County history for the family",
    "Her maiden name would explain her son’s middle name",
-   "Rated probable"
+   "Rated probable",
+   "Gravestone, Robinson Cemetery, Pocahontas, Illinois (photograph)",
+   "1860 census, Bond County, aged 76"
   ]
  },
  {
@@ -2090,7 +2155,9 @@
    "Edgar Brown"
   ],
   "sources": [
-   "His parents are rated probable, from the 1882 Bond County history, which lists “W. W.” among the sons of Simon Brown"
+   "His parents are rated probable, from the 1882 Bond County history, which lists “W. W.” among the sons of Simon Brown",
+   "Married Eliza Prosser in Winnebago County, Illinois, September 10, 1848 (index)",
+   "Bought 20 acres from Simon and Martha Brown, August 8, 1845 (deed read)"
   ]
  },
  {
@@ -2348,13 +2415,18 @@
   ],
   "children": [
    "John Frank",
-   "Catherine Frank"
+   "Catherine Frank",
+   "Jacob Frank",
+   "Susanna Frank",
+   "Elizabeth Frank",
+   "Valentine Frank Jr."
   ],
   "sources": [
    "Passenger list of the ship Sally, arrived October 29, 1770 — verified from Rupp’s transcription, with his own signature",
    "An old note placing a same-name entry on a “Minerva list” was unverified and inconsistent, and was deleted in v9",
    "Baptized May 12, 1754, son of Johannes Franck of Dreisen and Anna Magdalena (Göllheim church book, original register, Archion 46638, Bild 130, p. 251). The birth day is left blank in the transcript copy, so the “May 3” shown here before is withdrawn",
-   "That the Dreisen child is the Lancaster settler is rated probable: same name, right age, and a Find a Grave entry gives the Lancaster man’s birth as May 12, 1754 — the baptism date — though its source is not stated"
+   "That the Dreisen child is the Lancaster settler is rated probable: same name, right age, and a Find a Grave entry gives the Lancaster man’s birth as May 12, 1754 — the baptism date — though its source is not stated",
+   "Will signed November 2, 1799, proved May 24, 1800, Lancaster County (read): wife Catharine, sons Jacob, John and Valentine, daughters Susannah, Catharine and Elizabeth"
   ]
  },
  {
@@ -2383,12 +2455,17 @@
   ],
   "children": [
    "John Frank",
-   "Catherine Frank"
+   "Catherine Frank",
+   "Jacob Frank",
+   "Susanna Frank",
+   "Elizabeth Frank",
+   "Valentine Frank Jr."
   ],
   "sources": [
    "Valentin Franc’s wife — in the old tree she existed only inside a note; in v9 she is a person in her own right",
    "Dates from compiled genealogies (Geni; Find a Grave), not yet seen in an original record; another compiled tree gives 1763 for her birth",
-   "The same sources say she later married Henry Paulus"
+   "The same sources say she later married Henry Paulus",
+   "CONFIRMED as Jacob Brua’s daughter by an Orphans Court petition of September 17, 1804, and his will of 1800 (court records read)"
   ]
  },
  {
@@ -2400,15 +2477,23 @@
    "Johann Theobald Brua"
   ],
   "spouses": [
-   "Jenny Ferree"
+   "Jenny Ferree",
+   "Hannah Brua"
   ],
   "children": [
-   "Catherine Brua"
+   "Catherine Brua",
+   "Jacob Brua Jr.",
+   "John Brua",
+   "Elizabeth (Brua) Kinser",
+   "Mary (Brua) Rockey",
+   "Sarah (Brua) Ferree",
+   "Susanna (Brua) Shirtz"
   ],
   "sources": [
    "The Brouwer Genealogy Database (birth worked out from his age at death; no birth record found) and Find a Grave",
    "Married Jenny Ferree June 24, 1746",
-   "Will dated March 5, 1800, proved April 16, 1800 (compiled Ferree genealogy)"
+   "Will dated March 5, 1800, proved April 16, 1800 (compiled Ferree genealogy)",
+   "His will is quoted in a deed of 1801 (read) and names his children"
   ]
  },
  {
@@ -2418,11 +2503,23 @@
    "Hans Jacob Brua"
   ],
   "children": [
-   "Catherine Brua"
+   "Catherine Brua",
+   "Jacob Brua Jr.",
+   "John Brua",
+   "Elizabeth (Brua) Kinser",
+   "Mary (Brua) Rockey",
+   "Sarah (Brua) Ferree",
+   "Susanna (Brua) Shirtz"
   ],
   "sources": [
    "Married Jacob Brua June 24, 1746 (The Brouwer Genealogy Database)",
-   "Said to be a great-granddaughter of the Huguenot widow Mary Ferree of the Pequea (Minardi, American Furniture 2015, makes her first cousin to one of Mary’s great-grandsons); compiled trees disagree on her birth year (1726 to 1733), and her parents are not settled"
+   "CONFIRMED: Lancaster County court records make her, as Jane, the daughter of Andrew Ferree and sister of Joseph, David and Lydia (petition of 1804 and deed of 1775, read)",
+   "Her husband had a second wife, Hannah, by February 1788"
+  ],
+  "death": "Before 1788 (probable)",
+  "parents": [
+   "Andrew Ferree",
+   "Mary Reed"
   ]
  },
  {
@@ -2494,7 +2591,7 @@
  {
   "key": "johnWFrank",
   "name": "John W. Frank",
-  "birth": "About 1826, in Bracken County, Kentucky",
+  "birth": "About 1827, in Bracken County, Kentucky",
   "death": "1874, in Welch, Missouri",
   "parents": [
    "John Frank",
@@ -2509,7 +2606,8 @@
   "sources": [
    "Bracken County, Kentucky marriage register, May 7, 1852",
    "Both register entries spell the name Frank — “Fronk” appears in no primary record and is kept only as an alternate spelling",
-   "Signed the March 5, 1862 Bracken County petition asking Governor Magoffin to pardon Johnson Mains (Civil War Governors of Kentucky, doc. KYR-0001-020-1774 — identity rated probable)"
+   "Signed the March 5, 1862 Bracken County petition asking Governor Magoffin to pardon Johnson Mains (Civil War Governors of Kentucky, doc. KYR-0001-020-1774 — identity rated probable)",
+   "1850 census, Bracken County (page read): John W., 23, in his parents’ house"
   ]
  },
  {
@@ -2557,7 +2655,9 @@
    "Lorena Sutton"
   ],
   "children": [
-   "William Nutter Mitchell"
+   "William Nutter Mitchell",
+   "Amanda Mitchell",
+   "Betsey (Mitchell) Higgins"
   ],
   "sources": [
    "Williams, History of the Fire Lands, 1879",
@@ -2575,7 +2675,9 @@
    "James Mitchell"
   ],
   "children": [
-   "William Nutter Mitchell"
+   "William Nutter Mitchell",
+   "Amanda Mitchell",
+   "Betsey (Mitchell) Higgins"
   ],
   "sources": [
    "Named “Loraine” in James Mitchell's 1844 will",
@@ -2595,10 +2697,15 @@
    "Charissa Beach"
   ],
   "children": [
-   "Elias Beach Mitchell"
+   "Elias Beach Mitchell",
+   "Augustus Mitchell",
+   "Edwin Mitchell",
+   "Philander L. Mitchell"
   ],
   "sources": [
-   "Baughman, 1909 — his death year is also given as 1890"
+   "Baughman, 1909 — his death year is also given as 1890",
+   "Portrait and biography in Williams’s History of the Fire Lands, 1879: born January 1, 1799, in Montgomery County, New York, eldest of eleven children",
+   "Day Cemetery gravestone (transcript)"
   ]
  },
  {
@@ -2608,25 +2715,29 @@
   "death": "January 10, 1896, in North Fairfield, Ohio",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "spouses": [
    "William Nutter Mitchell"
   ],
   "children": [
-   "Elias Beach Mitchell"
+   "Elias Beach Mitchell",
+   "Augustus Mitchell",
+   "Edwin Mitchell",
+   "Philander L. Mitchell"
   ],
   "sources": [
-   "Probably the “Chancy Mitchell” of her father’s 1851 will (image read). It names her first among his “oldest children”"
+   "Probably the “Chancy Mitchell” of her father’s 1851 will (image read). It names her first among his “oldest children”",
+   "Sandusky Daily Register, January 27, 1896: died at the home of her son Elias on the 10th"
   ]
  },
  {
   "key": "eliasBeach",
   "name": "Elias Beach",
   "birth": "1782, in Simsbury, Connecticut",
-  "death": "Probably January 31, 1851, in Bronson, Ohio",
+  "death": "January 31, 1851, in Bronson, Ohio",
   "spouses": [
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "children": [
    "Charissa Beach",
@@ -2638,7 +2749,8 @@
    "Milton Beach",
    "Marshall Beach",
    "Erastus Beach",
-   "Thomas E. Beach"
+   "Thomas E. Beach",
+   "Henrietta Beach"
   ],
   "sources": [
    "His will (image read, Huron County Will Book A, pages 241 and 242): signed January 15, 1851, and proved in court that February, when it calls him “late of Bronson … deceased.” It names his wife Amanda, five daughters and five sons, with William Mitchell as executor",
@@ -2650,7 +2762,7 @@
  },
  {
   "key": "amandaHerrick",
-  "name": "Amanda (Polly) Herrick",
+  "name": "Amanda Herrick",
   "spouses": [
    "Elias Beach"
   ],
@@ -2664,14 +2776,19 @@
    "Milton Beach",
    "Marshall Beach",
    "Erastus Beach",
-   "Thomas E. Beach"
+   "Thomas E. Beach",
+   "Henrietta Beach"
   ],
   "sources": [
    "Named as Elias’s wife Amanda in his 1851 will, and as Armanda Herrick on her son Thomas’s Ohio death record (index)",
    "The will gives seven “oldest children” five dollars each, and leaves the land to her, Marshall, Erastus and Thomas. That could mean an earlier marriage, so whether she was the mother of the older seven, Charissa among them, is not proved",
    "Kept as Elias Beach's wife on the 1909 biography tradition",
-   "Dates and a Massachusetts birthplace once shown for her belong to a different Amanda Herrick and were removed in v9 — her own identity was not found"
-  ]
+   "Gravestone, as Armanda, wife of Elias Beach: died July 21, 1862, aged 69 years, 10 months and 8 days, which gives September 1792 (transcript)",
+   "1850 census, Bronson, aged 58",
+   "Rated probable"
+  ],
+  "birth": "About September 13, 1792, in Massachusetts",
+  "death": "July 21, 1862, in Bronson, Ohio"
  },
  {
   "key": "thomasPlace",
@@ -2682,37 +2799,55 @@
    "Mandora (Dora) Barker"
   ],
   "children": [
-   "Cornelia Place"
+   "Cornelia Place",
+   "George Place",
+   "Lorenzo Place",
+   "Walter Place",
+   "Sarah Place"
   ],
   "sources": [
    "Gravestone, Old Hempstead Cemetery",
-   "Long Island Surnames database"
+   "Long Island Surnames database",
+   "A 1909 family biography gives 1847 for his death; the gravestone is kept"
   ]
  },
  {
   "key": "mandoraBarker",
   "name": "Mandora (Dora) Barker",
   "birth": "April 26, 1812, in New York City",
-  "death": "October 2, 1881, in Steuben, Ohio",
+  "death": "October 2, 1882, in Steuben, Ohio",
   "spouses": [
-   "Thomas Place"
+   "Thomas Place",
+   "James L. Coit"
   ],
   "children": [
-   "Cornelia Place"
+   "Cornelia Place",
+   "George Place",
+   "Lorenzo Place",
+   "Walter Place",
+   "Sarah Place"
   ],
   "sources": [
    "Long Island Surnames database",
    "She remarried James L. Coit Sr. and died as Mandora Barker Coit",
-   "Her birthplace was corrected from Tarrytown, which appears in no source"
+   "Her birthplace was corrected from Tarrytown, which appears in no source",
+   "Huron County probate index: died in 1882. This page used to say 1881"
   ]
  },
  {
   "key": "gertrudeMitchell",
-  "name": "Gertrude Mitchell",
+  "name": "Bertha (Gertrude) Mitchell",
   "birth": "About 1874, in Ohio",
   "parents": [
    "Elias Beach Mitchell",
    "Cornelia Place"
+  ],
+  "spouses": [
+   "Robert Reeder"
+  ],
+  "sources": [
+   "Baughman, History of Huron County, 1909: Bertha, wife of Robert Reeder, who died at 26",
+   "The 1880 census calls the daughter of this age Gertrude; that they are one person is rated probable"
   ]
  },
  {
@@ -2726,14 +2861,19 @@
  },
  {
   "key": "philipMitchell",
-  "name": "Philip Mitchell",
-  "birth": "October 2, 1896, in Ohio",
+  "name": "Clare Philip Mitchell",
+  "birth": "October 2, 1896, in Greenfield Township, Huron County, Ohio",
   "parents": [
    "Freeman Place Mitchell",
    "Catherine Ryerson"
   ],
   "sources": [
-   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc), as C. Phillip"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc), as C. Phillip",
+   "Ohio death certificate, 1950 (read), told by his wife Vida"
+  ],
+  "death": "April 8, 1950, in North Fairfield, Ohio",
+  "spouses": [
+   "Vida C. Mitchell"
   ]
  },
  {
@@ -2745,7 +2885,12 @@
    "Catherine Ryerson"
   ],
   "sources": [
-   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc)"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc)",
+   "North Fairfield Cemetery (transcript): 1894 to 1974"
+  ],
+  "death": "1974",
+  "spouses": [
+   "Dorthy G. Mitchell"
   ]
  },
  {
@@ -2815,7 +2960,7 @@
  {
   "key": "jorisMartenRyerson",
   "name": "Joris Martensen Ryerson",
-  "death": "About 1749 or 1750",
+  "death": "Shortly before March 28, 1749",
   "parents": [
    "Marten Reyerszen",
    "Annetje Rapalje"
@@ -2829,7 +2974,8 @@
   "sources": [
    "Ryerson Genealogy, 1916, and the Bergen County genealogical society’s family files",
    "Baptized September 19, 1666; married Anneken Schouten on August 11, 1691, in the New York Dutch Reformed Church",
-   "Rated probable; original record not seen"
+   "Rated probable; original record not seen",
+   "His will, dated July 21, 1744, was proved March 29, 1749 (Nelson’s history)"
   ]
  },
  {
@@ -2851,7 +2997,7 @@
   "key": "johannisRyerson",
   "name": "Johannis Ryerson",
   "birth": "July 1694",
-  "death": "Between 1779 and 1782, at Goffle, New Jersey",
+  "death": "Between December 4, 1779, and May 14, 1782, at Goffle, New Jersey",
   "parents": [
    "Joris Martensen Ryerson",
    "Anneken Schouten"
@@ -2868,7 +3014,8 @@
    "Married first Maritie Janse Spier, October 27, 1716, at Hackensack, then Geertje Hessels",
    "Lived at Goffle, now Hawthorne, New Jersey",
    "Hassel is listed among his children by Geertje; the first name fits her own father, Hessel Pieterse",
-   "Rated probable; original record not seen"
+   "Rated probable; original record not seen",
+   "His will was dated December 4, 1779, and proved May 14, 1782. It names his son Hessel, our Hassel"
   ]
  },
  {
@@ -2958,7 +3105,8 @@
   ],
   "sources": [
    "Baptized May 9, 1784, Totowa Reformed Dutch Church — confirmed",
-   "An unattested middle initial “M” was removed in v9"
+   "An unattested middle initial “M” was removed in v9",
+   "Married Elizabeth Farber, November 21, 1808 (Sussex County Baptist marriage list, excerpt)"
   ]
  },
  {
@@ -3039,7 +3187,7 @@
    "Sarah Catherine “Sally” Perry"
   ],
   "children": [
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Sarah C. Edsall's father — rated probable (Beers, 1894; DAR material)",
@@ -3049,20 +3197,21 @@
  },
  {
   "key": "walterBocke",
-  "name": "Walter Bocke",
-  "birth": "February 1885, in Ohio",
+  "name": "Walter Boeck",
+  "birth": "1885, in Dennison, Ohio",
   "parents": [
    "Gustav Edward Boeck",
    "Rosa Mittelstaedt"
   ],
   "sources": [
-   "1900 census, Richmond, Virginia, aged 15 (index)"
+   "Ohio county birth index, Tuscarawas County: Walter Boeck, 1885, son of Gustave E. and Rosa",
+   "1900 census, Richmond, Virginia, as Walter Bocke, 15, born February 1885 (index)"
   ]
  },
  {
   "key": "friedaBoeck",
-  "name": "Frieda Boeck",
-  "birth": "March 1881, in Germany",
+  "name": "Frieda Emma Boeck",
+  "birth": "March 30, 1881, in Schneidemühl, Posen, Prussia",
   "parents": [
    "Gustav Edward Boeck",
    "Rosa Mittelstaedt"
@@ -3070,17 +3219,25 @@
   "sources": [
    "1900 census, 812½ North 5th Street, Richmond, Virginia (index, Ancestry 7602, record 72842351): Gustav Bocke, coppersmith, born in Germany and married in 1879, with Rosa, Frieda, 19, Walter, 15, and Carl, 12",
    "Earlier versions of this page doubted that this was our family. A Dennison newspaper settles it: “Gustave Boeck returned to his home at Richmond, Va.” after visiting friends in Dennison (News Democrat, December 31, 1901, clipping read)",
-   "Rated probable"
+   "Birth register index, Schneidemühl, 1881, number 124",
+   "Married Walter T. Forster in Tuscarawas County, July 31, 1900, as Freda Beck; lived at Dennison in 1910 and at Columbus from 1920 to 1950"
+  ],
+  "spouses": [
+   "Walter Thomas Forster"
   ]
  },
  {
   "key": "catherineRoseBeck",
   "name": "Catherine Rose Beck",
-  "birth": "June 15, 1925, in Ohio",
+  "birth": "June 15, 1924, in Elyria, Ohio",
   "death": "July 26, 1990",
   "parents": [
    "Charles Robert Beck",
    "Cornelia Joy Mitchell"
+  ],
+  "sources": [
+   "Social Security file: born June 15, 1924, at Elyria; died July 26, 1990; last home Van Nuys, California. This page used to say 1925",
+   "1930 census, aged 5"
   ]
  },
  {
@@ -3287,7 +3444,13 @@
    "Aubrey Anderson Cochran"
   ],
   "sources": [
-   "A cemetery listing gives the death of Lillie A. Cochran as February 11, 1973"
+   "A cemetery listing gives the death of Lillie A. Cochran as February 11, 1973",
+   "1900 census, Jackson County, Mississippi: Lillie A., 15, with her parents Redding and Francis E. Rouse",
+   "Cemetery listing, Crossroads Methodist"
+  ],
+  "parents": [
+   "Redding Rouse",
+   "Frances Howell"
   ]
  },
  {
@@ -3314,38 +3477,45 @@
  },
  {
   "key": "pdHardy",
-  "name": "P. D. Hardy",
-  "birth": "About 1876, in Mississippi",
+  "name": "Putnam Darden Hardy",
+  "birth": "September 11, 1875, in Newton, Mississippi",
   "spouses": [
    "Cordelia Lenora Worsham"
   ],
   "children": [
-   "Rufus L. Hardy",
-   "Felix G. Hardy",
+   "Rufus Lanier Hardy",
+   "Felix Garrett Hardy",
    "Percy Delma Hardy",
    "Neval Sherfield Hardy",
    "Katherine Virginia Hardy"
   ],
   "sources": [
-   "Named as Katherine’s father in her obituary (George County Times, September 13, 2012) — rated probable; her Social Security application (SS-5) is the record that would settle it",
-   "Probably the Put D. Hardy, born about 1876 in Mississippi, in the 1910 census at Monument and the 1920 census at Eunice, New Mexico, with wife Cordelia (index), and in federal land entries there in 1917, 1921 and 1922"
+   "CONFIRMED: New Mexico death certificate, 1925 (read): Putnam D. Hardy, farmer, husband of Cordelia L. Hardy, son of James L. Hardy and Lizzie Moncrief",
+   "Named as P. D. Hardy in Katherine’s obituary (George County Times, September 13, 2012)",
+   "1910 census, Monument, and 1920 census, Eunice, New Mexico, as Put D. Hardy (index)"
+  ],
+  "death": "November 22, 1925, in Eunice, New Mexico",
+  "parents": [
+   "James Lanier Hardy",
+   "Elizabeth H. Moncrief"
   ]
  },
  {
   "key": "cordeliaWorsham",
   "name": "Cordelia Lenora Worsham",
-  "birth": "About 1876, in Mississippi",
+  "birth": "July 6, 1875, in Mississippi",
   "death": "February 16, 1938, in Hobbs, New Mexico",
   "parents": [
    "Rufus G. Worsham",
-   "Josephine Worsham"
+   "Josephine Garnett"
   ],
   "spouses": [
-   "P. D. Hardy"
+   "Putnam Darden Hardy",
+   "Dayton Carson Hardy"
   ],
   "children": [
-   "Rufus L. Hardy",
-   "Felix G. Hardy",
+   "Rufus Lanier Hardy",
+   "Felix Garrett Hardy",
    "Percy Delma Hardy",
    "Neval Sherfield Hardy",
    "Katherine Virginia Hardy"
@@ -3353,8 +3523,8 @@
   "sources": [
    "Named as Katherine’s mother in her obituary (George County Times, September 13, 2012) — rated probable",
    "A different Cordelia Hardy of Arkansas is a different person — do not merge",
-   "1910 and 1920 censuses, New Mexico, as wife of Put D. Hardy; 1930 census, Mobile County, Alabama, listed with Dayton C. Hardy, a different man whose connection is not known (index)",
-   "New Mexico death record: Cordelia Lenora Hardy, died February 16, 1938, Hobbs, aged 62, father Rufus Worsham (index; spelled Wersham and Warshaw)",
+   "1910 and 1920 censuses, New Mexico, as wife of Put D. Hardy; 1930 census, Mobile County, Alabama, with Dayton C. Hardy, Putnam’s brother, whom she had married",
+   "CONFIRMED: New Mexico death certificate, 1938 (read): born July 6, 1875; father Rufus Worsham, mother’s maiden name Garnett; husband Dayton C. Hardy",
    "Buried at Brunson Memorial Cemetery, Eunice (Find a Grave index)",
    "1880 census, Leflore County, Mississippi: Cordelia, 4, with R. G. and Josephine Worsham (index) — rated probable"
   ]
@@ -3362,10 +3532,10 @@
  {
   "key": "katherineHardy",
   "name": "Katherine Virginia Hardy",
-  "birth": "June 22, 1916",
+  "birth": "June 22, 1916, in Eunice, New Mexico (probable)",
   "death": "September 8, 2012",
   "parents": [
-   "P. D. Hardy",
+   "Putnam Darden Hardy",
    "Cordelia Lenora Worsham"
   ],
   "spouses": [
@@ -3375,8 +3545,7 @@
    "Aubrey Ray Cochran"
   ],
   "sources": [
-   "Her obituary (George County Times, September 13, 2012) names her parents as P. D. Hardy and Cordelia (Worsham) Hardy — rated probable",
-   "Her SS-5 application is the record that would settle her parentage",
+   "Her obituary (George County Times, September 13, 2012) names her parents as P. D. Hardy and Cordelia (Worsham) Hardy",
    "Probably the Virginia Hardy, 13, born in New Mexico, with Cordelia in Mobile County, Alabama, in the 1930 census (index)",
    "In October 1940 her husband registered for the draft in Lea County, New Mexico, where Percy and Neval Hardy lived, which supports the Hardy family shown here",
    "Marriage notice, Biloxi Daily Herald, January 24, 1936 (index; article not read)"
@@ -3429,71 +3598,18 @@
   ]
  },
  {
-  "key": "johnACooley",
-  "name": "John A. Cooley",
-  "birth": "About 1745",
-  "death": "Before 1795, in Darlington County, South Carolina",
-  "spouses": [
-   "Rachel Cooley"
-  ],
-  "children": [
-   "Kinchen Cooley Sr."
-  ],
-  "sources": [
-   "McKeehan's compiled Cooley genealogy",
-   "His will, dated December 2, 1793, Darlington County, South Carolina, names a son Kinchen",
-   "An earlier John Cooley who died in 1767 in Halifax County, North Carolina stays possible only and is not entered",
-   "Served 116 days in the South Carolina militia in 1781 and was paid for it (Stub Indents, claim 56)",
-   "His will was proved in December 1795"
-  ]
- },
- {
-  "key": "rachelCooley",
-  "name": "Rachel Cooley",
-  "spouses": [
-   "John A. Cooley"
-  ],
-  "children": [
-   "Kinchen Cooley Sr."
-  ],
-  "sources": [
-   "Named in John A. Cooley's 1793 will",
-   "Often called Rachel Kinchen in online trees; McKeehan found no proof of her maiden name, so it is possible only"
-  ]
- },
- {
-  "key": "kinchenCooley",
-  "name": "Kinchen Cooley Sr.",
-  "birth": "About 1780, in North Carolina",
-  "death": "Before June 1860, in Greene County, Mississippi",
-  "parents": [
-   "John A. Cooley",
-   "Rachel Cooley"
-  ],
-  "spouses": [
-   "Lucy Drusilla Shepherd"
-  ],
-  "children": [
-   "Ruth Cooley"
-  ],
-  "sources": [
-   "The 1850 Greene County census lists “Kinchin Cooly,” 70, born in North Carolina, with Lucy and 15-year-old Ruth — so Lucy's husband and Ruth's father is Kinchen Sr.",
-   "McKeehan's compiled genealogy agrees",
-   "A younger Kinchen (Jr., born 1803) is a different man",
-   "Compiled trees give his death as July 1858 or July 1859",
-   "His father’s will of December 2, 1793, left land to four sons: John, Allen, William and Kinchen"
-  ]
- },
- {
   "key": "lucyShepherd",
   "name": "Lucy Drusilla Shepherd",
   "birth": "January 4, 1804",
   "death": "October 8, 1882, in Mississippi",
-  "spouses": [
-   "Kinchen Cooley Sr."
-  ],
   "children": [
-   "Ruth Cooley"
+   "Ruth Champenois"
+  ],
+  "sources": [
+   "1880 census, Greene County, Mississippi: Drucilla, 76, a widow, in John Cochran’s house as his mother-in-law",
+   "1850 census: Lucy Cooly, 46, with Kinchen Cooley, her later husband",
+   "Kinchen Cooley was shown here as Ruth’s father. He was probably her stepfather, so he and his parents were taken off the tree in December 2026",
+   "Rated probable: a mother-in-law could also be a stepmother"
   ]
  },
  {
@@ -3544,7 +3660,8 @@
   "sources": [
    "A son of Osborn the old tree had omitted entirely — rated probable",
    "His Confederate service in Company D, Consolidated Crescent Regiment is confirmed",
-   "His death date is from his widow's pension application; Find a Grave gives July 16, 1907"
+   "His death date is from his widow's pension application; Find a Grave gives July 16, 1907",
+   "Pension application, September 3, 1900 (page read; pictured in Old records): aged 77, enlisted 1863 in Rapides Parish, Louisiana"
   ]
  },
  {
@@ -3560,7 +3677,7 @@
  {
   "key": "johnRBrewer",
   "name": "John R. Brewer",
-  "birth": "About 1881, in Mississippi",
+  "birth": "February 26, 1882, in Mississippi",
   "death": "June 6, 1920",
   "parents": [
    "Christopher Columbus Brewer",
@@ -3574,7 +3691,8 @@
   ],
   "sources": [
    "World War I draft card (image read), signed September 12, 1918: John R. Brewer of Leakesville, Greene County, 37, running his own sawmill; gray eyes, black hair. He did not know his birthday, only the year, 1881. Rated probable that this is our John: the name, place and age fit, but his wife is not named",
-   "1920 census, Leaf, Greene County (index): John R. and Francis Brewer with Rex, Avia, Jessie, Dan, Hermon, Devan and Willie D."
+   "1920 census, Leaf, Greene County (index): John R. and Francis Brewer with Rex, Avia, Jessie, Dan, Hermon, Devan and Willie D.",
+   "Gravestone photograph, Unity Cemetery, Leakesville: born February 26, 1882, died June 6, 1920"
   ]
  },
  {
@@ -3629,7 +3747,12 @@
    "Marsha Marie Brewer"
   ],
   "sources": [
-   "Her maiden name, Littlefield, comes from her children's California Birth Index entries — rated probable"
+   "CONFIRMED: Los Angeles marriage record, January 25, 1941 (index), names her parents as Marion C. Littlefield and Marie Roehlen",
+   "1920 census, Klein, Montana, aged 3, with her parents"
+  ],
+  "parents": [
+   "Marion Charles Littlefield",
+   "Marie Roehlen"
   ]
  },
  {
@@ -3660,7 +3783,12 @@
    "The 1860 census age of 39 supports 1821; Find a Grave and WikiTree say 1811",
    "Married Martha Ann Lundy on January 14, 1845, in Mobile, Alabama, then Louisa Jane Courtney",
    "Marriages rated probable",
-   "His Confederate pension application, sworn August 20, 1902, has been read: aged 80, a farmer, married, post office Eubank, resident in Mississippi 78 years, enlisted 1861 in Company A under Captain Murdock McInnis, served three years. An age of 80 fits a birth about 1821 or 1822 and rules out 1811 (Mississippi Department of Archives and History, Series 1201)"
+   "His Confederate pension application, sworn August 20, 1902, has been read: aged 80, a farmer, married, post office Eubank, resident in Mississippi 78 years, enlisted 1861 in Company A under Captain Murdock McInnis, served three years. An age of 80 fits a birth about 1821 or 1822 and rules out 1811 (Mississippi Department of Archives and History, Series 1201)",
+   "On December 15, 1899, he asked the land office for a patent to the land his father had settled in 1811 (Mills)"
+  ],
+  "parents": [
+   "William Ball",
+   "Charlotte Lee"
   ]
  },
  {
@@ -3990,7 +4118,11 @@
    "The 1950 census (Cameron County, ED 31-107) was read from the image: 'Lupe' Tovar, 44, a farm hand, with Nicolasa and seven children, and his sister Louisa; it gives his birthplace as Texas, which the baptism contradicts",
    "His own 1942 draft card (image read), signed March 16, 1942: born August 4, 1904, at Tula, Tamaulipas; a farmer at San Marcos Ranch, Combes, for Joe Ballinger of San Benito; mail to Box 34, Sebastian; nearest contact Mrs. Nicolasa Jimenez Tovar",
    "So his birthplace is confirmed. His birthday is not: he gave August 4 himself, and his death record agrees, while the baptism index and the Social Security entry read November 15",
-   "Obituary, Harlingen, December 2, 1967 (clipping read): aged 64, died in Lamesa on Wednesday; survived by his wife, Mrs. Nicolasa J. Tovar of Harlingen, by Raul Tovar of Lamesa and other children, and by a sister, Luisa; buried at Sebastian"
+   "Obituary, Harlingen, December 2, 1967 (clipping read): aged 64, died in Lamesa on Wednesday; survived by his wife, Mrs. Nicolasa J. Tovar of Harlingen, by Raul Tovar of Lamesa and other children, and by a sister, Luisa; buried at Sebastian",
+   "CONFIRMED: Texas death certificate, 1967 (read), told by his son Raul: died November 29 at Lamesa, Dawson County, after 30 days there; his home was at Sebastian",
+   "Two Harlingen newspaper notices, December 1 and 2, 1967",
+   "World War II draft card, March 16, 1942 (read): born August 4, 1904, at Tula; farming on San Marcos Ranch; he signed it himself",
+   "1930 census, Willacy County, single, with his parents"
   ]
  },
  {
@@ -3999,7 +4131,8 @@
   "birth": "About 1913, in Texas",
   "sources": [
    "1950 U.S. Census, Cameron County, Texas, ED 31-107, read from the image — sister of the head of household, Guadalupe Tovar, 37, never married, a housekeeper in a private home",
-   "Her mother’s 1954 obituary names her, Miss Luisa Tovar, as a daughter (clipping read)"
+   "Her mother’s 1954 obituary names her, Miss Luisa Tovar, as a daughter (clipping read)",
+   "The 1930 census, Willacy County, has Luisa, 24, born in Mexico, with her parents, so her age and birthplace are not settled"
   ],
   "parents": [
    "Francisco Tovar",
@@ -4038,7 +4171,15 @@
    "Nicolasa Jimenez Hernandez"
   ],
   "sources": [
-   "CONFIRMED — named as father in Nicolasa's Matamoros baptism index record"
+   "Texas death certificate, 1941 (read): a farmer, born at Galveston Ranch near La Feria, son of Jorge Jimenez and Beatriz Garcia; buried at Tio Cano Cemetery",
+   "Married Guadalupe Hernandez in Cameron County, Texas, August 25, 1905",
+   "Named as father in Nicolasa’s Matamoros baptism (index)"
+  ],
+  "birth": "January 31, 1879, near La Feria, Texas",
+  "death": "April 19, 1941, in La Feria, Texas",
+  "parents": [
+   "Jorge Jimenez",
+   "Beatriz Garcia"
   ]
  },
  {
@@ -4051,7 +4192,15 @@
    "Nicolasa Jimenez Hernandez"
   ],
   "sources": [
-   "CONFIRMED — named as mother in Nicolasa's Matamoros baptism index record"
+   "Texas death certificate, 1946 (read): daughter of Ramon Hernandez and Concepción Zuna. Her birth year is written over and could be 1888 or 1891",
+   "Married Pedro Jimenez in Cameron County, Texas, August 25, 1905",
+   "Named as mother in Nicolasa’s Matamoros baptism (index)"
+  ],
+  "birth": "July 31, about 1890, in Texas",
+  "death": "October 21, 1946, in Harlingen, Texas",
+  "parents": [
+   "Ramon Hernandez",
+   "Concepción Zuna"
   ]
  },
  {
@@ -4072,7 +4221,7 @@
    "Mercedes Loredo"
   ],
   "sources": [
-   "Baptized June 4, 1907, at San Diego de la Unión, Guanajuato, son of Andrés Loredo and Benigna Núñez — read from the image; that he is our Quirino is rated probable",
+   "Baptized June 4, 1907, at San Diego de la Unión, Guanajuato, son of Andrés Loredo and Benigna Núñez — read from the image. CONFIRMED as our Quirino: Andrés Loredo reported the death of Quirino and Macaria’s baby at Cárdenas in 1930 as the child’s grandfather",
    "1930 census, Cárdenas: Quirino, 23, born in Guanajuato, with Macaria Soto, their children, and Andrés Loredo, 52 (index)",
    "CORRECTED December 2026: the parents entered before, Agustín Loredo and Gregoria Rodríguez, had a son Quirino who died in 1919 aged 13",
    "Aurelia’s 1926 birth and Benjamín’s 1930 death records both name Quirino as Macaria’s husband. The 1950 census (Cameron County, ED 31-107) writes him as 'Lupe' Loredo, 40 — probably the same man, since a son in that house fits, by name and age, a boy in the 1930 Cárdenas household"
@@ -4081,7 +4230,7 @@
  {
   "key": "macariaSoto",
   "name": "Macaria Soto",
-  "birth": "March 20, 1909, in San Luis de la Paz, Guanajuato, Mexico",
+  "birth": "About February 21, 1909, in San Luis de la Paz, Guanajuato, Mexico",
   "death": "October 15, 1998, in Oakland, California",
   "parents": [
    "Fermin Soto",
@@ -4097,8 +4246,8 @@
    "Mercedes Loredo"
   ],
   "sources": [
-   "Her civil birth registration, April 3, 1909, gives March 20, 1909 (index)",
-   "Her dates are flagged, not silently fixed: her baptism (February 28, 1909) is dated before the birth date on her record (March 20, 1909) — one is a transcription error, and the baptism image settles it",
+   "Baptized February 28, 1909, seven days old, at San Luis de la Paz (page read), so she was born about February 21",
+   "Her civil birth record, April 3, 1909 (read), says March 20, which cannot be right for a child baptized in February. The family used March 20",
    "The 1950 census (ED 31-107) lists her as wife, 40, in the Loredo household two doors from the Tovars — which is how her daughter Mercedes and Raul Tovar were neighbors before they married"
   ]
  },
@@ -4121,7 +4270,8 @@
    "Rafael Soto"
   ],
   "sources": [
-   "His baptism was read in the index (FamilySearch, México bautismos): Fermin Soto Ponce, christened July 7, 1875, at San Luis Rey, San Luis de la Paz, Guanajuato — his parents, Rafael Soto and Tiburcia Ponce, are confirmed at index level"
+   "His baptism was read in the index (FamilySearch, México bautismos): Fermin Soto Ponce, christened July 7, 1875, at San Luis Rey, San Luis de la Paz, Guanajuato — his parents, Rafael Soto and Tiburcia Ponce, are confirmed at index level",
+   "The ages in his later records vary, from 27 in 1909 to about 36 at his death"
   ]
  },
  {
@@ -4140,7 +4290,7 @@
  {
   "key": "rafaelSoto",
   "name": "Rafael Ebaristo Soto Castro",
-  "birth": "Possibly October 24, 1843, in Dolores Hidalgo, Guanajuato, Mexico",
+  "birth": "About 1847 (possibly October 24, 1843), in Guanajuato, Mexico",
   "spouses": [
    "Tiburcia Ponce"
   ],
@@ -4151,8 +4301,9 @@
    "His marriage to Tiburcia Ponce (written “Ponse”), July 19, 1866, at San Diego de la Unión, Guanajuato, is indexed but does not name his parents",
    "The 1843 Dolores Hidalgo baptism of Rafael Ebaristo Soto Castro, son of Teodoro Soto and Lucia Castro, is possibly the same man — not yet proven",
    "The Soto line is a Guanajuato line, not San Luis Potosí as family tradition had it",
-   "His two 1866 marriage dates (July 1 and July 19) are unresolved — plausibly the civil and religious ceremonies"
-  ]
+   "Buried May 21, 1892, at San Luis de la Paz, aged 45, husband of Tiburcia Ponce. That age points to about 1847, which is against the 1843 baptism"
+  ],
+  "death": "May 1892, in San Luis de la Paz, Guanajuato, Mexico"
  },
  {
   "key": "tiburciaPonce",
@@ -4200,9 +4351,9 @@
  },
  {
   "key": "henryBoeck",
-  "name": "Henry Boeck",
+  "name": "Johann Heinrich Boeck",
   "spouses": [
-   "Henrieta Schuskan"
+   "Henriette Schuckar"
   ],
   "children": [
    "Gustav Edward Boeck",
@@ -4211,18 +4362,25 @@
    "Robert Adolf Boeck",
    "Therese Emma Boeck",
    "Elisabeth Amalie Boeck",
-   "Auguste Henriette Boeck"
+   "Auguste Henriette Boeck",
+   "Albert Julius Boeck",
+   "Maria Bertha Boeck"
   ],
   "sources": [
-   "Named as Gustav's father on Gustav's 1931 Ohio death certificate (the informant was Gustav's son Charles) — rated probable",
-   "Written Heinrich Boeck in the Konitz baptism indexes"
-  ]
+   "Gustav’s 1853 baptism, read in the original church book: Heinrich Böck, foot gendarme at Konitz",
+   "Marriage of Gustav and Rosa, Schneidemühl, October 25, 1879 (page read): Heinrich Boeck, town treasury cashier at Konitz",
+   "Marriage of his son Albert Julius, July 14, 1893 (page read), which calls him Johann and says both parents had died",
+   "Married Henriette Schuckar in October 1845, near Königsberg in der Neumark and at Stargard (indexes, aged 25; rated probable)",
+   "Written Henry on Gustav’s 1931 Ohio death certificate"
+  ],
+  "birth": "About 1820",
+  "death": "Before July 1893"
  },
  {
   "key": "henrietaSchuskan",
-  "name": "Henrieta Schuskan",
+  "name": "Henriette Schuckar",
   "spouses": [
-   "Henry Boeck"
+   "Johann Heinrich Boeck"
   ],
   "children": [
    "Gustav Edward Boeck",
@@ -4231,13 +4389,22 @@
    "Robert Adolf Boeck",
    "Therese Emma Boeck",
    "Elisabeth Amalie Boeck",
-   "Auguste Henriette Boeck"
+   "Auguste Henriette Boeck",
+   "Albert Julius Boeck",
+   "Maria Bertha Boeck"
   ],
   "sources": [
-   "Named as Gustav's mother on Gustav's 1931 Ohio death certificate — her surname is a probable reading of a faint image",
-   "The Poznań marriage index spells the name Schuckas — a close variant, kept on record",
-   "The Konitz baptism indexes write it Schuckat, Schuckar, Schukar and Schucka",
-   "A similar couple in other trees, Johann Heinrich Boeck and Henrieta Augusta Schukar, is kept separate until a record links them"
+   "Gustav’s 1853 baptism, read in the original church book, as Schucker",
+   "Marriage of Gustav and Rosa, Schneidemühl, October 25, 1879 (page read), as Schuckar",
+   "Her son Albert Julius’s marriage, 1893 (page read), as Schucart, when she had died",
+   "Baptized Augustine Henriette Schuckar at Bernickow, September 1, 1822, daughter of Martin Schuckar and Dorothea Andres (index; rated probable)",
+   "This page used to call her Henrieta Schuskan, a reading of a faint 1931 certificate"
+  ],
+  "birth": "About September 1822, in Bernickow, Brandenburg, Prussia (probable)",
+  "death": "Before July 1893",
+  "parents": [
+   "Martin Schuckar",
+   "Dorothea Andres"
   ]
  },
  {
@@ -4317,7 +4484,7 @@
    "David Edsall"
   ],
   "children": [
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "David Edsall's first wife — they married December 19, 1810",
@@ -4343,22 +4510,11 @@
   "birth": "October 22, 1849",
   "parents": [
    "George M. Ryerson",
-   "Sarah C. Edsall"
+   "Sarah Catherine Edsall"
   ],
   "sources": [
    "Beers, Huron and Lorain counties, 1894",
    "Married Charles H. Burg of Paterson, New Jersey"
-  ]
- },
- {
-  "key": "zachariahHarrell",
-  "name": "Zachariah Harrell",
-  "children": [
-   "Winnie Harrell"
-  ],
-  "sources": [
-   "Daughdrill: A Family History (rootsweb) — father of Winnie, of Barnwell District, South Carolina; his wife’s name is not known",
-   "Rated probable"
   ]
  },
  {
@@ -4459,14 +4615,19 @@
   "sources": [
    "Named as Wesley McClain, born in Georgia, on his son Walter’s 1922 death certificate (image read)",
    "Gravestone photograph on Ancestry: J. W. McClain, January 26, 1848, to January 13, 1921; family trees read 1849, but the 1900 census says January 1848",
-   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6): married 32 years to Louiza, with William W., Walter C., John M. and Mary E."
+   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6): married 32 years to Louiza, with William W., Walter C., John M. and Mary E.",
+   "1850 census, Gordon County, Georgia, aged 1, with his parents"
   ],
-  "death": "January 13, 1921"
+  "death": "January 13, 1921",
+  "parents": [
+   "Joseph K. McClain",
+   "Jemima Fincannon"
+  ]
  },
  {
   "key": "louizaMcClain",
   "name": "Louisa Montgomery",
-  "birth": "About 1849, in Alabama",
+  "birth": "April 15, 1849, in Alabama",
   "spouses": [
    "Joseph Wesley McClain"
   ],
@@ -4475,7 +4636,14 @@
   ],
   "sources": [
    "Her maiden name and birthplace are on her son Walter’s 1922 Missouri death certificate (image read)",
-   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6), as Louiza"
+   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6), as Louiza",
+   "1860 census, Fayette County, Alabama, aged 10, with her parents",
+   "Exact dates from a family tree"
+  ],
+  "death": "October 27, 1930 (from a family tree)",
+  "parents": [
+   "James Madison Montgomery",
+   "Mary Elizabeth Strother Strong"
   ]
  },
  {
@@ -4527,7 +4695,8 @@
    "California Death Index: Eva M. Carver, mother’s maiden name Childs",
    "Buried at Rose Hills, Whittier (Find a Grave index)",
    "CONFIRMED: named as Ruby’s mother, Eva Mary Maxson, on the 1915 birth certificate (image read)",
-   "1900 census, Flint Township, Benton County, Arkansas (index, Ancestry 7602, record 2240583): Eva M., 17, daughter of Martin and Wealthie Maxon. Her death record gives her mother’s maiden name as Childs, and Martin married Wealthy Childs. Parents rated probable"
+   "1900 census, Flint Township, Benton County, Arkansas (index, Ancestry 7602, record 2240583): Eva M., 17, daughter of Martin and Wealthie Maxon. Her death record gives her mother’s maiden name as Childs, and Martin married Wealthy Childs. Parents rated probable",
+   "Obituary, 1965 (clipping read): “Mrs. Ruby Brown” is named as her daughter"
   ],
   "parents": [
    "Martin Lyman Maxson",
@@ -4553,7 +4722,7 @@
   "name": "Erastus Beach",
   "parents": [
    "Elias Beach",
-   "Amanda (Polly) Herrick"
+   "Amanda Herrick"
   ],
   "sources": [
    "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read). The published abstract leaves him out",
@@ -4998,6 +5167,7 @@
    "Rebecca Baker"
   ],
   "sources": [
+   "NOT an ancestor of this family: the London and Midway, Georgia, Ball line was disproved in print by Elizabeth Shown Mills. Kept here only so it is not added again",
    "Beck_Family_Tree_8.ged — carried into v9; not separately rated by the Dec 2026 reports"
   ]
  },
@@ -5144,6 +5314,7 @@
    "Bartholomew Ball"
   ],
   "sources": [
+   "NOT an ancestor of this family: the London and Midway, Georgia, Ball line was disproved in print by Elizabeth Shown Mills. Kept here only so it is not added again",
    "Beck_Family_Tree_8.ged — carried into v9; not separately rated by the Dec 2026 reports"
   ]
  },
@@ -5276,10 +5447,11 @@
   "birthplace": "Berkeley County, South Carolina, United States of America",
   "deathplace": "Berkeley County, South Carolina, United States of America",
   "parents": [
-   "William Ball",
+   "William Ball (died 1729)",
    "Margaret Sampson"
   ],
   "sources": [
+   "NOT an ancestor of this family: the London and Midway, Georgia, Ball line was disproved in print by Elizabeth Shown Mills. Kept here only so it is not added again",
    "Beck_Family_Tree_8.ged — carried into v9; not separately rated by the Dec 2026 reports"
   ]
  },
@@ -5294,7 +5466,7 @@
   ]
  },
  {
-  "name": "William Ball",
+  "name": "William Ball (died 1729)",
   "birth": "1678",
   "death": "1729",
   "birthplace": "Middlesex, London, England, United Kingdom",
@@ -5304,6 +5476,7 @@
    "Robart Ball"
   ],
   "sources": [
+   "NOT an ancestor of this family: the London and Midway, Georgia, Ball line was disproved in print by Elizabeth Shown Mills. Kept here only so it is not added again",
    "Beck_Family_Tree_8.ged — carried into v9; not separately rated by the Dec 2026 reports"
   ]
  },
@@ -6020,36 +6193,51 @@
  },
  {
   "key": "cresencioTovar",
-  "name": "Cresencio Tovar",
-  "birth": "In Mexico",
+  "name": "Crescencio Tovar",
+  "birth": "About 1845, in Rancho de Guadalupe, Tula, Tamaulipas, Mexico",
   "spouses": [
-   "Felicitas Castillo"
+   "María Felicitas Castillo"
   ],
   "children": [
    "Francisco Tovar"
   ],
   "sources": [
-   "Named on Francisco Tovar’s 1954 Texas death certificate (image read), as told by his son Guadalupe"
+   "Marriage to Felicitas Castillo, October 29, 1867, Tula, Tamaulipas (page read): aged 24, son of Dionicio Tovar and Matilde",
+   "Baptism of his son Francisco, 1872 (page read)",
+   "Named on Francisco’s 1954 Texas death certificate (read)",
+   "His stone at El Pie Cemetery, Combes, Texas, was put up by his children Francisco and Refugia. It gives his birth as 1832, but his parents married in 1844"
+  ],
+  "death": "December 14, 1937, in Cameron County, Texas",
+  "parents": [
+   "Dionicio Tovar",
+   "María Matilde Roque"
   ]
  },
  {
   "key": "felicitasCastillo",
-  "name": "Felicitas Castillo",
-  "birth": "In Mexico",
+  "name": "María Felicitas Castillo",
+  "birth": "About 1846, in Tula, Tamaulipas, Mexico",
   "spouses": [
-   "Cresencio Tovar"
+   "Crescencio Tovar"
   ],
   "children": [
    "Francisco Tovar"
   ],
   "sources": [
-   "Named on Francisco Tovar’s 1954 Texas death certificate (image read), as told by his son Guadalupe"
+   "Marriage, October 29, 1867, Tula, Tamaulipas (page read): aged 21",
+   "Texas death certificate, 1936 (read), told by her son Francisco Tovar",
+   "Buried at El Pie Cemetery, Combes, Texas, where her stone gives July 10, 1843, for her birth"
+  ],
+  "death": "September 21, 1936, in Cameron County, Texas",
+  "parents": [
+   "Luciano Castillo",
+   "Francisca Vasquez"
   ]
  },
  {
   "key": "macarioRodriguez",
   "name": "Macario Rodríguez",
-  "birth": "In Mexico",
+  "birth": "About 1850, in Mexico",
   "spouses": [
    "Luisa Hernández"
   ],
@@ -6057,7 +6245,14 @@
    "Severiana Rodríguez"
   ],
   "sources": [
-   "Named on Severiana Rodríguez’s 1954 Texas death certificate (image read), as told by Raul Tovar"
+   "Severiana’s baptism, 1867, Tula, Tamaulipas (page read), which also names his parents",
+   "Texas death certificate, 1935 (read): aged 85, a widower, 30 years in the United States",
+   "Named on Severiana’s 1954 Texas death certificate (read)"
+  ],
+  "death": "August 19, 1935, in Cameron County, Texas",
+  "parents": [
+   "José Tereso Rodríguez",
+   "Agustina de Leija"
   ]
  },
  {
@@ -6071,8 +6266,11 @@
    "Severiana Rodríguez"
   ],
   "sources": [
-   "Named on Severiana Rodríguez’s 1954 Texas death certificate (image read), as told by Raul Tovar"
-  ]
+   "Severiana’s baptism, 1867, Tula, Tamaulipas (page read), as María Luisa Hernandez",
+   "Her husband was a widower when he died in 1935",
+   "Named on Severiana’s 1954 Texas death certificate (read)"
+  ],
+  "death": "Before August 19, 1935"
  },
  {
   "key": "doraMiller",
@@ -6142,7 +6340,7 @@
  {
   "key": "johnMaxson3",
   "name": "Rev. John Maxson Jr.",
-  "birth": "1666",
+  "birth": "October 12, 1666, in Westerly, Rhode Island",
   "death": "October 28, 1748",
   "parents": [
    "John Maxson the elder",
@@ -6162,7 +6360,7 @@
  {
   "key": "judithClarke",
   "name": "Judith Clarke",
-  "birth": "October 12, 1667",
+  "birth": "October 12, 1667, in Westerly, Rhode Island",
   "spouses": [
    "Rev. John Maxson Jr."
   ],
@@ -6172,6 +6370,11 @@
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 3: daughter of Joseph Clarke and Bethiah Hubbard; married January 19, 1687",
    "Rated probable: one compiled family history, original records not seen"
+  ],
+  "death": "June 17, 1747",
+  "parents": [
+   "Joseph Clarke",
+   "Bethiah Hubbard"
   ]
  },
  {
@@ -6187,7 +6390,8 @@
    "Thankful Randall"
   ],
   "children": [
-   "Captain Matthew Maxson"
+   "Captain Matthew Maxson",
+   "Thankful Maxson"
   ],
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 4 and 8, number 15: married Thankful Randall on September 26, 1724; ten children",
@@ -6201,12 +6405,15 @@
    "John Maxson of Westerly"
   ],
   "children": [
-   "Captain Matthew Maxson"
+   "Captain Matthew Maxson",
+   "Thankful Maxson"
   ],
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 4: daughter of Matthew Randall and Eleanor Utter",
    "Rated probable: one compiled family history, original records not seen"
-  ]
+  ],
+  "birth": "About 1708, in Westerly, Rhode Island",
+  "death": "1785"
  },
  {
   "key": "matthewMaxson",
@@ -6241,6 +6448,11 @@
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 8: daughter of Thomas Potter and Mary Babcock; married December 21, 1749",
    "Rated probable: one compiled family history, original records not seen"
+  ],
+  "death": "January 2, 1799",
+  "parents": [
+   "Thomas Potter",
+   "Mary Babcock"
   ]
  },
  {
@@ -6252,39 +6464,46 @@
    "Martha Potter"
   ],
   "spouses": [
-   "Anne Merritt"
+   "Ann Elizabeth Marryott"
   ],
   "children": [
-   "George Maxson Jr."
+   "George Leroy Maxson"
   ],
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 19 and 42, number 280: a lieutenant in the Revolution; lived in Hopkinton, Rhode Island, then in Lebanon, Lincklaen, Friendship and Berlin, New York",
    "Rated probable: one compiled family history, original records not seen"
-  ]
+  ],
+  "death": "About 1796"
  },
  {
   "key": "anneMerritt",
-  "name": "Anne Merritt",
-  "birth": "1759, in Providence, Rhode Island",
+  "name": "Ann Elizabeth Marryott",
+  "birth": "November 1759, in Newport, Rhode Island",
   "spouses": [
    "George Maxson"
   ],
   "children": [
-   "George Maxson Jr."
+   "George Leroy Maxson"
   ],
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 19: married January 8, 1778",
-   "Rated probable: one compiled family history, original records not seen"
+   "Rated probable: one compiled family history, original records not seen",
+   "The Maxson book calls her Anne Merritt, born at Providence"
+  ],
+  "death": "About 1816",
+  "parents": [
+   "Samuel Marryott",
+   "Ann Hawkins"
   ]
  },
  {
   "key": "georgeMaxsonJr",
-  "name": "George Maxson Jr.",
+  "name": "George Leroy Maxson",
   "birth": "November 23, 1778, in Hopkinton, Rhode Island",
-  "death": "November 8, 1853",
+  "death": "November 8, 1853, in Wirt, Allegany County, New York",
   "parents": [
    "George Maxson",
-   "Anne Merritt"
+   "Ann Elizabeth Marryott"
   ],
   "spouses": [
    "Eleanor Barber"
@@ -6303,23 +6522,28 @@
   "birth": "May 15, 1776 (the book also says 1775/6)",
   "death": "November 13, 1852",
   "spouses": [
-   "George Maxson Jr."
+   "George Leroy Maxson"
   ],
   "children": [
    "Nathan Maxson"
   ],
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 21 and 42, number 324: daughter of Nathan Barber and Thankful Maxson, who was a sister of Captain Matthew Maxson. So she married a cousin",
-   "Rated probable: one compiled family history, original records not seen"
+   "Rated probable: one compiled family history, original records not seen",
+   "Another account gives May 15, 1775, for her birth"
+  ],
+  "parents": [
+   "Captain Nathan Barber",
+   "Thankful Maxson"
   ]
  },
  {
   "key": "nathanMaxson",
   "name": "Nathan Maxson",
   "birth": "February 10, 1808, in Richburg, New York",
-  "death": "October 27, 1878, in Dwight, Illinois",
+  "death": "October 24, 1878, in Round Grove, Livingston County, Illinois",
   "parents": [
-   "George Maxson Jr.",
+   "George Leroy Maxson",
    "Eleanor Barber"
   ],
   "spouses": [
@@ -6331,7 +6555,9 @@
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 81, number 1439",
    "A Find a Grave index gives the same dates, with his grave at Dwight, Illinois",
-   "Rated probable"
+   "Rated probable",
+   "Death notice, The Sabbath Recorder, December 5, 1878. A grave index says October 27, at Dwight",
+   "1855 census, Wirt, New York, with his wife and children (index)"
   ]
  },
  {
@@ -6348,7 +6574,12 @@
   "sources": [
    "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 81 and 82: married at Ceres, New York, August 25, 1832; died at Pardee, Kansas",
    "A Find a Grave index places her grave at Cummings, Atchison County, and agrees on the dates",
-   "Rated probable"
+   "Rated probable",
+   "Death notice, The Sabbath Recorder, December 16, 1880: a founding member of the Seventh Day Baptist churches at Richburg, New York, and Farina, Illinois. Its age for her points to a birth in February 1814"
+  ],
+  "parents": [
+   "John Daniel Palmer",
+   "Mary Elizabeth Oliver"
   ]
  },
  {
@@ -6376,32 +6607,33 @@
  },
  {
   "key": "lemanAndros",
-  "name": "Leman Andros",
+  "name": "Leman Andrus",
   "birth": "About 1798",
   "spouses": [
-   "Wealthy A. Andros"
+   "Wealthy Ann Cobb"
   ],
   "children": [
-   "Thankful Andros"
+   "Thankful Cobb Andrus"
   ],
   "sources": [
    "1855 New York census, Wirt, Allegany County (index, Ancestry 7181, record 1655042251): Leman Andros, 57, with Wetthy A., 56, Thankful Childs, 26, Alonzo Childs, 29, and Wealthy A. Childs, 2, a grandchild",
-   "Rated probable"
+   "Rated probable",
+   "Also written Andros"
   ]
  },
  {
   "key": "wealthyAndros",
-  "name": "Wealthy A. Andros",
+  "name": "Wealthy Ann Cobb",
   "birth": "About 1799",
   "spouses": [
-   "Leman Andros"
+   "Leman Andrus"
   ],
   "children": [
-   "Thankful Andros"
+   "Thankful Cobb Andrus"
   ],
   "sources": [
    "1855 New York census, Wirt, Allegany County (index), written Wetthy A.",
-   "Her maiden name is not known",
+   "Her maiden name, Cobb, is from a family tree",
    "Rated probable"
   ]
  },
@@ -6410,7 +6642,7 @@
   "name": "Alonzo Childs",
   "birth": "About 1826",
   "spouses": [
-   "Thankful Andros"
+   "Thankful Cobb Andrus"
   ],
   "children": [
    "Wealthy Ann Childs"
@@ -6422,11 +6654,11 @@
  },
  {
   "key": "thankfulAndros",
-  "name": "Thankful Andros",
+  "name": "Thankful Cobb Andrus",
   "birth": "About 1829",
   "parents": [
-   "Leman Andros",
-   "Wealthy A. Andros"
+   "Leman Andrus",
+   "Wealthy Ann Cobb"
   ],
   "spouses": [
    "Alonzo Childs"
@@ -6446,7 +6678,7 @@
   "death": "December 2, 1905, in Benton County, Arkansas",
   "parents": [
    "Alonzo Childs",
-   "Thankful Andros"
+   "Thankful Cobb Andrus"
   ],
   "spouses": [
    "Martin Lyman Maxson"
@@ -6459,6 +6691,2055 @@
    "1855 census, Wirt, New York, aged 2 (index)",
    "Find a Grave index: born January 31, 1853, at Wirt; died December 2, 1905; Springtown, Arkansas. The family book says Niagara, New York",
    "Rated probable"
+  ]
+ },
+ {
+  "key": "stellaOliver",
+  "name": "Stella Stanley Oliver",
+  "birth": "July 27, 1887 or 1888, in Dennison, Ohio",
+  "spouses": [
+   "Charles Robert Beck"
+  ],
+  "sources": [
+   "Marriage record, Franklin County, Ohio: married Charley R. Boeck at Columbus, May 28, 1906",
+   "With Gustav and Rosa in Dennison in the 1910 census, and with Charles at Elyria in 1920"
+  ]
+ },
+ {
+  "key": "vernaAby",
+  "name": "Verna Eliza (Aby) Barth",
+  "birth": "September 27, 1889, in Nebraska",
+  "death": "March 16, 1973, in California",
+  "spouses": [
+   "Charles Robert Beck"
+  ],
+  "sources": [
+   "Marriage record, Orange County, California: married Charles R. Beck at Fullerton, November 29, 1942"
+  ]
+ },
+ {
+  "key": "albertLueck",
+  "name": "Albert Lück",
+  "birth": "In Germany",
+  "death": "Before October 1879",
+  "spouses": [
+   "Rosa Mittelstaedt"
+  ],
+  "children": [
+   "Alma Lück",
+   "Georg Albert Ferdinand Lück",
+   "Arthur Willy Gustav Lück",
+   "Lydia Alwine Clara Lück"
+  ],
+  "sources": [
+   "Named as the father of four children baptized at Nakel, 1866 to 1871 (index)",
+   "Named as Albert Luecht on his daughter Alma’s Ohio death record",
+   "Rosa was a widow when she married Gustav on October 25, 1879"
+  ]
+ },
+ {
+  "key": "almaLueck",
+  "name": "Alma Lück",
+  "birth": "September 9, 1869, in Nakel, Posen, Prussia",
+  "death": "November 19, 1939, in Dennison, Ohio",
+  "parents": [
+   "Albert Lück",
+   "Rosa Mittelstaedt"
+  ],
+  "spouses": [
+   "Henry J. Senft"
+  ],
+  "sources": [
+   "Baptism index, Protestant church, Nakel, Kreis Wirsitz, Posen",
+   "Married Henry Senft at Dennison on October 19, 1887, as Alma Lick",
+   "Her Ohio death record names her parents as Albert Luecht and Rose Beck",
+   "Next door to Gustav and Rosa in the 1910 census"
+  ]
+ },
+ {
+  "key": "henrySenft",
+  "name": "Henry J. Senft",
+  "birth": "September 1858, in Ohio",
+  "death": "1916",
+  "spouses": [
+   "Alma Lück"
+  ],
+  "sources": [
+   "Ohio county marriage record, Tuscarawas County, October 19, 1887",
+   "Censuses of Dennison"
+  ]
+ },
+ {
+  "key": "lydiaLueck",
+  "name": "Lydia Alwine Clara Lück",
+  "birth": "July 14, 1871, in Nakel, Posen, Prussia",
+  "death": "March 13, 1886, in Dennison, Ohio",
+  "parents": [
+   "Albert Lück",
+   "Rosa Mittelstaedt"
+  ],
+  "sources": [
+   "Baptism index, Protestant church, Nakel, Kreis Wirsitz, Posen",
+   "A Dennison death register lists Lydia Boeck, about 15, on March 13, 1886",
+   "That the two are one girl, using her stepfather’s name, is rated probable"
+  ]
+ },
+ {
+  "key": "georgLueck",
+  "name": "Georg Albert Ferdinand Lück",
+  "birth": "June 6, 1866, in Nakel, Posen, Prussia",
+  "parents": [
+   "Albert Lück",
+   "Rosa Mittelstaedt"
+  ],
+  "sources": [
+   "Baptism index, Protestant church, Nakel, Kreis Wirsitz, Posen"
+  ]
+ },
+ {
+  "key": "arthurLueck",
+  "name": "Arthur Willy Gustav Lück",
+  "birth": "July 8, 1868, in Nakel, Posen, Prussia",
+  "death": "August 13, 1868, in Nakel, Posen, Prussia",
+  "parents": [
+   "Albert Lück",
+   "Rosa Mittelstaedt"
+  ],
+  "sources": [
+   "Baptism index, Protestant church, Nakel, Kreis Wirsitz, Posen"
+  ]
+ },
+ {
+  "key": "walterForster",
+  "name": "Walter Thomas Forster",
+  "birth": "1879",
+  "death": "1951",
+  "spouses": [
+   "Frieda Emma Boeck"
+  ],
+  "sources": [
+   "Ohio county marriage record, Tuscarawas County, July 31, 1900",
+   "Censuses of Dennison and Columbus, 1910 to 1950"
+  ]
+ },
+ {
+  "key": "martinSchuckar",
+  "name": "Martin Schuckar",
+  "spouses": [
+   "Dorothea Andres"
+  ],
+  "children": [
+   "Henriette Schuckar",
+   "Martin Friedrich Schuckar"
+  ],
+  "sources": [
+   "Baptism index, Bernickow, near Königsberg in der Neumark, Brandenburg",
+   "Rated probable: the marriage index does not name Henriette’s father, so the link is one step short"
+  ]
+ },
+ {
+  "key": "dorotheaAndres",
+  "name": "Dorothea Andres",
+  "spouses": [
+   "Martin Schuckar"
+  ],
+  "children": [
+   "Henriette Schuckar",
+   "Martin Friedrich Schuckar"
+  ],
+  "sources": [
+   "Baptism index, Bernickow, near Königsberg in der Neumark, Brandenburg",
+   "Rated probable: the marriage index does not name Henriette’s father, so the link is one step short"
+  ]
+ },
+ {
+  "key": "martinFriedrichSchuckar",
+  "name": "Martin Friedrich Schuckar",
+  "birth": "About 1819, in Bernickow, Brandenburg, Prussia",
+  "parents": [
+   "Martin Schuckar",
+   "Dorothea Andres"
+  ],
+  "sources": [
+   "Baptized February 21, 1819",
+   "Baptism index, Bernickow, near Königsberg in der Neumark, Brandenburg",
+   "Rated probable: the marriage index does not name Henriette’s father, so the link is one step short"
+  ]
+ },
+ {
+  "key": "albertJuliusBoeck",
+  "name": "Albert Julius Boeck",
+  "birth": "September 28, 1845, in Königsberg in der Neumark, Brandenburg, Prussia",
+  "parents": [
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
+  ],
+  "sources": [
+   "Baptized October 26, 1845, in the Stargard military parish (index)",
+   "Marriage record, Schneidemühl, July 14, 1893 (page read): a royal locomotive driver, son of the town treasury cashier Johann Boeck and Henriette Schucart of Konitz"
+  ]
+ },
+ {
+  "key": "mariaBerthaBoeck",
+  "name": "Maria Bertha Boeck",
+  "birth": "March 28, 1851, in Pomerania, Prussia",
+  "death": "August 26, 1851",
+  "parents": [
+   "Johann Heinrich Boeck",
+   "Henriette Schuckar"
+  ],
+  "sources": [
+   "Stargard military church book: baptized April 6, 1851, and died at five months (index)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "ewaldBoeck",
+  "name": "Ewald Heinrich Boeck",
+  "birth": "April 16, 1880, in Schneidemühl, Posen, Prussia",
+  "parents": [
+   "Gustav Edward Boeck",
+   "Rosa Mittelstaedt"
+  ],
+  "sources": [
+   "Birth register index, Schneidemühl, 1880, number 156",
+   "What became of him is not known"
+  ]
+ },
+ {
+  "key": "johannMittelstaedt",
+  "name": "Johann August Mittelstaedt",
+  "birth": "August 4, 1839, in Kolmar, Posen, Prussia",
+  "parents": [
+   "Carl Ludwig Mittelstaedt",
+   "Hanna Dorothea Weidner"
+  ],
+  "sources": [
+   "Baptism index, Kolmar, August 11, 1839",
+   "Rated probable: same town and same parents’ names as Rosa"
+  ]
+ },
+ {
+  "key": "jacobFrank",
+  "name": "Jacob Frank",
+  "birth": "About 1785, in Lancaster County, Pennsylvania",
+  "death": "February 26, 1826 or 1827, in Lancaster County, Pennsylvania",
+  "parents": [
+   "Johan Valentin Franc",
+   "Catherine Brua"
+  ],
+  "sources": [
+   "Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): he was left the home plantation",
+   "Dates from a DAR lineage form"
+  ]
+ },
+ {
+  "key": "susannaFrank",
+  "name": "Susanna Frank",
+  "birth": "Between 1782 and 1789, in Lancaster County, Pennsylvania",
+  "parents": [
+   "Johan Valentin Franc",
+   "Catherine Brua"
+  ],
+  "spouses": [
+   "Lewis Fondersmith"
+  ],
+  "sources": [
+   "Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): over 14 but under age in July 1803, with her husband Lewis Fondersmith as guardian"
+  ]
+ },
+ {
+  "key": "lewisFondersmith",
+  "name": "Lewis Fondersmith",
+  "spouses": [
+   "Susanna Frank"
+  ],
+  "sources": [
+   "Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): a gunsmith of Strasburg, made his wife’s guardian; on September 9, 1803, he signed for her share"
+  ]
+ },
+ {
+  "key": "elizabethFrank",
+  "name": "Elizabeth Frank",
+  "parents": [
+   "Johan Valentin Franc",
+   "Catherine Brua"
+  ],
+  "sources": [
+   "Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read)"
+  ]
+ },
+ {
+  "key": "valentineFrankJr",
+  "name": "Valentine Frank Jr.",
+  "birth": "After 1781, in Lancaster County, Pennsylvania",
+  "death": "Between 1799 and 1803",
+  "parents": [
+   "Johan Valentin Franc",
+   "Catherine Brua"
+  ],
+  "sources": [
+   "Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): he was to learn a trade at eighteen, but died young and unmarried before September 1803"
+  ]
+ },
+ {
+  "key": "jacobBruaJr",
+  "name": "Jacob Brua Jr.",
+  "death": "After November 1814",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read)"
+  ]
+ },
+ {
+  "key": "johnBrua",
+  "name": "John Brua",
+  "death": "Before September 1804",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read): he had died by then, leaving eight children"
+  ]
+ },
+ {
+  "key": "elizabethBrua",
+  "name": "Elizabeth (Brua) Kinser",
+  "death": "Before March 5, 1800",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "spouses": [
+   "Henry Kinser"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read)"
+  ]
+ },
+ {
+  "key": "henryKinser",
+  "name": "Henry Kinser",
+  "spouses": [
+   "Elizabeth (Brua) Kinser"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read)",
+   "He and Catherine Frank were executors for Valentin Franck"
+  ]
+ },
+ {
+  "key": "maryBrua",
+  "name": "Mary (Brua) Rockey",
+  "death": "After 1810",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read): wife of George Rockey"
+  ]
+ },
+ {
+  "key": "sarahBrua",
+  "name": "Sarah (Brua) Ferree",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read): “Sally,” wife of Daniel Ferree"
+  ]
+ },
+ {
+  "key": "susannaBrua",
+  "name": "Susanna (Brua) Shirtz",
+  "parents": [
+   "Hans Jacob Brua",
+   "Jenny Ferree"
+  ],
+  "sources": [
+   "Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read): wife of Christian Shirts"
+  ]
+ },
+ {
+  "key": "hannahBrua",
+  "name": "Hannah Brua",
+  "spouses": [
+   "Hans Jacob Brua"
+  ],
+  "sources": [
+   "Lancaster County deed of February 5, 1788: Jacob Brua Senior and his wife Hannah sold a lot in Strasburg (deed read)",
+   "Her maiden name is not known",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "andrewFerree",
+  "name": "Andrew Ferree",
+  "birth": "1701, in Steinweiler, Palatinate, Germany",
+  "death": "December 20, 1735, in Strasburg Township, Lancaster County, Pennsylvania",
+  "parents": [
+   "Daniel Ferree",
+   "Anna Maria Leininger"
+  ],
+  "spouses": [
+   "Mary Reed"
+  ],
+  "children": [
+   "Jenny Ferree",
+   "Joseph Ferree",
+   "David Ferree",
+   "Lydia (Ferree) Lefever"
+  ],
+  "sources": [
+   "Lancaster County deed of April 1775 between David and Joseph Ferree, and an Orphans Court petition of 1804 (court records read)",
+   "The deed says he built on land his father gave him and died without a deed to it, before 1745",
+   "Baptized September 28, 1701; his dates come from compiled genealogies"
+  ]
+ },
+ {
+  "key": "maryReed",
+  "name": "Mary Reed",
+  "birth": "About 1701",
+  "death": "About 1736",
+  "spouses": [
+   "Andrew Ferree"
+  ],
+  "children": [
+   "Jenny Ferree",
+   "Joseph Ferree",
+   "David Ferree",
+   "Lydia (Ferree) Lefever"
+  ],
+  "sources": [
+   "Compiled Ferree genealogies",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "josephFerree",
+  "name": "Joseph Ferree",
+  "birth": "About 1722",
+  "death": "Between 1794 and 1804, in Germantown, Pennsylvania",
+  "parents": [
+   "Andrew Ferree",
+   "Mary Reed"
+  ],
+  "sources": [
+   "Lancaster County deed of April 1775 between David and Joseph Ferree, and an Orphans Court petition of 1804 (court records read): he died without a will, and his sister Jane’s children shared in the estate"
+  ]
+ },
+ {
+  "key": "davidFerree",
+  "name": "David Ferree",
+  "birth": "Before 1725",
+  "death": "1806",
+  "parents": [
+   "Andrew Ferree",
+   "Mary Reed"
+  ],
+  "sources": [
+   "Lancaster County deed of April 1775 between David and Joseph Ferree, and an Orphans Court petition of 1804 (court records read)",
+   "Dates from compiled genealogies"
+  ]
+ },
+ {
+  "key": "lydiaFerree",
+  "name": "Lydia (Ferree) Lefever",
+  "birth": "1731",
+  "death": "February 8, 1778, in Lancaster County, Pennsylvania",
+  "parents": [
+   "Andrew Ferree",
+   "Mary Reed"
+  ],
+  "sources": [
+   "Lancaster County deed of April 1775 between David and Joseph Ferree, and an Orphans Court petition of 1804 (court records read)",
+   "Dates from compiled genealogies"
+  ]
+ },
+ {
+  "key": "danielFerree",
+  "name": "Daniel Ferree",
+  "birth": "About 1676, in Landau, Palatinate, Germany",
+  "death": "August 1762, in Lancaster County, Pennsylvania",
+  "parents": [
+   "Daniel Ferree the elder",
+   "Marie Warembur"
+  ],
+  "spouses": [
+   "Anna Maria Leininger"
+  ],
+  "children": [
+   "Andrew Ferree"
+  ],
+  "sources": [
+   "Lancaster County deed of April 1775 between David and Joseph Ferree, and an Orphans Court petition of 1804 (court records read)",
+   "The deed says he patented 700 acres on March 25, 1717, paid to finish the buildings for Andrew’s children, and gave them the land on January 28, 1745",
+   "Birth from compiled genealogies"
+  ]
+ },
+ {
+  "key": "annaMariaLeininger",
+  "name": "Anna Maria Leininger",
+  "death": "1750",
+  "spouses": [
+   "Daniel Ferree"
+  ],
+  "children": [
+   "Andrew Ferree"
+  ],
+  "sources": [
+   "Compiled Ferree genealogies",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "danielFerreeElder",
+  "name": "Daniel Ferree the elder",
+  "birth": "In France",
+  "death": "Before March 1708, in Steinweiler, Palatinate, Germany",
+  "spouses": [
+   "Marie Warembur"
+  ],
+  "children": [
+   "Daniel Ferree"
+  ],
+  "sources": [
+   "Compiled Ferree genealogies",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "marieWarembur",
+  "name": "Marie Warembur",
+  "birth": "In France",
+  "death": "1716, in Pequea, Lancaster County, Pennsylvania",
+  "spouses": [
+   "Daniel Ferree the elder"
+  ],
+  "children": [
+   "Daniel Ferree"
+  ],
+  "sources": [
+   "Compiled Ferree genealogies: the Huguenot widow who founded the Pequea settlement",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "samuelMarryott",
+  "name": "Samuel Marryott",
+  "birth": "March 1719, in Newport, Rhode Island",
+  "death": "May 18, 1809",
+  "spouses": [
+   "Ann Hawkins"
+  ],
+  "children": [
+   "Ann Elizabeth Marryott"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "annHawkins",
+  "name": "Ann Hawkins",
+  "birth": "About 1720, in Newport, Rhode Island",
+  "death": "Before 1791",
+  "spouses": [
+   "Samuel Marryott"
+  ],
+  "children": [
+   "Ann Elizabeth Marryott"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "thomasPotter",
+  "name": "Thomas Potter",
+  "birth": "February 8, 1696, in North Kingstown, Rhode Island",
+  "death": "January 8, 1773",
+  "spouses": [
+   "Mary Babcock"
+  ],
+  "children": [
+   "Martha Potter"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "maryBabcock",
+  "name": "Mary Babcock",
+  "birth": "September 20, 1695, in Westerly, Rhode Island",
+  "death": "After 1733",
+  "spouses": [
+   "Thomas Potter"
+  ],
+  "children": [
+   "Martha Potter"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "nathanBarber",
+  "name": "Captain Nathan Barber",
+  "birth": "June 2, 1732, in Westerly, Rhode Island",
+  "death": "June 2, 1816, in Westerly, Rhode Island",
+  "parents": [
+   "Benjamin Barber",
+   "Mary Tefft"
+  ],
+  "spouses": [
+   "Thankful Maxson"
+  ],
+  "children": [
+   "Eleanor Barber"
+  ],
+  "sources": [
+   "Listed as a patriot of the Revolution by the Daughters of the American Revolution",
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "thankfulMaxson",
+  "name": "Thankful Maxson",
+  "birth": "July 16, 1737, in Westerly, Rhode Island",
+  "death": "June 21, 1806",
+  "parents": [
+   "John Maxson of Westerly",
+   "Thankful Randall"
+  ],
+  "spouses": [
+   "Captain Nathan Barber"
+  ],
+  "children": [
+   "Eleanor Barber"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "benjaminBarber",
+  "name": "Benjamin Barber",
+  "birth": "March 10, 1707, in North Kingstown, Rhode Island",
+  "death": "March 26, 1792",
+  "spouses": [
+   "Mary Tefft"
+  ],
+  "children": [
+   "Captain Nathan Barber"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "maryTefft",
+  "name": "Mary Tefft",
+  "birth": "1705, in Kingston, Rhode Island",
+  "death": "September 3, 1782",
+  "spouses": [
+   "Benjamin Barber"
+  ],
+  "children": [
+   "Captain Nathan Barber"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "josephClarke",
+  "name": "Joseph Clarke",
+  "spouses": [
+   "Bethiah Hubbard"
+  ],
+  "children": [
+   "Judith Clarke"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "bethiahHubbard",
+  "name": "Bethiah Hubbard",
+  "spouses": [
+   "Joseph Clarke"
+  ],
+  "children": [
+   "Judith Clarke"
+  ],
+  "sources": [
+   "The Maxson Family (Walter LeRoy Brown, 1954), as cited on WikiTree",
+   "Rated probable: compiled family histories, original records not seen"
+  ]
+ },
+ {
+  "key": "johnPalmer",
+  "name": "John Daniel Palmer",
+  "birth": "1790, in Brookfield, New York",
+  "death": "1832",
+  "spouses": [
+   "Mary Elizabeth Oliver"
+  ],
+  "children": [
+   "Sylvia Palmer"
+  ],
+  "sources": [
+   "Compiled tree on WikiTree",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "maryOliver",
+  "name": "Mary Elizabeth Oliver",
+  "birth": "January 17, 1789, in Rhode Island",
+  "death": "February 23, 1884",
+  "spouses": [
+   "John Daniel Palmer"
+  ],
+  "children": [
+   "Sylvia Palmer"
+  ],
+  "sources": [
+   "Compiled tree on WikiTree",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "josephKMcClain",
+  "name": "Joseph K. McClain",
+  "birth": "About 1821, in Georgia",
+  "death": "1872 (from a family tree)",
+  "spouses": [
+   "Jemima Fincannon"
+  ],
+  "children": [
+   "Joseph Wesley McClain"
+  ],
+  "sources": [
+   "1850 census, Gordon County, Georgia, household 292, with Jemima, Joseph W., 1, and Gaston R., 2"
+  ]
+ },
+ {
+  "key": "jemimaFincannon",
+  "name": "Jemima Fincannon",
+  "birth": "About 1824, in North Carolina",
+  "death": "1867 (from a family tree)",
+  "spouses": [
+   "Joseph K. McClain"
+  ],
+  "children": [
+   "Joseph Wesley McClain"
+  ],
+  "sources": [
+   "1850 census, Gordon County, Georgia, aged 26",
+   "Her maiden name is from a family tree, which gives her birth as 1818"
+  ]
+ },
+ {
+  "key": "jamesMontgomery",
+  "name": "James Madison Montgomery",
+  "birth": "March 19, 1812, in Georgia",
+  "death": "June 29, 1890",
+  "spouses": [
+   "Mary Elizabeth Strother Strong"
+  ],
+  "children": [
+   "Louisa Montgomery"
+  ],
+  "sources": [
+   "1860 census, Fayette County, Alabama, with Louisa, 10",
+   "Exact dates from a family tree that cites his gravestone"
+  ]
+ },
+ {
+  "key": "maryStrong",
+  "name": "Mary Elizabeth Strother Strong",
+  "birth": "About 1812, in South Carolina",
+  "death": "1890 (from a family tree)",
+  "spouses": [
+   "James Madison Montgomery"
+  ],
+  "children": [
+   "Louisa Montgomery"
+  ],
+  "sources": [
+   "1860 census, Fayette County, Alabama, as Elizabeth, 48",
+   "Her maiden name is from a family tree"
+  ]
+ },
+ {
+  "key": "simonBrownElder",
+  "name": "Simon Brown the elder",
+  "birth": "1760 (from a family tree)",
+  "death": "1786, in Washington County, Pennsylvania",
+  "spouses": [
+   "Sarah Brown"
+  ],
+  "children": [
+   "Simon Brown"
+  ],
+  "sources": [
+   "A Find a Grave biography of the younger Simon says he was the son of Simon and Sarah Brown of Hopewell Township, Washington County, Pennsylvania",
+   "Dates from a family tree",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "sarahBrownElder",
+  "name": "Sarah Brown",
+  "spouses": [
+   "Simon Brown the elder"
+  ],
+  "children": [
+   "Simon Brown"
+  ],
+  "sources": [
+   "Named as Simon Brown’s mother in a Find a Grave biography; her maiden name is not known",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "jamesLHardy",
+  "name": "James Lanier Hardy",
+  "birth": "About 1827, in Alabama",
+  "parents": [
+   "Freeman Hardy Jr.",
+   "Maria Keziah Lanier"
+  ],
+  "spouses": [
+   "Elizabeth H. Moncrief"
+  ],
+  "children": [
+   "Putnam Darden Hardy",
+   "Dayton Carson Hardy"
+  ],
+  "sources": [
+   "Named on Putnam’s 1925 New Mexico death certificate (read)",
+   "Married Elizabeth H. Moncrief in Lowndes County, Alabama, December 29, 1853 (marriage book read)",
+   "1880 census, Newton County, Mississippi"
+  ]
+ },
+ {
+  "key": "elizabethMoncrief",
+  "name": "Elizabeth H. Moncrief",
+  "birth": "December 17, 1836, in Alabama",
+  "death": "February 23, 1878, in Mississippi",
+  "parents": [
+   "William Moncrief",
+   "Elizabeth Armstrong"
+  ],
+  "spouses": [
+   "James Lanier Hardy"
+  ],
+  "children": [
+   "Putnam Darden Hardy",
+   "Dayton Carson Hardy"
+  ],
+  "sources": [
+   "Her father’s consent letter, December 1853, says James Hardy will apply to marry “my daughter Elizabeth H Muncrief” (page read)",
+   "Named on Putnam’s 1925 death certificate",
+   "Dates from her grave at Garlandville, Mississippi (listing)",
+   "Rated probable for the exact dates"
+  ]
+ },
+ {
+  "key": "daytonHardy",
+  "name": "Dayton Carson Hardy",
+  "birth": "February 27, 1868, in Mississippi",
+  "death": "January 25, 1939, in Mississippi",
+  "parents": [
+   "James Lanier Hardy",
+   "Elizabeth H. Moncrief"
+  ],
+  "spouses": [
+   "Cordelia Lenora Worsham"
+  ],
+  "sources": [
+   "1880 census, Newton County, Mississippi: D. C. Hardy, 12, and Putnam, 4, are brothers",
+   "Named as Cordelia’s husband on her 1938 death certificate (read)"
+  ]
+ },
+ {
+  "key": "williamMoncrief",
+  "name": "William Moncrief",
+  "birth": "1807, in Georgia",
+  "death": "January 10, 1855, in Hickory Grove, Lowndes County, Alabama",
+  "spouses": [
+   "Elizabeth Armstrong"
+  ],
+  "children": [
+   "Elizabeth H. Moncrief"
+  ],
+  "sources": [
+   "His consent letter of December 1853 is copied in the Lowndes County marriage book, page 200 (page read)",
+   "Dates from an obituary quoted in a family tree, which gives two birthdays"
+  ]
+ },
+ {
+  "key": "elizabethArmstrong",
+  "name": "Elizabeth Armstrong",
+  "birth": "About 1811",
+  "death": "About 1866",
+  "spouses": [
+   "William Moncrief"
+  ],
+  "children": [
+   "Elizabeth H. Moncrief"
+  ],
+  "sources": [
+   "Lowndes County marriages (index)"
+  ]
+ },
+ {
+  "key": "freemanHardyJr",
+  "name": "Freeman Hardy Jr.",
+  "birth": "July 3, 1798, in Edgefield District, South Carolina",
+  "death": "December 16, 1859, in Lowndes County, Alabama",
+  "parents": [
+   "Freeman Hardy Sr.",
+   "Sarah Rutherford"
+  ],
+  "spouses": [
+   "Maria Keziah Lanier"
+  ],
+  "children": [
+   "James Lanier Hardy"
+  ],
+  "sources": [
+   "Find a Grave, Town Creek Cemetery",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "keziahLanier",
+  "name": "Maria Keziah Lanier",
+  "birth": "September 28, 1799, in Edgefield District, South Carolina",
+  "death": "May 1859, in Lowndes County, Alabama",
+  "parents": [
+   "Robert Darling Lanier",
+   "Susannah Curry"
+  ],
+  "spouses": [
+   "Freeman Hardy Jr."
+  ],
+  "children": [
+   "James Lanier Hardy"
+  ],
+  "sources": [
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "freemanHardySr",
+  "name": "Freeman Hardy Sr.",
+  "birth": "March 20, 1771, in Virginia",
+  "death": "March 20, 1848, in Lowndes County, Alabama",
+  "parents": [
+   "Thomas Hardy",
+   "Phoebe Buford"
+  ],
+  "spouses": [
+   "Sarah Rutherford"
+  ],
+  "children": [
+   "Freeman Hardy Jr."
+  ],
+  "sources": [
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "sarahRutherford",
+  "name": "Sarah Rutherford",
+  "birth": "October 31, 1775, in North Carolina",
+  "death": "July 1, 1854, in Lowndes County, Alabama",
+  "spouses": [
+   "Freeman Hardy Sr."
+  ],
+  "children": [
+   "Freeman Hardy Jr."
+  ],
+  "sources": [
+   "Married Freeman Hardy Sr. on February 9, 1792",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "thomasHardy",
+  "name": "Thomas Hardy",
+  "birth": "April 3, 1732, in Virginia",
+  "death": "October 1814, in South Carolina",
+  "spouses": [
+   "Phoebe Buford"
+  ],
+  "children": [
+   "Freeman Hardy Sr."
+  ],
+  "sources": [
+   "His will is listed in the South Carolina Archives index",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "phoebeBuford",
+  "name": "Phoebe Buford",
+  "birth": "August 1741, in Virginia",
+  "parents": [
+   "James Buford",
+   "Mary Buford"
+  ],
+  "spouses": [
+   "Thomas Hardy"
+  ],
+  "children": [
+   "Freeman Hardy Sr."
+  ],
+  "sources": [
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "jamesBuford",
+  "name": "James Buford",
+  "death": "Between 1796 and 1797, in Union County, South Carolina",
+  "spouses": [
+   "Mary Buford"
+  ],
+  "children": [
+   "Phoebe Buford"
+  ],
+  "sources": [
+   "His will was signed December 19, 1796, and proved by June 10, 1797, Union County Will Book A, page 65",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "maryBuford",
+  "name": "Mary Buford",
+  "death": "After December 19, 1796",
+  "spouses": [
+   "James Buford"
+  ],
+  "children": [
+   "Phoebe Buford"
+  ],
+  "sources": [
+   "Named in her husband’s will; her maiden name is said to be Warren, not proved",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "darlingLanier",
+  "name": "Robert Darling Lanier",
+  "birth": "About 1774, in Virginia",
+  "death": "Before 1810, in Edgefield District, South Carolina",
+  "spouses": [
+   "Susannah Curry"
+  ],
+  "children": [
+   "Maria Keziah Lanier"
+  ],
+  "sources": [
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "susannahCurry",
+  "name": "Susannah Curry",
+  "birth": "October 18, 1774, in Virginia",
+  "death": "August 14, 1840, in Edgefield, South Carolina",
+  "parents": [
+   "John Curry"
+  ],
+  "spouses": [
+   "Robert Darling Lanier"
+  ],
+  "children": [
+   "Maria Keziah Lanier"
+  ],
+  "sources": [
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "johnCurry",
+  "name": "John Curry",
+  "death": "November 29, 1818, in Edgefield District, South Carolina",
+  "children": [
+   "Susannah Curry"
+  ],
+  "sources": [
+   "Buried in the Curry Roper Cemetery, Edgefield",
+   "Susan Taylor Aldridge’s Freeman Hardy research (2007), with extracts of county records",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "reddingRouse",
+  "name": "Redding Rouse",
+  "birth": "March 11, 1853, in Jackson County, Mississippi",
+  "death": "August 13, 1913, in George County, Mississippi",
+  "parents": [
+   "Blanton Burlington Rouse",
+   "Mary Pauline Tyson"
+  ],
+  "spouses": [
+   "Frances Howell"
+  ],
+  "children": [
+   "Lillian Ann Rouse"
+  ],
+  "sources": [
+   "1900 census, Jackson County, Mississippi: Redding Rouse, 46, with Francis E. and daughter Lillie A., 15",
+   "Gravestone, Shady Grove Cemetery (listing)"
+  ]
+ },
+ {
+  "key": "francesHowell",
+  "name": "Frances Howell",
+  "birth": "1861",
+  "death": "1947",
+  "spouses": [
+   "Redding Rouse"
+  ],
+  "children": [
+   "Lillian Ann Rouse"
+  ],
+  "sources": [
+   "Married Redding Rouse in Jackson County, July 29, 1880 (listing)",
+   "1900 census, Jackson County, Mississippi, as Francis E., 38"
+  ]
+ },
+ {
+  "key": "blantonRouse",
+  "name": "Blanton Burlington Rouse",
+  "birth": "May 19, 1805",
+  "death": "May 11, 1895, in Mississippi",
+  "spouses": [
+   "Mary Pauline Tyson"
+  ],
+  "children": [
+   "Redding Rouse"
+  ],
+  "sources": [
+   "WikiTree and the Crossroads Methodist Cemetery transcription",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "maryTyson",
+  "name": "Mary Pauline Tyson",
+  "birth": "November 29, 1814, in Georgia",
+  "death": "June 19, 1896, in Mississippi",
+  "spouses": [
+   "Blanton Burlington Rouse"
+  ],
+  "children": [
+   "Redding Rouse"
+  ],
+  "sources": [
+   "WikiTree and the Crossroads Methodist Cemetery transcription",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "amandaMitchell",
+  "name": "Amanda Mitchell",
+  "parents": [
+   "James Mitchell",
+   "Lorena Sutton"
+  ],
+  "sources": [
+   "Huron County pioneer women’s list: she came from Genoa, New York, in 1821",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "betseyMitchell",
+  "name": "Betsey (Mitchell) Higgins",
+  "parents": [
+   "James Mitchell",
+   "Lorena Sutton"
+  ],
+  "sources": [
+   "Huron County pioneer women’s list: wife of Moses Higgins, from Genoa, New York, in 1821",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "robertReeder",
+  "name": "Robert Reeder",
+  "spouses": [
+   "Bertha (Gertrude) Mitchell"
+  ],
+  "sources": [
+   "Baughman, History of Huron County, 1909, volume II, page 244: of North Fairfield, with children Ray, Dana and Nelson",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "jamesCoit",
+  "name": "James L. Coit",
+  "birth": "July 25, 1815, in New London, Connecticut",
+  "death": "September 14, 1902, in Ohio",
+  "spouses": [
+   "Mandora (Dora) Barker"
+  ],
+  "sources": [
+   "The Coit genealogy, 1874: a former whaling sailor who married “Mrs. Place” in March 1853",
+   "He brought Cornelia Place to Ohio with her mother in 1855 (Baughman, 1909)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "georgePlace",
+  "name": "George Place",
+  "parents": [
+   "Thomas Place",
+   "Mandora (Dora) Barker"
+  ],
+  "sources": [
+   "1909 biographies of the family in Baughman’s History of Huron County, volume II",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "lorenzoPlace",
+  "name": "Lorenzo Place",
+  "parents": [
+   "Thomas Place",
+   "Mandora (Dora) Barker"
+  ],
+  "sources": [
+   "1909 biographies of the family in Baughman’s History of Huron County, volume II",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "walterPlace",
+  "name": "Walter Place",
+  "parents": [
+   "Thomas Place",
+   "Mandora (Dora) Barker"
+  ],
+  "sources": [
+   "1909 biographies of the family in Baughman’s History of Huron County, volume II",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "sarahPlace",
+  "name": "Sarah Place",
+  "parents": [
+   "Thomas Place",
+   "Mandora (Dora) Barker"
+  ],
+  "sources": [
+   "1909 biographies of the family in Baughman’s History of Huron County, volume II",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "augustusMitchell",
+  "name": "Augustus Mitchell",
+  "birth": "September 19, 1834, in Huron County, Ohio",
+  "death": "September 30, 1835, in Huron County, Ohio",
+  "parents": [
+   "William Nutter Mitchell",
+   "Charissa Beach"
+  ],
+  "sources": [
+   "Day Cemetery gravestones, Fairfield Township, Huron County (transcript)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "edwinMitchell",
+  "name": "Edwin Mitchell",
+  "birth": "November 28, 1837, in Huron County, Ohio",
+  "death": "March 11, 1839, in Huron County, Ohio",
+  "parents": [
+   "William Nutter Mitchell",
+   "Charissa Beach"
+  ],
+  "sources": [
+   "Day Cemetery gravestones, Fairfield Township, Huron County (transcript)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "philanderMitchell",
+  "name": "Philander L. Mitchell",
+  "parents": [
+   "William Nutter Mitchell",
+   "Charissa Beach"
+  ],
+  "sources": [
+   "Day Cemetery gravestones, Fairfield Township, Huron County (transcript)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "dorthyMitchell",
+  "name": "Dorthy G. Mitchell",
+  "birth": "1895",
+  "death": "1977",
+  "spouses": [
+   "Donald William Mitchell"
+  ],
+  "sources": [
+   "North Fairfield Cemetery (transcript): married August 31, 1915",
+   "Her maiden name is not known",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "vidaMitchell",
+  "name": "Vida C. Mitchell",
+  "birth": "1898",
+  "death": "1986",
+  "spouses": [
+   "Clare Philip Mitchell"
+  ],
+  "sources": [
+   "North Fairfield Cemetery (transcript)",
+   "She gave the facts for her husband’s 1950 death certificate",
+   "Her maiden name is not known"
+  ]
+ },
+ {
+  "key": "henriettaBeach",
+  "name": "Henrietta Beach",
+  "death": "Probably before January 1851",
+  "parents": [
+   "Elias Beach",
+   "Amanda Herrick"
+  ],
+  "sources": [
+   "Named in a 1909 family biography (Baughman, volume II, page 65)",
+   "Not in her father’s will of January 15, 1851, so she had probably died",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "marionLittlefield",
+  "name": "Marion Charles Littlefield",
+  "birth": "July 24, 1887, in Nebraska",
+  "death": "August 20, 1971, in Los Angeles County, California",
+  "parents": [
+   "Frank Alonzo Littlefield",
+   "Celia Young Thompson"
+  ],
+  "spouses": [
+   "Marie Roehlen"
+  ],
+  "children": [
+   "Helen Marie Littlefield"
+  ],
+  "sources": [
+   "Named on Helen’s Los Angeles marriage record, January 25, 1941 (index)",
+   "Married Marie Roehlen at Rexford, Montana, April 6, 1915, which names all four parents",
+   "Censuses of 1920 and 1930, Musselshell County, Montana"
+  ]
+ },
+ {
+  "key": "marieRoehlen",
+  "name": "Marie Roehlen",
+  "birth": "July 25, 1896, in Sheboygan, Wisconsin",
+  "death": "December 11, 1968, in Whittier, California",
+  "parents": [
+   "Andreas Roehlen",
+   "Margaretha Jacobs"
+  ],
+  "spouses": [
+   "Marion Charles Littlefield"
+  ],
+  "children": [
+   "Helen Marie Littlefield"
+  ],
+  "sources": [
+   "Named on Helen’s Los Angeles marriage record, January 25, 1941 (index)",
+   "Montana marriage record, April 6, 1915"
+  ]
+ },
+ {
+  "key": "frankLittlefield",
+  "name": "Frank Alonzo Littlefield",
+  "birth": "November 10, 1855, in Kekoskee, Wisconsin",
+  "death": "March 14, 1931, in Whitefish, Montana",
+  "parents": [
+   "Elisha Alvin Littlefield",
+   "Rachel Rosina Corey"
+  ],
+  "spouses": [
+   "Celia Young Thompson"
+  ],
+  "children": [
+   "Marion Charles Littlefield"
+  ],
+  "sources": [
+   "Montana death certificate (read): a rancher, son of Alvin E. Littlefield and Rachel Corey",
+   "Obituary, 1931"
+  ]
+ },
+ {
+  "key": "celiaThompson",
+  "name": "Celia Young Thompson",
+  "birth": "August 24, 1864, in Jordan, Wisconsin",
+  "death": "December 30, 1949, in Spokane, Washington",
+  "spouses": [
+   "Frank Alonzo Littlefield"
+  ],
+  "children": [
+   "Marion Charles Littlefield"
+  ],
+  "sources": [
+   "Death notice, 1949, which names her children",
+   "Marion’s 1915 marriage record"
+  ]
+ },
+ {
+  "key": "andreasRoehlen",
+  "name": "Andreas Roehlen",
+  "birth": "May 22, 1862, in Godesberg, Rhineland, Prussia",
+  "death": "March 10, 1944, in Walla Walla, Washington",
+  "spouses": [
+   "Margaretha Jacobs"
+  ],
+  "children": [
+   "Marie Roehlen"
+  ],
+  "sources": [
+   "Marie’s 1915 Montana marriage record, as Andrew Roehlen",
+   "Sheboygan County marriage index, November 15, 1887"
+  ]
+ },
+ {
+  "key": "margarethaJacobs",
+  "name": "Margaretha Jacobs",
+  "birth": "November 15, 1869, in Wisconsin",
+  "death": "October 8, 1958, in Sheboygan, Wisconsin",
+  "spouses": [
+   "Andreas Roehlen"
+  ],
+  "children": [
+   "Marie Roehlen"
+  ],
+  "sources": [
+   "Wisconsin birth index, Sheboygan County",
+   "Marie’s 1915 Montana marriage record"
+  ]
+ },
+ {
+  "key": "alvinLittlefield",
+  "name": "Elisha Alvin Littlefield",
+  "birth": "November 17, 1821, in Readsboro, Vermont",
+  "death": "December 7, 1891, in Grafton, Nebraska",
+  "parents": [
+   "Elisha Littlefield",
+   "Lydia Marie Parsons"
+  ],
+  "spouses": [
+   "Rachel Rosina Corey"
+  ],
+  "children": [
+   "Frank Alonzo Littlefield"
+  ],
+  "sources": [
+   "A sergeant in the Union army",
+   "Find a Grave and a compiled Corey family page",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "rachelCorey",
+  "name": "Rachel Rosina Corey",
+  "birth": "March 8, 1833, in Arkport, New York",
+  "death": "June 19, 1915, in Bigfork, Montana",
+  "parents": [
+   "Enos D. Corey",
+   "Electa Wilcox"
+  ],
+  "spouses": [
+   "Elisha Alvin Littlefield"
+  ],
+  "children": [
+   "Frank Alonzo Littlefield"
+  ],
+  "sources": [
+   "Named on her son Frank’s 1931 death certificate",
+   "Dates from a grave listing, Farmers Valley Cemetery, Nebraska",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "elishaLittlefield",
+  "name": "Elisha Littlefield",
+  "birth": "1797, in Vermont",
+  "death": "1866",
+  "spouses": [
+   "Lydia Marie Parsons"
+  ],
+  "children": [
+   "Elisha Alvin Littlefield"
+  ],
+  "sources": [
+   "Find a Grave and a compiled family page; another page gives 1868 for his death",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "lydiaParsons",
+  "name": "Lydia Marie Parsons",
+  "birth": "1802, in Vermont",
+  "death": "1865",
+  "spouses": [
+   "Elisha Littlefield"
+  ],
+  "children": [
+   "Elisha Alvin Littlefield"
+  ],
+  "sources": [
+   "Find a Grave and a compiled family page",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "enosCorey",
+  "name": "Enos D. Corey",
+  "birth": "May 28, 1800, in Pennsylvania",
+  "death": "March 17, 1887, in San Diego, California",
+  "parents": [
+   "Joseph Alvin Corey",
+   "Prudence Parks"
+  ],
+  "spouses": [
+   "Electa Wilcox"
+  ],
+  "children": [
+   "Rachel Rosina Corey"
+  ],
+  "sources": [
+   "His daughter Permelia wrote a book about the family, “How the Coreys Went West,” in 1908",
+   "Compiled Corey family page, with census abstracts and a 1921 Nebraska county history",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "electaWilcox",
+  "name": "Electa Wilcox",
+  "birth": "April 1804 or 1805, in New York",
+  "death": "April 15, 1862 or 1867, in Williamstown, Wisconsin",
+  "spouses": [
+   "Enos D. Corey"
+  ],
+  "children": [
+   "Rachel Rosina Corey"
+  ],
+  "sources": [
+   "Married Enos Corey at Meadville, Pennsylvania, October 24, 1824",
+   "Compiled Corey family page, with census abstracts and a 1921 Nebraska county history",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "josephCorey",
+  "name": "Joseph Alvin Corey",
+  "birth": "In East Greenwich, Rhode Island",
+  "spouses": [
+   "Prudence Parks"
+  ],
+  "children": [
+   "Enos D. Corey"
+  ],
+  "sources": [
+   "Said to have survived the battle of Wyoming, July 3, 1778, where three brothers died",
+   "Compiled Corey family page, with census abstracts and a 1921 Nebraska county history",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "prudenceParks",
+  "name": "Prudence Parks",
+  "birth": "In Preston, Connecticut",
+  "spouses": [
+   "Joseph Alvin Corey"
+  ],
+  "children": [
+   "Enos D. Corey"
+  ],
+  "sources": [
+   "Compiled Corey family page, with census abstracts and a 1921 Nebraska county history",
+   "Rated probable: original records not seen"
+  ]
+ },
+ {
+  "key": "jorgeJimenez",
+  "name": "Jorge Jimenez",
+  "birth": "In the United States",
+  "spouses": [
+   "Beatriz Garcia"
+  ],
+  "children": [
+   "Pedro Jimenez"
+  ],
+  "sources": [
+   "Pedro’s 1941 Texas death certificate (read)",
+   "Married Beatriz Garcia in Cameron County, Texas, June 14, 1875 (index)",
+   "Two of Pedro’s sisters named the same parents when they married in Mexico"
+  ]
+ },
+ {
+  "key": "beatrizGarcia",
+  "name": "Beatriz Garcia",
+  "spouses": [
+   "Jorge Jimenez"
+  ],
+  "children": [
+   "Pedro Jimenez"
+  ],
+  "sources": [
+   "Pedro’s 1941 Texas death certificate (read)",
+   "Married Jorge Jimenez in Cameron County, Texas, June 14, 1875 (index)"
+  ]
+ },
+ {
+  "key": "ramonHernandez",
+  "name": "Ramon Hernandez",
+  "birth": "In Texas",
+  "spouses": [
+   "Concepción Zuna"
+  ],
+  "children": [
+   "Guadalupe Hernandez"
+  ],
+  "sources": [
+   "Guadalupe’s 1946 Texas death certificate (read)"
+  ]
+ },
+ {
+  "key": "concepcionZuna",
+  "name": "Concepción Zuna",
+  "birth": "In Texas",
+  "spouses": [
+   "Ramon Hernandez"
+  ],
+  "children": [
+   "Guadalupe Hernandez"
+  ],
+  "sources": [
+   "Guadalupe’s 1946 Texas death certificate (read); the surname is hard to read and could be Zúñiga"
+  ]
+ },
+ {
+  "key": "dionicioTovar",
+  "name": "Dionicio Tovar",
+  "birth": "About 1815, in Guadalcázar, San Luis Potosí, Mexico",
+  "parents": [
+   "Francisco Antonio Tovar",
+   "María Dolores Elías"
+  ],
+  "spouses": [
+   "María Matilde Roque"
+  ],
+  "children": [
+   "Crescencio Tovar"
+  ],
+  "sources": [
+   "Marriage of Dionicio Tovar and Matilde Roque, July 30, 1844, San Pedro, Guadalcázar, San Luis Potosí (page read)",
+   "Aged 29 in the marriage inquiry of July 6, 1844 (page read)"
+  ]
+ },
+ {
+  "key": "matildeRoque",
+  "name": "María Matilde Roque",
+  "birth": "About 1825, in Guadalcázar, San Luis Potosí, Mexico",
+  "parents": [
+   "Faustino Roque",
+   "Encarnación Rodríguez"
+  ],
+  "spouses": [
+   "Dionicio Tovar"
+  ],
+  "children": [
+   "Crescencio Tovar"
+  ],
+  "sources": [
+   "Marriage of Dionicio Tovar and Matilde Roque, July 30, 1844, San Pedro, Guadalcázar, San Luis Potosí (page read)",
+   "Aged 19 in the marriage inquiry of July 6, 1844 (page read)"
+  ]
+ },
+ {
+  "key": "lucianoCastillo",
+  "name": "Luciano Castillo",
+  "death": "Before October 29, 1867",
+  "spouses": [
+   "Francisca Vasquez"
+  ],
+  "children": [
+   "María Felicitas Castillo"
+  ],
+  "sources": [
+   "Marriage of Crescencio Tovar and Felicitas Castillo, October 29, 1867, Tula, Tamaulipas (page read): named as already dead"
+  ]
+ },
+ {
+  "key": "franciscaVasquez",
+  "name": "Francisca Vasquez",
+  "death": "Before October 29, 1867",
+  "spouses": [
+   "Luciano Castillo"
+  ],
+  "children": [
+   "María Felicitas Castillo"
+  ],
+  "sources": [
+   "Marriage of Crescencio Tovar and Felicitas Castillo, October 29, 1867, Tula, Tamaulipas (page read): named as already dead"
+  ]
+ },
+ {
+  "key": "franciscoAntonioTovar",
+  "name": "Francisco Antonio Tovar",
+  "death": "February 1842, in Guadalcázar, San Luis Potosí, Mexico",
+  "spouses": [
+   "María Dolores Elías",
+   "María Emeteria Lincona"
+  ],
+  "children": [
+   "Dionicio Tovar"
+  ],
+  "sources": [
+   "Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read): a widower asking to marry María Dolores Elías",
+   "Buried February 24, 1842, at San Pedro, Guadalcázar (page read); the entry gives his age as 60"
+  ]
+ },
+ {
+  "key": "doloresElias",
+  "name": "María Dolores Elías",
+  "birth": "About 1777, in Valle de los Dolores, Mexico",
+  "death": "November 1854, in Guadalcázar, San Luis Potosí, Mexico",
+  "parents": [
+   "Leonardo Albarado",
+   "María Magdalena Montelongo"
+  ],
+  "spouses": [
+   "Francisco Antonio Tovar"
+  ],
+  "children": [
+   "Dionicio Tovar"
+  ],
+  "sources": [
+   "Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read): aged 25",
+   "Buried November 4, 1854, at San Pedro, Guadalcázar, as wife of Francisco Antonio Tovar; the entry gives her age as 70"
+  ]
+ },
+ {
+  "key": "emeteriaLincona",
+  "name": "María Emeteria Lincona",
+  "death": "Before September 4, 1802",
+  "spouses": [
+   "Francisco Antonio Tovar"
+  ],
+  "sources": [
+   "Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read)"
+  ]
+ },
+ {
+  "key": "leonardoAlbarado",
+  "name": "Leonardo Albarado",
+  "spouses": [
+   "María Magdalena Montelongo"
+  ],
+  "children": [
+   "María Dolores Elías"
+  ],
+  "sources": [
+   "Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read)"
+  ]
+ },
+ {
+  "key": "magdalenaMontelongo",
+  "name": "María Magdalena Montelongo",
+  "spouses": [
+   "Leonardo Albarado"
+  ],
+  "children": [
+   "María Dolores Elías"
+  ],
+  "sources": [
+   "Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read)"
+  ]
+ },
+ {
+  "key": "faustinoRoque",
+  "name": "Faustino Roque",
+  "birth": "About 1790",
+  "death": "February 1850, in Guadalcázar, San Luis Potosí, Mexico",
+  "spouses": [
+   "Encarnación Rodríguez"
+  ],
+  "children": [
+   "María Matilde Roque"
+  ],
+  "sources": [
+   "Marriage of Dionicio Tovar and Matilde Roque, July 30, 1844, San Pedro, Guadalcázar, San Luis Potosí (page read)",
+   "Buried February 13, 1850, aged 60, at San Pedro, Guadalcázar (page read)"
+  ]
+ },
+ {
+  "key": "encarnacionRodriguez",
+  "name": "Encarnación Rodríguez",
+  "death": "After July 30, 1844",
+  "spouses": [
+   "Faustino Roque"
+  ],
+  "children": [
+   "María Matilde Roque"
+  ],
+  "sources": [
+   "Marriage of Dionicio Tovar and Matilde Roque, July 30, 1844, San Pedro, Guadalcázar, San Luis Potosí (page read)"
+  ]
+ },
+ {
+  "key": "tersoRodriguez",
+  "name": "José Tereso Rodríguez",
+  "birth": "About 1816",
+  "death": "May 1896, in Tula, Tamaulipas, Mexico",
+  "spouses": [
+   "Agustina de Leija"
+  ],
+  "children": [
+   "Macario Rodríguez"
+  ],
+  "sources": [
+   "Severiana Rodríguez’s baptism, March 17, 1867, Tula, Tamaulipas, which names her grandparents (page read)",
+   "Death registered at Tula, May 22, 1896, aged 80, husband of Agustina de Leija"
+  ]
+ },
+ {
+  "key": "agustinaDeLeija",
+  "name": "Agustina de Leija",
+  "spouses": [
+   "José Tereso Rodríguez"
+  ],
+  "children": [
+   "Macario Rodríguez"
+  ],
+  "sources": [
+   "Severiana Rodríguez’s baptism, March 17, 1867, Tula, Tamaulipas, which names her grandparents (page read)",
+   "Named as Tereso’s wife when he died in 1896"
+  ]
+ },
+ {
+  "key": "fortinoAlmaguer",
+  "name": "Fortino Almaguer",
+  "death": "About December 1904, in San Diego de la Unión, Guanajuato, Mexico",
+  "spouses": [
+   "Benigna Núñez"
+  ],
+  "sources": [
+   "Married Benigna Núñez in 1900 (index)",
+   "Named as her late husband in the marriage inquiry of August 6, 1906 (page read)"
+  ]
+ },
+ {
+  "key": "mariaRamirez",
+  "name": "María Ramírez",
+  "birth": "About 1896",
+  "spouses": [
+   "Andrés Loredo"
+  ],
+  "sources": [
+   "Marriage inquiry, San Miguel de Allende, August 10, 1914 (page read)"
+  ]
+ },
+ {
+  "key": "brunaLoredo",
+  "name": "Bruna Loredo",
+  "birth": "About 1909",
+  "parents": [
+   "Andrés Loredo",
+   "Benigna Núñez"
+  ],
+  "sources": [
+   "Marriage inquiry, San Diego de la Unión, October 27, 1924, aged 15 (index)"
+  ]
+ },
+ {
+  "key": "isabelLoredo",
+  "name": "María Isabel Loredo",
+  "birth": "About 1911",
+  "death": "February 1934, in Ciudad Valles, San Luis Potosí, Mexico",
+  "parents": [
+   "Andrés Loredo",
+   "Benigna Núñez"
+  ],
+  "sources": [
+   "Death registered at Ciudad Valles, February 5, 1934, aged 23 (index)"
+  ]
+ },
+ {
+  "key": "anastasioLoredo",
+  "name": "Anastasio Loredo",
+  "birth": "About 1836, in San Nicolás, near Dolores Hidalgo, Guanajuato, Mexico",
+  "death": "Before August 25, 1924",
+  "parents": [
+   "José Martín Loredo",
+   "Marcelina Yañez"
+  ],
+  "spouses": [
+   "Lugarda Almendares"
+  ],
+  "children": [
+   "Ascención Loredo"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read): aged 22",
+   "Named on his son Ascención’s 1865 baptism and 1924 death record"
+  ]
+ },
+ {
+  "key": "lugardaAlmendares",
+  "name": "Lugarda Almendares",
+  "birth": "About 1843",
+  "death": "Before August 25, 1924",
+  "parents": [
+   "Agapito Almendares",
+   "Simona García"
+  ],
+  "spouses": [
+   "Anastasio Loredo"
+  ],
+  "children": [
+   "Ascención Loredo"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read): aged 15",
+   "Named on her son Ascención’s 1865 baptism and 1924 death record"
+  ]
+ },
+ {
+  "key": "martinLoredo",
+  "name": "José Martín Loredo",
+  "death": "After January 15, 1858",
+  "spouses": [
+   "Marcelina Yañez"
+  ],
+  "children": [
+   "Anastasio Loredo"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read): he came in person to consent"
+  ]
+ },
+ {
+  "key": "marcelinaYanez",
+  "name": "Marcelina Yañez",
+  "death": "Before January 15, 1858",
+  "spouses": [
+   "José Martín Loredo"
+  ],
+  "children": [
+   "Anastasio Loredo"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read): named as already dead"
+  ]
+ },
+ {
+  "key": "agapitoAlmendares",
+  "name": "Agapito Almendares",
+  "death": "After January 15, 1858",
+  "spouses": [
+   "Simona García"
+  ],
+  "children": [
+   "Lugarda Almendares"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read): he came in person to consent"
+  ]
+ },
+ {
+  "key": "simonaGarcia",
+  "name": "Simona García",
+  "death": "After January 15, 1858",
+  "spouses": [
+   "Agapito Almendares"
+  ],
+  "children": [
+   "Lugarda Almendares"
+  ],
+  "sources": [
+   "Marriage inquiry of January 15, 1858, at Dolores Hidalgo, Guanajuato (page read)"
+  ]
+ },
+ {
+  "key": "williamBall",
+  "name": "William Ball",
+  "birth": "Between 1760 and 1770",
+  "death": "Between 1841 and 1846, in Greene County, Mississippi",
+  "spouses": [
+   "Charlotte Lee"
+  ],
+  "children": [
+   "Henry Augustus Ball"
+  ],
+  "sources": [
+   "Marriage bond, Richmond County, Georgia, January 1, 1796",
+   "He settled his land in Mississippi in 1811 (Private Land Claim 74)",
+   "Elizabeth Shown Mills’s published study tested the older claim that he was the son of Lt. Edward Ball of Midway, Georgia, and showed that was a different William. His own parents are not known"
+  ]
+ },
+ {
+  "key": "charlotteLee",
+  "name": "Charlotte Lee",
+  "birth": "About 1780",
+  "death": "1869, in Mississippi",
+  "spouses": [
+   "William Ball"
+  ],
+  "children": [
+   "Henry Augustus Ball"
+  ],
+  "sources": [
+   "Marriage bond, Richmond County, Georgia, January 1, 1796, which gives her maiden name",
+   "1860 census, Greene County, with her son James S. Ball",
+   "Her stone in Ball Cemetery, near Lucedale, says born 1755, which cannot be right",
+   "Her parents are not known"
   ]
  }
 ]

@@ -8,7 +8,7 @@ Trevor Beck owns this project. Several agents work on it, including Yamila (Muse
 - `research/people.json`: every deceased person any agent has found, including those not on the site, with sources and ratings. It must match `index.html` for anyone in both.
 - `research/family-tree.ged`: made by running `node tools/export_gedcom.js`. Never edit it by hand.
 - `research/NEXT.md`: what to look for next and who has it. Check it before you start, so two agents never do the same work.
-- `research/images/`: record images that belong to the research but not to the site.
+- `research/images/`: record images that belong to the research but not to the site. Only pictures free to publish: no FamilySearch or Ancestry member copies.
 - `research/*.md`: one report per research round, with record numbers, ratings, conflicts and searches that found nothing. Read the newest first.
 
 ## Privacy

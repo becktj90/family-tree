@@ -58,16 +58,15 @@ const ALIASES = {
   harriettCochran: "Harriet Cowart",
   corneliaJoy: "Cornelia Joy Beck",
   minervaBrewer: "Minerva Angeline Daughdrill",
-  kinchenCooley: "Kinchen Cooley Sr.",
   helen: "Eva Helena Brown",
   saraRaquel: "Sara Raquel Duarte",
-  rachelCooley: "Rachel",
   sallyPerry: "Sarah Catherine Perry",
   mandoraBarker: 'Mandora "Dora" Barker',
   manuelLoredo: "Manuel Loredo", // in the tree from v12 on
   johnDaughdrill: { name: "John Daughdrill", birthYear: "1817" },
   johnDaughdrillSr: { name: "John Daughdrill", birthYear: "1779" },
   jamesMitchell: { name: "James Mitchell", birthYear: "1773" },
+  williamBall: { name: "William Ball", birthYear: "1760" },
   williamDanielBall: { name: "William Daniel Ball", birthYear: "1860" },
 };
 
