@@ -6,7 +6,7 @@
 
 ## What changed
 
-- 35 people added; Agustín Loredo and Gregoria Rodríguez removed. The tree goes from 228 to 261.
+- 41 people added in two updates; Agustín Loredo and Gregoria Rodríguez removed. The tree goes from 228 to 267.
 - Corrected: Quirino Loredo's parents, Guadalupe Tovar's birth and parents, Gustav Boeck's birthplace, the "Winston" note on Henry Charles Cochran.
 
 ## Loredo
@@ -45,7 +45,14 @@ Macaria's brothers José Guadalupe (1903), José Demetrio (1907) and Rafael (191
 
 - Put D. Hardy, born about 1876, Mississippi, with Cordelia L.: Monument, New Mexico, 1910; Eunice, 1920. Land entries 1917, 1921, 1922. Index. PROBABLE as P. D. Hardy.
 - 1930, Mobile County, Alabama: Cordelia L., Virginia (13, born New Mexico) and Neval with Dayton C. Hardy, a separate man in the earlier censuses.
-- POSSIBLE only: Cordelia, 4, daughter of R. G. and Josephine Worsham, Leflore County, 1880.
+- Cordelia Lenora Hardy died 16 February 1938, Hobbs, New Mexico, aged 62; father Rufus Worsham, indexed as Wersham and Warshaw. One index puts "Rufus Garnett" in the mother's place, probably the father's own names. FLBZ-9YQ and FLBZ-9B6, index. Buried at Eunice.
+- 1880 census, Leflore County, Mississippi: R. G. Worsham 50 (born Georgia), Josephine 30 (Alabama), John S. 22, Lodoro 20, Charles 13, Willie 7, Cordelia 4. M4GK-JLL, index. PROBABLE. Josephine is too young to be the mother of the two eldest.
+- POSSIBLE only: Rufus G. Worsham, born about 1830, Harris County, Georgia, 1850 census; Rufus G. Worsham, born about 1834, Mississippi Confederate service records.
+- Neval Sherfield Hardy, 10 May 1914 to 21 July 1975. Percy Delma Hardy, 24 March 1911 to 1981.
+
+## Nelson
+
+Cynthia, 4, was with Martha Nelson, 21, head of household, in Beat 5, Greene County, in 1870 (MF34-H39, index). Mother or older sister: POSSIBLE only.
 
 ## Cochran
 
@@ -61,5 +68,5 @@ Will of Elias Beach, 15 January 1851, https://ohiogenealogyexpress.com/huron/hur
 2. 1906 marriage intent and 1909 baptism of Macaria Soto, images.
 3. Rest of the Silesia list, for Rosa and Frieda.
 4. Elias Beach probate file, Huron County.
-5. Cordelia Hardy's marriage records, about 1900 and in the 1920s; 1880 Worsham census image.
+5. Cordelia Hardy's 1938 death certificate and 1880 Worsham census images; Put Hardy's death.
 6. Francisco Tovar and Severiana Rodríguez's marriage, Tula, before 1900.
