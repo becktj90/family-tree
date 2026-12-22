@@ -412,3 +412,77 @@ html.light{
   .home .intro::before{ display:none; }
   .pcard, .note-card, .top{ box-shadow:none; }
 }
+
+
+/* ---------- Person pages: readable chapters and clear ancestry ---------- */
+.person-head{
+  position:relative;
+  padding:clamp(1.2rem, 3vw, 2.2rem);
+  background:radial-gradient(ellipse at top right, var(--heritage-glow), transparent 65%), var(--deep);
+  border:1px solid var(--heritage-line);
+  border-radius:14px;
+}
+.person-head h1{ max-width:24ch; overflow-wrap:anywhere; }
+.person-head .years{ font-variant-numeric:lining-nums tabular-nums; }
+.kin{
+  padding:clamp(.8rem, 2vw, 1.6rem);
+  border:1px solid var(--heritage-line);
+  border-radius:14px;
+  background:var(--heritage-shade);
+}
+.pcard{ transition:border-color .18s ease, background-color .18s ease; }
+.pcard .pname{ overflow-wrap:anywhere; }
+.record section{ min-width:0; }
+.record dl{
+  border-top:1px solid var(--rule);
+  padding-top:1rem;
+}
+.record dt{ font-weight:700; }
+.record dd{ overflow-wrap:anywhere; }
+.ancestors{
+  padding-top:1.8rem;
+  border-top:1px solid var(--rule);
+}
+.ancestors li{ overflow-wrap:anywhere; }
+/* Primary kinship links stay legible with large-letter settings. */
+@media (max-width:640px){
+  .person-head{ margin-bottom:1.2rem; }
+  .kin{ padding:.65rem; }
+  .pcard{ padding:.85rem .7rem; }
+}
+/* ---------- Photographs: the picture always leads, its provenance follows ---------- */
+.gallery{ column-gap:1.2rem; }
+.pic{
+  overflow:hidden;
+  border-radius:12px;
+  background:var(--deep);
+  padding-bottom:.8rem;
+  border:1px solid var(--heritage-line);
+}
+.pic img{ height:auto; border-radius:10px 10px 0 0; }
+.pic span, .pic small{ margin-inline:.85rem; }
+.pic span{ margin-top:.75rem; font-weight:700; }
+.pic small{ margin-top:.25rem; }
+.pic:hover{ border-color:var(--rule); }
+.viewer-words{ max-width:38rem; }
+.viewer-cap{ overflow-wrap:anywhere; }
+.viewer-close{ box-shadow:0 4px 24px rgb(0 0 0 / .35); }
+@media (max-width:860px){
+  .viewer[open]{ padding-bottom:env(safe-area-inset-bottom); }
+  .viewer-close{ top:max(.6rem, env(safe-area-inset-top)); right:max(.6rem, env(safe-area-inset-right)); }
+}
+/* Navigation remains familiar but gets a visible current-location cue. */
+.mainnav a[aria-current]{ background:var(--heritage-glow); }
+@media (max-width:860px){
+  .mainnav{ box-shadow:0 -8px 25px rgb(0 0 0 / .15); }
+  .mainnav a[aria-current]{ border-radius:6px 6px 0 0; }
+  .reading{ max-height:calc(100dvh - var(--bar) - 5.5rem); overflow-y:auto; }
+}
+/* Motion is exclusively decorative. */
+@media (prefers-reduced-motion:reduce){
+  .pcard, .tcaption, .journey, .poster, .slip, .families a{ transition:none; }
+}
+@media print{
+  .person-head, .kin, .pic{ background:none; border-color:#888; }
+  .viewer-close{ box-shadow:none; }
+}
