@@ -1,0 +1,572 @@
+/* Our Family Tree: how the page behaves.
+   The people and families themselves live in index.html (PEOPLE, LINE_OF, LINES).
+   Every person and family has an address of its own: #person-gustav, #family-tovar. */
+(function(){
+"use strict";
+
+/* ---------- The families ----------
+   order   where the thread sits in the drawing, top to bottom (families that marry sit side by side)
+   from    which part of the world the thread's color stands for
+   sub     one line about the family */
+var FAMILIES = {
+  ryerson:   { label:"Ryerson",            from:"britain", sub:"From Holland in the 1600s, among New York’s first settlers" },
+  mitchell:  { label:"Mitchell & Place",   from:"britain", sub:"Colonial families of New England and New York, then Ohio" },
+  beck:      { label:"Beck / Boeck",       from:"german",  sub:"From Prussia to Ohio in 1883" },
+  franc:     { label:"Franc / Frank",      from:"german",  sub:"From Germany in 1770, a boy of 16" },
+  brown:     { label:"Brown",              from:"america", sub:"Kentucky and Illinois to Kansas, then California" },
+  givens:    { label:"Givens",             from:"america", sub:"Pioneers of Missouri" },
+  mcclain:   { label:"McClain",            from:"america", sub:"Kentucky to Kansas, with a few Arkansas years" },
+  cochran:   { label:"Cochran",            from:"america", sub:"From South Carolina to Mississippi" },
+  mcinnis:   { label:"McInnis & McIntosh", from:"britain", sub:"From Scotland to Mississippi" },
+  brewer:    { label:"Brewer",             from:"america", sub:"Mississippi, and a Civil War soldier’s line" },
+  daughdrill:{ label:"Daughdrill",         from:"america", sub:"Mississippi, the “Uncle Jackie” family" },
+  ball:      { label:"Ball",               from:"britain", sub:"From London to South Carolina, then Mississippi and Texas" },
+  soto:      { label:"Soto",               from:"mexico",  sub:"Guanajuato and the Texas border, still being traced" },
+  loredo:    { label:"Loredo",             from:"mexico",  sub:"Guanajuato, San Luis Potosí, and the Texas border" },
+  tovar:     { label:"Tovar",              from:"mexico",  sub:"Matamoros and the Texas border country" },
+  duarte:    { label:"Duarte",             from:"mexico",  sub:"San José del Cabo, Baja California Sur" }
+};
+Object.keys(LINES).forEach(function(k){
+  if(!FAMILIES[k]) FAMILIES[k] = { label:k.charAt(0).toUpperCase() + k.slice(1), from:"america", sub:"" };
+});
+Object.keys(FAMILIES).forEach(function(k){ if(!LINES[k]) delete FAMILIES[k]; });
+var ORDER = Object.keys(FAMILIES);
+var ALPHA = ORDER.slice().sort(function(a, b){ return FAMILIES[a].label.localeCompare(FAMILIES[b].label); });
+
+/* The couples who joined two families. The year is worked out from their first child in the tree. */
+var COUPLES = [
+  ["mcinnis","brewer","isabellBrewer","osbornBrewer"], ["franc","brown","lauraBrown","edgarBrown"],
+  ["brewer","daughdrill","christopherBrewer","minervaBrewer"], ["ryerson","mitchell","catherine","freeman"],
+  ["brown","givens","johnBrownSr","maudeGivens"], ["brewer","ball","johnRBrewer","francisBrewer"],
+  ["mitchell","beck","corneliaJoy","charles"], ["soto","loredo","macariaSoto","quirinoLoredo"],
+  ["brown","mcclain","john","ruby"], ["loredo","tovar","mercedesLoredo","raulTovar"],
+  ["beck","brown","phillip","helen"], ["cochran","brewer","aubreyRayCochran","marshaBrewer"],
+  ["beck","cochran","timothy","kymberley"], ["tovar","duarte","marthaTovar","joseDuarte"],
+  ["beck","duarte","trevor","saraRaquel"]
+];
+
+/* ---------- Small helpers ---------- */
+function $(id){ return document.getElementById(id); }
+function all(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]; }); }
+function fold(s){ return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").toLowerCase(); }
+function known(ids){ return (ids || []).filter(function(id){ return PEOPLE[id]; }); }
+function yearOf(text){ var m = (text || "").match(/(1[5-9]\d\d|20\d\d)/); return m ? +m[1] : null; }
+function firstName(id){ return PEOPLE[id].name.split(" ")[0]; }
+function lastName(name){
+  var w = name.replace(/\(.*?\)/g, "").replace(/,?\s+(Sr|Jr)\.?$/, "").trim().split(/\s+/);
+  return w[w.length - 1];
+}
+function calm(){ return matchMedia("(prefers-reduced-motion: reduce)").matches; }
+function joinNames(list){ return list.length < 2 ? list.join("") : list.slice(0, -1).join(", ") + " and " + list[list.length - 1]; }
+
+/* Living = born after 1916 with no death recorded (the same rule as tools/check_site.js). */
+function isLiving(p){ var y = yearOf(p.born); return !p.died && y !== null && y > 1916; }
+/* "Married 1717" or "Died by March 1732" is not a birth, so only birth or baptism summaries count. */
+function birthEvent(p){
+  var y = yearOf(p.born); if(y) return { y:y, w:"born" };
+  var s = p.short || ""; y = yearOf(s); if(!y) return null;
+  if(/^Baptized /.test(s)) return { y:y, w:"baptized" };
+  return /^(Born |About |Probably )*(1[5-9]\d\d|20\d\d)( –|$)/i.test(s) ? { y:y, w:"born" } : null;
+}
+function deathEvent(p){
+  var d = p.died || "", years = d.split(", in ")[0].match(/(1[5-9]\d\d|20\d\d)/g); if(!years) return null;
+  if(/^(Before|Between) /.test(d)) return { y:+years[years.length - 1], w:"died by then" };
+  return { y:+years[0], w:/^After /.test(d) ? "died after this year" : "died" };
+}
+function placeIn(text){ return text && text.indexOf(", in ") !== -1 ? text.split(", in ")[1] : ""; }
+
+function lineOf(id){ return LINE_OF[id] || lastName(PEOPLE[id].name) + " line"; }
+function familiesOf(id){
+  var name = fold(lineOf(id));
+  var list = ORDER.filter(function(k){ return LINES[k].people.indexOf(id) !== -1; });
+  var own = ORDER.filter(function(k){ return name.indexOf(fold(FAMILIES[k].label).split(" ")[0]) !== -1; });
+  own.forEach(function(k){ if(list.indexOf(k) === -1) list.push(k); });
+  return list.sort(function(a, b){ return (own.indexOf(b) !== -1) - (own.indexOf(a) !== -1); });
+}
+function toneOf(id){ var f = familiesOf(id)[0]; return f ? "from-" + FAMILIES[f].from : "from-none"; }
+
+var DESC_OVERRIDE = {
+  isaacGivens:"Adoptive father of Maude (probable)",
+  katieRoseberry:"Adoptive mother of Maude (probable)",
+  maudeGivens:"Adopted daughter of Isaac and Katie (probable)"
+};
+function describe(id){
+  if(DESC_OVERRIDE[id]) return DESC_OVERRIDE[id];
+  var p = PEOPLE[id], kids = known(p.children), par = known(p.parents), sp = known(p.spouses);
+  if(kids.length){
+    var names = kids.slice(0, 3).map(firstName);
+    if(kids.length > 3) names.push((kids.length - 3) + " more");
+    return (p.female ? "Mother" : "Father") + " of " + joinNames(names);
+  }
+  if(par.length) return (p.female ? "Daughter" : "Son") + " of " + joinNames(par.map(function(x){ return PEOPLE[x].name; }));
+  if(sp.length) return "Married to " + PEOPLE[sp[0]].name;
+  return "";
+}
+
+/* ---------- The threads drawing ---------- */
+var joins = COUPLES.filter(function(c){ return FAMILIES[c[0]] && FAMILIES[c[1]] && PEOPLE[c[2]] && PEOPLE[c[3]]; }).map(function(c){
+  var years = known(PEOPLE[c[2]].children).filter(function(k){ return (PEOPLE[c[3]].children || []).indexOf(k) !== -1; })
+    .map(function(k){ var b = birthEvent(PEOPLE[k]); return b && b.y; }).filter(Boolean);
+  return { a:c[0], b:c[1], p:c[2], q:c[3], year:years.length ? Math.min.apply(null, years) : null };
+}).filter(function(j){ return j.year; }).sort(function(x, y){ return x.year - y.year; });
+
+var began = {};
+ORDER.forEach(function(k){
+  var ys = known(LINES[k].people).map(function(id){ var b = birthEvent(PEOPLE[id]); return b && b.y; }).filter(Boolean);
+  began[k] = ys.length ? Math.min.apply(null, ys) : null;
+});
+
+function threadCaption(k){
+  var f = FAMILIES[k], j = joins.filter(function(j){ return j.a === k || j.b === k; })[0];
+  var s = "<strong>" + esc(f.label) + "</strong> " + esc(f.sub) + ".";
+  if(began[k]) s += " First dated birth: " + began[k] + ".";
+  if(j) s += " Met the " + esc(FAMILIES[j.a === k ? j.b : j.a].label) + " thread through " + esc(PEOPLE[j.p].name) + " and " + esc(PEOPLE[j.q].name) + ".";
+  return s;
+}
+function knotCaption(j){
+  return "<strong>" + esc(PEOPLE[j.p].name) + " and " + esc(PEOPLE[j.q].name) + "</strong> joined the " + esc(FAMILIES[j.a].label) + " and " + esc(FAMILIES[j.b].label) +
+    " threads. Their first child in the tree was born in " + j.year + ".";
+}
+var THREAD_HELP = "Each thread is a family. Threads meet where a couple from two families had their first child in the tree. A dotted thread is the time before a family’s first dated birth.";
+
+/* opts.only: draw one family bright and the rest quiet, without the names (used on a family's page) */
+function drawThreads(box, opts){
+  opts = opts || {};
+  var rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  var W = box.clientWidth; if(!W) return;
+  var small = W < 760, only = opts.only;
+  var labelW = only ? 0 : small ? Math.min(W * .5, rem * 8.3) : rem * 10.2;
+  var row = only ? 13 : Math.max(small ? 44 : 40, rem * 1.95);
+  var top = small || only ? 10 : 44, H = top + row * ORDER.length + 10;
+  var gap = only ? 4 : small ? 4.6 : 6.5, thick = only ? 2.4 : small ? 3 : 4;
+  var x0 = labelW + (only ? 0 : 10), x1 = W;
+
+  /* Across: years on a wide screen, one step per marriage on a narrow one. */
+  var level = {}, depth = 0;
+  function timeX(y){
+    var t = y <= 1880 ? .27 * (Math.max(y, 1750) - 1750) / 130 : .27 + .66 * (y - 1880) / 140;
+    return x0 + t * (x1 - x0);
+  }
+  var state = {}, paths = {}, knots = [];
+  ORDER.forEach(function(k, i){ state[k] = { members:[k], y:top + row * (i + .5), x:x0, level:0 }; });
+  joins.forEach(function(j){
+    var A = state[j.a], B = state[j.b]; if(A === B) return;
+    j.level = Math.max(A.level, B.level) + 1; depth = Math.max(depth, j.level);
+    var m = { members:A.members.concat(B.members).sort(function(p, q){ return ORDER.indexOf(p) - ORDER.indexOf(q); }), level:j.level };
+    m.members.forEach(function(k){ state[k] = m; });
+  });
+  ORDER.forEach(function(k, i){ state[k] = { members:[k], y:top + row * (i + .5), x:x0 }; paths[k] = [[x0, state[k].y]]; });
+  function offs(n, i){ return (i - (n - 1) / 2) * gap; }
+  joins.forEach(function(j){
+    var A = state[j.a], B = state[j.b]; if(A === B) return;
+    var x = small && !only ? x0 + (j.level / (depth + .7)) * (x1 - x0) : timeX(j.year);
+    var members = A.members.concat(B.members).sort(function(p, q){ return ORDER.indexOf(p) - ORDER.indexOf(q); });
+    var y = (A.y * A.members.length + B.y * B.members.length) / members.length;
+    [A, B].forEach(function(S){
+      var bend = Math.min(small ? 46 : 110, (x - S.x) * .94);
+      S.members.forEach(function(k){
+        paths[k].push([x - bend, S.y + offs(S.members.length, S.members.indexOf(k))]);
+        paths[k].push([x, y + offs(members.length, members.indexOf(k))]);
+      });
+    });
+    var m = { members:members, y:y, x:x };
+    members.forEach(function(k){ state[k] = m; });
+    knots.push({ j:j, x:x, y:y, h:members.length * gap });
+  });
+  var svg = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">';
+  if(!small && !only) [1800, 1850, 1900, 1950, 2000].forEach(function(y){
+    var x = timeX(y);
+    svg += '<line class="tick" x1="' + x + '" x2="' + x + '" y1="30" y2="' + H + '"/><text class="year" x="' + x + '" y="20" text-anchor="middle">' + y + "</text>";
+  });
+  ORDER.forEach(function(k){
+    var pts = paths[k], d = "M" + pts[0][0] + " " + pts[0][1];
+    for(var i = 1; i < pts.length; i++){
+      var a = pts[i - 1], b = pts[i];
+      d += Math.abs(a[1] - b[1]) < .01 ? "L" + b[0] + " " + b[1]
+        : "C" + (a[0] + b[0]) / 2 + " " + a[1] + " " + (a[0] + b[0]) / 2 + " " + b[1] + " " + b[0] + " " + b[1];
+    }
+    d += "L" + x1 + " " + pts[pts.length - 1][1];
+    var cls = "thread from-" + FAMILIES[k].from + (only ? (k === only ? " lit" : " dim") : "");
+    /* dotted until the first dated birth */
+    var sure = !began[k] || began[k] <= 1750 || (small && !only) ? x0 : Math.min(timeX(began[k]), pts.length > 1 ? pts[1][0] : x1);
+    svg += '<g class="' + cls + '" data-k="' + k + '">';
+    if(sure > x0 + 8){
+      svg += '<path class="before" stroke-width="' + thick + '" d="M' + (x0 + thick) + " " + pts[0][1] + "L" + sure + " " + pts[0][1] + '"/>';
+      d = "M" + sure + " " + pts[0][1] + d.slice(d.search(/[LC]/));
+    }
+    svg += '<path class="line" stroke-width="' + (only && k === only ? 5 : thick) + '" d="' + d + '"/>';
+    if(!only) svg += '<path class="hit" d="' + d + '"/>';
+    svg += "</g>";
+  });
+  svg += "</svg>";
+  var html = svg;
+  if(!only){
+    ORDER.forEach(function(k, i){
+      html += '<a class="tlabel" data-k="' + k + '" href="#family-' + k + '" style="top:' + (top + row * i) + "px;height:" + row + "px;width:" + labelW + 'px"><span>' + esc(FAMILIES[k].label) + "</span></a>";
+    });
+    if(!small) knots.forEach(function(n, i){
+      html += '<a class="knot" data-j="' + i + '" href="#person-' + n.j.p + '" style="left:' + n.x + "px;top:" + n.y + "px;height:" + (n.h + 12) + 'px" aria-label="' + esc(PEOPLE[n.j.p].name + " and " + PEOPLE[n.j.q].name + ", " + n.j.year) + '"></a>';
+    });
+  }
+  box.innerHTML = '<div class="canvas" style="height:' + H + 'px">' + html + "</div>" + (only ? "" : '<p class="tcaption" aria-live="polite">' + THREAD_HELP + "</p>");
+  if(only) return;
+  var cap = box.querySelector(".tcaption"), canvas = box.querySelector(".canvas");
+  function light(keys, text){
+    canvas.classList.toggle("choosing", !!keys);
+    all("[data-k]", canvas).forEach(function(el){ el.classList.toggle("lit", !!keys && keys.indexOf(el.getAttribute("data-k")) !== -1); });
+    cap.innerHTML = text || THREAD_HELP;
+  }
+  all("[data-k]", canvas).forEach(function(el){
+    var k = el.getAttribute("data-k");
+    el.addEventListener("pointerenter", function(e){ if(e.pointerType === "mouse") light([k], threadCaption(k)); });
+    if(el.tagName === "A") el.addEventListener("focus", function(){ light([k], threadCaption(k)); });
+    else el.addEventListener("click", function(){ go("family-" + k); });
+  });
+  all(".knot", canvas).forEach(function(el){
+    var j = knots[+el.getAttribute("data-j")].j, show = function(){ light([j.a, j.b], knotCaption(j)); };
+    el.addEventListener("pointerenter", show); el.addEventListener("focus", show);
+  });
+  canvas.addEventListener("pointerleave", function(){ light(null); });
+  canvas.addEventListener("focusout", function(e){ if(!canvas.contains(e.relatedTarget)) light(null); });
+}
+
+/* ---------- A person's page ---------- */
+var PLACE_PICS = [
+  { keys:["Königsberg"], src:"assets/img-08.jpg" }, { keys:["Kolmar","Chodzie"], src:"assets/img-09.jpg" },
+  { keys:["Potsdam"], src:"assets/img-11.jpg" }, { keys:["Dennison"], src:"assets/img-14.jpg" },
+  { keys:["Elyria"], src:"assets/img-15.jpg" }, { keys:["Dinuba"], src:"assets/img-16.jpg" },
+  { keys:["Emporia"], src:"assets/img-17.jpg" }, { keys:["Cave Springs","Benton County, Ark"], src:"assets/img-18.jpg" },
+  { keys:["Matamoros"], src:"assets/scene-matamoros.webp" }, { keys:["San José del Cabo"], src:"assets/scene-sanjose.webp" },
+  { keys:["Cárdenas"], src:"assets/scene-cardenas.webp" }, { keys:["Göllheim","Dreisen"], src:"assets/scene-gollheim.webp" },
+  { keys:["Greene County, Miss"], src:"assets/scene-greene.webp" }, { keys:["Bracken County"], src:"assets/scene-bracken.webp" }
+];
+function card(id, role, me){
+  var p = PEOPLE[id];
+  var inner = (role ? '<span class="role">' + esc(role) + "</span>" : "") + '<span class="pname">' + esc(p.name) + '</span><span class="pdates">' + esc(p.short) + "</span>";
+  return me ? '<div class="pcard me ' + toneOf(id) + '" aria-current="true">' + inner + "</div>" : '<a class="pcard ' + toneOf(id) + '" href="#person-' + id + '">' + inner + "</a>";
+}
+function parentsOf(id){
+  var ps = known(PEOPLE[id].parents);
+  return { f:ps.filter(function(x){ return !PEOPLE[x].female; })[0], m:ps.filter(function(x){ return PEOPLE[x].female; })[0] };
+}
+function kinChart(id){
+  var p = PEOPLE[id], pa = parentsOf(id), h = '<div class="kin">';
+  if(pa.f || pa.m){
+    h += '<div class="up">';
+    [["f","Father"],["m","Mother"]].forEach(function(s){
+      var par = pa[s[0]];
+      h += '<div class="side">';
+      if(par){
+        var g = parentsOf(par);
+        if(g.f || g.m) h += '<div class="grand">' + (g.f ? card(g.f, "Grandfather") : "") + (g.m ? card(g.m, "Grandmother") : "") + "</div>";
+        h += card(par, s[1]);
+      } else h += '<p class="unknown">' + s[1] + " not recorded yet</p>";
+      h += "</div>";
+    });
+    h += "</div>";
+  } else h += '<div class="up none"><p class="unknown">Parents not recorded yet</p></div>';
+  var sp = known(p.spouses), kids = known(p.children);
+  h += '<div class="couple">' + card(id, "", true) + sp.map(function(s){ return card(s, PEOPLE[s].female ? "Wife" : "Husband"); }).join("") + "</div>";
+  var left = kids.slice(), groups = [];
+  sp.forEach(function(s){
+    var g = left.filter(function(k){ return (PEOPLE[k].parents || []).indexOf(s) !== -1; });
+    left = left.filter(function(k){ return g.indexOf(k) === -1; });
+    if(g.length) groups.push({ t:sp.length > 1 ? "Children with " + PEOPLE[s].name : "Children", k:g });
+  });
+  if(left.length) groups.push({ t:groups.length ? "Other children" : "Children", k:left });
+  groups.forEach(function(g){
+    h += '<div class="down"><h2>' + esc(g.t) + '</h2><div class="kids">' + g.k.map(function(k){ return card(k); }).join("") + "</div></div>";
+  });
+  var sibs = [];
+  known(p.parents).forEach(function(x){ known(PEOPLE[x].children).forEach(function(c){ if(c !== id && sibs.indexOf(c) === -1) sibs.push(c); }); });
+  if(sibs.length) h += '<div class="down apart"><h2>Brothers and sisters</h2><div class="kids">' + sibs.map(function(k){ return card(k); }).join("") + "</div></div>";
+  return h + "</div>";
+}
+/* Everyone behind this person, as far back as the tree goes. */
+function ancestors(id, gen, seen){
+  if(seen.indexOf(id) !== -1) return "";
+  var pa = parentsOf(id), list = [pa.f, pa.m].filter(Boolean);
+  if(!list.length) return "";
+  return "<ul>" + list.map(function(x){
+    return '<li class="' + toneOf(x) + '"><a href="#person-' + x + '">' + esc(PEOPLE[x].name) + "</a> <span>" + esc(PEOPLE[x].short) + "</span>" + ancestors(x, gen + 1, seen.concat(id)) + "</li>";
+  }).join("") + "</ul>";
+}
+function depthOf(id, seen){
+  if(seen.indexOf(id) !== -1) return 0;
+  var ps = known(PEOPLE[id].parents);
+  return ps.length ? 1 + Math.max.apply(null, ps.map(function(x){ return depthOf(x, seen.concat(id)); })) : 0;
+}
+function renderPerson(id){
+  var p = PEOPLE[id], fams = familiesOf(id), d = describe(id);
+  var h = '<header class="person-head ' + toneOf(id) + '"><h1>' + esc(p.name) + "</h1>" +
+    (p.fullName ? '<p class="fullname">Full name: ' + esc(p.fullName) + "</p>" : "") +
+    '<p class="years">' + esc(p.short) + "</p>" + (d ? '<p class="desc">' + esc(d) + "</p>" : "") + "</header>" + kinChart(id);
+  h += '<div class="record"><section><h2>What the records say</h2><dl>' +
+    "<dt>Born</dt><dd>" + esc(p.born || "Not recorded") + "</dd>" +
+    "<dt>Died</dt><dd>" + esc(p.died || (isLiving(p) ? "Living, so only the birth year is shown" : "Not recorded")) + "</dd>" +
+    "<dt>Family line</dt><dd>" + esc(lineOf(id)) + (fams.length ? '<span class="famlinks">' + fams.map(function(k){ return '<a href="#family-' + k + '">' + esc(FAMILIES[k].label) + " story</a>"; }).join("") + "</span>" : "") + "</dd></dl>" +
+    "<h2>Sources</h2>";
+  var mine = papers.filter(function(r){ return r.people.indexOf(id) !== -1; });
+  var sources = (p.sources ? p.sources.split(" · ") : []).concat(mine.map(function(r){ return r.kept; }));
+  h += sources.length ? '<ul class="sources">' + sources.map(function(s){ return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>"
+    : "<p>Not yet verified. This comes from the family’s own account, and no record has been checked for it.</p>";
+  h += "</section>";
+  var ev = [], b = birthEvent(p), de = deathEvent(p), bp = placeIn(p.born), dp = placeIn(p.died);
+  if(b) ev.push([b.y, (b.w === "born" ? "Born" : "Baptized") + (bp ? " in " + bp : "")]);
+  known(p.children).forEach(function(c){ var e = birthEvent(PEOPLE[c]); if(e) ev.push([e.y, PEOPLE[c].name + " is " + e.w]); });
+  if(de) ev.push([de.y, de.w.charAt(0).toUpperCase() + de.w.slice(1) + (dp ? " in " + dp : "")]);
+  ev.sort(function(x, y){ return x[0] - y[0]; });
+  if(ev.length > 1) h += '<section><h2>A life, year by year</h2><ol class="life">' + ev.map(function(e){ return "<li><b>" + e[0] + "</b><span>" + esc(e[1]) + "</span></li>"; }).join("") + "</ol></section>";
+  h += "</div>";
+  if(mine.length) h += '<section class="places"><h2>' + esc(firstName(id)) + ' in the old records</h2><div class="slips">' + mine.map(slip).join("") + "</div></section>";
+  var hay = (p.born || "") + " " + (p.died || "");
+  var pics = PLACE_PICS.filter(function(x){ return x.keys.some(function(k){ return hay.indexOf(k) !== -1; }); })
+    .map(function(x){ return pictures.filter(function(y){ return y.src === x.src; })[0]; }).filter(Boolean).slice(0, 3);
+  if(pics.length) h += '<section class="places"><h2>Pictures of their places</h2><div class="gallery">' + pics.map(picButton).join("") + "</div></section>";
+  if(depthOf(id, []) > 2) h += '<section class="ancestors"><h2>Everyone behind ' + esc(firstName(id)) + "</h2><p>Parents, then their parents, as far back as the tree goes.</p>" + ancestors(id, 1, []) + "</section>";
+  $("person").innerHTML = h;
+}
+
+/* ---------- Everyone, A to Z ---------- */
+var index = Object.keys(PEOPLE).map(function(id){
+  var p = PEOPLE[id], maiden = known(p.parents).filter(function(x){ return !PEOPLE[x].female; }).map(function(x){ return lastName(PEOPLE[x].name); }).join(" ");
+  return { id:id, last:lastName(p.name), name:p.name, hay:fold([p.name, p.fullName || "", maiden, lineOf(id)].join(" ")) };
+}).sort(function(a, b){ return a.last.localeCompare(b.last) || a.name.localeCompare(b.name); });
+
+function listPeople(q){
+  var words = fold(q || "").trim().split(/\s+/).filter(Boolean);
+  var hits = index.filter(function(e){ return words.every(function(w){ return e.hay.indexOf(w) !== -1; }); });
+  /* names that begin with what was typed come first */
+  function rank(e){ return words.length && fold(e.name).split(/[\s(]+/).some(function(n){ return n.indexOf(words[0]) === 0; }) ? 0 : 1; }
+  if(words.length) hits.sort(function(a, b){ return rank(a) - rank(b); });
+  $("findMsg").textContent = !words.length ? "" : hits.length ? hits.length + (hits.length === 1 ? " person" : " people") : "No one by that name yet. Try only a first name, or only a last name.";
+  $("letters").hidden = !!words.length;
+  function rowOf(e){ return '<li><a class="' + toneOf(e.id) + '" href="#person-' + e.id + '"><span class="pname">' + esc(e.name) + '</span><span class="pdates">' + esc(PEOPLE[e.id].short) + "</span></a></li>"; }
+  if(words.length){ $("peopleList").innerHTML = '<ul class="names">' + hits.map(rowOf).join("") + "</ul>"; return; }
+  var by = {}, letters = [];
+  hits.forEach(function(e){ var l = fold(e.last).charAt(0).toUpperCase(); if(!by[l]){ by[l] = []; letters.push(l); } by[l].push(e); });
+  $("letters").innerHTML = letters.map(function(l){ return '<button type="button" data-l="' + l + '">' + l + "</button>"; }).join("");
+  $("peopleList").innerHTML = letters.map(function(l){ return '<section class="letter" id="letter-' + l + '"><h2>' + l + '</h2><ul class="names">' + by[l].map(rowOf).join("") + "</ul></section>"; }).join("");
+}
+$("find").addEventListener("input", function(){ listPeople(this.value); });
+$("find").addEventListener("keydown", function(e){
+  if(e.key !== "Enter") return;
+  var a = document.querySelector("#peopleList a"); if(a && this.value.trim()) go(a.getAttribute("href").slice(1));
+});
+$("letters").addEventListener("click", function(e){
+  var l = e.target.getAttribute("data-l"); if(l) $("letter-" + l).scrollIntoView({ behavior:calm() ? "auto" : "smooth" });
+});
+
+/* ---------- Pictures: gathered from the stories, so each one is described in one place ---------- */
+var CHAPTERS = [
+  { id:"our-story", t:"Our Story", s:"How many families became one", pic:"assets/scene-crossing.webp" },
+  { id:"the-crossing", t:"The Crossing, 1883", s:"The Becks sail from Hamburg to New York", pic:"assets/scene-silesia.webp" },
+  { id:"old-country", t:"The Old Country", s:"The Prussian towns Gustav and Rosa came from", pic:"assets/scene-konigsberg.webp" },
+  { id:"ohio-california", t:"Ohio & California", s:"Where the family put down roots", pic:"assets/scene-dennison.webp" },
+  { id:"even-earlier", t:"Even Earlier", s:"New Amsterdam, and a boy of 16 in 1770", pic:"assets/scene-sally.webp" }
+];
+var pictures = [];
+["scenes","start"].concat(CHAPTERS.map(function(c){ return c.id; })).forEach(function(sid){
+  var sec = $(sid); if(!sec) return;
+  all("figure", sec).forEach(function(fig){
+    var img = fig.querySelector("img"); if(!img) return;
+    var src = img.getAttribute("src"), story = CHAPTERS.some(function(c){ return c.id === sid; }) ? sid : sid === "start" ? "family-tovar" : "";
+    var had = pictures.filter(function(p){ return p.src === src; })[0];
+    if(had){ if(!had.story) had.story = story; }
+    else {
+      var box = fig.closest(".hist-card, .feature"), cap = fig.querySelector("figcaption");
+      pictures.push({
+        src:src, alt:img.alt, w:img.getAttribute("width"), h:img.getAttribute("height"), story:story,
+        cap:cap ? cap.textContent.trim() : "",
+        text:box ? all("p", box).filter(function(p){ return !p.querySelector(".branch-tag, .btn"); }).map(function(p){ return p.outerHTML; }).join("") : "",
+        tags:box ? all(".branch-tag", box).map(function(t){ return t.textContent; }).join(" ") : "",
+        made:/scene-|img-(01|10)\./.test(src)
+      });
+      had = pictures[pictures.length - 1];
+    }
+    if(sid !== "scenes" && !fig.closest(".feature")){
+      img.tabIndex = 0; img.setAttribute("role", "button");
+      img.addEventListener("click", function(){ openViewer(had); });
+      img.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openViewer(had); } });
+    }
+  });
+});
+function shortCap(p){ return p.cap.replace(/ ?Rendering based on available data — not a photograph\./, "").replace(/An illustrated map drawn for this family page\./, "").replace(/\.$/, "").trim(); }
+function picButton(p){
+  return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + esc(p.alt) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
+}
+var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
+function kindOf(p){ return picKind === "all" || (picKind === "made") === p.made; }
+function openViewer(p, set){
+  showing = set && set.length ? set : [p]; at = Math.max(0, showing.indexOf(p)); fillViewer();
+  if(!viewer.open) viewer.showModal();
+}
+function fillViewer(){
+  var p = showing[at];
+  $("vImg").src = p.src; $("vImg").alt = p.alt; $("vCap").textContent = p.cap; $("vText").innerHTML = p.text;
+  $("vStory").hidden = !p.story || current === p.story; $("vStory").href = "#" + (p.story || "our-story");
+  $("vPrev").hidden = $("vNext").hidden = showing.length < 2;
+  $("vCount").textContent = showing.length < 2 ? "" : "Picture " + (at + 1) + " of " + showing.length;
+  viewer.scrollTop = 0;
+}
+function step(n){ if(showing.length < 2) return; at = (at + n + showing.length) % showing.length; fillViewer(); }
+$("vPrev").addEventListener("click", function(){ step(-1); });
+$("vNext").addEventListener("click", function(){ step(1); });
+$("vClose").addEventListener("click", function(){ viewer.close(); });
+viewer.addEventListener("click", function(e){ if(e.target === viewer || e.target.closest("a")) viewer.close(); });
+viewer.addEventListener("keydown", function(e){ if(e.key === "ArrowRight") step(1); if(e.key === "ArrowLeft") step(-1); });
+document.addEventListener("click", function(e){
+  var b = e.target.closest("[data-pic]"); if(!b) return;
+  openViewer(pictures[+b.getAttribute("data-pic")], all("[data-pic]", b.closest(".gallery")).map(function(x){ return pictures[+x.getAttribute("data-pic")]; }));
+});
+function drawGallery(){ $("gallery").innerHTML = pictures.filter(kindOf).map(picButton).join(""); }
+$("picFilter").addEventListener("click", function(e){
+  var k = e.target.getAttribute("data-kind"); if(!k) return;
+  picKind = k; all("button", this).forEach(function(b){ b.setAttribute("aria-pressed", String(b === e.target)); }); drawGallery();
+});
+
+/* ---------- The old documents (RECORDS, in index.html) ---------- */
+var papers = typeof RECORDS === "undefined" ? [] : RECORDS;
+function recordCard(r, tag){
+  return '<article class="paper" id="record-' + r.id + '"><' + tag + ">" + esc(r.title) + "</" + tag + '><p class="paper-what">' + esc(r.what) + ". " + esc(r.when) + ". " + esc(r.where) + ".</p>" +
+    '<div class="paper-pic" tabindex="0" role="region" aria-label="' + esc(r.title) + ', the original page"><img loading="lazy" decoding="async" width="' + r.w + '" height="' + r.h + '" src="' + r.img + '" alt="Handwritten lines from the ' + esc(r.what) + ". What they say is written out below.\"></div>" +
+    '<div class="paper-words"><div>' + (r.says.length ? '<table><caption>What it says</caption><tbody>' + r.says.map(function(l){
+      return '<tr><th scope="row">' + esc(l[0]) + "</th><td>" + esc(l[1]) + "</td></tr>"; }).join("") + "</tbody></table>" : "") +
+    (r.note ? "<p>" + esc(r.note) + "</p>" : "") + '</div><div><p class="kept"><b>Where it is kept</b>' + esc(r.kept) + ".</p>" +
+    '<p class="paper-links">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">See the whole sheet at the National Archives</a>' : "") + "</p>" +
+    '<p class="paper-people">' + known(r.people).map(function(id){ return '<a class="' + toneOf(id) + '" href="#person-' + id + '">' + esc(PEOPLE[id].name) + "</a>"; }).join("") + "</p></div></div></article>";
+}
+function slip(r){
+  var zoom = Math.max(2.1, r.w / r.h / 3), left = Math.min(r.names * zoom, zoom - 1);
+  return '<a class="slip" href="#record-' + r.id + '"><span class="slip-pic"><img style="width:' + zoom * 100 + "%;margin-left:-" + left * 100 + '%" loading="lazy" decoding="async" src="' + r.img + '" alt=""></span><span class="jt">' + esc(r.title) + '</span><span class="js-sub">' + esc(r.what) + "</span></a>";
+}
+$("recordList").innerHTML = papers.map(function(r){ return recordCard(r, "h2"); }).join("");
+$("homeRecords").innerHTML = papers.slice(0, 3).map(slip).join("");
+
+/* ---------- Films ---------- */
+var films = all("#films .film-card").map(function(c, i){
+  c.id = "film-" + (i + 1);
+  var v = c.querySelector("video");
+  v.addEventListener("play", function(){ all("video").forEach(function(o){ if(o !== v) o.pause(); }); });
+  return { id:c.id, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("poster") };
+});
+function posterLink(f){ return '<a class="poster" href="#' + f.id + '"><img loading="lazy" decoding="async" width="1280" height="720" src="' + f.poster + '" alt=""><span class="poster-t">' + esc(f.title) + "</span><span>" + esc(f.time) + "</span></a>"; }
+
+/* ---------- A family's page ---------- */
+function renderFamily(k){
+  var f = FAMILIES[k], key = fold(f.label).split(" ")[0];
+  var story = $("branch-" + k), h1 = story && story.querySelector("h1"), t = h1 ? h1.textContent.split(" — ") : [f.label];
+  all("#familyStories > article").forEach(function(a){ a.hidden = a !== story; });
+  if(h1) h1.hidden = true;
+  var sub = t[1] ? t[1].charAt(0).toUpperCase() + t[1].slice(1) : f.sub;
+  $("familyTop").innerHTML = '<header class="family-head from-' + f.from + '"><h1>' + esc(t[0]) + '</h1><p class="lede">' + esc(sub) + '</p></header><div class="threads mini" id="miniThreads" aria-hidden="true"></div>';
+  drawThreads($("miniThreads"), { only:k });
+  var mine = pictures.filter(function(p){ return fold(p.tags).indexOf(key) !== -1; });
+  var myFilms = films.filter(function(x){ return fold(x.title + " " + x.video.getAttribute("aria-label")).indexOf(key) !== -1; });
+  var i = ALPHA.indexOf(k), next = ALPHA[(i + 1) % ALPHA.length];
+  $("familySide").innerHTML = "<h2>People in this family</h2><ul class=\"names\">" + known(LINES[k].people).map(function(id){
+      return '<li><a class="' + toneOf(id) + '" href="#person-' + id + '"><span class="pname">' + esc(PEOPLE[id].name) + '</span><span class="pdates">' + esc(PEOPLE[id].short) + "</span></a></li>"; }).join("") + "</ul>";
+  var extra = document.querySelector(".family-extra"); if(extra) extra.remove();
+  var d = document.createElement("div"); d.className = "family-extra";
+  var myPapers = papers.filter(function(r){ return r.lines.indexOf(k) !== -1; });
+  d.innerHTML = (myPapers.length ? '<h2>In the old records</h2><div class="slips">' + myPapers.map(slip).join("") + "</div>" : "") + (myFilms.length ? '<h2>Watch</h2><div class="posters">' + myFilms.map(posterLink).join("") + "</div>" : "") +
+    (mine.length ? '<h2>Pictures</h2><div class="gallery">' + mine.map(picButton).join("") + "</div>" : "") +
+    '<p class="onward"><a class="btn quiet" href="#branches">All families</a> <a class="btn" href="#family-' + next + '">Next: ' + esc(FAMILIES[next].label) + "</a></p>";
+  $("family").appendChild(d);
+}
+
+/* ---------- Things drawn once ---------- */
+var WORDS = "Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty".split(" ");
+$("familyWord").textContent = WORDS[ORDER.length] || ORDER.length;
+$("peopleCount").textContent = index.length;
+$("familyIndex").innerHTML = ALPHA.map(function(k){
+  var f = FAMILIES[k], n = known(LINES[k].people).length;
+  return '<li><a class="from-' + f.from + '" href="#family-' + k + '"><span class="fname">' + esc(f.label) + '</span><span class="fsub">' + esc(f.sub) + '</span><span class="fcount">' + n + " people</span></a></li>";
+}).join("");
+$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title); }).map(posterLink).join("");
+$("journeys").innerHTML = CHAPTERS.map(function(c){
+  var p = pictures.filter(function(x){ return x.src === c.pic; })[0];
+  return '<a class="journey" href="#' + c.id + '"><img loading="lazy" decoding="async" src="' + c.pic + '"' + (p ? ' width="' + p.w + '" height="' + p.h + '"' : "") + ' alt=""><span class="jt">' + esc(c.t) + '</span><span class="js-sub">' + esc(c.s) + "</span></a>";
+}).join("");
+CHAPTERS.concat({ id:"timeline", t:"Timeline" }).forEach(function(c, i, list){
+  var sec = $(c.id); if(!sec) return;
+  var nav = document.createElement("nav"); nav.className = "chapters"; nav.setAttribute("aria-label", "Parts of the story");
+  nav.innerHTML = list.map(function(x){ return '<a href="#' + x.id + '"' + (x === c ? ' aria-current="page"' : "") + ">" + esc(x.t) + "</a>"; }).join("");
+  sec.insertBefore(nav, sec.firstChild);
+  if(list[i + 1]){
+    var p = document.createElement("p"); p.className = "onward";
+    p.innerHTML = '<a class="btn" href="#' + list[i + 1].id + '">Next: ' + esc(list[i + 1].t) + "</a>"; sec.appendChild(p);
+  }
+});
+listPeople(""); drawGallery();
+
+/* ---------- Moving around ---------- */
+var OLD = { "family-tree":"people", scenes:"pictures", "featured-story":"start", explore:"start", find:"people", help:"start" };
+var current = null, currentHash = "", viaLink = false, places = {};
+function go(hash){ viaLink = true; if(location.hash === "#" + hash) route(); else location.hash = hash; }
+document.addEventListener("click", function(e){
+  var a = e.target.closest('a[href^="#"]'); if(!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  if(a.classList.contains("skip")){ e.preventDefault(); $("content").focus(); return; }
+  viaLink = true;
+  if(a.getAttribute("href") === location.hash) route();
+});
+function route(){
+  var hash = decodeURIComponent(location.hash.slice(1)) || "start", page = OLD[hash] || hash, m, title = "", nav = "";
+  if(current) places[currentHash] = scrollY;
+  if((m = hash.match(/^person-(\w+)$/)) && PEOPLE[m[1]]){ page = "person"; title = PEOPLE[m[1]].name; nav = "people"; }
+  else if((m = hash.match(/^(?:family|branch)-(\w+)$/)) && FAMILIES[m[1]]){ page = "family"; title = FAMILIES[m[1]].label + " family"; nav = "families"; }
+  else if(/^record-/.test(hash) && $(hash)) page = "records";
+  else if(/^film-\d+$/.test(hash) && $(hash)) page = "films";
+  var sec = $(page);
+  if(!sec || !sec.classList.contains("page")){ page = "start"; sec = $("start"); }
+  var first = current === null;
+  all("video").forEach(function(v){ v.pause(); });
+  if(viewer.open) viewer.close();
+  all(".page").forEach(function(s){ s.classList.toggle("open", s === sec); });
+  current = page; currentHash = hash;
+  if(page === "person") renderPerson(m[1]);
+  if(page === "family") renderFamily(m[1]);
+  if(page === "start") drawThreads($("homeThreads"));
+  var h1 = sec.querySelector("h1");
+  document.title = (page === "start" ? "" : (title || h1.textContent) + " · ") + "Our Family Tree";
+  nav = nav || { people:"people", branches:"families", films:"films", records:"records", pictures:"pictures", timeline:"timeline" }[page] || (CHAPTERS.some(function(c){ return c.id === page; }) ? "story" : "");
+  all("[data-nav]").forEach(function(a){ var on = a.getAttribute("data-nav") === nav; if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  if(!viaLink && !first){ scrollTo(0, places[hash] || 0); }
+  else if(hash === "help" || (page === "films" || page === "records") && hash !== page) $(hash).scrollIntoView();
+  else scrollTo(0, 0);
+  /* on a phone the sheets are wider than the screen, so start each one at the names */
+  if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(!b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
+  if(hash === "find") $("find").focus({ preventScroll:true });
+  else if(!first && viaLink){ h1.tabIndex = -1; h1.focus({ preventScroll:true }); }
+  if(viaLink && /^film-/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }
+  viaLink = false;
+}
+if("scrollRestoration" in history) history.scrollRestoration = "manual";
+addEventListener("hashchange", route);
+
+/* ---------- Letter size and page colors, remembered between visits ---------- */
+var root = document.documentElement;
+function keep(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+function redraw(){
+  if(current === "start") drawThreads($("homeThreads"));
+  if(current === "family") drawThreads($("miniThreads"), { only:currentHash.replace(/^\w+-/, "") });
+}
+all('[name="size"]').forEach(function(r){
+  r.checked = r.value === root.getAttribute("data-textsize");
+  r.addEventListener("change", function(){ root.setAttribute("data-textsize", r.value); keep("ft-textsize", r.value); redraw(); });
+});
+all('[name="tone"]').forEach(function(r){
+  r.checked = (r.value === "light") === root.classList.contains("light");
+  r.addEventListener("change", function(){ root.classList.toggle("light", r.value === "light"); keep("ft-contrast", r.value === "light" ? "1" : "0"); });
+});
+var rb = $("readingBtn"), rp = $("reading");
+function openReading(on){ rp.hidden = !on; rb.setAttribute("aria-expanded", String(on)); }
+rb.addEventListener("click", function(){ openReading(rp.hidden); });
+document.addEventListener("click", function(e){ if(!rp.hidden && !rp.contains(e.target) && !rb.contains(e.target)) openReading(false); });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape" && !rp.hidden){ openReading(false); rb.focus(); } });
+
+var lastW = innerWidth, timer;
+addEventListener("resize", function(){ if(innerWidth === lastW) return; lastW = innerWidth; clearTimeout(timer); timer = setTimeout(redraw, 120); });
+route();
+})();
