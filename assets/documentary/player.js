@@ -4,6 +4,11 @@
  const inserts={
  "phillip": [
   [
+   20.25,
+   26.26,
+   "inserts/phillip-doc20.mp4"
+  ],
+  [
    46,
    58,
    "diagram.mp4"
@@ -124,9 +129,19 @@
  ],
  "ball": [
   [
+   7.65,
+   19.15,
+   "inserts/ball-doc7.mp4"
+  ],
+  [
    19,
-   31,
+   30.92,
    "inserts/ball-19.mp4"
+  ],
+  [
+   30.6,
+   39.42,
+   "inserts/ball-doc30.mp4"
   ]
  ],
  "brewer": [
@@ -144,6 +159,11 @@
   ]
  ],
  "ohio": [
+  [
+   15.27,
+   22.65,
+   "inserts/ohio-doc15.mp4"
+  ],
   [
    33,
    44,
@@ -173,6 +193,11 @@
  ]
 };
  const base='assets/documentary/';
+ const grid=document.querySelector('#films .film-grid');
+ if(!grid)return;
+ const credits=document.createElement('details');
+ credits.innerHTML='<summary>Music credits · Créditos musicales</summary><p>Original arrangements for Our Family Tree · Arreglos originales para la colección.</p><p>Adapted piano samples · Muestras de piano adaptadas — <a href="https://github.com/Tonejs/audio/tree/master/salamander">Salamander Grand Piano V2, Alexander Holm</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). Orchestral samples · Muestras orquestales — <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition, Versilian Studios</a> (CC0).</p>';
+ grid.after(credits);
  for(const v of document.querySelectorAll('#films .film-card video')){
   const key=v.getAttribute('src').split('/').pop().replace(/\.mp4$/,'');
   const audio=new Audio();
@@ -202,6 +227,8 @@
   v.removeAttribute('data-stream');
   const note=v.closest('article').querySelector('.stream-note');
   if(note)note.textContent='Documentary audio · English / Español';
+  const meta=v.closest('article').querySelector('.film-meta');
+  if(meta)for(const node of meta.childNodes)if(node.nodeType===3)node.textContent=node.textContent.replace(/· Music ·/g,'· EN / ES ·');
   const saved=[...v.querySelectorAll('track')].map(t=>t.cloneNode(true));
   const original=()=>select.value==='original';
   let sequence=0,overlay;
@@ -253,6 +280,10 @@
    diagram();
    if(original())return;
    if(force||Math.abs(v.currentTime-audio.currentTime)>.2)audio.currentTime=v.currentTime;
+   if(overlay&&overlay.style.display==='block'){
+    const captionsOn=[...v.textTracks].some(t=>t.mode==='showing');
+    overlay.style.maskImage=captionsOn?'linear-gradient(black 75%, transparent 87%)':'linear-gradient(black 84%,transparent 99%)';
+   }
    audio.playbackRate=v.playbackRate;
   }
   function start(){
@@ -280,6 +311,8 @@
   select.onchange=change;
   audio.onerror=fallback;
   v.addEventListener('volumechange',()=>{audio.volume=v.volume;if(!original()&&!v.muted)v.muted=true;});
+  // Native play can precede the first decoded frame. Keep the score locked
+  // to the transport when playback resumes from a buffered or paused state.
   v.addEventListener('play',start);
   v.addEventListener('playing',start);
   for(const event of ['pause','waiting','seeking','ended'])v.addEventListener(event,pause);
