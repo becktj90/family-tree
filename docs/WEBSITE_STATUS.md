@@ -119,3 +119,5 @@ Also added on Trevor's identification: an instant photograph of Aubrey Ray Cochr
 Three more photographs of Phillip Beck from Trevor. The babies and the woman on the sofa are not named.
 
 Three photographs of Phillip and Helen Beck from Trevor, one with three grandsons. The children are not named.
+
+Also added: the album print stamped May 1966, identified by Trevor. The baby is not named (the stamp and the identification need checking) and "Grandma Brown" is not yet linked to a person.
