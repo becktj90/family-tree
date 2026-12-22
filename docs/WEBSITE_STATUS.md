@@ -109,3 +109,7 @@ At Trevor's request: the home page opens with a tile for each section; "Two door
 ## Draggable family tree (December 22, 2026, Claude)
 
 At Trevor's request: `#tree` (and `#tree-ID`) is a pan and zoom tree with ancestors above, brothers and sisters beside, and partners and children below the chosen person. Code is in `assets/site.js` (`layoutTree`, `renderTree`); it uses the same `PEOPLE` data.
+
+## Two album photographs (December 22, 2026, Claude)
+
+Trevor identified and asked for two pictures from the family album: Phillip with one of his children, and Tim Beck with his motorcycle. The child is not named and no dates are claimed.
