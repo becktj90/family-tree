@@ -90,3 +90,8 @@ New research report: [`research/round-11-everyday-lives-incidents.md`](../resear
 - `tools/check_site.js`: the 8 unmatched cards were name spellings only; the aliases now match the tree exactly, and the check reports 0 unmatched (issue 33).
 - Typing `#person` or `#family` with no name now opens the start page instead of raising a script error.
 - Walked every page address at desktop, tablet and phone widths, with large text and high contrast: no dead internal links, sideways overflow or missing asset files.
+
+## Ryerson house photographs — December 22, 2026
+
+- Added two Historic American Buildings Survey photographs (Library of Congress, HABS NJ-165) as a record and a picture. US government photographs, no known restrictions.
+- Family portraits and gravestone photographs uploaded by other people to Ancestry or FamilySearch stay off the site until the uploader agrees.

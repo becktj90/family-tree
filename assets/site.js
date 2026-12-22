@@ -324,7 +324,7 @@ function portraitsFor(id){
   const photos = pictures.filter(p => p.subject === id);
   const links = familyAlbums.filter(entry => entry[0].includes(id));
   if(!photos.length && !links.length) return "";
-  let h = '<section class="places"><h2>Family portraits</h2>';
+  let h = '<section class="places"><h2>' + (photos.every(p => p.place) ? "Family places" : "Family portraits") + '</h2>';
   if(photos.length) h += '<div class="gallery">'+photos.map(picButton).join("")+'</div>';
   if(links.length) h += '<p>Shared on Ancestry by other families. A sign-in or membership may be required.</p><ul class="sources">'+
     links.map(entry => '<li><a href="'+entry[2]+'" target="_blank" rel="noopener noreferrer">'+esc(entry[1])+'</a></li>').join("")+'</ul>';
@@ -441,6 +441,7 @@ pictures.forEach(p => {
 });
 pictures.unshift(
   {subject:"phillip", src:"assets/phillip-uniform.webp", w:696,h:1536,alt:"Young Phillip Beck in uniform beside a jet",cap:"Phillip Beck in uniform. Detail from the family’s Air Force photograph.",tags:"Beck",made:false,story:"person-phillip",text:""},
+  {subject:"johannisRyerson",place:true,src:"assets/records/habs-ryerson-house.webp",w:872,h:603,alt:"Stone Dutch farmhouse with a porch and side wing",cap:"The Ryerson house at Goffle, New Jersey, in the 1930s. Historic American Buildings Survey, Library of Congress.",tags:"Ryerson",made:false,story:"person-johannisRyerson",text:'<a href="#record-ryerson-house">Read about the house and its source</a>'},
   {subject:"williamNutterMitchell",src:"assets/records/1879-mitchell-portrait.webp",w:460,h:550,alt:"William Nutter Mitchell with white side whiskers and bow tie",cap:"William Nutter Mitchell at 80. Engraving from History of the Fire Lands, 1879.",tags:"Mitchell",made:false,story:"person-williamNutterMitchell",text:'<a href="#record-mitchell-portrait">Read the biography and source</a>'}
 );
 $("albumNames").innerHTML = index.filter(e => familyAlbums.some(a => a[0].includes(e.id)))
@@ -450,7 +451,7 @@ function picButton(p){
   return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + esc(p.alt) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
 }
 var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
-function kindOf(p){ if(picKind === "faces") return !!p.subject; return picKind === "all" || (picKind === "made") === p.made; }
+function kindOf(p){ if(picKind === "faces") return !!p.subject && !p.place; return picKind === "all" || (picKind === "made") === p.made; }
 function openViewer(p, set){
   showing = set && set.length ? set : [p]; at = Math.max(0, showing.indexOf(p)); fillViewer();
   if(!viewer.open) viewer.showModal();
