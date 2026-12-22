@@ -117,3 +117,5 @@ Trevor identified and asked for two pictures from the family album: Phillip with
 Also added on Trevor's identification: an instant photograph of Aubrey Ray Cochran with Kymberley. The baby and the older woman are not named.
 
 Three more photographs of Phillip Beck from Trevor. The babies and the woman on the sofa are not named.
+
+Three photographs of Phillip and Helen Beck from Trevor, one with three grandsons. The children are not named.
