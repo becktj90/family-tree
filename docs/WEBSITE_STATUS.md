@@ -67,13 +67,9 @@ https://github.com/becktj90/family-tree/pull/35
 The primary-source inventory is in [`research/source-opportunities-2026-12-22.md`](../research/source-opportunities-2026-12-22.md). It identifies verified archival collections for extending Tovar, Loredo, Soto, Duarte, Boeck, Schuckar, Mittelstaedt, Maxson, Ryerson, Ferree/Brua/Franc, Beach/Harrell and Civil War branches. New tasks 19–26 in `research/NEXT.md` are OPEN and **unassigned**. Existing Claude and Yamila assignments remain unchanged. No ancestors, facts, family links, images or GEDCOM were changed; the document is a collection-level research roadmap, not proof of any individual.
 
 
-## Duarte archival research — December 22, 2026
-**Research PR #37 (review pending):** https://github.com/becktj90/family-tree/pull/37  
-**Original-record access issue #36:** https://github.com/becktj90/family-tree/issues/36
+## Research about living people
 
-Astra found the official San José del Cabo parish historical-archive listing, the state civil-registration and recognition procedures, an 1843 Las Ánimas land-grant file concerning a historical **José Ignacio Duarte** (AHPLM Vol.41BIS, Doc.9065, Exp.213), and old regional marriage/death entries. **None connects the historical Duarte families to the living family branch; no father was identified.** The previously cited 19th-century baptism was also confirmed not to identify the modern José. The branch contains a detailed research report and queue updates, but **do not treat an unproven surname as paternal identity**. Access to 1956 civil/parish records requires an authorized requester and private identifying information.
-
-For Claude: Read the PR and issue before any additional Duarte work. Preserve previously rejected father candidates and do not copy private birth documents into this public repo. The report's living-person research topic remains in PR review; do not merge or publish personal facts without the applicable AGENTS.md permission.
+Research about living people does not go in this public repository, including pull requests, issues and commit messages. Pull request 37 and issue 36 were withdrawn for that reason on December 22, 2026. The work is kept privately, so do not repost it here. Ask the owner before any further work on it.
 
 
 ## Everyday-life research — December 22, 2026
