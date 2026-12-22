@@ -300,10 +300,18 @@
   ],
   "children": [
    "Guadalupe Tovar",
-   "Francisca Tovar"
+   "Francisca Tovar",
+   "Louisa Tovar"
   ],
   "sources": [
-   "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record — rated probable"
+   "Texas death certificate 10906 (image read): Francisco Tobar, farmer, widowed, died at San Marcos Ranch, Cameron County, March 14, 1954; born in Mexico in March 1875; parents Cresencio Tovar and Felicitas Castillo; told by Guadalupe Tovar; buried at El Pie Cemetery. It gives his age as 70, which does not fit 1875",
+   "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record"
+  ],
+  "birth": "March 1875, in Mexico",
+  "death": "March 14, 1954, at San Marcos Ranch, Cameron County, Texas",
+  "parents": [
+   "Cresencio Tovar",
+   "Felicitas Castillo"
   ]
  },
  {
@@ -314,10 +322,19 @@
   ],
   "children": [
    "Guadalupe Tovar",
-   "Francisca Tovar"
+   "Francisca Tovar",
+   "Louisa Tovar"
   ],
   "sources": [
-   "Named in Guadalupe’s 1904 baptism at Tula, Tamaulipas, and on his 1967 Texas death record — rated probable"
+   "Texas death certificate 5781 (image read): Severiana Rodriguez Tobar died at San Marcos Ranch, Cameron County, February 17, 1954, aged about 90; born in Mexico; parents Macario Rodriguez and Luisa Hernandez; told by Raul Tovar; buried at El Pie Cemetery",
+   "Obituary, Harlingen, February 19, 1954 (clipping read): survived by her husband Francisco, sons Guadalupe Tovar and Hilario Vasquez, daughter Luisa Tovar, and a sister, Isidora Rodriguez de Guerrero",
+   "Named in Guadalupe’s 1904 baptism"
+  ],
+  "birth": "About 1864, in Mexico",
+  "death": "February 17, 1954, at San Marcos Ranch, Cameron County, Texas",
+  "parents": [
+   "Macario Rodríguez",
+   "Luisa Hernández"
   ]
  },
  {
@@ -607,7 +624,7 @@
    "Edsall F. Ryerson",
    "Esther (Ryerson) Roe",
    "George Ryerson",
-   "Dora Ryerson",
+   "Dora Elizabeth Ryerson",
    "Catherine Ryerson",
    "Delano Ryerson",
    "Grace (Ryerson) Graham",
@@ -622,7 +639,7 @@
  {
   "key": "sarahEdsall",
   "name": "Sarah C. Edsall",
-  "birth": "About 1823",
+  "birth": "May 25, 1823 (the year is probable)",
   "death": "July 4, 1877",
   "parents": [
    "David Edsall",
@@ -638,7 +655,7 @@
    "Edsall F. Ryerson",
    "Esther (Ryerson) Roe",
    "George Ryerson",
-   "Dora Ryerson",
+   "Dora Elizabeth Ryerson",
    "Catherine Ryerson",
    "Delano Ryerson",
    "Grace (Ryerson) Graham"
@@ -646,7 +663,8 @@
   "sources": [
    "Beers, Huron County history, 1894 — she died aged 53",
    "She married George M. Ryerson on January 14, 1847, in New Jersey",
-   "Her mother was probably Sarah Catherine “Sally” Perry, David Edsall's first wife, per two DAR descendant listings; a 1909 biography's “Hannah (Perry)” is possible only"
+   "Her mother was probably Sarah Catherine “Sally” Perry, David Edsall's first wife, per two DAR descendant listings; a 1909 biography's “Hannah (Perry)” is possible only",
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): born May 25. The year is written 1853, a slip, since she married in 1847; dying at 53 in 1877 points to 1823 or 1824"
   ]
  },
  {
@@ -673,6 +691,9 @@
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): born March 8, 1848, against February 19 here"
   ]
  },
  {
@@ -683,6 +704,9 @@
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879"
   ]
  },
  {
@@ -720,40 +744,43 @@
  },
  {
   "key": "doraR",
-  "name": "Dora Ryerson",
-  "birth": "About 1861, in Ohio",
+  "name": "Dora Elizabeth Ryerson",
+  "birth": "August 14, 1860, in Ohio",
   "death": "March 26, 1940",
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
   ],
   "sources": [
-   "Beers, Huron and Lorain counties, 1894 — Dora Elzie, wife of Fred Mitchell of Bronson Township"
+   "Beers, Huron and Lorain counties, 1894 — Dora Elzie, wife of Fred Mitchell of Bronson Township",
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): married Frederick Myron Mitchell March 2, 1881"
   ]
  },
  {
   "key": "delanoR",
   "name": "Delano Ryerson",
-  "birth": "About 1869, in Ohio",
+  "birth": "March 10, 1863, in Ohio",
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
   ],
   "sources": [
-   "Beers, Huron and Lorain counties, 1894, which writes his name Delno P. and lists him among Sarah Edsall’s children; earlier versions of this page placed him with Hannah"
+   "Beers, Huron and Lorain counties, 1894, which writes his name Delno P. and lists him among Sarah Edsall’s children; earlier versions of this page placed him with Hannah",
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): Delno P., married Louise Beers April 4, 1889"
   ]
  },
  {
   "key": "graceR",
   "name": "Grace (Ryerson) Graham",
-  "birth": "February 1871, in Ohio",
+  "birth": "February 1870 or 1871, in Ohio",
   "parents": [
    "George M. Ryerson",
    "Sarah C. Edsall"
   ],
   "sources": [
    "Beers, Huron and Lorain counties, 1894 — Sarah Edsall’s youngest child; earlier versions of this page placed her with Hannah",
-   "Married Henry T. Graham on November 15, 1893; one son, Edsall Graham, born January 4, 1896 (Baughman, History of Huron County, 1909, volume 2, page 75)"
+   "Married Henry T. Graham on November 15, 1893; one son, Edsall Graham, born January 4, 1896 (Baughman, History of Huron County, 1909, volume 2, page 75)",
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): born in February 1870, against 1871 in the census"
   ]
  },
  {
@@ -828,7 +855,9 @@
    "Baptized October 2, 1853 — two indexes of the same baptism disagree on the place: Konitz, West Prussia (FamilySearch NVBM-178), and Königsberg, East Prussia. Konitz is rated probable: the 1920 census gives West Prussia, his siblings are indexed at Konitz, and searches of six Königsberg parishes found nothing. The church book has not been read",
    "Schneidemühl civil marriage, 1879 — index entry viewed (Poznań Project); the original entry has not yet been read",
    "Ohio death certificate, 1931, read in December 2026: he died October 3 at Oberlin and was buried October 6 at Uhrichsville; it names his parents as Henry Boeck and Henrieta Schuskan (the mother's surname is a probable reading of a faint image)",
-   "Silesia, arrived New York February 19, 1883: the passenger list names a Gustav Boeck, 31, from Prussia (page viewed December 2026) — rated probable; his age is about two years too high"
+   "Silesia, arrived New York February 19, 1883: the passenger list names a Gustav Boeck, 31, from Prussia (page viewed December 2026) — rated probable; his age is about two years too high",
+   "Hamburg departure list, January 31, 1883 (image read): Gustav Boeck, 31, from Potsdam, a seaman, in steerage, alone. The job and age do not fit well, so this stays probable",
+   "Worked in Richmond, Virginia, in 1900 and 1901: the census has him there as a coppersmith, and the Dennison News Democrat of December 31, 1901, reports his visit"
   ]
  },
  {
@@ -868,9 +897,12 @@
    "Catherine Ryerson"
   ],
   "children": [
-   "Donald Mitchell",
+   "Donald William Mitchell",
    "Philip Mitchell",
    "Cornelia Joy Mitchell"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): married Catherine Ryerson November 21, 1888"
   ]
  },
  {
@@ -886,9 +918,12 @@
    "Freeman Place Mitchell"
   ],
   "children": [
-   "Donald Mitchell",
+   "Donald William Mitchell",
    "Philip Mitchell",
    "Cornelia Joy Mitchell"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): married Freeman Place Mitchell November 21, 1888"
   ]
  },
  {
@@ -910,7 +945,8 @@
   ],
   "sources": [
    "Married Cornelia Mitchell on February 5, 1921, in Huron County, Ohio (county marriage index, which names his parents as Gustov E. Beck and Rose Middleton)",
-   "Marriage notice, Norwalk Reflector-Herald, February 5, 1921 (index; article not read)"
+   "Marriage notice, Norwalk Reflector-Herald, February 5, 1921 (index; article not read)",
+   "1900 census, Richmond, Virginia, as Carl, 12 (index)"
   ]
  },
  {
@@ -931,7 +967,8 @@
    "Phillip Mitchell Beck"
   ],
   "sources": [
-   "Conflict: the California Death Index gives her death as August 18, 1983, in Los Angeles County, and her birth as January 27, 1901, each one year off the dates here. Not settled"
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry): Cornelia Joy, born January 27, 1900. That settles her birth year: the California Death Index has 1901",
+   "Death still open: the California Death Index gives August 18, 1983, in Los Angeles County; this page has 1984"
   ]
  },
  {
@@ -970,7 +1007,7 @@
   "key": "edgarBrown",
   "name": "Edgar Brown",
   "birth": "April 10, 1847, in Pocahontas, Bond County, Illinois",
-  "death": "December 17, 1932, in Emporia, Kansas",
+  "death": "December 17, 1932, near Gentry, Arkansas",
   "parents": [
    "William Williams Brown",
    "Elisa Prosser"
@@ -982,14 +1019,17 @@
    "John W. Brown Sr."
   ],
   "sources": [
-   "Emporia Gazette, 1928 veterans' reunion photo caption"
+   "Civil War pension card (image): Company D, 18th Illinois Infantry; he applied July 2, 1877, his widow on December 27, 1932; “Died Dec. 17, 1932, at Gentry, Ark.”",
+   "Obituary, Gentry, Arkansas, December 29, 1932 (clipping read): died at his home east of Gentry; married Laura Frank March 14, 1869; six living children; a member of the Christian church. It prints his birth year as 1845",
+   "Laura’s 1945 obituary in the Emporia Gazette says he died in Emporia; the pension card and his own obituary outweigh it",
+   "Emporia Gazette, 1928 veterans’ reunion photo caption"
   ]
  },
  {
   "key": "lauraBrown",
   "name": "Laura Ann Brown",
   "birth": "August 1, 1853, in Brooksville, Kentucky",
-  "death": "August 5, 1945, in Emporia, Kansas",
+  "death": "August 6, 1945, in Emporia, Kansas",
   "parents": [
    "John W. Frank",
    "Sarah Ann Metcalf"
@@ -999,6 +1039,9 @@
   ],
   "children": [
    "John W. Brown Sr."
+  ],
+  "sources": [
+   "Obituary, Emporia Gazette, Monday, August 6, 1945 (clipping read): died “this morning” at St. Mary’s hospital, aged 92; born August 1, 1853, in Kentucky; daughter of John Frank; married Edgar W. Brown March 14, 1869; came to Emporia in 1885. This page used to say August 5"
   ]
  },
  {
@@ -1077,7 +1120,9 @@
    "Gladys Edna Brown"
   ],
   "sources": [
-   "Raised by Isaac and Katie Givens — adoption rated probable by family research; Isaac's 1915 probate names Myrtle, Effie and Virgil, and Maude was likely a Calhoon relative of Katie's. Biological parents unknown.",
+   "Adopted by Isaac and Katie Givens. Her brother’s daughter wrote this down in 2013 (Ancestry member document, read): Maude was a Calhoon by birth, from the family of Robert O. Calhoon of Daviess County, who was Rebecca Calhoon’s brother. The family believed she was the child of one of Robert’s children, but did not know which. An affidavit Maude sent when she applied for Social Security was signed by one of Robert’s children, who was at her birth",
+   "Isaac's 1915 probate names Myrtle, Effie and Virgil, not Maude",
+   "Adoption rated probable; her birth parents are not known",
    "Married John W. W. Brown on July 3, 1905, in Jackson County, Missouri, as Maude H. Givens (index)",
    "Dale Givens genealogy"
   ]
@@ -1151,7 +1196,8 @@
    "Captain, Company G, 33rd Missouri Enrolled Militia (state adjutant-general service card)",
    "Killed June 8, 1864 by friendly fire — shot by mistake by another Union company hunting escaped Confederate prisoners near the Weldon settlement (Graves Family Association, Gen. 355; his successor's letter in the Official Records)",
    "Birth from The Green Hills pioneers database (thegreenhills.org), rated probable",
-   "Married Nancy Allen on January 10, 1839, Daviess County marriage index"
+   "Married Nancy Allen on January 10, 1839, Daviess County marriage index",
+   "Pension card (image): his widow applied January 19, 1875, number 221,543. No certificate number is on the card"
   ]
  },
  {
@@ -1302,7 +1348,8 @@
   ],
   "sources": [
    "1940 draft card (image read), signed October 16, 1940: born January 16, 1912, at Emporia; living at 736 Pacific Avenue, Bellflower, with his wife Ruby; working for J. W. Smith in Artesia; gray eyes, brown hair",
-   "The California Death Index gives January 15"
+   "The California Death Index gives January 15",
+   "Married Ruby McClain at Dinuba, June 29, 1935 (newspaper notice, clipping read)"
   ]
  },
  {
@@ -1322,11 +1369,9 @@
    "James Earl Brown"
   ],
   "sources": [
-   "Family knowledge — Helen's mother",
-   "Arkansas birth record located (FamilySearch); the parents’ names on it were not written down",
-   "Parents rated probable: the 1920 and 1930 censuses of Benton County, Arkansas, list Ruby, born in Arkansas about 1915, with Walter and Eva McClain (index), and her brother Earl and sister Kathleen were born at Cave Springs too",
-   "CORRECTED December 2026: this page gave her parents as Charles William McClain and Eva Leana Stephens of Linn County, Kansas. Their Ruby was born in Kansas and married George Bratton. See the round 5 report",
-   "Best next record: her birth record or Social Security application"
+   "CONFIRMED: Arkansas birth certificate (image read), Benton County, Colville Township, filed February 1915: Ruby Iva McClain, born January 18, 1915, daughter of Walter Clingman McClain, 32, a farmer born in Benton County, and Eva Mary Maxson (written Maxon), 31, born in Atchison County, Kansas (Ancestry 61774, record 163)",
+   "Married John Brown at Dinuba, California, June 29, 1935, by Rev. Edwin L. Carter (Visalia newspaper notice, July 5, 1935, clipping read)",
+   "CORRECTED December 2026: this page once gave her parents as Charles William McClain and Eva Leana Stephens of Linn County, Kansas. Their Ruby was another girl. See the round 5 and round 7 reports"
   ]
  },
  {
@@ -2680,19 +2725,25 @@
  {
   "key": "philipMitchell",
   "name": "Philip Mitchell",
-  "birth": "October 1896, in Ohio",
+  "birth": "October 2, 1896, in Ohio",
   "parents": [
    "Freeman Place Mitchell",
    "Catherine Ryerson"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry), as C. Phillip"
   ]
  },
  {
   "key": "donaldMitchell",
-  "name": "Donald Mitchell",
-  "birth": "January 1894, in Ohio",
+  "name": "Donald William Mitchell",
+  "birth": "January 2, 1894, in Ohio",
   "parents": [
    "Freeman Place Mitchell",
    "Catherine Ryerson"
+  ],
+  "sources": [
+   "Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read on Ancestry)"
   ]
  },
  {
@@ -3001,6 +3052,9 @@
   "parents": [
    "Gustav Edward Boeck",
    "Rosa Mittelstaedt"
+  ],
+  "sources": [
+   "1900 census, Richmond, Virginia, aged 15 (index)"
   ]
  },
  {
@@ -3012,7 +3066,9 @@
    "Rosa Mittelstaedt"
   ],
   "sources": [
-   "Caution: her existence rests on the 1900 Richmond, Virginia census alone, which is itself probably a wrong-person merge — kept with that warning in v9"
+   "1900 census, 812½ North 5th Street, Richmond, Virginia (index, Ancestry 7602, record 72842351): Gustav Bocke, coppersmith, born in Germany and married in 1879, with Rosa, Frieda, 19, Walter, 15, and Carl, 12",
+   "Earlier versions of this page doubted that this was our family. A Dennison newspaper settles it: “Gustave Boeck returned to his home at Richmond, Va.” after visiting friends in Dennison (News Democrat, December 31, 1901, clipping read)",
+   "Rated probable"
   ]
  },
  {
@@ -3081,26 +3137,28 @@
  },
  {
   "key": "berthaMcClain",
-  "name": "Bertha McClain",
+  "name": "Bertha Mae McClain",
   "birth": "About 1906, in Arkansas",
   "parents": [
-   "Walter Clingman McClain"
+   "Walter Clingman McClain",
+   "Dora Mae Miller"
   ],
   "sources": [
    "1920 census, Colville Township, Benton County, Arkansas (index MDNM-V6H), aged 14, with Walter and Eva",
-   "Walter married Eva in 1911, so her mother was probably an earlier wife, not yet named"
+   "Birth certificate names her parents as Walter McClain and Dora Miller (index, Ancestry 61774, record 150929082)"
   ]
  },
  {
   "key": "norisMcClain",
-  "name": "Noris McClain",
-  "birth": "About 1909, in Arkansas",
+  "name": "Leander Norris McClain",
+  "birth": "August 23, 1908, in Benton County, Arkansas",
   "parents": [
-   "Walter Clingman McClain"
+   "Walter Clingman McClain",
+   "Dora Mae Miller"
   ],
   "sources": [
-   "1920 census, Colville Township, Benton County, Arkansas (index MDNM-V6C), aged 11, with Walter and Eva",
-   "Walter married Eva in 1911, so his mother was probably an earlier wife, not yet named"
+   "Delayed birth certificate 5556 (image read), sworn December 2, 1941, by the doctor who attended: son of Walter C. McClain, 27, and Dora Mae Miller, 22, of Centerton (Ancestry 61774, record 150575454)",
+   "1920 census, Colville Township (index MDNM-V6C), as Noris, aged 11"
   ]
  },
  {
@@ -3636,7 +3694,9 @@
   ],
   "sources": [
    "Ball Family Association register — which gives his birth as February 15, 1859; the tree's February 11, 1860 is kept and the conflict noted",
-   "His father is Henry Augustus Ball: an earlier research brief named Mansfield Warren Ball, who is in fact his younger half-brother"
+   "His father is Henry Augustus Ball: an earlier research brief named Mansfield Warren Ball, who is in fact his younger half-brother",
+   "Obituary, Clarion-Ledger, October 24, 1941 (clipping read): “prominent citizen of Greene County,” died at his home in the Unity community, aged 83. That age fits a birth in early 1858 or 1859 better than 1860",
+   "An old photograph of him with Cynthia is captioned “b. 15 Feb. 1859”"
   ]
  },
  {
@@ -3927,7 +3987,8 @@
    "Buried at Sebastian, Texas (Find a Grave index)",
    "The 1950 census (Cameron County, ED 31-107) was read from the image: 'Lupe' Tovar, 44, a farm hand, with Nicolasa and seven children, and his sister Louisa; it gives his birthplace as Texas, which the baptism contradicts",
    "His own 1942 draft card (image read), signed March 16, 1942: born August 4, 1904, at Tula, Tamaulipas; a farmer at San Marcos Ranch, Combes, for Joe Ballinger of San Benito; mail to Box 34, Sebastian; nearest contact Mrs. Nicolasa Jimenez Tovar",
-   "So his birthplace is confirmed. His birthday is not: he gave August 4 himself, and his death record agrees, while the baptism index and the Social Security entry read November 15"
+   "So his birthplace is confirmed. His birthday is not: he gave August 4 himself, and his death record agrees, while the baptism index and the Social Security entry read November 15",
+   "Obituary, Harlingen, December 2, 1967 (clipping read): aged 64, died in Lamesa on Wednesday; survived by his wife, Mrs. Nicolasa J. Tovar of Harlingen, by Raul Tovar of Lamesa and other children, and by a sister, Luisa; buried at Sebastian"
   ]
  },
  {
@@ -3936,7 +3997,11 @@
   "birth": "About 1913, in Texas",
   "sources": [
    "1950 U.S. Census, Cameron County, Texas, ED 31-107, read from the image — sister of the head of household, Guadalupe Tovar, 37, never married, a housekeeper in a private home",
-   "Her parents are not known; she and Guadalupe are linked as siblings with no parents entered"
+   "Her mother’s 1954 obituary names her, Miss Luisa Tovar, as a daughter (clipping read)"
+  ],
+  "parents": [
+   "Francisco Tovar",
+   "Severiana Rodríguez"
   ]
  },
  {
@@ -4381,67 +4446,68 @@
  },
  {
   "key": "josephMcClain",
-  "name": "Joseph W. McClain",
-  "birth": "January 1848, in Georgia",
+  "name": "Joseph Wesley McClain",
+  "birth": "January 26, 1848, in Georgia",
   "spouses": [
-   "Louiza McClain"
+   "Louisa Montgomery"
   ],
   "children": [
    "Walter Clingman McClain"
   ],
   "sources": [
-   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6): Joseph W., 52, born in Georgia, married 32 years to Louiza, with sons William W., Walter C. and John M. and daughter Mary E.",
-   "Rated probable"
-  ]
+   "Named as Wesley McClain, born in Georgia, on his son Walter’s 1922 death certificate (image read)",
+   "Gravestone photograph on Ancestry: J. W. McClain, January 26, 1848, to January 13, 1921; family trees read 1849, but the 1900 census says January 1848",
+   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6): married 32 years to Louiza, with William W., Walter C., John M. and Mary E."
+  ],
+  "death": "January 13, 1921"
  },
  {
   "key": "louizaMcClain",
-  "name": "Louiza McClain",
+  "name": "Louisa Montgomery",
   "birth": "About 1849, in Alabama",
   "spouses": [
-   "Joseph W. McClain"
+   "Joseph Wesley McClain"
   ],
   "children": [
    "Walter Clingman McClain"
   ],
   "sources": [
-   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6)",
-   "Her maiden name is not known",
-   "Rated probable"
+   "Her maiden name and birthplace are on her son Walter’s 1922 Missouri death certificate (image read)",
+   "1900 census, Anderson Township, Benton County, Arkansas (index M3XN-4K6), as Louiza"
   ]
  },
  {
   "key": "walterMcClain",
   "name": "Walter Clingman McClain",
   "birth": "March 24, 1882, in Benton County, Arkansas",
-  "death": "February 1922, in Benton County, Arkansas",
+  "death": "February 22, 1922, in Springfield, Missouri",
   "parents": [
-   "Joseph W. McClain",
-   "Louiza McClain"
+   "Joseph Wesley McClain",
+   "Louisa Montgomery"
   ],
   "spouses": [
+   "Dora Mae Miller",
    "Eva Mary Maxson"
   ],
   "children": [
-   "Bertha McClain",
-   "Noris McClain",
+   "Bertha Mae McClain",
+   "Leander Norris McClain",
    "Herbert L. McClain",
    "Ruby Iva McClain",
    "Sanford Earl McClain",
    "Kathleen Clara (McClain) Price"
   ],
   "sources": [
-   "Father of Ruby in the 1920 census, Colville Township, Benton County, Arkansas (index MDNM-V68)",
-   "Married Eva Maxson in Benton County, December 24, 1911 (Arkansas marriage indexes N9Q8-FMK and FQPN-R2K, spelled Maxon)",
-   "His daughter Kathleen’s Social Security record names him as Walter C. McClain (index 6K49-Z11M)",
-   "Buried at Barron Cemetery, Bentonville; one gravestone index says he died February 20, another February 22",
-   "Rated probable as Helen’s grandfather: this replaces Charles William McClain of Linn County, Kansas, whose daughter Ruby was another girl. See the round 5 report"
+   "Missouri death certificate 4443 (image read): Walter McClain, merchant, born March 24, 1882, Benton County, Arkansas; died February 22, 1922, at 715 Billings Avenue, Springfield; wife Eva; parents Wesley McClain, born in Georgia, and Louisa Montgomery, born in Alabama; told by Mark McClain of Gentry; buried at Vaughn, Arkansas",
+   "Named as father on Ruby’s birth certificate (image read)",
+   "Married first Dora Mae Miller, then Eva Maxson. The date of the second marriage is December 18, 1911, in one county index (Ancestry 2548, which also gives that as the license date) and December 24 in two others (N9Q8-FMK, FQPN-R2K)",
+   "Buried at Barron Cemetery, Bentonville; one gravestone index says he died February 20"
   ]
  },
  {
   "key": "evaMaxson",
   "name": "Eva Mary Maxson",
-  "birth": "January 21, 1883, in Kansas",
+  "birth": "January 21, 1883, in Atchison County, Kansas",
   "death": "August 27, 1965, in Los Angeles County, California",
   "spouses": [
    "Walter Clingman McClain"
@@ -4458,7 +4524,12 @@
    "Later married a Carver: her son Earl’s obituary calls her Eva C. Carver, and in 1940 Eva Carver, a widow from Gentry, Arkansas, was living in Montebello, California (index K9WM-7JF)",
    "California Death Index: Eva M. Carver, mother’s maiden name Childs",
    "Buried at Rose Hills, Whittier (Find a Grave index)",
-   "Rated probable as Helen’s grandmother"
+   "CONFIRMED: named as Ruby’s mother, Eva Mary Maxson, on the 1915 birth certificate (image read)",
+   "1900 census, Flint Township, Benton County, Arkansas (index, Ancestry 7602, record 2240583): Eva M., 17, daughter of Martin and Wealthie Maxon. Her death record gives her mother’s maiden name as Childs, and Martin married Wealthy Childs. Parents rated probable"
+  ],
+  "parents": [
+   "Martin Lyman Maxson",
+   "Wealthy Ann Childs"
   ]
  },
  {
@@ -5943,6 +6014,449 @@
    "Baja California and Baja California Sur, Mexico, Catholic Church Records, 1750–1984 — Ancestry coll. 60982, record 56907 / FamilySearch coll. 1506640: baptism, San José del Cabo, register \"Bautismos 1823–1877\"; parents Jose Duarte & Tea Jepis",
    "Trevor's decision, 20 Dec 2026: this record was mis-cited in v8–v9 as Jose Ramon Duarte's Nov 1956 baptism; added as an unlinked POSSIBLE ancestor candidate. Any link to Jose Ramon Duarte (b. 1956) or Sofia Duarte is unproven",
    "Exact baptism date not stated in the handoff; the birth field carries the register span only"
+  ]
+ },
+ {
+  "key": "cresencioTovar",
+  "name": "Cresencio Tovar",
+  "birth": "In Mexico",
+  "spouses": [
+   "Felicitas Castillo"
+  ],
+  "children": [
+   "Francisco Tovar"
+  ],
+  "sources": [
+   "Named on Francisco Tovar’s 1954 Texas death certificate (image read), as told by his son Guadalupe"
+  ]
+ },
+ {
+  "key": "felicitasCastillo",
+  "name": "Felicitas Castillo",
+  "birth": "In Mexico",
+  "spouses": [
+   "Cresencio Tovar"
+  ],
+  "children": [
+   "Francisco Tovar"
+  ],
+  "sources": [
+   "Named on Francisco Tovar’s 1954 Texas death certificate (image read), as told by his son Guadalupe"
+  ]
+ },
+ {
+  "key": "macarioRodriguez",
+  "name": "Macario Rodríguez",
+  "birth": "In Mexico",
+  "spouses": [
+   "Luisa Hernández"
+  ],
+  "children": [
+   "Severiana Rodríguez"
+  ],
+  "sources": [
+   "Named on Severiana Rodríguez’s 1954 Texas death certificate (image read), as told by Raul Tovar"
+  ]
+ },
+ {
+  "key": "luisaHernandez",
+  "name": "Luisa Hernández",
+  "birth": "In Mexico",
+  "spouses": [
+   "Macario Rodríguez"
+  ],
+  "children": [
+   "Severiana Rodríguez"
+  ],
+  "sources": [
+   "Named on Severiana Rodríguez’s 1954 Texas death certificate (image read), as told by Raul Tovar"
+  ]
+ },
+ {
+  "key": "doraMiller",
+  "name": "Dora Mae Miller",
+  "birth": "About 1886, in Benton County, Arkansas",
+  "spouses": [
+   "Walter Clingman McClain"
+  ],
+  "children": [
+   "Bertha Mae McClain",
+   "Leander Norris McClain"
+  ],
+  "sources": [
+   "Her son Leander Norris McClain’s birth certificate, filed in 1941 and sworn by the doctor who attended (image read): Dora Mae Miller, 22, born in Benton County, wife of Walter C. McClain",
+   "Named as mother on Bertha Mae McClain’s birth certificate too (index, Ancestry 61774, record 150929082)",
+   "Family trees call her Dora Ellen and say she died in 1909. No record of that has been seen"
+  ]
+ },
+ {
+  "key": "richardMaxson",
+  "name": "Richard Maxson",
+  "death": "Before 1644",
+  "children": [
+   "John Maxson the elder"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 1 and 2: signed the settlers’ compact on Aquidneck Island, Rhode Island, in 1639 and held 36 acres there in 1640; a blacksmith",
+   "Tradition says he and a son were killed in an Indian attack; the dates in the different tellings do not agree",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "johnMaxson2",
+  "name": "John Maxson the elder",
+  "birth": "1638, on Aquidneck Island, Rhode Island (tradition)",
+  "death": "December 17, 1720, in Westerly, Rhode Island",
+  "parents": [
+   "Richard Maxson"
+  ],
+  "spouses": [
+   "Mary Mosher"
+  ],
+  "children": [
+   "Rev. John Maxson Jr."
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 1 and 2: one of the founders of Westerly, a deputy to the Rhode Island assembly, and in 1708 the first elder of the Seventh Day Baptist church there. His stone said he died December 17, 1720, in his 82nd year",
+   "Tradition calls him the first white child born on the island",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "maryMosher",
+  "name": "Mary Mosher",
+  "death": "February 2, 1718",
+  "spouses": [
+   "John Maxson the elder"
+  ],
+  "children": [
+   "Rev. John Maxson Jr."
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 1: daughter of Hugh Mosher",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "johnMaxson3",
+  "name": "Rev. John Maxson Jr.",
+  "birth": "1666",
+  "death": "October 28, 1748",
+  "parents": [
+   "John Maxson the elder",
+   "Mary Mosher"
+  ],
+  "spouses": [
+   "Judith Clarke"
+  ],
+  "children": [
+   "John Maxson of Westerly"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 3 and 4, number 4: surveyor, councilman and deputy at Westerly, and an ordained elder from 1719",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "judithClarke",
+  "name": "Judith Clarke",
+  "birth": "October 12, 1667",
+  "spouses": [
+   "Rev. John Maxson Jr."
+  ],
+  "children": [
+   "John Maxson of Westerly"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 3: daughter of Joseph Clarke and Bethiah Hubbard; married January 19, 1687",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "johnMaxson4",
+  "name": "John Maxson of Westerly",
+  "birth": "April 21, 1701",
+  "death": "1786",
+  "parents": [
+   "Rev. John Maxson Jr.",
+   "Judith Clarke"
+  ],
+  "spouses": [
+   "Thankful Randall"
+  ],
+  "children": [
+   "Captain Matthew Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 4 and 8, number 15: married Thankful Randall on September 26, 1724; ten children",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "thankfulRandall",
+  "name": "Thankful Randall",
+  "spouses": [
+   "John Maxson of Westerly"
+  ],
+  "children": [
+   "Captain Matthew Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 4: daughter of Matthew Randall and Eleanor Utter",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "matthewMaxson",
+  "name": "Captain Matthew Maxson",
+  "birth": "April 27, 1727",
+  "death": "February 28, 1791, in Hopkinton, Rhode Island",
+  "parents": [
+   "John Maxson of Westerly",
+   "Thankful Randall"
+  ],
+  "spouses": [
+   "Martha Potter"
+  ],
+  "children": [
+   "George Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 8 and 19, number 77: made his will January 3, 1791; it was proved March 18, 1791, at Hopkinton. He signed the Test Act for the American side, and the Daughters of the American Revolution accept him",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "marthaPotter",
+  "name": "Martha Potter",
+  "birth": "January 3, 1729",
+  "spouses": [
+   "Captain Matthew Maxson"
+  ],
+  "children": [
+   "George Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 8: daughter of Thomas Potter and Mary Babcock; married December 21, 1749",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "georgeMaxsonSr",
+  "name": "George Maxson",
+  "birth": "October 10, 1756",
+  "parents": [
+   "Captain Matthew Maxson",
+   "Martha Potter"
+  ],
+  "spouses": [
+   "Anne Merritt"
+  ],
+  "children": [
+   "George Maxson Jr."
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 19 and 42, number 280: a lieutenant in the Revolution; lived in Hopkinton, Rhode Island, then in Lebanon, Lincklaen, Friendship and Berlin, New York",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "anneMerritt",
+  "name": "Anne Merritt",
+  "birth": "1759, in Providence, Rhode Island",
+  "spouses": [
+   "George Maxson"
+  ],
+  "children": [
+   "George Maxson Jr."
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 19: married January 8, 1778",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "georgeMaxsonJr",
+  "name": "George Maxson Jr.",
+  "birth": "November 23, 1778, in Hopkinton, Rhode Island",
+  "death": "November 8, 1853",
+  "parents": [
+   "George Maxson",
+   "Anne Merritt"
+  ],
+  "spouses": [
+   "Eleanor Barber"
+  ],
+  "children": [
+   "Nathan Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 42 and 81, number 706: moved from Rhode Island to Madison County, New York, in 1800 with three brothers",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "eleanorBarber",
+  "name": "Eleanor Barber",
+  "birth": "May 15, 1776 (the book also says 1775/6)",
+  "death": "November 13, 1852",
+  "spouses": [
+   "George Maxson Jr."
+  ],
+  "children": [
+   "Nathan Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 21 and 42, number 324: daughter of Nathan Barber and Thankful Maxson, who was a sister of Captain Matthew Maxson. So she married a cousin",
+   "Rated probable: one compiled family history, original records not seen"
+  ]
+ },
+ {
+  "key": "nathanMaxson",
+  "name": "Nathan Maxson",
+  "birth": "February 10, 1808, in Richburg, New York",
+  "death": "October 27, 1878, in Dwight, Illinois",
+  "parents": [
+   "George Maxson Jr.",
+   "Eleanor Barber"
+  ],
+  "spouses": [
+   "Sylvia Palmer"
+  ],
+  "children": [
+   "Martin Lyman Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 81, number 1439",
+   "A Find a Grave index gives the same dates, with his grave at Dwight, Illinois",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "sylviaPalmer",
+  "name": "Sylvia Palmer",
+  "birth": "September 27, 1813, in Ceres, New York",
+  "death": "December 6, 1880, in Pardee, Kansas",
+  "spouses": [
+   "Nathan Maxson"
+  ],
+  "children": [
+   "Martin Lyman Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), pages 81 and 82: married at Ceres, New York, August 25, 1832; died at Pardee, Kansas",
+   "A Find a Grave index places her grave at Cummings, Atchison County, and agrees on the dates",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "martinMaxson",
+  "name": "Martin Lyman Maxson",
+  "birth": "January 7, 1852, in Richburg, New York",
+  "death": "March 22, 1937, in Benton County, Arkansas",
+  "parents": [
+   "Nathan Maxson",
+   "Sylvia Palmer"
+  ],
+  "spouses": [
+   "Wealthy Ann Childs"
+  ],
+  "children": [
+   "Eva Mary Maxson"
+  ],
+  "sources": [
+   "The Maxson Family (Ancestry, U.S. Family History Books, image read), page 137, number 2432: married Wealthy Childs at Farina, Illinois, January 29, 1876",
+   "The same marriage is in two Illinois indexes (Fayette County)",
+   "1885 Kansas census, Atchison County, and 1900 census, Flint Township, Benton County, Arkansas, with Eva (indexes)",
+   "Find a Grave index: Springtown, Benton County",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "lemanAndros",
+  "name": "Leman Andros",
+  "birth": "About 1798",
+  "spouses": [
+   "Wealthy A. Andros"
+  ],
+  "children": [
+   "Thankful Andros"
+  ],
+  "sources": [
+   "1855 New York census, Wirt, Allegany County (index, Ancestry 7181, record 1655042251): Leman Andros, 57, with Wetthy A., 56, Thankful Childs, 26, Alonzo Childs, 29, and Wealthy A. Childs, 2, a grandchild",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "wealthyAndros",
+  "name": "Wealthy A. Andros",
+  "birth": "About 1799",
+  "spouses": [
+   "Leman Andros"
+  ],
+  "children": [
+   "Thankful Andros"
+  ],
+  "sources": [
+   "1855 New York census, Wirt, Allegany County (index), written Wetthy A.",
+   "Her maiden name is not known",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "alonzoChilds",
+  "name": "Alonzo Childs",
+  "birth": "About 1826",
+  "spouses": [
+   "Thankful Andros"
+  ],
+  "children": [
+   "Wealthy Ann Childs"
+  ],
+  "sources": [
+   "1855 New York census, Wirt, Allegany County, and 1870 census, La Clede, Fayette County, Illinois, as L. Childs, 44 (indexes; Ancestry 7163, record 16468714)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "thankfulAndros",
+  "name": "Thankful Andros",
+  "birth": "About 1829",
+  "parents": [
+   "Leman Andros",
+   "Wealthy A. Andros"
+  ],
+  "spouses": [
+   "Alonzo Childs"
+  ],
+  "children": [
+   "Wealthy Ann Childs"
+  ],
+  "sources": [
+   "1855 New York census, Wirt, with her parents, husband and daughter, and 1870 census, La Clede, Illinois (indexes)",
+   "Rated probable"
+  ]
+ },
+ {
+  "key": "wealthyChilds",
+  "name": "Wealthy Ann Childs",
+  "birth": "January 31, 1853, in Wirt, New York (probable)",
+  "death": "December 2, 1905, in Benton County, Arkansas",
+  "parents": [
+   "Alonzo Childs",
+   "Thankful Andros"
+  ],
+  "spouses": [
+   "Martin Lyman Maxson"
+  ],
+  "children": [
+   "Eva Mary Maxson"
+  ],
+  "sources": [
+   "Married Martin Maxson, January 29, 1876, Fayette County, Illinois (two marriage indexes and the family book)",
+   "1855 census, Wirt, New York, aged 2 (index)",
+   "Find a Grave index: born January 31, 1853, at Wirt; died December 2, 1905; Springtown, Arkansas. The family book says Niagara, New York",
+   "Rated probable"
   ]
  }
 ]
