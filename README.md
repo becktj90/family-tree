@@ -11,7 +11,7 @@ The site at [family.beckify.com](https://family.beckify.com). GitHub Pages serve
 | `index.html` | The page text and all the family data (`PEOPLE`, `LINE_OF`, `LINES`, `RECORDS`) |
 | `assets/site.css`, `assets/site.js` | Styles and script |
 | `assets/` | Pictures, films and fonts. `assets/records/` has the census images |
-| `research/` | Research reports, and `family-tree.ged` for other family-tree programs |
+| `research/` | Research reports; `people.json`, everyone found, including those not on the site; and `family-tree.ged` for other family-tree programs |
 | `tools/` | Small Node scripts. No packages to install |
 
 Picture names say what they are:
@@ -36,7 +36,8 @@ To add someone:
 1. Add their line to `PEOPLE`.
 2. Link both ways: a parent lists the child, and the child lists the parent.
 3. Add their ID to the line labels further down, and to the right group in `LINES`.
-4. Run `node tools/export_gedcom.js` to refresh `research/family-tree.ged`.
+4. Make the same change in `research/people.json`.
+5. Run `node tools/export_gedcom.js` to refresh `research/family-tree.ged`.
 
 ## Rules for facts
 
@@ -50,4 +51,4 @@ To add someone:
 ## Tools
 
 - `tools/export_gedcom.js` writes `research/family-tree.ged` from `index.html`.
-- `tools/check_site.js` compares the site with a separate `people.json`, which is not kept in this repo.
+- `tools/check_site.js` compares `index.html` with `research/people.json`. Run `node tools/check_site.js index.html research/people.json`.

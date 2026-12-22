@@ -90,3 +90,7 @@ Source: *Daughdrill: A Family History*, read: generations [2](https://freepages.
 ## 7. Not searched this round
 
 Stephens and Beaty; Lambert and Clark; Herrick and Sutton; Perry; Nelson; Hillman; Prosser; Meyer; Rouse; Duarte. Round 3 covers Loredo, Tovar, Soto, Boeck, Hardy, Worsham and Cochran.
+
+## 8. Synced with `people.json`
+
+`people.json` was brought in line with this round: 7 people added (396 in all) and every changed card copied across. For Yamila to check: her entry "Sarah Ryerson", born about 1824 in New York with George M. Ryerson as father, cannot be his daughter, since he was born in 1821. She may be Sarah Edsall, his wife. It was left as it is.
