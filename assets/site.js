@@ -15,7 +15,7 @@ var FAMILIES = {
   franc:     { label:"Franc / Frank",      from:"german",  sub:"From Germany in 1770, a boy of 16" },
   brown:     { label:"Brown",              from:"america", sub:"Kentucky and Illinois to Kansas, then California" },
   givens:    { label:"Givens",             from:"america", sub:"Pioneers of Missouri" },
-  mcclain:   { label:"McClain",            from:"america", sub:"Kentucky to Kansas, with a few Arkansas years" },
+  mcclain:   { label:"McClain",            from:"america", sub:"Georgia and Alabama to Arkansas, then California" },
   cochran:   { label:"Cochran",            from:"america", sub:"From South Carolina to Mississippi" },
   mcinnis:   { label:"McInnis & McIntosh", from:"britain", sub:"From Scotland to Mississippi" },
   brewer:    { label:"Brewer",             from:"america", sub:"Mississippi, and a Civil War soldier’s line" },
@@ -430,11 +430,11 @@ $("picFilter").addEventListener("click", function(e){
 var papers = typeof RECORDS === "undefined" ? [] : RECORDS;
 function recordCard(r, tag){
   return '<article class="paper" id="record-' + r.id + '"><' + tag + ">" + esc(r.title) + "</" + tag + '><p class="paper-what">' + esc(r.what) + ". " + esc(r.when) + ". " + esc(r.where) + ".</p>" +
-    '<div class="paper-pic" tabindex="0" role="region" aria-label="' + esc(r.title) + ', the original page"><img loading="lazy" decoding="async" width="' + r.w + '" height="' + r.h + '" src="' + r.img + '" alt="Handwritten lines from the ' + esc(r.what) + ". What they say is written out below.\"></div>" +
+    '<div class="paper-pic' + (r.card ? " card" : "") + '" tabindex="0" role="region" aria-label="' + esc(r.title) + ', the original page"><img loading="lazy" decoding="async" width="' + r.w + '" height="' + r.h + '" src="' + r.img + '" alt="Handwritten lines from the ' + esc(r.what) + ". What they say is written out below.\"></div>" +
     '<div class="paper-words"><div>' + (r.says.length ? '<table><caption>What it says</caption><tbody>' + r.says.map(function(l){
       return '<tr><th scope="row">' + esc(l[0]) + "</th><td>" + esc(l[1]) + "</td></tr>"; }).join("") + "</tbody></table>" : "") +
     (r.note ? "<p>" + esc(r.note) + "</p>" : "") + '</div><div><p class="kept"><b>Where it is kept</b>' + esc(r.kept) + ".</p>" +
-    '<p class="paper-links">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">See the whole sheet at the National Archives</a>' : "") + "</p>" +
+    '<p class="paper-links">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.urlText || "See the whole sheet at the National Archives") + "</a>" : "") + "</p>" +
     '<p class="paper-people">' + known(r.people).map(function(id){ return '<a class="' + toneOf(id) + '" href="#person-' + id + '">' + esc(PEOPLE[id].name) + "</a>"; }).join("") + "</p></div></div></article>";
 }
 function slip(r){

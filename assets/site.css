@@ -282,6 +282,7 @@ html.light .pcard.me{ background:#0f2a4d; color:#fff; }
 .paper-what{ color:var(--soft); max-width:none; }
 .paper-pic{ background:#e8e6e0; overflow-x:auto; max-width:78rem; }
 .paper-pic img{ width:100%; min-width:58rem; max-width:none; }
+.paper-pic.card{ max-width:42rem; background:none; } .paper-pic.card img{ min-width:0; height:auto; }
 .paper-words{ display:grid; gap:1rem 3.4rem; margin-top:1.3rem; max-width:78rem; }
 .paper table{ border-collapse:collapse; margin-bottom:1.1rem; } .paper caption{ text-align:left; font:700 1.25rem/1.2 var(--display); margin-bottom:.4rem; }
 .paper th, .paper td{ text-align:left; vertical-align:top; padding:.4rem 1.4rem .4rem 0; border-bottom:1px solid var(--rule); font-weight:400; } .paper th{ font-weight:700; } .paper td{ padding-right:0; }

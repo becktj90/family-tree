@@ -2,7 +2,7 @@
 
 22 December 2026, by Claude. The goal was military and newspaper records. Ratings are explained in the [README](../README.md).
 
-**Read this first: Helen's McClain line is probably wrong.** Her mother Ruby Iva McClain was probably the daughter of Walter Clingman McClain and Eva Mary Maxson of Benton County, Arkansas, not of Charles William McClain and Eva Leana Stephens of Linn County, Kansas. See section 1. The tree has been flagged but not changed: that is Trevor's decision.
+**Read this first: Helen's McClain line was corrected.** Her mother Ruby Iva McClain was probably the daughter of Walter Clingman McClain and Eva Mary Maxson of Benton County, Arkansas, not of Charles William McClain and Eva Leana Stephens of Linn County, Kansas. Trevor left the decision to Claude, and the tree was changed on December 22, 2026. See section 1.
 
 ## 1. Two Rubys, two families (PROBABLE, strong)
 
@@ -27,7 +27,15 @@ The tree joined two families. Both had a mother named Eva born in Kansas, and a 
 - Walter Clingman McClain, born March 24, 1882, died February 20 or 22, 1922, buried at Barron Cemetery, Bentonville (Find a Grave QK1D-3MWD; BillionGraves VT7H-163). In 1900 he was with Joseph W. and Louiza McClain, Anderson Township, Benton County (M3XN-4K6).
 - Eva Mary (Evalina) Maxson, later Carver, born January 21, 1883, in Kansas, died August 27, 1965, in Los Angeles County, mother's maiden name Childs (VPKG-4K3, Q23Y-9K1B).
 
-**If accepted,** the Stephens, Beaty, Lambert, Clark and Strickland people, and the Kansas McClains, are not Helen's ancestors. The two McClain census pictures on the Records page belong to them too.
+- Married in Benton County on December 24, 1911 (N9Q8-FMK, FQPN-R2K, bride spelled Maxon; an entry dated December 18, N9Q2-GYF, is probably the license). So Bertha, about 1906, and Noris, about 1909, probably had an earlier mother. The tree gives them Walter only.
+- Eva Carver, widow, was in Montebello, California, in 1940, and in Gentry, Arkansas, in 1935 (K9WM-7JF).
+
+**What changed on the site**
+
+- *Added:* Joseph W. and Louiza McClain, Walter Clingman McClain, Eva Mary Maxson, Kathleen Clara (McClain) Price.
+- *Taken off the site, kept in `people.json` as another family:* Charles William, Henry Bascomb, William D. and Otis McClain; Mary Florence Lambert; Martha Ann Strickland; Andrew M. Lambert; Martha J. Clark; Eva Leana, Joseph, James and Margaret Stephens; Sarah Jane Beaty.
+- *Moved to `research/images/`:* the Kansas McClain census pictures and draft cards.
+- **What is still missing:** no record found yet names Ruby Brown's parents outright. That is why this is PROBABLE.
 
 **Best next record:** Ruby Iva's own birth record or Social Security application, naming her parents. The site says her Arkansas birth record was "located"; its parents' names were never written down.
 
