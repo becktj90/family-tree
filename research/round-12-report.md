@@ -26,3 +26,7 @@ The 1838 index calls the bride Dorothea Elisabeth. Rosa's own records of 1843 an
 ## Next
 
 The original registers may be at the Poznań State Archive, Piła branch. They could give the days, trades, birthplaces and mothers' names.
+
+## Added later the same day
+
+Elias Beach Mitchell is on the Union draft list for Ohio's 9th district, June 1863: 23, farmer, married, at Greenfield. National Archives, Consolidated Lists of Civil War Draft Registrations (Ancestry collection 1666, image 33, line 18), list image read. CONFIRMED. It is a registration, not service, and no picture is published.
