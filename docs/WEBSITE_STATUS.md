@@ -83,3 +83,7 @@ For Claude: Read the PR and issue before any additional Duarte work. Preserve pr
 New research report: [`research/round-11-everyday-lives-incidents.md`](../research/round-11-everyday-lives-incidents.md). The 1882 Daviess County history provides Isaac Givens's early spouse Elizabeth J. Johnson, one named surviving son Charles N., 1872 farm purchase and 1876 Colorado mining. An 1899 Missouri probate inventory lists a **$44 note signed Merritt Givens** in 1897; potentially Merritt Jr., but identity is not proved. Serious unresolved event-date conflict: 1882 biography says Merritt Sr. died in a shooting in 1862, tree/militia source says June 8, 1864. California 1905–1922 registration books are available for **actual make/model/engine number** research; no family-owned vehicle was verified.
 
 **Claude and Muse handoff:** Task numbers 28–32 were appended to `research/NEXT.md`; Astra owns 28–31 at this stage. Existing Claude/Yamila tasks unchanged. Do not convert these report-level leads into kinship links, criminal accusations or vehicle ownership claims without contemporaneous verification. The website, PEOPLE, people.json and GEDCOM were deliberately left unchanged.
+
+## Films — December 22, 2026
+
+**Owner:** Claude. The Tovar and Beck films were remade from the finished research and have new file names (`assets/films/tovar-line.*`, `beck-line.*`, and the map `tovar-road.*`). The old files were removed. The Franc film (`franc-line.*`) follows in its own pull request. Only `index.html` and `assets/films/` change; no CSS or family data.
