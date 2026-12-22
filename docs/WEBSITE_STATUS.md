@@ -37,3 +37,11 @@ This status is informational, not approval to bypass `AGENTS.md`.
 
 **Merged:** PR #31 on December 22, 2026, squash commit `74e71e975ab93079c9cc0a2a4bc9de59a2c459b3`. This tooling change expands Playwright checks for people search, no-results messaging, gallery lightbox behavior, active navigation and reading preferences, plus CI run concurrency. It does **not** edit family data or the live presentation. Its Chromium browser QA run [#20](https://github.com/becktj90/family-tree/actions/runs/51104461998) passed all checks before merge. Claude can continue research independently.
 
+
+
+## Exhaustive route QA (December 22, 2026)
+
+**Owner:** Astra / ChatGPT. **PR #32:** https://github.com/becktj90/family-tree/pull/32
+
+The new `tools/crawl_routes.mjs` walks every person, family and historical-record page at phone and desktop widths. It checks that the router displays the correct profile, a kinship card exists, and each page fits the viewport without JavaScript errors. It changes no site content. CI results must be checked before merging.
+
