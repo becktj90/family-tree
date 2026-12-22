@@ -239,6 +239,8 @@ var PLACE_PICS = [
   { keys:["Elyria"], src:"assets/img-15.jpg" }, { keys:["Dinuba"], src:"assets/img-16.jpg" },
   { keys:["Emporia"], src:"assets/img-17.jpg" }, { keys:["Cave Springs","Benton County, Ark"], src:"assets/img-18.jpg" },
   { keys:["Matamoros"], src:"assets/scene-matamoros.webp" }, { keys:["San José del Cabo"], src:"assets/scene-sanjose.webp" },
+  { keys:["Guadalcázar"], src:"assets/scene-guadalcazar.webp" }, { keys:["Tula, Tamaulipas"], src:"assets/scene-tula.webp" },
+  { keys:["Lamesa"], src:"assets/scene-lamesa.webp" }, { keys:["Pequea"], src:"assets/scene-pequea.webp" },
   { keys:["Cárdenas"], src:"assets/scene-cardenas.webp" }, { keys:["Göllheim","Dreisen"], src:"assets/scene-gollheim.webp" },
   { keys:["Greene County, Miss"], src:"assets/scene-greene.webp" }, { keys:["Bracken County"], src:"assets/scene-bracken.webp" }
 ];
