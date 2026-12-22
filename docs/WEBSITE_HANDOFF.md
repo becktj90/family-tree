@@ -17,14 +17,14 @@ Presentation-only CSS in `assets/site.css`:
 3. Better hierarchy for journeys, films, historical records and family links.
 4. Clearer person headers, kinship cards and ancestors section, without changing lineage data.
 5. Photo-gallery card styling, caption legibility, viewer close-button visibility and mobile navigation current-state cue.
-6. Respect for existing reading-size preferences, light color mode, reduced motion and print.
+6. Archive timeline and primary-source record-page styling for clearer historic documents.\n7. Respect for existing reading-size preferences, light color mode, reduced motion and print.
 
 No changes to `index.html`, `assets/site.js`, `PEOPLE`, `LINE_OF`, `LINES`, `research/people.json`, pictures, films or genealogical sources.
 
 ## Verification ledger
 
 - [x] CSS edits committed to a separate branch and PR #30.
-- [x] CSS opening/closing brace counts balanced in connector-fetched content.
+- [x] CSS opening/closing brace counts balanced in connector-fetched content.\n- [x] GitHub Actions Node syntax check and genealogy checker passed in first run (browser dependency setup still underway at last check).\n- [x] Computed static foreground/background contrast of eight core palette combinations: all at least 6.15:1.
 - [x] No change to the genealogy source of truth.
 - [ ] Test rendered pages at 360, 390, 768 and 1360 CSS pixels.
 - [ ] Test `data-textsize=3` (largest letters), light mode, keyboard focus, portrait and landscape.
