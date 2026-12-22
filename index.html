@@ -2939,6 +2939,20 @@ function placePicsFor(p){
   return out.slice(0, 2);
 }
 function yearOf(text){ var m = (text || "").match(/(1[5-9]\d\d|20\d\d)/); return m ? parseInt(m[1], 10) : null; }
+// Living = birth year after 1916 and no death recorded (same rule as tools/check_site.js).
+function isLiving(p){ var y = yearOf(p.born); return !p.died && y !== null && y > 1916; }
+// A summary such as "Married 1717" or "Died by March 1732" is not a birth, so only birth or baptism summaries count.
+function birthEvent(p){
+  var y = yearOf(p.born); if(y) return { y: y, w: "born" };
+  var s = p.short || ""; y = yearOf(s); if(!y) return null;
+  if(/^Baptized /.test(s)) return { y: y, w: "baptized" };
+  return /^(Born |About |Probably )*(1[5-9]\d\d|20\d\d)( –|$)/i.test(s) ? { y: y, w: "born" } : null;
+}
+function deathEvent(p){
+  var d = p.died || "", all = d.split(", in ")[0].match(/(1[5-9]\d\d|20\d\d)/g); if(!all) return null;
+  if(/^(Before|Between) /.test(d)) return { y: parseInt(all[all.length - 1], 10), w: "died by then" };
+  return { y: parseInt(all[0], 10), w: /^After /.test(d) ? "died after this year" : "died" };
+}
 function siblingsOf(id){
   var out = []; var ps = PEOPLE[id].parents || [];
   ps.forEach(function(pid){ (PEOPLE[pid].children || []).forEach(function(c){ if(c !== id && out.indexOf(c) === -1) out.push(c); }); });
@@ -2960,7 +2974,7 @@ function renderExploreProfile(id){
     '<h3>Every known fact</h3><table class="fact-table">' +
     '<tr><th scope="row">Born</th><td>' + (p.born || "Not recorded") + '</td></tr>' +
     (bornPlace ? '<tr><th scope="row">Birthplace</th><td>' + bornPlace + '</td></tr>' : '') +
-    '<tr><th scope="row">Died</th><td>' + (p.died || (p.born ? "Living — birth year only is shown" : "Not recorded")) + '</td></tr>' +
+    '<tr><th scope="row">Died</th><td>' + (p.died || (isLiving(p) ? "Living — birth year only is shown" : "Not recorded")) + '</td></tr>' +
     (diedPlace ? '<tr><th scope="row">Place of death</th><td>' + diedPlace + '</td></tr>' : '') +
     '<tr><th scope="row">Family line</th><td>' + lineOf(id) + '</td></tr>' +
     '<tr><th scope="row">Parents</th><td>' + (p.parents && p.parents.length ? namesOf(p.parents) : "Not recorded") + '</td></tr>' +
@@ -2981,8 +2995,8 @@ function renderExploreProfile(id){
   /* Life timeline */
   var events = [];
   var by = yearOf(p.born); if(by) events.push({ y: by, t: "Born" + (bornPlace ? " in " + bornPlace : "") });
-  (p.children || []).forEach(function(cid){ var cy = yearOf(PEOPLE[cid].born) || yearOf(PEOPLE[cid].short); if(cy) events.push({ y: cy, t: "Child born: " + PEOPLE[cid].name }); });
-  var dy = yearOf(p.died); if(dy) events.push({ y: dy, t: "Died" + (diedPlace ? " in " + diedPlace : "") });
+  (p.children || []).forEach(function(cid){ var ce = birthEvent(PEOPLE[cid]); if(ce) events.push({ y: ce.y, t: "Child " + ce.w + ": " + PEOPLE[cid].name }); });
+  var de = deathEvent(p); if(de) events.push({ y: de.y, t: de.w.charAt(0).toUpperCase() + de.w.slice(1) + (diedPlace ? " in " + diedPlace : "") });
   events.sort(function(a,b){ return a.y - b.y; });
   if(events.length){
     html += '<h3>A life, year by year</h3><ul class="life-timeline">' + events.map(function(e){ return '<li><span class="lt-year">' + e.y + '</span> — ' + e.t + '</li>'; }).join("") + '</ul>';
@@ -3035,7 +3049,7 @@ function renderExploreLine(key){
     storyHtml = "<h3>" + LINE_LABELS[key] + "</h3><p>This line\u2019s story is in the Branches directory.</p>";
   }
   var dates = [];
-  people.forEach(function(pid){ var pp = PEOPLE[pid]; var y1 = yearOf(pp.born) || yearOf(pp.short); if(y1) dates.push({ y: y1, t: pp.name + " born" + (pp.born && pp.born.indexOf(", in ") !== -1 ? " in " + pp.born.split(", in ")[1] : "") }); var y2 = yearOf(pp.died); if(y2) dates.push({ y: y2, t: pp.name + " died" }); });
+  people.forEach(function(pid){ var pp = PEOPLE[pid]; var be = birthEvent(pp); if(be) dates.push({ y: be.y, t: pp.name + " " + be.w + (pp.born && pp.born.indexOf(", in ") !== -1 ? " in " + pp.born.split(", in ")[1] : "") }); var de = deathEvent(pp); if(de) dates.push({ y: de.y, t: pp.name + " " + de.w }); });
   dates.sort(function(a,b){ return a.y - b.y; });
   var html = '<article class="explore-line-detail">' + storyHtml +
     '<h4>Places in this line</h4><p>' + (LINE_PLACES[key] || "Not yet listed") + '</p>' +
