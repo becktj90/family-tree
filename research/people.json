@@ -463,7 +463,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
@@ -474,7 +474,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)",
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)",
    "Printed “Srah” in the abstract"
   ]
  },
@@ -486,7 +486,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
@@ -497,7 +497,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
@@ -508,7 +508,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
@@ -519,7 +519,7 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
@@ -530,18 +530,20 @@
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)"
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)"
   ]
  },
  {
   "key": "thomasBeach",
   "name": "Thomas E. Beach",
+  "birth": "September 29, 1831, in Huron County, Ohio",
+  "death": "April 18, 1912, in Bronson, Ohio",
   "parents": [
    "Elias Beach",
    "Amanda (Polly) Herrick"
   ],
   "sources": [
-   "Named in Elias Beach’s 1851 will (published abstract, Huron County, Ohio)",
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read)",
    "His Ohio death record names his parents as Elias Beach and Armanda Herrick (index)"
   ]
  },
@@ -2568,14 +2570,14 @@
    "Elias Beach Mitchell"
   ],
   "sources": [
-   "Probably the “Chancy Mitchell” of her father’s 1851 will (published abstract)"
+   "Probably the “Chancy Mitchell” of her father’s 1851 will (image read). It names her first among his “oldest children”"
   ]
  },
  {
   "key": "eliasBeach",
   "name": "Elias Beach",
   "birth": "1782, in Simsbury, Connecticut",
-  "death": "January 31, 1852, in Bronson, Ohio",
+  "death": "Probably January 31, 1851, in Bronson, Ohio",
   "spouses": [
    "Amanda (Polly) Herrick"
   ],
@@ -2588,11 +2590,13 @@
    "Miles Beach",
    "Milton Beach",
    "Marshall Beach",
+   "Erastus Beach",
    "Thomas E. Beach"
   ],
   "sources": [
-   "His will, dated January 15, 1851, names his wife Amanda, five daughters and four sons, with William Mitchell as executor (published abstract, Huron County, Ohio)",
-   "CONFLICT kept: the abstract’s second date is February 1851, but two gravestone indexes give his death as January 31, 1852",
+   "His will (image read, Huron County Will Book A, pages 241 and 242): signed January 15, 1851, and proved in court that February, when it calls him “late of Bronson … deceased.” It names his wife Amanda, five daughters and five sons, with William Mitchell as executor",
+   "CORRECTED: two gravestone indexes say January 31, 1852, but he was dead by late February 1851, so the year is wrong and 1851 fits",
+   "1850 census, Bronson: born about 1782 in Connecticut (index)",
    "His link to James D. Beach as his father is possible only — the weak rung of the Beach chain",
    "A War of 1812 soldier (Baughman, History of Huron County, 1909 — single source, rated probable; Baughman calls him a Massachusetts native, against the Simsbury birthplace above)"
   ]
@@ -2612,10 +2616,12 @@
    "Miles Beach",
    "Milton Beach",
    "Marshall Beach",
+   "Erastus Beach",
    "Thomas E. Beach"
   ],
   "sources": [
    "Named as Elias’s wife Amanda in his 1851 will, and as Armanda Herrick on her son Thomas’s Ohio death record (index)",
+   "The will gives seven “oldest children” five dollars each, and leaves the land to her, Marshall, Erastus and Thomas. That could mean an earlier marriage, so whether she was the mother of the older seven, Charissa among them, is not proved",
    "Kept as Elias Beach's wife on the 1909 biography tradition",
    "Dates and a Massachusetts birthplace once shown for her belong to a different Amanda Herrick and were removed in v9 — her own identity was not found"
   ]
@@ -4467,6 +4473,18 @@
   "sources": [
    "Social Security record (index 6K49-Z11M): born at Cave Springs, parents Walter C. McClain and Eva L. Maxson",
    "1930 census, Gentry, Benton County, as C. Kathleen, 8 (index)"
+  ]
+ },
+ {
+  "key": "erastusBeach",
+  "name": "Erastus Beach",
+  "parents": [
+   "Elias Beach",
+   "Amanda (Polly) Herrick"
+  ],
+  "sources": [
+   "Named in Elias Beach’s 1851 will, Huron County Will Book A, pages 241 and 242 (image read). The published abstract leaves him out",
+   "Possibly the Erastus Beach, about 20, in Greenfield Township, Huron County, in the 1850 census (index)"
   ]
  },
  {
