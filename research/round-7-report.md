@@ -57,7 +57,7 @@ All PROBABLE at best, because they rest on one compiled book. Eleanor Barber's m
 
 ## 3. Brown and Givens
 
-- **Edgar Brown, pension card (image, `images/pension-edgar-brown.webp`):** Company D, 18th Illinois Infantry. Applied July 2, 1877, number 238,468, certificate 445,235. Widow applied December 27, 1932, number 1,729,373. Died December 17, 1932, at Gentry, Arkansas.
+- **Edgar Brown, pension card (image, `images/pension-edgar-brown.webp`):** 18th Illinois Infantry. The company letter is hard to read, D or H; the National Park Service soldier list has Company D (member document, read). Applied July 2, 1877, number 238,468, certificate 445,235. Widow applied December 27, 1932, number 1,729,373. Died December 17, 1932, at Gentry, Arkansas. The general index (4654) lists the 1877 filing with Laura A. Brown as widow, so this is our Edgar.
 - **Edgar's obituary (clipping, Gentry, December 29, 1932):** died at his home east of Gentry; enlisted at 18; married Laura Frank March 14, 1869. It prints his birth year as 1845. The site keeps 1847.
 - **Laura's obituary (clipping, Emporia Gazette, Monday, August 6, 1945):** died "this morning", so August 6, not August 5. It also says Edgar died in Emporia, which explains the old error.
 - **Maude Givens was a Calhoon by birth.** Her brother's daughter wrote this down in 2013 (member document, read). The family understood that Maude was a child of one of the children of Robert O. Calhoon of Daviess County, Rebecca Calhoon's brother. An affidavit from Maude's Social Security claim was signed by one of Robert's children, who was at her birth. **Adoption PROBABLE; birth parents unknown.** The Givens line on this tree is therefore Maude's family by adoption. The Calhoon line is still hers by blood, through Robert.
@@ -72,7 +72,15 @@ All PROBABLE at best, because they rest on one compiled book. Eleanor Barber's m
 
 ## 5. Mitchell and Ryerson
 
-A handwritten family record, five pages, kept in Anna Ryerson Roe's family (photographs read). It covers George Ryerson and Sarah Edsall's ten children.
+A handwritten family record, five pages, kept in Anna Ryerson Roe's family (photographs read). It covers George Ryerson and Sarah Edsall's ten children. Ancestry tree 192654793, person 252515371379; media by page:
+
+1. d3854164-8b90-4a9d-a9dd-c79754ede338
+2. 7bb41fcd-855c-4367-84a5-905675485e6b
+3. 685cb87f-9cc1-435b-8476-500149dfeed0
+4. 983f78c0-6fb2-4c13-aedf-7c34df9c8755
+5. 145e4cbc-c4a3-408f-a7c2-930aff9fd8b2
+
+What it gives:
 
 - **Cornelia Joy: January 27, 1900.** This settles her birth. The California index year, 1901, is wrong.
 - Freeman Mitchell and Catherine Ryerson married November 21, 1888. Donald William was born January 2, 1894, and C. Phillip on October 2, 1896.
@@ -108,6 +116,8 @@ These were shared by other Ancestry members. **They are not copied here.** Trevo
 | Henry Augustus Ball | On a porch, holding a baby. The owner took it from another tree | 112427594 / 420102019822 / 1bc3d1cc-6376-4322-a38e-b2dad1df1b1d |
 | William Daniel Ball and Cynthia | Album photo with a handwritten caption | 186049322 / 402433027153 / 48792bb1-36aa-45a7-9ced-ae606f7099a7 |
 | Guadalupe Tovar | Three portraits | 109208903 / 290073969991 / 061f8f52-feea-4e80-9cf3-6384035962b9, e54ae24d-e987-403d-b500-ec5823f85e08, b17118bf-fef6-428e-8f1b-7ea31c08fc06 |
+
+**Clippings read, same address pattern:** Brown and McClain wedding, 150630626 / 282496228575 / 34374672-d33b-440e-ad20-50b57a8d39ee. Edgar obituary, 117821816 / 280168501464 / ae3d5809-0827-4ac4-9be5-5b26be58fae2. Laura obituary, 185202204 / 322418226916 / 7f3a2620-e821-450e-b321-3d36cbff34a7. Gustave Boeck 1901, 200726795 / 192628226958 / 467e3be0-8573-4ab4-b182-bdda8c495844. Severiana, 109208903 / 290073970003 / 1d39baab-0cfd-4bfa-ae5d-3101920a0399. Guadalupe, 109208903 / 290073969991 / ae90c48b-acfa-4877-a61a-48e0de0ef2d3. William Ball, 46354041 / 152588551906 / b77de504-54ab-4a76-a271-9d472f3947e7. Maude's adoption, 12595213 / -223650881 / 7bbd1167-bc8d-4c6a-81f3-048a90cab1a5.
 
 **Not opened, worth a look:** Isaac Givens (one portrait), Julian Cochran (one portrait), Lillian Rouse (one portrait), a George Ryerson family sheet.
 
