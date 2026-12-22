@@ -486,3 +486,42 @@ html.light{
   .person-head, .kin, .pic{ background:none; border-color:#888; }
   .viewer-close{ box-shadow:none; }
 }
+
+
+/* ---------- Archival timeline and primary-source documents ---------- */
+.vtimeline{
+  max-width:70rem;
+  border-top:1px solid var(--rule);
+}
+.vtimeline li{
+  border-left-color:var(--german);
+  padding-top:2rem;
+  padding-bottom:2rem;
+  border-bottom:1px solid var(--heritage-line);
+}
+.vtimeline .yr{ color:var(--link); font-variant-numeric:tabular-nums; }
+.vtimeline .thumb{ border-radius:10px; border:1px solid var(--heritage-line); }
+.vtimeline li::before{ box-shadow:0 0 0 4px var(--ground); }
+.paper{
+  padding-top:1.4rem;
+  border-top:1px solid var(--rule);
+}
+.paper h2{ max-width:28ch; }
+.paper-what{ font-size:1.07rem; }
+.paper-pic{ border-radius:9px; border:1px solid var(--rule); }
+.paper-pic.card{ border:0; }
+.paper-pic img{ display:block; }
+.kept{
+  padding:1.2rem;
+  border-radius:10px;
+  background:var(--deep);
+  border-left:4px solid var(--german);
+}
+.paper table{ width:100%; }
+.paper th, .paper td{ overflow-wrap:anywhere; }
+.paper-people a{ padding-block:.5rem; }
+@media (max-width:640px){
+  .paper-words{ gap:1.4rem; }
+  .paper th, .paper td{ padding-block:.65rem; }
+  .vtimeline li{ padding-left:1.2rem; }
+}
