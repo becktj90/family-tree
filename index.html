@@ -1017,10 +1017,15 @@
     <p class="lede">Some are old photographs, postcards, prints and maps. Others were made for this page from the family’s records, because no picture from the time survives, and those say so.</p>
     <div class="filter" role="group" aria-label="Which pictures to show" id="picFilter">
       <button type="button" data-kind="all" aria-pressed="true">All pictures</button>
+      <button type="button" data-kind="faces" aria-pressed="false">Family portraits</button>
       <button type="button" data-kind="old" aria-pressed="false">Old pictures and maps</button>
       <button type="button" data-kind="made" aria-pressed="false">Made for this page</button>
     </div>
     <div class="gallery" id="gallery"></div>
+    <section id="albumLinks" hidden><h2>More photographs in family albums</h2>
+      <p>These photographs are held by other families on Ancestry. Choose a name to see the descriptions and links. Ancestry may require a sign-in or membership.</p>
+      <ul class="names" id="albumNames"></ul>
+    </section>
   </section>
 
   <section id="scenes" hidden>
@@ -1303,7 +1308,7 @@ var PEOPLE = {
   hannah:{ sources:"Beers, Huron and Lorain counties, 1894 — born Hannah Harrison; came to Norwalk, Ohio, in 1867 and married George on June 25, 1878", name:"Hannah (Harrison) Ryerson", female:true, rel:"George M. Ryerson's second wife", born:"February 11, 1837, in Huntingdonshire, England", died:"May 10, 1933, in Huron County, Ohio", short:"1837 – 1933", spouses:["george"], children:["mabelR", "susanAgnesR"] },
   elizabethR:{ sources:"Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): born March 8, 1848, against February 19 here", name:"Elizabeth Ryerson", female:true, rel:"Phillip's great-aunt", born:"February 19, 1848", died:"June 12, 1853", short:"1848 – 1853", parents:["george","sarahEdsall"] },
   sarahR:{ sources:"Beers, Huron and Lorain counties, 1894 · Married Charles H. Burg of Paterson, New Jersey", name:"Sarah (Ryerson) Burg", female:true, rel:"Phillip's great-aunt", born:"October 22, 1849", died:null, short:"Born October 22, 1849", parents:["george", "sarahEdsall"] },
-  priceR:{ sources:"Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879", name:"Price Venostran Ryerson", female:false, rel:"Phillip's great-uncle", born:"November 6, 1851, in North Fairfield, Ohio", died:"December 9, 1940, in Butler County, Ohio", short:"1851 – 1940", parents:["george","sarahEdsall"] },
+  priceR:{ sources:"Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879 · Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) gives 1851. Five years into retirement in North Fairfield, Price still owned his farm in Peru Township. He served as trustee and treasurer of the Methodist church. · Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)", name:"Price Venostran Ryerson", female:false, rel:"Phillip's great-uncle", born:"November 6, 1851, in North Fairfield, Ohio", died:"December 9, 1940, in Butler County, Ohio", short:"1851 – 1940", parents:["george","sarahEdsall"], spouses:["maryHinkley"], children:["roxyRyerson"] },
   edsallR:{ name:"Edsall F. Ryerson", female:false, rel:"Phillip's great-uncle", born:"August 12, 1853, in Peru, Ohio", died:"March 6, 1924, in Volusia County, Florida", short:"1853 – 1924", parents:["george","sarahEdsall"] },
   estherR:{ name:"Esther (Ryerson) Roe", female:true, rel:"Phillip's great-aunt", born:"January 11, 1856", died:"August 24, 1944", short:"1856 – 1944", parents:["george","sarahEdsall"] },
   georgeJrR:{ sources:"Exact dates from an Ancestry record listing for George E. Ryerson, rated probable", name:"George Ryerson", female:false, rel:"Phillip's great-uncle", born:"March 6, 1858, in Ohio", died:"March 14, 1943, in Huron County, Ohio", short:"1858 – 1943", parents:["george","sarahEdsall"] },
@@ -1685,7 +1690,9 @@ var PEOPLE = {
   zeferinoCruz:{ sources:"Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): named as already dead · Also dead when his son Francisco married on February 29, 1884 (transcript)", name:"Zeferino Cruz", female:false, rel:"Of the Loredo line · Dolores Cruz's father", born:null, died:"Before February 29, 1884", short:"Died before 1884", spouses:["rupertaGranado"], children:["doloresCruz"] },
   rupertaGranado:{ sources:"Marriage of Ascención Loredo and Dolores Cruz, San Diego de la Unión, November 15, 1884 (page read): still living", name:"Ruperta Granado", female:true, rel:"Of the Loredo line · Dolores Cruz's mother", born:null, died:"After November 15, 1884", short:"Died after 1884", spouses:["zeferinoCruz"], children:["doloresCruz"] },
   santiagoVazquez:{ sources:"Marriage of Francisco Tovar and Severiana Rodríguez, Tula, Tamaulipas, March 3, 1900 (page read): Severiana’s first husband, buried at Tula two years before", name:"Santiago Vázquez", female:false, rel:"Of the Tovar line · Severiana Rodríguez's first husband", born:null, died:"About 1898, in Tula, Tamaulipas, Mexico", short:"Died about 1898", spouses:["severianaRodriguez"], children:["hilarioVazquez"] },
-  hilarioVazquez:{ sources:"Baptism, Tula, Tamaulipas (transcript) · Named as a son in Severiana’s 1954 obituary (clipping read)", name:"José Hilario Vázquez", female:false, rel:"Of the Tovar line · Guadalupe Tovar's half-brother", born:"October 21, 1886, in El Buey, Tula, Tamaulipas, Mexico", died:null, short:"Born 1886", parents:["santiagoVazquez", "severianaRodriguez"] }
+  hilarioVazquez:{ sources:"Baptism, Tula, Tamaulipas (transcript) · Named as a son in Severiana’s 1954 obituary (clipping read)", name:"José Hilario Vázquez", female:false, rel:"Of the Tovar line · Guadalupe Tovar's half-brother", born:"October 21, 1886, in El Buey, Tula, Tamaulipas, Mexico", died:null, short:"Born 1886", parents:["santiagoVazquez", "severianaRodriguez"] },
+  maryHinkley:{ sources:"Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names her parents as William S. Hinkley and Lucy Snyder. Probable birth details. · Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)", name:"Mary A. (Hinkley) Ryerson", female:true, rel:"Wife of Price Ryerson", born:"June 16, 1857, in Bronson Township, Huron County, Ohio", died:null, short:"Born 1857", spouses:["priceR"], children:["roxyRyerson"] },
+  roxyRyerson:{ sources:"Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names Roxy as their only child at publication. Parentage and birth date probable.", name:"Roxy Ryerson", female:true, rel:"Daughter of Price Ryerson and Mary Hinkley", born:"January 23, 1898", died:null, short:"Born 1898", parents:["priceR","maryHinkley"] },
 };
 
 /* The old documents. To add one: put a picture of the family's own lines in assets/records, then add an entry.
@@ -2019,6 +2026,8 @@ var LINE_OF = {
   elizabethR:"Ryerson line",
   sarahR:"Ryerson line",
   priceR:"Ryerson line",
+  maryHinkley:"Ryerson line",
+  roxyRyerson:"Ryerson line",
   edsallR:"Ryerson line",
   estherR:"Ryerson line",
   georgeJrR:"Ryerson line",

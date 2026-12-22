@@ -141,8 +141,8 @@
 1 NOTE PROBABLE: his later partner, Juana Hernández, was Macaria Soto’s widowed mother (death records of 1969, read)
 1 FAMC @F5@
 1 FAMS @F131@
-1 FAMS @F163@
 1 FAMS @F164@
+1 FAMS @F165@
 0 @I15@ INDI
 1 NAME Benigna /Núñez/
 1 SEX F
@@ -159,7 +159,7 @@
 1 NOTE Church wedding with Andrés, September 5, 1906 (transcript)
 1 FAMC @F6@
 1 FAMS @F131@
-1 FAMS @F165@
+1 FAMS @F166@
 0 @I16@ INDI
 1 NAME Ascención /Loredo/
 1 SEX M
@@ -575,7 +575,11 @@
 2 PLAC Butler County, Ohio
 1 NOTE Handwritten Ryerson family record, kept by Anna Ryerson Roe’s family (five pages, photographs read: Ancestry tree 192654793, person 252515371379, media d3854164, 7bb41fcd, 685cb87f, 983f78c0 and 145e4
 2 CONC cbc): Price Van Ostrand, born November 6, 1852, a year later than here; married Mary A. Hinkley January 1, 1879
+1 NOTE Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) gives 1851. Five years into retirement in North Fairfield, Price still owned his far
+2 CONC m in Peru Township. He served as trustee and treasurer of the Methodist church.
+1 NOTE Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)
 1 FAMC @F23@
+1 FAMS @F163@
 0 @I55@ INDI
 1 NAME Edsall F. /Ryerson/
 1 SEX M
@@ -775,8 +779,8 @@
 1 NOTE 1900 census, Richmond, Virginia, as Carl, 12 (index)
 1 FAMC @F4@
 1 FAMS @F61@
-1 FAMS @F166@
 1 FAMS @F167@
+1 FAMS @F168@
 0 @I70@ INDI
 1 NAME Cornelia Joy /Mitchell/
 1 SEX F
@@ -886,7 +890,7 @@
 1 NOTE The Green Hills pioneers database (thegreenhills.org) for her dates, rated probable; it names her mother as Elizabeth Wood
 1 FAMC @F34@
 1 FAMS @F36@
-1 FAMS @F168@
+1 FAMS @F169@
 0 @I78@ INDI
 1 NAME Merritt /Givens/
 1 SEX M
@@ -1378,7 +1382,7 @@
 2 DATE 1965
 1 FAMC @F63@
 1 FAMS @F67@
-1 FAMS @F169@
+1 FAMS @F170@
 0 @I117@ INDI
 1 NAME Deborah Jean /Andrews/
 1 SEX F
@@ -1402,7 +1406,7 @@
 0 @I120@ INDI
 1 NAME Susan
 1 SEX F
-1 FAMS @F169@
+1 FAMS @F170@
 0 @I121@ INDI
 1 NAME Patricia Helena /Beck/
 1 SEX F
@@ -1710,7 +1714,7 @@
 1 NAME Richard /Wooderson/
 1 SEX M
 1 NOTE Marriage to Sabrina (Splawn) Allen, June 7, 1841, Daviess County, Missouri — the record itself is confirmed
-1 FAMS @F168@
+1 FAMS @F169@
 0 @I151@ INDI
 1 NAME Simon /Brown/
 1 SEX M
@@ -1994,7 +1998,7 @@
 1 NOTE His will is quoted in a deed of 1801 (read) and names his children
 1 FAMS @F91@
 1 FAMC @F92@
-1 FAMS @F170@
+1 FAMS @F171@
 0 @I174@ INDI
 1 NAME Jenny /Ferree/
 1 SEX F
@@ -2012,12 +2016,12 @@
 1 SEX F
 1 NOTE Biographical Annals of Lancaster County, 1903
 1 FAMC @F94@
-1 FAMS @F171@
+1 FAMS @F172@
 0 @I176@ INDI
 1 NAME Henry /Eshleman/
 1 SEX M
 1 NOTE Biographical Annals of Lancaster County, 1903
-1 FAMS @F171@
+1 FAMS @F172@
 0 @I177@ INDI
 1 NAME John /Frank/
 1 SEX M
@@ -2029,7 +2033,7 @@
 2 PLAC Bracken County, Kentucky
 1 FAMC @F94@
 1 FAMS @F95@
-1 FAMS @F172@
+1 FAMS @F173@
 0 @I178@ INDI
 1 NAME Margaret /Meyer/
 1 SEX F
@@ -2045,7 +2049,7 @@
 1 NAME Hannah /Wilson/
 1 SEX F
 1 NOTE John Frank's second wife, married 1852, after Margaret Meyer's death
-1 FAMS @F172@
+1 FAMS @F173@
 0 @I180@ INDI
 1 NAME John W. /Frank/
 1 SEX M
@@ -2199,7 +2203,7 @@
 1 NOTE Her birthplace was corrected from Tarrytown, which appears in no source
 1 NOTE Huron County probate index: died in 1882. This page used to say 1881
 1 FAMS @F20@
-1 FAMS @F173@
+1 FAMS @F174@
 0 @I191@ INDI
 1 NAME Bertha /Gertrude/
 1 NAME Bertha /Mitchell/
@@ -2211,7 +2215,7 @@
 1 NOTE Baughman, History of Huron County, 1909: Bertha, wife of Robert Reeder, who died at 26
 1 NOTE The 1880 census calls the daughter of this age Gertrude; that they are one person is rated probable
 1 FAMC @F28@
-1 FAMS @F174@
+1 FAMS @F175@
 0 @I192@ INDI
 1 NAME Grant /Mitchell/
 1 SEX M
@@ -2232,7 +2236,7 @@
 2 CONC cbc), as C. Phillip
 1 NOTE Ohio death certificate, 1950 (read), told by his wife Vida
 1 FAMC @F29@
-1 FAMS @F175@
+1 FAMS @F176@
 0 @I194@ INDI
 1 NAME Donald William /Mitchell/
 1 SEX M
@@ -2245,7 +2249,7 @@
 2 CONC cbc)
 1 NOTE North Fairfield Cemetery (transcript): 1894 to 1974
 1 FAMC @F29@
-1 FAMS @F176@
+1 FAMS @F177@
 0 @I195@ INDI
 1 NAME Joris Jansen /de Rapalje/
 1 SEX M
@@ -2497,7 +2501,7 @@
 1 NOTE Birth register index, Schneidemühl, 1881, number 124
 1 NOTE Married Walter T. Forster in Tuscarawas County, July 31, 1900, as Freda Beck; lived at Dennison in 1910 and at Columbus from 1920 to 1950
 1 FAMC @F4@
-1 FAMS @F177@
+1 FAMS @F178@
 0 @I218@ INDI
 1 NAME Catherine Rose /Beck/
 1 SEX F
@@ -2720,7 +2724,7 @@
 1 NOTE 1880 census, Leflore County, Mississippi: Cordelia, 4, with R. G. and Josephine Worsham (index) — rated probable
 1 FAMC @F2@
 1 FAMS @F17@
-1 FAMS @F178@
+1 FAMS @F179@
 0 @I237@ INDI
 1 NAME Katherine Virginia /Hardy/
 1 SEX F
@@ -2822,12 +2826,12 @@
 1 NOTE Pension application, September 3, 1900 (page read; pictured in Old records): aged 77, enlisted 1863 in Rapides Parish, Louisiana
 1 NOTE His service cards (National Archives cards on Fold3, read): enlisted June 6, 1863, at Alexandria, Louisiana; paroled there June 12, 1865 (pictured)
 1 FAMC @F78@
-1 FAMS @F179@
+1 FAMS @F180@
 0 @I245@ INDI
 1 NAME Harriet Elizabeth /Hillman/
 1 SEX F
 1 NOTE Married Daniel Webster Brewer on December 22, 1853, Rapides Parish, Louisiana
-1 FAMS @F179@
+1 FAMS @F180@
 0 @I246@ INDI
 1 NAME John R. /Brewer/
 1 SEX M
@@ -3242,7 +3246,7 @@
 2 CONC r father a different name. If so, she and Quirino’s widowed father became a couple. No marriage record was found
 1 FAMS @F16@
 1 FAMC @F133@
-1 FAMS @F164@
+1 FAMS @F165@
 0 @I280@ INDI
 1 NAME Rafael Ebaristo /Soto Castro/
 1 SEX M
@@ -3368,7 +3372,7 @@
 2 NOTE As recorded on the site: July 27, 1887 or 1888, in Dennison, Ohio
 1 NOTE Marriage record, Franklin County, Ohio: married Charley R. Boeck at Columbus, May 28, 1906
 1 NOTE With Gustav and Rosa in Dennison in the 1910 census, and with Charles at Elyria in 1920
-1 FAMS @F166@
+1 FAMS @F167@
 0 @I292@ INDI
 1 NAME Verna Eliza /Aby/
 1 NAME Verna Eliza /Barth/
@@ -3381,7 +3385,7 @@
 2 DATE 16 MAR 1973
 2 PLAC California
 1 NOTE Marriage record, Orange County, California: married Charles R. Beck at Fullerton, November 29, 1942
-1 FAMS @F167@
+1 FAMS @F168@
 0 @I293@ INDI
 1 NAME Albert Ferdinand /Lück/
 1 SEX M
@@ -3433,7 +3437,7 @@
 1 NOTE Her Ohio death record names her parents as Albert Luecht and Rose Beck
 1 NOTE Next door to Gustav and Rosa in the 1910 census
 1 FAMC @F137@
-1 FAMS @F180@
+1 FAMS @F181@
 0 @I298@ INDI
 1 NAME Henry J. /Senft/
 1 SEX M
@@ -3444,7 +3448,7 @@
 2 DATE 1916
 1 NOTE Ohio county marriage record, Tuscarawas County, October 19, 1887
 1 NOTE Censuses of Dennison
-1 FAMS @F180@
+1 FAMS @F181@
 0 @I299@ INDI
 1 NAME Lydia Alwine Clara /Lück/
 1 SEX F
@@ -3486,7 +3490,7 @@
 2 DATE 1951
 1 NOTE Ohio county marriage record, Tuscarawas County, July 31, 1900
 1 NOTE Censuses of Dennison and Columbus, 1910 to 1950
-1 FAMS @F177@
+1 FAMS @F178@
 0 @I303@ INDI
 1 NAME Martin /Schuckar/
 1 SEX M
@@ -3568,13 +3572,13 @@
 1 NOTE Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): over 14 but under age in July 1803, with her husband Lewis Fondersmit
 2 CONC h as guardian
 1 FAMC @F94@
-1 FAMS @F181@
+1 FAMS @F182@
 0 @I312@ INDI
 1 NAME Lewis /Fondersmith/
 1 SEX M
 1 NOTE Valentin Franck’s will, signed November 2, 1799, and the settlement of his estate in 1803, Lancaster County (court records read): a gunsmith of Strasburg, made his wife’s guardian; on September 9, 180
 2 CONC 3, he signed for her share
-1 FAMS @F181@
+1 FAMS @F182@
 0 @I313@ INDI
 1 NAME Elizabeth /Frank/
 1 SEX F
@@ -3617,13 +3621,13 @@
 1 NOTE Summary: Died before 1800
 1 NOTE Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read)
 1 FAMC @F91@
-1 FAMS @F182@
+1 FAMS @F183@
 0 @I318@ INDI
 1 NAME Henry /Kinser/
 1 SEX M
 1 NOTE Jacob Brua’s will of March 5, 1800, quoted in a Lancaster County deed, and the 1804 Orphans Court petition that lists the family (court records read)
 1 NOTE He and Catherine Frank were executors for Valentin Franck
-1 FAMS @F182@
+1 FAMS @F183@
 0 @I319@ INDI
 1 NAME Mary /Brua/
 1 NAME Mary /Rockey/
@@ -3654,7 +3658,7 @@
 1 NOTE Lancaster County deed of February 5, 1788: Jacob Brua Senior and his wife Hannah sold a lot in Strasburg (deed read)
 1 NOTE Her maiden name is not known
 1 NOTE Rated probable
-1 FAMS @F170@
+1 FAMS @F171@
 0 @I323@ INDI
 1 NAME Andrew /Ferree/
 1 SEX M
@@ -3990,7 +3994,7 @@
 1 NOTE 1880 census, Newton County, Mississippi: D. C. Hardy, 12, and Putnam, 4, are brothers
 1 NOTE Named as Cordelia’s husband on her 1938 death certificate (read)
 1 FAMC @F113@
-1 FAMS @F178@
+1 FAMS @F179@
 0 @I353@ INDI
 1 NAME William /Moncrief/
 1 SEX M
@@ -4210,7 +4214,7 @@
 1 SEX M
 1 NOTE Baughman, History of Huron County, 1909, volume II, page 244: of North Fairfield, with children Ray, Dana and Nelson
 1 NOTE Rated probable
-1 FAMS @F174@
+1 FAMS @F175@
 0 @I373@ INDI
 1 NAME James L. /Coit/
 1 SEX M
@@ -4223,7 +4227,7 @@
 1 NOTE The Coit genealogy, 1874: a former whaling sailor who married “Mrs. Place” in March 1853
 1 NOTE He brought Cornelia Place to Ohio with her mother in 1855 (Baughman, 1909)
 1 NOTE Rated probable
-1 FAMS @F173@
+1 FAMS @F174@
 0 @I374@ INDI
 1 NAME George /Place/
 1 SEX M
@@ -4288,7 +4292,7 @@
 1 NOTE North Fairfield Cemetery (transcript): married August 31, 1915
 1 NOTE Her maiden name is not known
 1 NOTE Rated probable
-1 FAMS @F176@
+1 FAMS @F177@
 0 @I382@ INDI
 1 NAME Vida C. /Mitchell/
 1 SEX F
@@ -4299,7 +4303,7 @@
 1 NOTE North Fairfield Cemetery (transcript)
 1 NOTE She gave the facts for her husband’s 1950 death certificate
 1 NOTE Her maiden name is not known
-1 FAMS @F175@
+1 FAMS @F176@
 0 @I383@ INDI
 1 NAME Henrietta /Beach/
 1 SEX F
@@ -4559,7 +4563,7 @@
 1 NOTE Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read): a widower asking to marry María Dolores Elías
 1 NOTE Buried February 24, 1842, at San Pedro, Guadalcázar (page read); the entry gives his age as 60
 1 FAMS @F155@
-1 FAMS @F183@
+1 FAMS @F184@
 0 @I407@ INDI
 1 NAME María Dolores /Elías/
 1 SEX F
@@ -4580,7 +4584,7 @@
 2 DATE BEF 4 SEP 1802
 1 NOTE Summary: Died before 1802
 1 NOTE Marriage inquiry of September 4, 1802, Valle del Maíz, now Ciudad del Maíz (page read)
-1 FAMS @F183@
+1 FAMS @F184@
 0 @I409@ INDI
 1 NAME Leonardo /Albarado/
 1 SEX M
@@ -4636,14 +4640,14 @@
 1 NOTE Summary: Died about 1904
 1 NOTE Married Benigna Núñez in 1900 (index)
 1 NOTE Named as her late husband in the marriage inquiry of August 6, 1906 (page read)
-1 FAMS @F165@
+1 FAMS @F166@
 0 @I416@ INDI
 1 NAME María /Ramírez/
 1 SEX F
 1 BIRT
 2 DATE ABT 1896
 1 NOTE Marriage inquiry, San Miguel de Allende, August 10, 1914 (page read)
-1 FAMS @F163@
+1 FAMS @F164@
 0 @I417@ INDI
 1 NAME Bruna /Loredo/
 1 SEX F
@@ -4835,6 +4839,24 @@
 1 NOTE Baptism, Tula, Tamaulipas (transcript)
 1 NOTE Named as a son in Severiana’s 1954 obituary (clipping read)
 1 FAMC @F162@
+0 @I437@ INDI
+1 NAME Mary A. /Hinkley/
+1 NAME Mary A. /Ryerson/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 16 JUN 1857
+2 PLAC Bronson Township, Huron County, Ohio
+1 NOTE Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names her parents as William S. Hinkley and Lucy Snyder. Probable birth details.
+1 NOTE Huron County Chapter OGS, The Kinologist compilation (2001), PDF p. 52, Ryerson–Hinkley, January 1, 1879, Fairfield, Rev. T. J. Siegfried (index only)
+1 FAMS @F163@
+0 @I438@ INDI
+1 NAME Roxy /Ryerson/
+1 SEX F
+1 BIRT
+2 DATE 23 JAN 1898
+1 NOTE Baughman, History of Huron County, Ohio (1909), vol. II, pp. 93–94, Price Venostran Ryerson biography (scan read) names Roxy as their only child at publication. Parentage and birth date probable.
+1 FAMC @F163@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I3@
@@ -5577,66 +5599,70 @@
 1 WIFE @I27@
 1 CHIL @I436@
 0 @F163@ FAM
-1 HUSB @I14@
-1 WIFE @I416@
+1 HUSB @I54@
+1 WIFE @I437@
+1 CHIL @I438@
 0 @F164@ FAM
 1 HUSB @I14@
-1 WIFE @I279@
+1 WIFE @I416@
 0 @F165@ FAM
+1 HUSB @I14@
+1 WIFE @I279@
+0 @F166@ FAM
 1 WIFE @I15@
 1 HUSB @I415@
-0 @F166@ FAM
-1 HUSB @I69@
-1 WIFE @I291@
 0 @F167@ FAM
 1 HUSB @I69@
-1 WIFE @I292@
+1 WIFE @I291@
 0 @F168@ FAM
+1 HUSB @I69@
+1 WIFE @I292@
+0 @F169@ FAM
 1 WIFE @I77@
 1 HUSB @I150@
-0 @F169@ FAM
+0 @F170@ FAM
 1 HUSB @I116@
 1 WIFE @I120@
-0 @F170@ FAM
+0 @F171@ FAM
 1 HUSB @I173@
 1 WIFE @I322@
-0 @F171@ FAM
+0 @F172@ FAM
 1 WIFE @I175@
 1 HUSB @I176@
-0 @F172@ FAM
+0 @F173@ FAM
 1 HUSB @I177@
 1 WIFE @I179@
-0 @F173@ FAM
+0 @F174@ FAM
 1 WIFE @I190@
 1 HUSB @I373@
-0 @F174@ FAM
+0 @F175@ FAM
 1 WIFE @I191@
 1 HUSB @I372@
-0 @F175@ FAM
+0 @F176@ FAM
 1 HUSB @I193@
 1 WIFE @I382@
-0 @F176@ FAM
+0 @F177@ FAM
 1 HUSB @I194@
 1 WIFE @I381@
-0 @F177@ FAM
+0 @F178@ FAM
 1 WIFE @I217@
 1 HUSB @I302@
-0 @F178@ FAM
+0 @F179@ FAM
 1 WIFE @I236@
 1 HUSB @I352@
-0 @F179@ FAM
+0 @F180@ FAM
 1 HUSB @I244@
 1 WIFE @I245@
-0 @F180@ FAM
+0 @F181@ FAM
 1 WIFE @I297@
 1 HUSB @I298@
-0 @F181@ FAM
+0 @F182@ FAM
 1 WIFE @I311@
 1 HUSB @I312@
-0 @F182@ FAM
+0 @F183@ FAM
 1 WIFE @I317@
 1 HUSB @I318@
-0 @F183@ FAM
+0 @F184@ FAM
 1 HUSB @I406@
 1 WIFE @I408@
 0 TRLR
