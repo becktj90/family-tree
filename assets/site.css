@@ -315,3 +315,100 @@ html.light .pcard.me{ background:#0f2a4d; color:#fff; }
   .page{ padding:0; } .pcard{ border-color:#888; } .pcard.me{ background:#fff !important; color:#000 !important; border-width:3px; }
   .pcard, .hist-card, .film-card, .paper-words, li{ break-inside:avoid; }
 }
+
+
+/* ---------- Heritage documentary polish (Astra, Dec 2026) ----------
+   Presentation-only: no genealogical content, controls, or accessibility
+   preferences are changed. Native sizes, focus rings and touch targets remain. */
+:root{
+  --heritage-glow:rgb(214 124 56 / .11);
+  --heritage-line:rgb(245 240 230 / .09);
+  --heritage-shade:rgb(0 0 0 / .16);
+}
+html.light{
+  --heritage-glow:rgb(214 124 56 / .065);
+  --heritage-line:rgb(15 42 77 / .12);
+  --heritage-shade:rgb(15 42 77 / .035);
+}
+/* Give the opening a quiet editorial frame, not a splash screen. */
+.home .intro{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:clamp(1.25rem, 3.2vw, 2.7rem);
+  border:1px solid var(--heritage-line);
+  border-radius:clamp(12px, 1.7vw, 22px);
+  background:radial-gradient(ellipse at 88% 0%, var(--heritage-glow), transparent 66%),
+    linear-gradient(145deg, var(--raised), var(--deep));
+}
+.home .intro::before{
+  content:"";
+  position:absolute;
+  inset:0 auto 0 0;
+  width:4px;
+  background:linear-gradient(var(--german), var(--mexico), var(--britain));
+  pointer-events:none;
+}
+.home .intro h1{ max-width:16ch; }
+.home .intro > p:not(.actions){ max-width:32rem; color:var(--ink); }
+.home .threads{ margin-top:clamp(1.5rem, 3vw, 2.4rem); }
+.tcaption{
+  border-left:3px solid var(--rule);
+  padding-left:1rem;
+  transition:border-color .2s ease;
+}
+.home .feature{
+  overflow:hidden;
+  border:1px solid var(--heritage-line);
+  border-radius:16px;
+  background:linear-gradient(140deg, var(--raised), var(--deep));
+  gap:0;
+}
+.home .feature figure{ min-width:0; }
+.home .feature figure img{ aspect-ratio:16/9; object-fit:cover; }
+.home .feature figcaption{ padding:.65rem .95rem; }
+.home .feature-words{ padding:clamp(1.2rem, 2.5vw, 2.2rem); }
+.home .feature-words h2{ max-width:17ch; }
+@media (min-width:1000px){
+  .home .feature{ grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); }
+  .home .feature figure img{ height:100%; min-height:24rem; aspect-ratio:auto; }
+  .home .feature figure{ align-self:stretch; display:flex; flex-direction:column; }
+  .home .feature figcaption{ margin-top:auto; }
+}
+/* Distinct chapters and image cards suggest a curated family archive. */
+.home-story, .home-films, .home-records{
+  margin-top:clamp(3.2rem, 7vw, 5.8rem);
+}
+.home-story > h2, .home-films > h2, .home-records > h2{
+  padding-bottom:.75rem;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:1.25rem;
+}
+.journey, .poster, .slip{
+  border-radius:12px;
+  overflow:hidden;
+}
+.journey, .poster{ background:var(--deep); }
+.journey img, .poster img, .slip-pic{ border-radius:9px 9px 0 0; }
+.journey .jt, .poster .poster-t{ margin-inline:.8rem; }
+.journey .js-sub, .poster span:last-child{ display:block; margin:.3rem .8rem .95rem; }
+.slip .jt, .slip > span:not(.slip-pic){ margin-left:.75rem; margin-right:.75rem; }
+.slip{ background:var(--deep); padding-bottom:.55rem; }
+.families a{
+  padding:1.2rem 1rem 1.3rem;
+  border-radius:0 0 10px 10px;
+  background:linear-gradient(180deg, var(--heritage-shade), transparent);
+}
+.pcard, .note-card{ box-shadow:inset 0 1px 0 var(--heritage-line); }
+.top{ box-shadow:0 1px 0 var(--heritage-line); }
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .journey, .poster, .slip, .families a{ transition:background-color .2s ease, transform .2s ease; }
+  .journey:hover, .poster:hover, .slip:hover{ transform:translateY(-3px); }
+  .families a:hover{ background-color:var(--heritage-glow); }
+}
+/* No motion for reduced-motion readers, no decorative shadows when printing. */
+@media print{
+  .home .intro, .home .feature, .journey, .poster, .slip{ background:none; border:0; }
+  .home .intro::before{ display:none; }
+  .pcard, .note-card, .top{ box-shadow:none; }
+}
