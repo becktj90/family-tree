@@ -525,3 +525,54 @@ html.light{
   .paper th, .paper td{ padding-block:.65rem; }
   .vtimeline li{ padding-left:1.2rem; }
 }
+
+
+/* ---------- Compact phone layout, without shrinking optional large text ----------
+   The default 20px desktop reading size made the 390px homepage extremely tall.
+   Keep 44px family-thread taps, high contrast, and user-selected large sizes. */
+@media (max-width:600px){
+  html:not([data-textsize="0"]):not([data-textsize="2"]):not([data-textsize="3"]){ font-size:17px; }
+  html[data-textsize="0"]{ font-size:16px; }
+  :root{ --gutter:16px; }
+  .home{ padding-top:1rem; }
+  .home .intro{
+    padding:1.1rem 1.15rem 1.2rem;
+    gap:.35rem;
+    border-radius:12px;
+  }
+  .home .intro h1{
+    font-size:clamp(1.85rem, 7.7vw, 2.15rem);
+    line-height:1.1;
+    max-width:18ch;
+  }
+  .home .intro > p:not(.actions){
+    font-size:1rem;
+    line-height:1.45;
+    max-width:35ch;
+  }
+  .home .intro .actions{ gap:.5rem; margin-top:.55rem; }
+  .home .intro .btn{
+    min-height:46px;
+    padding:.5rem .85rem;
+    font-size:.96rem;
+  }
+  .home .threads{ margin-top:1rem; }
+  .tlabel{ font-size:1.02rem; }
+  .tcaption{ min-height:0; margin-top:.6rem; font-size:.95rem; line-height:1.4; }
+  .home .feature{ margin-top:2rem; }
+  .home .feature-words{ padding:1rem; }
+  .home .feature h2{ font-size:1.9rem; }
+  .home-story, .home-films, .home-records{ margin-top:2.6rem; }
+  .journey img{ aspect-ratio:2.05/1; }
+  .posters{ gap:1rem; }
+  .jt{ font-size:1.3rem; }
+  .home .help{ padding-top:1.5rem; }
+  .page:not(.home){ padding-top:1.5rem; }
+}
+/* Explicit reader choice outranks the compact homepage typography. */
+@media (max-width:600px){
+  html[data-textsize="2"] .home .intro h1,
+  html[data-textsize="3"] .home .intro h1{ font-size:clamp(2rem, 8vw, 2.7rem); }
+  html[data-textsize="2"] .home .intro > p:not(.actions),
+  html[data-textsize="3"] .home .intro > p:not(.actions){ font-size:1rem; }
+}
