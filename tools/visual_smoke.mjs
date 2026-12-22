@@ -114,6 +114,8 @@ try {
 
   // Navigation and the picture lightbox are core family-site interactions.
   await page.locator('[data-nav="pictures"]').click();
+  // Hash routing is asynchronous; wait until the router has committed its page.
+  await page.waitForFunction(() => document.querySelector('#pictures')?.classList.contains('open'));
   if (!(await page.locator('#pictures').isVisible())) failures.push('Navigation: Pictures page did not open');
   if (await page.locator('[data-nav="pictures"]').getAttribute('aria-current') !== 'page')
     failures.push('Navigation: Pictures active state not announced');
