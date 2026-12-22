@@ -21,7 +21,7 @@ Valentin's father was **Johannes** Franck, not "Jost". The entry reads "Joh:", t
 |---|---|---|---|
 | 5 Mar 1715 | Johannes Franck, carpenter at Dreisen, son of Johannes of "Illem or Illheim", marries Engel Richter | 46638 Bild 206 p. 403; 46641 Bild 85 p. 162 | CONFIRMED |
 | 1716–1719 | Children: Johann Michael, Margaretha Elisabetha (died 1721), Johann Nicolaus | 46641 Bild 50, 52, 54, 107 | CONFIRMED; exact days provisional |
-| Oct 1717 | Johann Friedrich Wagner marries Anna Catharina Beyer at Ebertsheim | 53634 Bild 34 | CONFIRMED; day reads 16 or 26 |
+| 26 Oct 1717 | Johann Friedrich Wagner marries Anna Catharina Beyer at Ebertsheim | 53634 Bild 34 | CONFIRMED; day now read as 26 |
 | 8 May 1720 | Andreas Geiß of Dreisen dies, aged 57 | 46641 Bild 107 p. 220 | CONFIRMED |
 | Apr 1721 | Engel Richter buried | 46641 Bild 107 p. 220 | CONFIRMED |
 | 12 May 1722 | Johannes, widower, marries Anna Margaretha Geiß | 46638 Bild 209 p. 408 | CONFIRMED |
@@ -107,9 +107,9 @@ On 24 June Johannes Franck's wife, Anna Magdalena, née Wagner of Ebertsheim, di
 Born 9 November and baptized the 16th, Anna Magdalena, legitimate little daughter of Johann Friedrich Wagner, householder at Ebertsheim, and Anna Catharina his wife.
 
 **Marriage, October 1717** (53634 Bild 34)
-> d 26. [or 16.] 8br. ist ritè copulirt worden Johan Friderich, weylandt Johan Jacob Wagners, Innwohners zu Rodenbach hinterlaßener ehl. Sohn, mit Anna Catharina, Johan Valentin Beÿers des gerichts zu Ebertsheim eheliche tochter.
+> d 26. 8br. ist ritè copulirt worden Johan Friderich, weylandt Johan Jacob Wagners, Innwohners zu Rodenbach hinterlaßener ehl. Sohn, mit Anna Catharina, Johan Valentin Beÿers des gerichts zu Ebertsheim eheliche tochter.
 
-On 26 [or 16] October was duly married Johann Friedrich, legitimate son left by the late Johann Jacob Wagner, resident of Rodenbach, with Anna Catharina, legitimate daughter of Johann Valentin Beyer, of the court at Ebertsheim.
+On 26 October was duly married Johann Friedrich, legitimate son left by the late Johann Jacob Wagner, resident of Rodenbach, with Anna Catharina, legitimate daughter of Johann Valentin Beyer, of the court at Ebertsheim.
 
 ## Conflicts kept on record
 
@@ -161,6 +161,6 @@ A 1737 burial (46638 Bild 181 p. 353) names the wife of the carpenter Johannes S
 4. **Ebertsheim after 1764.** Whether the younger children went to their Wagner grandparents.
 5. **Gustav Boeck.** His marriage or emigration record should name the parish.
 
-## Page images to save
+## Page images (saved 22 December 2026)
 
-One PDF was requested: 46638 Bild 206. The save box opened on the Mac, so whether it was kept is not known. The others still to save are 46638 Bild 61, 130, 174, 197 and 209, and 53634 Bild 25, 34 and 38.
+All eleven pages were saved with Archion's own download button: 46638 Bild 61, 130, 136, 140, 174, 197, 206 and 209, and 53634 Bild 25, 34 and 38. Crops of the entries are on the site under `assets/records/`. The full pages are kept privately. See `franck-images-report.md` for what the second reading added.

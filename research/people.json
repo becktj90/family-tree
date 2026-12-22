@@ -2227,12 +2227,15 @@
  {
   "key": "johannDanielGeiss",
   "name": "Johann Daniel Geiß",
+  "birth": "About 1699",
+  "death": "October 25, 1765, in the parish of Göllheim, Germany",
   "parents": [
    "Andreas Geiß"
   ],
   "sources": [
    "Göllheim register, transcript copy (Archion 46641, Bild 91, p. 174) — married Anna Katharina Keller, July 16, 1726, as son of the late Andreas Geiß of Dreisen",
-   "Rated probable as Anna Margaretha’s brother: same village, same father’s name, and a daughter of Daniel Geiß was godmother to Valentin Franc in 1754"
+   "Rated probable as Anna Margaretha’s brother: same village, same father’s name, and a daughter of Daniel Geiß was godmother to Valentin Franc in 1754",
+   "A Daniel Geiß died October 25, 1765, aged 66 (Göllheim original register, Archion 46638, Bild 197, p. 383). Rated probable as this man"
   ]
  },
  {
@@ -2276,17 +2279,20 @@
  {
   "key": "johannJacobWagner",
   "name": "Johann Jacob Wagner",
-  "death": "Before October 1717",
+  "death": "Before January 5, 1717",
   "children": [
-   "Johann Friedrich Wagner"
+   "Johann Friedrich Wagner",
+   "Anna Maria Wagner"
   ],
   "sources": [
-   "Ebertsheim church book (Archion 53634, Bild 34) — named as the late father of Johann Friedrich at his marriage, October 1717; of Rodenbach"
+   "Ebertsheim church book (Archion 53634, Bild 34, p. 52) — already dead on January 5, 1717, when his daughter Anna Maria married, and again named as the late father of Johann Friedrich that October",
+   "He was a householder at Rodenbach"
   ]
  },
  {
   "key": "valentinBeyer",
   "name": "Johann Valentin Beyer",
+  "death": "April 26, 1726, in Ebertsheim, Germany",
   "spouses": [
    "Elisabetha Beyer"
   ],
@@ -2294,13 +2300,17 @@
    "Anna Catharina Beyer"
   ],
   "sources": [
-   "Ebertsheim church book (Archion 53634, Bild 34) — member of the village court at Ebertsheim, named as father of the bride, October 1717",
-   "Church censor at Ebertsheim in 1698, and court member too by 1700 (Bild 8 and 9), with a wife Elisabetha"
+   "Ebertsheim church book (Archion 53634) — member of the village court at Ebertsheim, named as father of the bride, October 26, 1717 (Bild 34)",
+   "Church censor at Ebertsheim in 1698, and court member too by 1700 (Bild 8 and 9), with a wife Elisabetha",
+   "Died April 26, buried April 28, 1726, by then the Schultheiß, or village headman, of Ebertsheim (Bild 63, p. 108)",
+   "His widow’s burial, in January 1743, gives his name in full as Johann Valentin (Bild 67, p. 116)"
   ]
  },
  {
   "key": "elisabethaBeyer",
   "name": "Elisabetha Beyer",
+  "birth": "About June 1679",
+  "death": "December 30, 1742, in Ebertsheim, Germany",
   "spouses": [
    "Johann Valentin Beyer"
   ],
@@ -2309,7 +2319,8 @@
   ],
   "sources": [
    "Ebertsheim church book (Archion 53634) — named as Valentin Beyer’s wife at the baptisms of Maria Margretha, September 1698 (Bild 8), and Johannes Fridericus, December 12, 1700 (Bild 9)",
-   "Rated probable as Anna Catharina’s mother: that baptism was not found and probably fell before the book opens in June 1695",
+   "Probably the Anna Elisabetha, widow of the former headman Johann Valentin Beyer, who died December 30, 1742, and was buried January 1, 1743, aged 63 years, 6 months and 15 days (Bild 67, p. 116)",
+   "Now in doubt as Anna Catharina’s mother: if both burial ages are right, she was only about 16 when Anna Catharina was born. Valentin may have had an earlier wife",
    "Her maiden name is not given"
   ]
  },
@@ -2326,13 +2337,30 @@
    "Anna Magdalena Wagner"
   ],
   "sources": [
-   "Ebertsheim church book (Archion 53634) — householder at Ebertsheim; married Anna Catharina Beyer in October 1717 (Bild 34)",
+   "Ebertsheim church book (Archion 53634) — householder at Ebertsheim; married Anna Catharina Beyer on October 26, 1717 (Bild 34, p. 52)",
+   "A Johann Friedrich Wagner is called the Schultheiß, or village headman, of Ebertsheim in January 1742 (Bild 67, p. 116). Probably this man, though he is called only a householder in 1750",
+   "Probably married again by 1743, to Maria Salome, named at the burial of their small daughter in 1745 (Bild 67, p. 117)",
+   "He lost at least four little girls: Anna Margretha in 1723, Johanna Margretha in 1738, another Anna Margretha of smallpox in 1745, and Elisabetha Catharina in 1749 (Bild 62, 65, 67 and 68)",
    "Named as father of the bride, January 27, 1750 (Bild 38)"
+  ]
+ },
+ {
+  "key": "annaMariaWagner",
+  "name": "Anna Maria Wagner",
+  "parents": [
+   "Johann Jacob Wagner"
+  ],
+  "sources": [
+   "Ebertsheim church book (Archion 53634, Bild 34, p. 52) — married Johann Peter Köhler, schoolmaster at Ebertsheim, on January 5, 1717, as daughter of the late Johann Jacob Wagner, householder at Rodenbach",
+   "His surname is hard to read",
+   "Rated probable as Johann Friedrich’s sister: same father’s name, same village, and the same page of the book nine months apart"
   ]
  },
  {
   "key": "annaCatharinaBeyer",
   "name": "Anna Catharina Beyer",
+  "birth": "About 1695",
+  "death": "January 21, 1742, in Ebertsheim, Germany",
   "parents": [
    "Johann Valentin Beyer",
    "Elisabetha Beyer"
@@ -2344,8 +2372,9 @@
    "Anna Magdalena Wagner"
   ],
   "sources": [
-   "Ebertsheim church book (Archion 53634, Bild 34) — married October 1717",
-   "Named as mother at Anna Magdalena’s baptism, 1726 (Bild 25); that this is the same Anna Magdalena is rated probable"
+   "Ebertsheim church book (Archion 53634) — married October 26, 1717 (Bild 34, p. 52). An earlier version of this page could not tell the 16th from the 26th",
+   "Named as mother at Anna Magdalena’s baptism, 1726 (Bild 25, p. 35); that this is the same Anna Magdalena is rated probable",
+   "Probably the Anna Catharina, wife of the village headman Johann Friedrich Wagner, who died January 21 and was buried January 23, 1742, aged 46 (Bild 67, p. 116)"
   ]
  },
  {
@@ -2394,7 +2423,8 @@
   "sources": [
    "Maiden name found: her burial entry reads “Joh: Francs Frau, Anna Magdalena, eine geborne Wagnerin von Ebertsheim”, June 24, 1764, aged 39 (Göllheim original register, Archion 46638, Bild 197, p. 383)",
    "Marriage at Ebertsheim, January 27, 1750 (Archion 53634, Bild 38)",
-   "Birth from the baptism of an Anna Magdalena Wagner there (Bild 25), rated probable: the burial age points to about 1725"
+   "Birth from the baptism of an Anna Magdalena Wagner there (Bild 25, p. 35), rated probable: the burial age points to about 1725",
+   "A small cross stands beside that baptism. The book has the same mark beside children who died young, but no burial for her was found in a look through the Ebertsheim burials from 1726 to 1750"
   ]
  },
  {
