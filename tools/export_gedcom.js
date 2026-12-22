@@ -78,7 +78,7 @@ for(const id of ids) for(const s of P[id].spouses || []) fam([id, s]);
 const NICKNAMES = ["Nancy", "Dolly", "Polly", "Dora"];
 const DOUBLE_SURNAMES = /^(.*) (Jimenez Hernandez|Soto Castro)$/;
 function gedName(p){
-  let n = p.name.replace(/,.*$/, "").replace(/ of .*$/, ""), suffix = "", m;
+  let n = p.name.replace(/,.*$/, "").replace(/ (of|the elder)\b.*$/, "").replace(/^Captain /, ""), suffix = "", m;
   if((m = n.match(/^(.*) ((?:Jr|Sr)\.|I{2,3})$/))){ n = m[1]; suffix = " " + m[2]; }
   if((m = n.match(/^(.*) \(([^)]+)\) (.+)$/)) && !NICKNAMES.includes(m[2])) return { name: m[1] + " /" + m[2] + "/" + suffix, married: m[1] + " /" + m[3] + "/" + suffix };
   m = n.match(DOUBLE_SURNAMES) || n.match(/^(.*?) ((?:(?:[Dd]e|[Vv]an|[Vv]on|[Dd]er) )*\S+)$/);
@@ -99,7 +99,7 @@ for(const id of ids){
   event("BIRT", p.born, living); event("DEAT", p.died, false);
   if(!living){
     if(!p.born && p.short && /\d{4}/.test(p.short)) put(1, "NOTE", "Summary: " + p.short);
-    if(/,| of /.test(p.name)) put(1, "NOTE", "Shown on the site as: " + p.name);
+    if(/,| of | the elder|^Captain /.test(p.name)) put(1, "NOTE", "Shown on the site as: " + p.name);
     if(p.sources) for(const s of p.sources.split(" · ")) put(1, "NOTE", s);
   }
   for(const f of fams.values()){
