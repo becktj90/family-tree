@@ -25,11 +25,29 @@ December 22, 2026, by Claude. The site goes from 422 people to 432. Sources are 
 - **Alvin Elisha Littlefield:** Company B, 10th Wisconsin Infantry. CONFIRMED.
 - **Edgar Brown:** died at Gentry, Arkansas; his pension card agrees with his own obituary.
 - **Henry A. Ball and Daniel Webster Brewer:** enlistment and parole details from their service cards.
-- **PROBABLE military service:** Osborn Brewer (Mississippi Territory Militia, 1814), Elias Beach (New York Militia, War of 1812), John Alexander Cochran (7th Battalion Mississippi Infantry). The names and places fit, but no record gives an age.
+- **PROBABLE military service:** Elias Beach (New York Militia, War of 1812), John Alexander Cochran (7th Battalion Mississippi Infantry). The names and places fit, but no record gives an age.
 - **Henry Charles Cochran:** his son Henry also served and lived to 1899, so the story of a death at Corinth is not a mix-up with the son. It still has no source.
 - **Duarte page:** corrected. The baptism record once cited for Jose was read and belongs to a different man.
 
+## Second part: the pension files, read the same day
+
+| Person | What | Before | Now |
+|---|---|---|---|
+| Osborn Brewer | birth | About 1790 | About 1795, from his own age of 81 in February 1876 |
+| Osborn Brewer | death | blank | January 12, 1883, at Leakesville, Mississippi |
+| Osborn Brewer | War of 1812 service | not on the site | CONFIRMED by [his pension file](https://www.fold3.com/file/299332189) |
+| Isabell McInnis | maiden name | from trees only | CONFIRMED by her own declaration of 1884. Her parents are still not proved |
+| Isabell McInnis | death | 1885 | Before June 1890 |
+| Samuel Calhoon Sr. | birth | July 29 or 31, 1755 | July 29, 1755, by [his own oath](https://www.fold3.com/file/11936731). The line is adoptive |
+| María Isabel Loredo | death | February 1934, Ciudad Valles | January 31, 1934, at Rascón (act read) |
+| Marion Charles Littlefield | birthplace | Nebraska | Grafton or Sutton, Nebraska, two neighboring towns (draft cards read) |
+| Rufus G. Worsham | Civil War service | possible | PROBABLE: 6th Mississippi Infantry, prisoner at Camp Chase |
+
+Osborn Brewer's file shows no pension was granted to Isabel, and he said he was in no general battle.
+
 ## Pictures
+
+Six more cards and papers from the National Archives, seen on Fold3, are in Old records: Calhoon's signature of 1832, Osborn Brewer's claim of 1876, Worsham's oath of 1865, and the draft cards of John Edgar Brown, Aubrey Anderson Cochran and Marion Littlefield.
 
 Nine National Archives cards, seen on Fold3, were added to Old records. The Mexican church pages are on FamilySearch, which does not allow its pictures on other sites, so those are links only.
 
