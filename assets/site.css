@@ -623,3 +623,37 @@ html.light{
 @media (min-width:861px) and (max-width:1420px){ .top{ column-gap:.6rem; } .mainnav{ gap:0; } .mainnav a{ padding:0 .45rem; } }
 @media (min-width:861px) and (max-width:1150px){ .wordmark{ font-size:0; gap:0; } }
 @media (max-width:600px){ .tree-tools{ right:6px; bottom:6px; gap:.25rem; } .tree-tools button{ padding:0 .55rem; font-size:.85rem; } }
+
+/* ---------- Language switch: a small globe button beside the Aa button ---------- */
+.head-tools{ flex:none; display:flex; align-items:center; gap:.5rem; }
+.lang-btn{ flex:none; display:flex; align-items:center; justify-content:center; gap:.35rem; min-height:48px; min-width:48px; padding:0 .65rem; background:none; border:2px solid var(--rule); border-radius:8px; color:inherit; font-weight:700; white-space:nowrap; }
+.lang-btn:hover{ border-color:var(--ink); }
+.lang-btn svg{ width:22px; height:22px; flex:none; fill:none; stroke:var(--german); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.lang-code{ font-size:max(14px, .8em); letter-spacing:.04em; line-height:1; }
+.lang-note{ font-size:.95rem; color:var(--soft); max-width:46rem; }
+@media (max-width:420px){ .head-tools{ gap:.35rem; } .lang-btn{ padding:0 .5rem; gap:.25rem; } }
+/* Spanish labels run longer, so the "Reading size" words give way to the Aa symbol sooner. */
+@media (max-width:1700px){ html[lang="es"] .reading-word{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; } }
+@media (min-width:1151px) and (max-width:1560px){ html[lang="es"] .wordmark{ font-size:1.14em; } html[lang="es"] .mainnav a{ padding:0 .5rem; } html[lang="es"] .top{ column-gap:.6rem; } }
+@media (max-width:520px){
+  html[lang="es"] .wordmark{ display:flex; align-items:center; gap:.4em; min-width:0; padding:.3rem 0; font-size:1.18em; line-height:1.05; white-space:normal; }
+  html[lang="es"] .wordmark img{ flex:none; width:1.7em; height:1.7em; margin:0; }
+}
+/* With the language button added, the "Reading size" words give way to the Aa symbol a little sooner, and Spanish drops the wide-screen Timeline link from the bar (it is still on the home page and in the footer). */
+@media (max-width:1500px){ .reading-word{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; } }
+@media (max-width:1500px){ html[lang="es"] .wide-only{ display:none !important; } }
+@media (max-width:520px){ .sections{ grid-template-columns:repeat(2, minmax(0, 1fr)); } .sections a{ overflow-wrap:anywhere; } }
+@media (max-width:360px){ .head-tools{ gap:.25rem; } .head-tools .reading-btn, .lang-btn{ min-width:44px; padding:0 .4rem; } .lang-btn{ gap:.2rem; } .lang-btn svg{ width:20px; height:20px; } }
+/* Large letter sizes, narrow phones and Spanish need more room in the bar. */
+@media (max-width:1700px){ html[data-textsize="2"] .wide-only, html[data-textsize="3"] .wide-only{ display:none !important; } }
+@media (max-width:520px){
+  html[data-textsize="2"] .wordmark, html[data-textsize="3"] .wordmark{ display:flex; align-items:center; gap:.4em; min-width:0; padding:.3rem 0; font-size:1.18em; line-height:1.05; white-space:normal; }
+  html[data-textsize="2"] .wordmark img, html[data-textsize="3"] .wordmark img{ flex:none; width:1.7em; height:1.7em; margin:0; }
+}
+@media (max-width:380px){
+  .wordmark{ display:flex; align-items:center; gap:.4em; min-width:0; padding:.3rem 0; font-size:1.18em; line-height:1.05; white-space:normal; }
+  .wordmark img{ flex:none; width:1.7em; height:1.7em; margin:0; }
+}
+@media (min-width:1151px) and (max-width:1300px){ html[lang="es"][data-textsize="2"] .mainnav a, html[lang="es"][data-textsize="3"] .mainnav a{ padding:0 .3rem; } html[lang="es"][data-textsize="2"] .wordmark, html[lang="es"][data-textsize="3"] .wordmark{ font-size:1em; } }
+/* Spanish tab names ("Personas", "Familias") are wider than the English ones; keep seven tabs from touching on a phone. */
+@media (max-width:480px){ html[lang="es"] .mainnav a, html.archival[lang="es"] .mainnav a{ font-size:12.5px !important; letter-spacing:-.03em; } }
