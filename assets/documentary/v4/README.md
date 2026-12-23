@@ -5,7 +5,7 @@ Each of the 17 films has two extra cuts beside its original MP4:
 - `<slug>-en.mp4` / `<slug>-en.vtt` — English, ElevenLabs `eleven_v4`, voice **David - Deep Audiobook & Documentary** (`cCYjmrGZaI86GUJ7F2Nn`)
 - `<slug>-es.mp4` / `<slug>-es.vtt` — Spanish, ElevenLabs `eleven_v4`, voice **Elian - Warm Spanish Audiobook** (`tBwxAcGp7nudFaakOs8w`)
 
-The 17 original MP4s (`assets/films/*.mp4`, `assets/field-f46978/*.mp4`), their captions and the remastered HLS streams are not changed. The Films page keeps them as the **Original** choice.
+The 17 original MP4s (`assets/films/*.mp4`, `assets/field-f46978/*.mp4`) and their captions are never changed. Edited copies go somewhere else: in this folder, in `assets/films/edited/`, or in the remastered HLS streams. The Films page plays the original narration as the **Original** choice: from the HLS stream for the four long films, from `assets/films/edited/` for `phillip` and `coppersmith-animated`, and from the original MP4 for the rest.
 
 ## How they were made
 
