@@ -205,7 +205,7 @@ def nice_step(span):
 def render_base(view, tone='paper', mosaic=None, opts=None):
     """Return an RGB uint8 array: shaded relief, water lines, rivers, borders, graticule, neatline. No pins or labels."""
     o = dict(counties=None, ve=3.0, frame=True, rose=True, scalebar=True, graticule=True, states=True, rivers=True,
-             highlight=None, grain=1.0, vignette=1.0, sea_lines=True)
+             highlight=None, grain=1.0, vignette=1.0, sea_lines=True, borders=True)
     o.update(opts or {})
     P = PAL[tone]; W, H = view.W, view.H; u = W / 1280.0
     m = int(round(view.margin)) if view.margin else 0
@@ -306,7 +306,7 @@ def render_base(view, tone='paper', mosaic=None, opts=None):
     if o['counties']:
         for _, p in o['counties']:
             c.new_path(); path_poly(c, view, p); c.set_source_rgba(*P['border1'], 0.30); c.set_line_width(0.55 * u); c.stroke()
-    for pr, l in lines('ne_10m_admin_0_boundary_lines_land', bb):
+    for pr, l in (lines('ne_10m_admin_0_boundary_lines_land', bb) if o['borders'] else []):
         c.new_path(); path_line(c, view, l)
         c.set_source_rgba(*P['halo'], 0.55); c.set_line_width(4.0 * u); c.stroke_preserve()
         c.set_source_rgba(*P['border'], 0.85); c.set_line_width(1.25 * u); c.set_dash([7 * u, 2.5 * u, 1.2 * u, 2.5 * u]); c.stroke(); c.set_dash([])
