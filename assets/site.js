@@ -666,17 +666,102 @@ fieldFilms.forEach(([key,title,lines],i) => {
   $("shortIndex").insertAdjacentHTML("beforeend",'<a href="#'+shorts[i].id+'">'+fieldFamilyNames(lines)+'</a>');
 });
 $("mapChoice").onchange = () => go("map-"+$("mapChoice").value);
+/* ---------- Atlas maps: shaded-relief plates with live pins and labels ----------
+   Plates are pre-rendered by tools/maps (assets/maps/<story>-<paper|light|navy>.webp); pins, labels and route curves are SVG so they stay sharp,
+   take the reader's tone, and can be reached by keyboard. Data: assets/maps/atlas.js. */
+var ROUTE_MAPS = {
+  "crossing-map-1881": { choice:"Beck / Boeck \u2014 Gustav\u2019s way to America, 1881", places:"Hamburg \u00b7 Leith \u00b7 Glasgow \u00b7 New York", title:"Gustav\u2019s way to America", film:"#the-crossing", filmLabel:"Watch the crossing film", lines:["beck"] },
+  "tovar-road": { choice:"Tovar \u2014 The Tovar family\u2019s road", places:"Guadalc\u00e1zar \u00b7 Tula \u00b7 Matamoros \u00b7 South Texas \u00b7 Lamesa \u00b7 Peoria", title:"The Tovar Road, an Animated Map", film:"#films", filmLabel:"See the Tovar road film", lines:["tovar"] }
+};
+function atlasTone(){ var r = document.documentElement; return r.classList.contains("light") ? "light" : r.classList.contains("archival") ? "paper" : "navy"; }
+function atlasDeg(v, pos, neg){ return Math.abs(v).toFixed(2) + "\u00b0\u202f" + (v >= 0 ? pos : neg); }
+function atlasWhere(p){ return atlasDeg(p.lat, "N", "S") + ", " + atlasDeg(p.lon, "E", "W"); }
+function atlasHTML(st){
+  var tone = atlasTone(), src = "assets/maps/" + st.key + "-" + tone + ".webp";
+  var alt = "Shaded-relief map: " + st.title + ". " + (st.route ? "Places in order: " : "Approximate places: ") + st.pins.map(function(p){ return p.name + (p.sub ? " (" + p.sub + ")" : ""); }).join(", ") + ".";
+  var legs = (st.legs || []).map(function(l){
+    return '<g class="atlas-leg ' + l.kind + '" data-a="' + l.a + '" data-b="' + l.b + '"><path class="under" d="' + l.d + '"/><path class="line" d="' + l.d + '"/>' +
+      '<path class="arrow" d="M8 0L-6 -5.5L-3 0L-6 5.5Z" transform="translate(' + l.arrow[0] + " " + l.arrow[1] + ") rotate(" + l.arrow[2] + ')"/></g>';
+  }).join("");
+  var geo = (st.geo || []).map(function(g){
+    return '<text class="geo" x="' + g.x + '" y="' + g.y + '" text-anchor="middle" style="font-size:' + g.size + "px;letter-spacing:" + (g.track * 0.55).toFixed(1) + 'px">' + esc(g.t) + "</text>";
+  }).join("");
+  var pins = st.pins.map(function(p){
+    var l = p.label, lx = (l.x - p.x).toFixed(1), ly = (l.y - p.y).toFixed(1);
+    return '<g class="atlas-pin" tabindex="0" role="button" data-id="' + p.id + '" aria-label="' + esc(p.name) + (p.sub ? ", " + esc(p.sub) : "") + ", " + (st.route ? "" : "approximate place, ") + atlasWhere(p) + '" transform="translate(' + p.x + " " + p.y + ')">' +
+      '<circle class="hit" r="26"/><circle class="ring" r="13"/><circle class="halo" r="7.7"/><circle class="dot" r="5.6"/><circle class="core" r="2.1"/>' +
+      '<text class="lbl" x="' + lx + '" y="' + ly + '" text-anchor="' + l.anchor + '">' + esc(p.name) + "</text>" +
+      (p.sub ? '<text class="sub" x="' + lx + '" y="' + (parseFloat(ly) + 16).toFixed(1) + '" text-anchor="' + l.anchor + '">' + esc(p.sub) + "</text>" : "") + "</g>";
+  }).join("");
+  var stops = st.pins.map(function(p){
+    return '<li><button type="button" data-id="' + p.id + '">' + esc(p.name) + (p.sub ? " \u00b7 " + esc(p.sub) : "") + "<span>" + atlasWhere(p) + "</span></button></li>";
+  }).join("");
+  var cap = st.route ? "Places in order of the story, modern coastlines. The curves join the places and are drawn for the picture; they are not charted tracks." :
+    "Approximate places, modern boundaries. " + (st.highlight ? "Outlined counties are drawn from modern county lines. " : "") + "Pins mark the named town or the middle of the named county.";
+  return '<figure class="atlas" data-key="' + st.key + '"><div class="atlas-scroll" tabindex="0" role="region" aria-label="Map: ' + esc(st.title) + '. Scroll sideways on a small screen.">' +
+    '<div class="atlas-plate"><img class="atlas-img" src="' + src + '" width="2400" height="1350" alt="' + esc(alt) + '" decoding="async">' +
+    '<svg class="atlas-svg" viewBox="0 0 1280 720" focusable="false"><g class="atlas-geo" aria-hidden="true">' + geo + "</g>" + legs + pins + "</svg></div></div>" +
+    '<figcaption><b>' + esc(st.title) + "</b> \u00b7 " + cap + ' <a class="atlas-full" href="' + src + '">Full-size map</a></figcaption></figure>' +
+    '<ol class="atlas-stops">' + stops + '</ol><p class="atlas-note" aria-live="polite"></p>';
+}
+function wireAtlas(st){
+  var fig = document.querySelector("#mapStory .atlas"); if(!fig) return;
+  var note = document.querySelector("#mapStory .atlas-note");
+  function pinOf(id){ return fig.querySelector('.atlas-pin[data-id="' + id + '"]'); }
+  function btnOf(id){ return document.querySelector('#mapStory .atlas-stops button[data-id="' + id + '"]'); }
+  function hot(id, on){
+    var a = pinOf(id), b = btnOf(id); if(a) a.classList.toggle("on", on); if(b) b.classList.toggle("on", on);
+    fig.querySelectorAll(".atlas-leg").forEach(function(g){ if(g.getAttribute("data-a") === id || g.getAttribute("data-b") === id) g.classList.toggle("on", on); });
+  }
+  function pick(id){
+    var p = st.pins.filter(function(q){ return q.id === id; })[0];
+    st.pins.forEach(function(q){ var a = pinOf(q.id), b = btnOf(q.id); a.classList.toggle("sel", q.id === id); b.classList.toggle("sel", q.id === id); b.setAttribute("aria-pressed", q.id === id ? "true" : "false"); });
+    note.textContent = p.name + (p.sub ? " (" + p.sub + ")" : "") + (st.route ? ": " : ": approximate place, ") + atlasWhere(p) + (p.county ? " (the middle of the county)." : ".");
+  }
+  st.pins.forEach(function(p){
+    var a = pinOf(p.id), b = btnOf(p.id);
+    [a, b].forEach(function(el){
+      el.addEventListener("mouseenter", function(){ hot(p.id, true); }); el.addEventListener("mouseleave", function(){ hot(p.id, false); });
+      el.addEventListener("focus", function(){ hot(p.id, true); }); el.addEventListener("blur", function(){ hot(p.id, false); });
+      el.addEventListener("click", function(){ pick(p.id); });
+    });
+    a.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); pick(p.id); } });
+  });
+  var sc = fig.querySelector(".atlas-scroll");   // on a narrow screen start with the pins in view
+  if(sc.scrollWidth > sc.clientWidth){
+    var mid = st.pins.reduce(function(s, p){ return s + p.x; }, 0) / st.pins.length / 1280;
+    sc.scrollLeft = Math.max(0, mid * sc.scrollWidth - sc.clientWidth / 2);
+  }
+  if(!window.atlasWatch){
+    window.atlasWatch = true;
+    new MutationObserver(function(){
+      var f = document.querySelector("#mapStory .atlas"); if(!f) return;
+      var t = atlasTone(), im = f.querySelector(".atlas-img"), s = "assets/maps/" + f.getAttribute("data-key") + "-" + t + ".webp";
+      if(im.getAttribute("src") !== s){ im.setAttribute("src", s); f.querySelector(".atlas-full").setAttribute("href", s); }
+    }).observe(document.documentElement, { attributes:true, attributeFilter:["class"] });
+  }
+}
+if(window.ATLAS) Object.keys(ROUTE_MAPS).forEach(function(k){ if(ATLAS[k]) $("mapChoice").add(new Option(ROUTE_MAPS[k].choice, k)); });
 function showMap(query){
+  const rm = window.ATLAS && ATLAS[query] && ROUTE_MAPS[query];
+  if(rm){
+    $("mapChoice").value = query;
+    $("mapStory").innerHTML = '<h2>'+esc(rm.title)+'</h2><p>'+esc(rm.places)+'</p>'+atlasHTML(ATLAS[query])+
+      '<div class="field-links"><a href="'+rm.film+'">'+esc(rm.filmLabel)+'</a>'+rm.lines.map(k=>'<a href="#family-'+k+'">'+esc(FAMILIES[k].label)+' family</a>').join("")+'</div>';
+    wireAtlas(ATLAS[query]); return;
+  }
   let i = fieldFilms.findIndex(row=>row[0]===query);
   if(i<0) i=0;
   const [key,title,lines,people,ids] = fieldFilms[i];
   $("mapChoice").value = key;
-  const img = fieldDir+key+"-map.png";
-  $("mapStory").innerHTML = '<h2>'+esc(title)+'</h2><p>'+esc(fieldPlaces[i])+'</p>'+
-    '<a href="'+img+'"><img src="'+img+'" width="1280" height="720" alt="Open full map of '+esc(fieldPlaces[i])+'"></a>'+
+  const img = fieldDir+key+"-map.png", st = window.ATLAS && ATLAS[key];
+  const plate = st ? atlasHTML(st) :
+    '<a href="'+img+'"><img src="'+img+'" width="1280" height="720" alt="Open full map of '+esc(fieldPlaces[i])+'"></a>';
+  $("mapStory").innerHTML = '<h2>'+esc(title)+'</h2><p>'+esc(fieldPlaces[i])+'</p>'+plate+
     '<div class="field-links"><a href="#'+shorts[i].id+'">Watch the film</a>'+
     lines.split(" ").map(k=>'<a href="#family-'+k+'">'+esc(FAMILIES[k].label)+' family</a>').join("")+
     ids.split(" ").map(id=>'<a href="#record-'+id+'">'+esc(papers.find(r=>r.id===id).title)+'</a>').join("")+'</div>';
+  if(st) wireAtlas(st);
 }
 
 /* ---------- The family tree you can drag around ----------

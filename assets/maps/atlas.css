@@ -1,0 +1,44 @@
+/* Atlas map plates (#maps). Pins and labels are SVG over a pre-rendered shaded-relief image; colours follow the reader's tone. */
+.atlas{--a-ink:#1f1b16;--a-halo:#f6efdc;--a-acc:#8f3b1b;--a-edge:#8f806a;margin:0 0 1rem}
+html.light .atlas{--a-ink:#1f1b16;--a-halo:#ffffff;--a-acc:#7d2f14;--a-edge:#6b6458}
+html:not(.archival):not(.light) .atlas{--a-ink:#f4e6c4;--a-halo:#0e1b2a;--a-acc:#f0b565;--a-edge:#9aa8ad}
+.atlas-scroll{overflow-x:auto;border:1px solid var(--a-edge);border-radius:3px;box-shadow:0 1px 0 var(--ground,#f6f1e7),0 3px 0 var(--hair,#d8cebe),0 14px 30px rgb(60 40 20 / .16);background:var(--deep,#ede5d5)}
+.atlas-scroll:focus-visible{outline:3px solid var(--focus,#1d4e89);outline-offset:2px}
+.atlas-plate{position:relative;min-width:880px}
+#mapStory .atlas-img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--deep,#ede5d5)}
+.atlas-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.atlas-pin{cursor:pointer;outline:none}
+.atlas-pin .hit{fill:transparent}
+.atlas-pin .ring{fill:none;stroke:var(--a-acc);stroke-width:1.1;stroke-dasharray:2.6 2.6;opacity:.8;transform-box:fill-box;transform-origin:center;transition:transform .25s ease,opacity .25s ease,stroke-width .25s ease}
+.atlas-pin .halo{fill:var(--a-halo);opacity:.96}
+.atlas-pin .dot{fill:var(--a-acc);transform-box:fill-box;transform-origin:center;transition:transform .2s ease}
+.atlas-pin .core{fill:var(--a-halo)}
+.atlas-pin .lbl{font:700 22px/1 Alegreya,Georgia,serif;fill:var(--a-ink);stroke:var(--a-halo);stroke-width:5px;stroke-linejoin:round;paint-order:stroke fill;stroke-opacity:.92;transition:fill .2s ease}
+.atlas-pin.on .ring,.atlas-pin:focus-visible .ring{transform:scale(1.35);opacity:1;stroke-width:1.6}
+.atlas-pin.on .dot,.atlas-pin:focus-visible .dot{transform:scale(1.25)}
+.atlas-pin.on .lbl,.atlas-pin:focus-visible .lbl,.atlas-pin.sel .lbl{fill:var(--a-acc)}
+.atlas-pin.sel .ring{transform:scale(1.55);opacity:1;stroke-width:1.8;stroke-dasharray:none}
+.atlas-pin:focus-visible .halo{stroke:var(--focus,#1d4e89);stroke-width:2.4}
+.atlas figcaption{margin:.7rem 0 0;color:var(--soft,#574e43);font-size:.95rem;line-height:1.45;max-width:46rem}
+.atlas figcaption b{color:var(--ink,#1f1b16)}
+.atlas-stops{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.atlas-stops button{font:inherit;line-height:1.3;text-align:left;min-height:48px;padding:.45rem .75rem;color:var(--ink);background:var(--raised);border:1px solid var(--rule);border-radius:.45rem;cursor:pointer;transition:border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+.atlas-stops button span{display:block;font-size:.82rem;color:var(--soft)}
+.atlas-stops button:hover,.atlas-stops button.on{border-color:var(--link)}
+.atlas-stops button.sel{border-color:var(--link);box-shadow:inset 0 0 0 1px var(--link)}
+.atlas-note{min-height:1.5em;margin:.6rem 0 0;color:var(--soft);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.atlas-pin .ring,.atlas-pin .dot,.atlas-pin .lbl,.atlas-stops button{transition:none}}
+@media (max-width:640px){.atlas-plate{min-width:820px}}
+
+
+#mapStory:has(.atlas){max-width:min(76rem,100%)}
+.atlas-geo .geo{font-family:Alegreya,Georgia,serif;font-style:italic;font-weight:500;text-transform:none;fill:var(--a-ink);opacity:.52;paint-order:stroke;stroke:var(--a-halo);stroke-width:2px;stroke-opacity:.35;pointer-events:none}
+.atlas-leg .under{fill:none;stroke:var(--a-halo);stroke-width:6.2;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.atlas-leg .line{fill:none;stroke:var(--a-acc);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .25s ease}
+.atlas-leg.sea .line,.atlas-leg.road2 .line{stroke-dasharray:10 6}
+.atlas-leg.land .line{stroke-dasharray:2 5}
+.atlas-leg.road .line{stroke-dasharray:3.5 4.5;stroke-width:3}
+.atlas-leg .arrow{fill:var(--a-acc);stroke:var(--a-halo);stroke-width:3;paint-order:stroke;stroke-linejoin:round}
+.atlas-leg.on .line{stroke-width:4.2}
+.atlas-pin .sub{font:italic 700 13.5px/1 Alegreya,Georgia,serif;fill:var(--a-acc);stroke:var(--a-halo);stroke-width:4px;stroke-linejoin:round;paint-order:stroke fill;stroke-opacity:.92}
+
