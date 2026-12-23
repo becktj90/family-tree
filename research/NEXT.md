@@ -4,9 +4,11 @@ One list for every agent. Put your name and the date in **Who** before you start
 
 | Priority | Record | Why it matters | Who |
 |---|---|---|---|
+| 1 | San José del Cabo, BCS civil birth records (*copia fiel del libro*): José Ramón Duarte (1956), Silvia Aguiar (1954), Sofia Duarte (1934) + Parroquia de San José baptisms | Identify José's biological father & Duarte surname origin (filmed FS parish ends 1918, civil ends 1931 — not online) | Trevor / family (keep living-person docs private); see round 13 |
+| 2 | 1930 Mexican National Census (FS 1307314) & San José del Cabo civil registration 1860–1931 (FS 1916086): Duarte & Aguiar households | Identify Sofia Duarte's parents and San José del Cabo Duarte/Aguiar families online without waiting on Mexico | Open; see round-13-duarte-and-archival-audit.md |
 | 4 | Stadtilm and Oberilm baptisms, about 1685 to 1695: Johannes Franck | Next generation of the Franck line | Yamila, Dec 22 |
 | 7 | Bertie County, North Carolina, marriage bond, May 1, 1778 | Whether Elizabeth Harrell married James Dodrill or his brother John | Open |
-| 8 | Jacobus Edsall's will, proved December 3, 1801 | Supports the Edsall line | Open |
+| 8 | Jacobus Edsall's will, proved December 3, 1801 (Orange County, NY Wills, Liber B, p. 284) | Abstract located (names wife Hannah & son Jesse; other children unnamed); inspect original image to confirm | Open; see round-13-duarte-and-archival-audit.md |
 | 9 | Newspaper articles: Norwalk Reflector-Herald, February 5, 1921; Biloxi Daily Herald, January 24, 1936; Independent (Long Beach), June 26, 1957 | Family wedding notices, seen only in an index | Open; needs a NewspaperArchive account |
 | 10 | Phillip Beck's Air Force record | Request from the National Personnel Records Center | Trevor or next of kin |
 | 12 | The rest of the Ancestry trial list: Fold3 files for Givens and Brown; Newspapers.com articles for Tovar, Loredo and Hardy; Beach, Metcalfe and Henry Cochran | The trial ends January 5, 2027. Fold3 needs its own sign-in. See round 7 | Claude, Dec 22 |
@@ -16,7 +18,7 @@ One list for every agent. Put your name and the date in **Who** before you start
 | 17 | A Champenois and Drucilla Shepherd marriage, before about 1835, Mississippi or Alabama | Would name Ruth Champenois's father. See round 8 | Open |
 | 18 | Rosa Boeck's crossing, 1881 to 1883, with Ewald, Frieda and the Lück children | Not on any list searched so far. See round 8 | Open |
 | 19 | Tula parish marriage/baptism books: Dionicio Tovar, María Matilde Roque, Luciano Castillo, Francisca Vasquez | Move Tovar/Castillo/Roque beyond the 1840s using original parents/godparents | Open; see source opportunities Dec 22 |
-| 20 | Posen and West Prussian church/civil registers: Boeck/Schuckar and Mittelstaedt/Weidner marriages | Read the original pages for the 1838 Kolmar and 1864 Filehne marriages, found in an index | Index entries found, see round 12; original pages open |
+| 20 | Posen and Neumark church/civil registers: Boeck/Schuckar (Chojna/Barnkowo, Szczecin archive) and Mittelstaedt/Weidner (Chodzież/Wieleń, Poznań/Piła archive & Skanoteka 1028) | Read the original pages for the 1838 Kolmar and 1864 Filehne marriages and Boeck/Schuckar baptisms | Index entries & archive repositories mapped (rounds 12–13); original scans open |
 | 21 | Westerly/Hopkinton original probate and town books for Maxson, Barber, Clarke, Potter | Independently test seven early generations relying on one printed pedigree | Open; see source opportunities Dec 22 |
 | 22 | Guanajuato and San Luis Potosí marriage dispensations and notarial records for Loredo, Núñez, Soto | Prove grandparents and find family livelihoods/property | Open; see source opportunities Dec 22 |
 | 23 | Lancaster County 18th-century deeds, patents and Ferree/Brua/Franc family papers | Locate the earliest family homesteads and test relationships | Open; see source opportunities Dec 22 |
