@@ -15,10 +15,10 @@
 | Prime photo-era deceased targets (born 1835–1955, no photo) | 119 | High-value targets for yearbooks, newspapers, military/passport/obituary archives |
 | Authentic photographs in `assets/photos/` | 39 | All `made: false` in `assets/photos.js`; 0 broken links, 0 missing `alt` |
 | Grave-marker photographs in `assets/photos/` | 7 | `grave-*.webp` (all `made: false`) |
-| Direct authentic photos in `assets/` root | 2 | `assets/phillip-air-force.jpg`, `assets/phillip-river.jpg` (`assets/phillip-uniform.webp` is unreferenced) |
+| Direct authentic photos in `assets/` root | 3 | `assets/phillip-air-force.jpg`, `assets/phillip-river.jpg`, `assets/phillip-uniform.webp` (Wave 2: the last is referenced by `assets/site.js:443`; Wave 1 listed it as unreferenced in error) |
 | Primary-source document scans (`assets/records/` + root) | 49 | 47 in `assets/records/` (incl. `1879-mitchell-portrait.webp` engraving) + 2 Ball pension pages |
 | Generated scene illustrations (`assets/scene-*.webp`) | 34 | Explicitly labeled as renderings/illustrations, NOT authentic photographs |
-| Historical engravings / stock period art (`assets/img-*.jpg/webp`) | 24 | Period engravings/maps/ships (e.g., SS *Silesia*, Hamburg docks); `assets/img-01.jpg` unreferenced |
+| Historical engravings / stock period art (`assets/img-*.jpg/webp`) | 24 | Period engravings/maps/ships (e.g., SS *Silesia*, Hamburg docks); `assets/img-01.jpg` is an unreferenced generated Atlantic-map illustration (Wave 2) |
 
 ---
 
@@ -74,7 +74,7 @@
 | `assets/photos/raul-tovar-georgina.webp` | Authentic photograph | Raul Roy Tovar (`raulTovar`) | — | Shared on Ancestry by campos_dora. |
 | `assets/phillip-air-force.jpg` | Authentic photograph | Phillip Beck (`phillip`) | Five unnamed Air Force airmen | Family photograph (referenced directly in `index.html`) |
 | `assets/phillip-river.jpg` | Authentic photograph | Phillip Beck (`phillip`) | — | Family photograph (referenced directly in `index.html`) |
-| `assets/phillip-uniform.webp` | Authentic photograph (unreferenced) | Phillip Beck (`phillip`) | — | Present in `assets/` root; not currently embedded in `index.html` or `assets/photos.js` |
+| `assets/phillip-uniform.webp` | Authentic photograph | Phillip Beck (`phillip`) | — | Family photograph; shown in the Pictures gallery (`assets/site.js:443`) and the cinema hero script. Wave 1 wrongly listed it as unreferenced |
 | `assets/records/1879-mitchell-portrait.webp` | Period portrait engraving | Elias Beach Mitchell (`eliasMitchell`) | — | 1879 Huron County / Firelands history engraving (public domain) |
 
 ---
@@ -344,3 +344,32 @@ Authentic period photographs (public domain / institutional archives) to replace
 - **Ryerson / Edsall / Franc (New Netherland, NJ, PA, Palatinate):**
   - Historic **Ryerson House** (already have 2 HABS photos in `assets/records/habs-ryerson-*.webp` — verified authentic).
   - **Dreisen & Göllheim, Rhineland-Palatinate** historic Protestant churches (Wikimedia Commons PD/CC).
+
+---
+
+## 5. Wave 2 results — photograph and media hunt (December 22, 2026)
+
+**Photographs added to the site this wave: 0. Authentic portraits of priority ancestors found that are clearly free to publish: 0.** AGENTS.md asks Trevor before the site's pictures change, so nothing was added to `index.html` or `assets/photos.js`. The summary counts above are unchanged (36 / 5 / 398).
+
+**Checked and negative**
+- Baughman, *History of Huron County* (1909), vol. 2, read page by page: Elias B. Mitchell (pp. 65–66), Henry T. Graham (p. 75; husband of Grace Ryerson), Price V. Ryerson (pp. 93–94). Text only, no portrait plates. Beers (1894) pp. 287–288, George M. Ryerson: text only.
+- Wikimedia Commons and Library of Congress searches for Beck/Boeck, Duarte, Tovar, Franc and Mitchell individuals: no portraits found. Portraits of ordinary families on these lines are rarely in public-domain archives; the realistic sources are relatives and licensed newspaper archives.
+
+**Context images saved in `research/images/` (not on the site); confirmed free to publish**
+
+| File | Subject | Source and rights |
+|---|---|---|
+| `dennison-prr-depot-2011.jpg` | Pennsylvania Railroad Depot, Dennison, Ohio (built 1873; National Historic Landmark 2011), in the town where Gustav Boeck's family lived. Modern photo (18 Nov 2011), 1280×720 | Wikimedia Commons "File:Pennsylvania_Railroad_Depot_and_Baggage_Room.jpg", author Nyttend, own work, released to the public domain |
+| `pila-evangelical-church-ca1905.jpg` | Evangelical church in Piła (Schneidemühl), about 1905; 960×1154 | Wikimedia Commons "File:Pila, kosciol ewangelicki. ca 1905 (17580013).jpg", from the National Library of Poland (Polona item MTY4NDI5MjI), unknown author, public domain in its country of origin. **Which parish the Boeck family used is not established**; this is context for the town where Ewald and Frieda Boeck were born |
+
+**Leads needing Trevor, an account, or a rights check (none added)**
+
+| Lead | Where | Rights / blocker |
+|---|---|---|
+| Panorama of San José del Cabo with the old parish church, about 1900 (inventory no. 8762, series "Paisaje urbano") | Archivo Histórico de Baja California Sur – Pablo L. Martínez, https://www.archivohistoricobcs.com.mx/Fotografias/ver/63529 | State archive; reuse terms not stated on the page. Ask the archive first. Context for the Duarte line |
+| Parroquia de San José, San José del Cabo, modern photographs | Wikimedia Commons, e.g. "Mission de San José.jpg" | CC BY-SA 4.0: usable with attribution and share-alike, but not a period image |
+| 1939 FSA/OWI photographs near Harlingen, Texas (for example LoC item 2017782209) | Library of Congress | US government work, public domain, but the people shown are unrelated; context only for the Tovar/Hernandez Cameron County years. The LoC page returned 403 to the fetch tool; seen only in a search result |
+| Ryerson/Roe grave photos (Peru Center Cemetery) | PeopleLegacy, Find a Grave | Contributor copyright; ask the uploader, as for the Find a Grave photos already on the site |
+| Obituary portraits for 1930s–1990s relatives (Beck, Brown, Mitchell) | Newspapers.com, NewspaperArchive, Emporia Gazette | Paid archives; photos are copyrighted unless published before 1930 |
+
+Ask Trevor or relatives for Duarte family photographs (José Ramón Duarte's line, 1950s–1970s); they are almost certainly held only by the family.
