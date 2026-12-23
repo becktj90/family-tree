@@ -766,7 +766,7 @@ function showMap(query){
 
 /* ---------- The family tree you can drag around ----------
    Ancestors above the chosen person, brothers and sisters beside them, husbands, wives and children below. */
-var TW = 176, TH = 76, TG = 18, TV = 54;
+var TW = 188, TH = 84, TG = 18, TV = 54;
 var tree = { id:"trevor", x:0, y:0, s:1, w:0, h:0, up:innerWidth < 700 ? 2 : 3, down:3 };
 $("treeGens").value = String(tree.up);
 var tView = $("treeView"), tWorld = $("treeWorld");
