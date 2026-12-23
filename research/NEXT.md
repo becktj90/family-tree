@@ -4,11 +4,9 @@ One list for every agent. Put your name and the date in **Who** before you start
 
 | Priority | Record | Why it matters | Who |
 |---|---|---|---|
-| 1 | San José del Cabo, BCS civil birth records (*copia fiel del libro*): José Ramón Duarte (1956), Silvia Aguiar (1954), Sofia Duarte (1934) + Parroquia de San José baptisms | Identify José's biological father & Duarte surname origin (filmed FS parish ends 1918, civil ends 1931 — not online) | Trevor / family (keep living-person docs private); see round 13 |
-| 2 | 1930 Mexican National Census (FS 1307314) & San José del Cabo civil registration 1860–1931 (FS 1916086): Duarte & Aguiar households | Identify Sofia Duarte's parents and San José del Cabo Duarte/Aguiar families online without waiting on Mexico | Open; see round-13-duarte-and-archival-audit.md |
 | 4 | Stadtilm and Oberilm baptisms, about 1685 to 1695: Johannes Franck | Next generation of the Franck line | Yamila, Dec 22 |
 | 7 | Bertie County, North Carolina, marriage bond, May 1, 1778 | Whether Elizabeth Harrell married James Dodrill or his brother John | Open |
-| 8 | Jacobus Edsall's will, proved December 3, 1801 (Orange County, NY Wills, Liber B, p. 284) | Abstract located (names wife Hannah & son Jesse; other children unnamed); inspect original image to confirm | Open; see round-13-duarte-and-archival-audit.md |
+| 8 | Jacobus Edsall's will, proved December 3, 1801 (Orange County, NY Wills, Liber B, p. 284) | Abstract located (names wife Hannah & son Jesse; other children unnamed); inspect original image to confirm | Open; see round-13-archival-audit.md |
 | 9 | Newspaper articles: Norwalk Reflector-Herald, February 5, 1921; Biloxi Daily Herald, January 24, 1936; Independent (Long Beach), June 26, 1957 | Family wedding notices, seen only in an index | Open; needs a NewspaperArchive account |
 | 10 | Phillip Beck's Air Force record | Request from the National Personnel Records Center | Trevor or next of kin |
 | 12 | The rest of the Ancestry trial list: Fold3 files for Givens and Brown; Newspapers.com articles for Tovar, Loredo and Hardy; Beach, Metcalfe and Henry Cochran | The trial ends January 5, 2027. Fold3 needs its own sign-in. See round 7 | Claude, Dec 22 |
