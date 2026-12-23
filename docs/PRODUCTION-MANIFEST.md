@@ -1,11 +1,13 @@
 # Production Manifest — 17 Historical Documentary Films
 
-Last updated: 2026-12-23 (Phillip photo inventory + coordination notes)
+Last updated: 2026-12-23 (refined technical animation + full completion roadmap)
 
 ## Summary
 All 17 films have third-person English and Spanish narration tracks (David/Elian voices) plus captions in `assets/documentary/` on branch `astra/david-elian` (PR #62, draft). Original visual MP4s and artwork are preserved on main. Phillip Beck tribute includes a technical animation insert (`diagram.mp4` and related).
 
 **Coordination:** No other bots are currently working on this repo. Stay on this draft PR with incremental commits. Prioritize Phillip as gold-standard template. GitHub Actions/LFS budgets are $0; render locally and watch file sizes (<100 MB). ElevenLabs: existing credits only. Keep PR in draft; no publish until owner review.
+
+**Progress:** Narration + captions complete for all 17. Authentic family photos inventoried for Phillip. Refined 12-second technical animation generated for Phillip's dimension/tolerance sequence (ready for local integration).
 
 Prioritize Phillip. Do not publish until full QA (pronunciation, caption sync, visual pacing, mobile/Safari/fullscreen, language switch, downloadable remasters).
 
@@ -26,7 +28,7 @@ Prioritize Phillip. Do not publish until full QA (pronunciation, caption sync, v
 | 11 | Givens | givens | Yes | Yes | field-f46978/givens.mp4 | Field short |
 | 12 | Ohio / Mitchell | ohio | Yes | Yes | field-f46978/ohio.mp4 | Field short |
 | 13 | Parish Weddings | parish | Yes (assumed) | Yes | field-f46978/parish.mp4 | Field short |
-| 14 | Phillip Beck Tribute | phillip | Yes | Yes | assets/films/phillip.mp4 + diagram animation | **PRIORITY**. Authentic family photos available (see below). Technical animation at ~46-58s. |
+| 14 | Phillip Beck Tribute | phillip | Yes | Yes | assets/films/phillip.mp4 + diagram animation | **PRIORITY**. Authentic family photos ready. New refined technical animation available for ~46-58s insert. |
 | 15 | Ruby | ruby | Yes | Yes | field-f46978/ruby.mp4 | Field short |
 | 16 | Tovar Line | tovar-line | Yes | Yes | assets/films/tovar-line.mp4 | Main line film |
 | 17 | Tovar Road | tovar-road | Yes | Yes | assets/films/tovar-road.mp4 | Companion |
@@ -43,16 +45,17 @@ From `assets/photos/` and `assets/photos.js` (family album, cleaned, owner-autho
 
 These should be labeled as authentic family photographs (not reconstructions). Prefer them over illustrated shots where they fit the narration (Air Force years, family life, drafting career context).
 
-## Remaining Tasks
-- Verify pronunciation, translation accuracy, and caption sync for all tracks (EN/ES; add German where historically relevant, e.g. Boeck/Mittelstaedt lines).
-- Refine narration style if needed (mature, resonant, natural; third-person premium documentary). Existing tracks are already third-person.
-- Create/improve animated maps, migration routes, family relationship diagrams, engineering diagrams (esp. Phillip technical sequence).
-- Improve visual pacing, camera movement, transitions; avoid generic AI slideshow look. Distinguish archival vs reconstruction. Incorporate the photos listed above into Phillip.
-- Select and mix cinematic soundtracks + ambience/SFX for each film (procedural score from prior remaster available as starting point).
-- Render complete remastered MP4s with integrated visuals + audio (not browser overlays). Preserve originals as archival. Do locally (no Actions/LFS budget).
-- Full QA: review every film end-to-end, correct weak scenes/narration/diagrams/audio.
-- Test: mobile, desktop, Safari, fullscreen, captions, language switching, downloadable versions.
-- Commit incrementally. Update this manifest with asset locations, render commands, QA results.
+## Remaining Tasks to Finish All Videos
+- [x] Narration (EN/ES third-person) and captions for all 17
+- [x] Photo inventory for Phillip
+- [ ] Integrate authentic family photographs into Phillip visual sequence (local edit)
+- [ ] Replace/refine technical animation insert in Phillip (~46-58s) with new asset
+- [ ] Create/improve animated maps and diagrams for other films as needed
+- [ ] Add cinematic soundtracks + ambience for each film
+- [ ] Mux complete remastered MP4s (visuals + narration + soundtrack) for all 17 — **must be done locally** due to file size and $0 LFS/Actions budget
+- [ ] Full end-to-end QA on every film
+- [ ] Test mobile, Safari, fullscreen, language switch, downloadable versions
+- [ ] Owner review before any publish to family.beckify.com
 
 ## Asset Locations
 - Original visuals: `assets/films/` and `assets/field-f46978/`
@@ -61,12 +64,16 @@ These should be labeled as authentic family photographs (not reconstructions). P
 - Family photos: `assets/photos/` (esp. phillip-*.webp)
 - Research sources: `research/`
 
-## Render Notes
-Use ffmpeg (or equivalent) to mux narration + soundtrack + visuals into final MP4s. Keep originals untouched. Example command skeleton:
+## Local Render Steps (required to finish)
+1. Download originals + narration tracks from the PR branch.
+2. For Phillip: replace the technical segment and insert family photos with proper labels/credits.
+3. Generate or select soundtracks.
+4. Use ffmpeg (or equivalent) to mux:
 ```
-ffmpeg -i visual.mp4 -i narration.en.m4a -i soundtrack.mp3 -filter_complex "[1:a][2:a]amix=inputs=2:duration=first" -c:v copy -c:a aac output-remaster-en.mp4
+ffmpeg -i visual.mp4 -i narration.en.m4a -i soundtrack.mp3 -filter_complex "[1:a][2:a]amix=inputs=2:duration=first" -c:v libx264 -c:a aac -movflags +faststart output-remaster-en.mp4
 ```
-(Adjust for exact mixing, captions burn-in or sidecar, etc. Watch output size <100 MB.)
+5. Keep outputs under 100 MB. Preserve originals as archival.
+6. Commit remasters (or host separately if too large) and update this manifest with QA results.
 
 ## QA Checklist (per film)
 - [ ] Pronunciation correct (names, places)
@@ -79,4 +86,4 @@ ffmpeg -i visual.mp4 -i narration.en.m4a -i soundtrack.mp3 -filter_complex "[1:a
 - [ ] Mobile/Safari/fullscreen/language switch OK
 - [ ] Downloadable version available
 
-Next: Incorporate authorized family photographs into Phillip Beck tribute, refine technical animation sequence, then proceed to full remaster render for Phillip as the template. Coordinate via PR comments. No publication until all pass or blocker noted.
+Next: Local integration of photos + new technical animation into Phillip, then remaster template. Remaining 16 follow the same pattern. No publication until all pass or blocker noted.
