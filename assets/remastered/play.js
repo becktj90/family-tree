@@ -26,11 +26,9 @@
     hls.destroy();
     v.src = original;
     if(originalTrack && originalTrack.dataset.original) originalTrack.src = originalTrack.dataset.original;
-    v.closest("article").querySelector(".stream-note").textContent = "The remastered stream could not load. Playing the original edition.";
    });
   } else {
    if(originalTrack && originalTrack.dataset.original) originalTrack.src = originalTrack.dataset.original;
-   v.closest("article").querySelector(".stream-note").textContent = "Original edition (streaming is unavailable in this browser).";
   }
  }
  if("IntersectionObserver" in window){

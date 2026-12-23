@@ -444,7 +444,7 @@ fieldFilms.forEach(([key,title,lines,people,records,script],i) => {
   card.dataset.people = people;
   card.dataset.lines = lines;
   card.innerHTML = '<video controls playsinline preload="none" width="1280" height="720" data-poster="'+path+'.webp" src="'+path+'.mp4" aria-label="'+names+', '+title+', illustrated film"><track kind="captions" srclang="en" label="English" src="'+path+'.vtt"></video>'+
-    '<h2>'+title+'</h2><p>'+names+'<br>Illustration · Synthetic narration</p><span class="film-meta">0:'+fieldMinutes[i]+' · <a href="#map-'+key+'">View map</a></span>'+
+    '<h2>'+title+'</h2><p>'+names+'<br>Illustration</p><span class="film-meta">0:'+fieldMinutes[i]+' · <a href="#map-'+key+'">View map</a></span>'+
     '<div><p>'+links+'</p><details><summary>Transcript and sources</summary>'+transcript+'<ol>'+citations+'</ol></details></div>';
   document.querySelector("#films .film-grid").append(card);
   document.getElementById("scenes").insertAdjacentHTML("beforeend",'<div class="hist-card"><figure><img loading="lazy" width="1280" height="720" src="'+path+'.webp" alt="Illustration of '+fieldScenes[i]+'"><figcaption>Illustration · '+fieldScenes[i]+'.</figcaption></figure><p class="branch-tag">'+names+'</p></div>');
