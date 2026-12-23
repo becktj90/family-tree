@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="archival">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="dark light" />
+<meta name="color-scheme" content="light dark" />
 <meta name="robots" content="noindex, nofollow" />
 <meta name="description" content="Our Family Tree — many family lines in large, clear letters: Beck, Brown, McClain, Givens, Cochran, Brewer, Daughdrill, Mitchell, Ryerson, Franc, Duarte, Tovar and more. Find your line, walk the tree from any person, and read each branch's story." />
 <link rel="icon" type="image/png" sizes="48x48" href="assets/emblem/icon-48.png" />
@@ -24,14 +24,20 @@
 /* Runs before the page is drawn, so the reader's saved letter size and page colours never flash. */
 (function(d){
   d.classList.add("js");
-  var size = "1", light = false;
-  try{ size = localStorage.getItem("ft-textsize") || "1"; light = localStorage.getItem("ft-contrast") === "1"; }catch(e){}
+  var size = "1", tone = "paper";
+  try{
+    size = localStorage.getItem("ft-textsize") || "1";
+    tone = localStorage.getItem("ft-tone") || (localStorage.getItem("ft-contrast") === "1" ? "light" : "paper");
+  }catch(e){}
+  if(!/^(paper|navy|light)$/.test(tone)) tone = "paper";
   d.setAttribute("data-textsize", /^[0-3]$/.test(size) ? size : "1");
-  if(light) d.classList.add("light");
+  d.classList.toggle("archival", tone === "paper");
+  if(tone === "light") d.classList.add("light");
 })(document.documentElement);
 </script>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/field-f46978/explore.css">
+<link rel="stylesheet" href="assets/paper.css">
 </head>
 <body>
 <a class="skip" href="#content">Skip to the page</a>
@@ -59,7 +65,8 @@
     </fieldset>
     <fieldset id="toneSet">
       <legend>Page colors</legend>
-      <label><input type="radio" name="tone" value="dark"><span>Light letters on navy</span></label>
+      <label><input type="radio" name="tone" value="paper"><span>Dark letters on warm paper</span></label>
+      <label><input type="radio" name="tone" value="navy"><span>Light letters on navy</span></label>
       <label><input type="radio" name="tone" value="light"><span>Black letters on white</span></label>
     </fieldset>
   </div>
@@ -69,9 +76,15 @@
 
   <section class="page home" id="start">
     <div class="intro">
+      <p class="eyebrow">Our family archive</p>
       <h1><span id="familyWord">Sixteen</span> families, one family tree</h1>
       <p>Follow any thread from where a family’s records begin to the family we are today. Tap a name to read its story and meet its people.</p>
       <p class="actions"><a class="btn" href="#find">Find a person</a> <a class="btn quiet" href="#people"><span>See all <span id="peopleCount"></span> people</span></a></p>
+      <figure class="plate">
+        <div class="plate-mat"><img width="979" height="1400" decoding="async" fetchpriority="high" src="assets/photos/brown-edgar-laura-studio.webp" alt="Edgar and Laura Brown in a studio portrait: he sits in a dark suit and tie, she stands beside him in a dark dress with a brooch"></div>
+        <figcaption><b>Edgar and Laura Brown</b>Studio portrait, probably about 1905 to 1915. <a href="#person-edgarBrown">Read Edgar’s story</a>
+          <span class="credit">Shared on FamilySearch by HRandy. Cleaned up and enlarged for this page.</span></figcaption>
+      </figure>
     </div>
     <nav class="sections" aria-label="Sections of this site">
       <a href="#tree"><b>Family tree</b><span>Drag around the tree and tap anyone</span></a>

@@ -894,8 +894,11 @@ all('[name="size"]').forEach(function(r){
   r.addEventListener("change", function(){ root.setAttribute("data-textsize", r.value); keep("ft-textsize", r.value); redraw(); });
 });
 all('[name="tone"]').forEach(function(r){
-  r.checked = (r.value === "light") === root.classList.contains("light");
-  r.addEventListener("change", function(){ root.classList.toggle("light", r.value === "light"); keep("ft-contrast", r.value === "light" ? "1" : "0"); });
+  r.checked = r.value === (root.classList.contains("light") ? "light" : root.classList.contains("archival") ? "paper" : "navy");
+  r.addEventListener("change", function(){
+    root.classList.toggle("archival", r.value === "paper"); root.classList.toggle("light", r.value === "light");
+    keep("ft-tone", r.value); keep("ft-contrast", r.value === "light" ? "1" : "0");
+  });
 });
 var rb = $("readingBtn"), rp = $("reading");
 function openReading(on){ rp.hidden = !on; rb.setAttribute("aria-expanded", String(on)); }
