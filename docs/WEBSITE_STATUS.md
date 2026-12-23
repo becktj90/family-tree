@@ -131,3 +131,5 @@ At Trevor's request: a portrait of Raúl Tovar on his card.
 At Trevor's request: more on Raul Tovar (photo with Georgina from an Ancestry member, place of death corrected to Oakland, Comité work, three newspaper references as words and links).
 
 Helen confirmed the baby in the four-generations print is her son James (Jim). Her name for her grandmother, Maude Helena Givens Brown, is noted on Maude's card.
+
+At Trevor's request: Jose Ramon Duarte's 1984 petition for naturalization, on a copy with private details blacked out. The Ancestry original is not in this repo.
