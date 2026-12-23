@@ -127,3 +127,5 @@ At Trevor's request: Jose Ramon Duarte's 1976 senior portrait (Skyline High Scho
 Helen identified the May 1966 print (passed on by Trevor): four generations, with her grandmother Maude Brown. Which of her sons is the baby is still being checked.
 
 At Trevor's request: a portrait of Raúl Tovar on his card.
+
+At Trevor's request: more on Raul Tovar (photo with Georgina from an Ancestry member, place of death corrected to Oakland, Comité work, three newspaper references as words and links).
