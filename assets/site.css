@@ -655,3 +655,5 @@ html.light{
   .wordmark img{ flex:none; width:1.7em; height:1.7em; margin:0; }
 }
 @media (min-width:1151px) and (max-width:1300px){ html[lang="es"][data-textsize="2"] .mainnav a, html[lang="es"][data-textsize="3"] .mainnav a{ padding:0 .3rem; } html[lang="es"][data-textsize="2"] .wordmark, html[lang="es"][data-textsize="3"] .wordmark{ font-size:1em; } }
+/* Spanish tab names ("Personas", "Familias") are wider than the English ones; keep seven tabs from touching on a phone. */
+@media (max-width:480px){ html[lang="es"] .mainnav a, html.archival[lang="es"] .mainnav a{ font-size:12.5px !important; letter-spacing:-.03em; } }
