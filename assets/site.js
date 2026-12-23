@@ -405,7 +405,7 @@ $("letters").addEventListener("click", function(e){
 /* ---------- Pictures: gathered from the stories, so each one is described in one place ---------- */
 var CHAPTERS = [
   { id:"our-story", t:"Our Story", s:"How many families became one", pic:"assets/scene-crossing.webp" },
-  { id:"the-crossing", t:"The Crossing, 1881", s:"Gustav Boeck leaves Hamburg for New York", pic:"assets/img-02.jpg" },
+  { id:"the-crossing", t:"The Crossing, 1881", s:"Gustav Boeck leaves Hamburg for New York", pic:"assets/scene-hamburg-1881.webp" },
   { id:"old-country", t:"The Old Country", s:"The Prussian towns Gustav and Rosa came from", pic:"assets/scene-konitz.webp" },
   { id:"ohio-california", t:"Ohio & California", s:"Where the family put down roots", pic:"assets/scene-dennison.webp" },
   { id:"even-earlier", t:"Even Earlier", s:"New Amsterdam, and a boy of 16 in 1770", pic:"assets/scene-sally.webp" }
