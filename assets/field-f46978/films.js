@@ -427,7 +427,7 @@ const fieldScenes = [
   "A couple at the registry office in Schneidemühl"
 ];
 const fieldFamilyNames = lines => lines.split(" ").map(k => ({mcclain:"McClain",mcinnis:"McInnis"}[k] || k[0].toUpperCase()+k.slice(1))).join(" · ");
-const fieldMinutes = [45,41,42,57,47,47,50,50,57];
+const fieldMinutes = [39,37,36,51,39,42,42,42,48];
 fieldSources.F26[2] = fieldSources.F173[2];
 fieldFilms.forEach(([key,title,lines,people,records,script],i) => {
   const path = fieldDir + key, names = fieldFamilyNames(lines);

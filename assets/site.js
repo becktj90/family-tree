@@ -554,7 +554,7 @@ var films = all("#films .film-card").map(function(c, i){
   var v = c.querySelector("video");
   c.id = "film-" + (v.getAttribute("src") || "").replace(/^.*\/|\.\w+$/g, "");
   v.addEventListener("play", function(){ all("video").forEach(function(o){ if(o !== v) o.pause(); }); });
-  return { id:c.id, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("data-poster") };
+  return { id:c.id, card:c, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("data-poster") };
 });
 function posterLink(f){ return '<a class="poster" href="#' + f.id + '"><img loading="lazy" decoding="async" width="1280" height="720" src="' + f.poster + '" alt=""><span class="poster-t">' + esc(f.title) + "</span><span>" + esc(f.time) + "</span></a>"; }
 
@@ -569,7 +569,7 @@ function renderFamily(k){
   $("familyTop").insertAdjacentHTML("beforeend", fieldLinks(k, true));
   drawThreads($("miniThreads"), { only:k });
   var mine = pictures.filter(function(p){ return fold(p.tags).indexOf(key) !== -1; });
-  var myFilms = films.filter(function(x){ return x.video.parentElement.dataset.lines ? x.video.parentElement.dataset.lines.split(" ").includes(k) : fold(x.title + " " + x.video.getAttribute("aria-label")).indexOf(key) !== -1; });
+  var myFilms = films.filter(function(x){ return x.card.dataset.lines ? x.card.dataset.lines.split(" ").includes(k) : fold(x.title + " " + x.video.getAttribute("aria-label")).indexOf(key) !== -1; });
   var i = ALPHA.indexOf(k), next = ALPHA[(i + 1) % ALPHA.length];
   $("familySide").innerHTML = "<h2>People in this family</h2><ul class=\"names\">" + known(LINES[k].people).map(function(id){
       return '<li><a class="' + toneOf(id) + '" href="#person-' + id + '"><span class="pname">' + esc(PEOPLE[id].name) + '</span><span class="pdates">' + esc(PEOPLE[id].short) + "</span></a></li>"; }).join("") + "</ul>";
@@ -597,7 +597,7 @@ $("familyIndex").innerHTML = ALPHA.map(function(k){
   var f = FAMILIES[k], n = known(LINES[k].people).length;
   return '<li><a class="from-' + f.from + '" href="#family-' + k + '"><span class="fname">' + esc(f.label) + '</span><span class="fsub">' + esc(f.sub) + '</span><span class="fcount">' + n + " people</span></a></li>";
 }).join("");
-$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title) && (!f.video.parentElement.dataset.lines || f.video.parentElement.dataset.people === "phillip"); }).map(posterLink).join("");
+$("posters").innerHTML = films.filter(function(f){ return !/map/i.test(f.title) && (!f.card.dataset.lines || f.card.dataset.people === "phillip"); }).map(posterLink).join("");
 $("journeys").innerHTML = CHAPTERS.map(function(c){
   var p = pictures.filter(function(x){ return x.src === c.pic; })[0];
   return '<a class="journey" href="#' + c.id + '"><img loading="lazy" decoding="async" src="' + c.pic + '"' + (p ? ' width="' + p.w + '" height="' + p.h + '"' : "") + ' alt=""><span class="jt">' + esc(c.t) + '</span><span class="js-sub">' + esc(c.s) + "</span></a>";
@@ -624,7 +624,7 @@ $("clearPeople").onclick = () => {
   listPeople(""); $("find").focus();
 };
 function fieldLinks(key, family){
-  const linked = films.filter(f => (f.video.parentElement.dataset[family ? "lines" : "people"] || "").split(" ").includes(key));
+  const linked = films.filter(f => (f.card.dataset[family ? "lines" : "people"] || "").split(" ").includes(key));
   const records = papers.filter(r => (family ? r.lines : r.people).includes(key));
   if(!linked.length && !records.length) return "";
   const list = records.map(r => '<a href="#record-'+r.id+'">'+esc(r.title)+'</a>').join("")+
@@ -660,7 +660,7 @@ function showYears(){
 }
 $("timeLine").onchange = $("century").onchange = showYears;
 showYears();
-const shorts = films.filter(f => f.video.parentElement.classList.contains("field-short"));
+const shorts = films.filter(f => f.card.classList.contains("field-short"));
 fieldFilms.forEach(([key,title,lines],i) => {
   $("mapChoice").add(new Option(fieldFamilyNames(lines)+" — "+title,key));
   $("shortIndex").insertAdjacentHTML("beforeend",'<a href="#'+shorts[i].id+'">'+fieldFamilyNames(lines)+'</a>');

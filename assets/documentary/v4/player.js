@@ -1,12 +1,10 @@
-/* Narration switcher for the Films page: English (ElevenLabs Eleven v4, voice David),
-   Spanish (Eleven v4, voice Elian) or the Original edition.
-   The original <video> elements, their sources and captions are never changed. Each card gets a
-   second <video> for the Eleven v4 cuts and the original is simply shown or hidden. */
+/* Films play the narrated cuts in English (ElevenLabs Eleven v4, voice David) or Spanish (voice Elian).
+   The pages name each film by its first MP4; this points every such <video> at the current cut. Film cards on
+   the Films page get English / Español buttons. Other players follow the site language. */
 (function () {
   var BASE = "assets/documentary/v4/";
   var SLUGS = ["ball","beck-line","before","brewer","coppersmith-animated","crossing-map-1881","daughdrill","draft","duarte-line","franc-line","givens","ohio","parish","phillip","ruby","tovar-line","tovar-road"];
-  var grid = document.querySelector("#films .film-grid");
-  if (!grid) return;
+  var LABELS = { en: "English", es: "Español" };
 
   var css = document.createElement("style");
   css.textContent =
@@ -18,112 +16,103 @@
     ".v4-lang .v4-status{color:var(--soft,inherit);font-size:.9em}";
   document.head.appendChild(css);
 
-  function savedLang() { try { return localStorage.getItem("familyTreeLang"); } catch (e) { return null; } }
-  function defaultMode() { return savedLang() === "es" ? "es" : "en"; }
+  function siteLang() { try { return localStorage.getItem("familyTreeLang") === "es" ? "es" : "en"; } catch (e) { return "en"; } }
   function slugOf(v) {
-    var s = v.getAttribute("src") || v.getAttribute("data-stream") || "";
-    var m = s.match(/([^\/]+)\.(?:mp4|m3u8)$/);
+    var m = (v.getAttribute("src") || "").match(/([^\/]+)\.mp4$/);
     return m && SLUGS.indexOf(m[1]) > -1 ? m[1] : null;
   }
-
-  var LABELS = { en: "English", es: "Español", original: "Original" };
-
-  function setup(card) {
-    var v = card.querySelector("video");
-    if (!v || card.dataset.v4) return;
-    var slug = slugOf(v);
-    if (!slug) return;
-    card.dataset.v4 = "1";
-
-    var stage = document.createElement("div");
-    stage.className = "v4-stage";
-    v.before(stage);
-    stage.appendChild(v);
-
-    var n = document.createElement("video");
-    n.controls = true; n.setAttribute("playsinline", ""); n.preload = "none";
-    n.className = v.className;
-    if (v.getAttribute("width")) { n.setAttribute("width", v.getAttribute("width")); n.setAttribute("height", v.getAttribute("height")); }
-    n.setAttribute("aria-label", v.getAttribute("aria-label") || slug);
-    n.dataset.v4 = slug;
-    stage.appendChild(n);
-
-    var bar = document.createElement("div");
-    bar.className = "v4-lang"; bar.setAttribute("role", "group");
-    bar.setAttribute("aria-label", "Narration / Narración");
-    var status = document.createElement("span");
-    status.className = "v4-status"; status.setAttribute("role", "status"); status.setAttribute("aria-live", "polite");
-    var buttons = {};
-    ["en", "es", "original"].forEach(function (mode) {
-      var b = document.createElement("button");
-      b.type = "button"; b.textContent = LABELS[mode]; b.dataset.mode = mode;
-      if (mode !== "original") b.lang = mode;
-      b.addEventListener("click", function () { card.dataset.v4Manual = "1"; apply(mode); });
-      buttons[mode] = b; bar.appendChild(b);
-    });
-    bar.appendChild(status);
-    stage.appendChild(bar);
-
-    var mode = null;
-    function active() { return mode === "original" ? v : n; }
-    function showingCaptions(el) {
-      for (var i = 0; i < el.textTracks.length; i++) if (el.textTracks[i].mode === "showing") return true;
-      return false;
-    }
-    function apply(next, initial) {
-      if (next === mode) return;
-      var from = active(), wasPlaying = !initial && !from.paused && !from.ended;
-      var ratio = !initial && from.duration > 0 && isFinite(from.duration) ? from.currentTime / from.duration : 0;
-      var cc = !initial && showingCaptions(from);
-      if (!initial) from.pause();
-      mode = next;
-      Object.keys(buttons).forEach(function (k) {
-        buttons[k].setAttribute("aria-pressed", String(k === mode));
-        buttons[k].className = "btn" + (k === mode ? "" : " quiet");
-      });
-      var to = active();
-      v.style.display = mode === "original" ? "" : "none";
-      n.style.display = mode === "original" ? "none" : "";
-      if (mode !== "original") {
-        var src = BASE + slug + "-" + mode + ".mp4";
-        if (n.getAttribute("data-mode") !== mode) {
-          n.setAttribute("data-mode", mode);
-          n.poster = v.poster || v.getAttribute("data-poster") || "";
-          n.setAttribute("lang", mode);
-          while (n.firstChild) n.removeChild(n.firstChild);
-          var t = document.createElement("track");
-          t.kind = "captions"; t.srclang = mode;
-          t.label = mode === "es" ? "Español" : "English";
-          t.src = BASE + slug + "-" + mode + ".vtt";
-          n.appendChild(t);
-          n.preload = initial ? "none" : "metadata";
-          n.src = src;
-        }
-      }
-      status.textContent = "";
-      if (!initial) {
-        var resume = function () {
-          if (to.duration > 0 && isFinite(to.duration) && ratio > 0) { try { to.currentTime = ratio * to.duration; } catch (e) {} }
-          if (cc && to.textTracks.length) to.textTracks[0].mode = "showing";
-          if (wasPlaying) { var p = to.play(); if (p && p.catch) p.catch(function () { status.textContent = "Press play to continue."; }); }
-        };
-        if (to.readyState >= 1) resume(); else { to.addEventListener("loadedmetadata", resume, { once: true }); if (to.preload === "none") to.load(); }
-      }
-    }
-    card._v4Apply = apply;
-    apply(defaultMode(), true);
+  function showingCaptions(v) {
+    for (var i = 0; i < v.textTracks.length; i++) if (v.textTracks[i].mode === "showing") return true;
+    return false;
   }
 
-  function scan() { grid.querySelectorAll(".film-card").forEach(setup); }
+  /* point one player at a language, keeping the viewer's place if they had started watching */
+  function show(p, lang, status) {
+    if (p.lang === lang) return;
+    var v = p.video, first = !p.lang;
+    var ratio = !first && v.duration > 0 && isFinite(v.duration) ? v.currentTime / v.duration : 0;
+    var playing = !first && !v.paused && !v.ended, captions = !first && showingCaptions(v);
+    p.lang = lang;
+    while (v.firstChild) v.removeChild(v.firstChild);
+    var t = document.createElement("track");
+    t.kind = "captions"; t.srclang = lang; t.label = LABELS[lang];
+    t.src = BASE + p.slug + "-" + lang + ".vtt";
+    v.appendChild(t);
+    v.setAttribute("lang", lang);
+    var file = v.closest(".film-card");
+    file = file && file.querySelector("a[download]");
+    if (file) file.setAttribute("href", BASE + p.slug + "-" + lang + ".mp4");
+    v.preload = ratio || playing ? "metadata" : "none";
+    v.src = BASE + p.slug + "-" + lang + ".mp4";
+    if (!ratio && !playing) return;
+    v.addEventListener("loadedmetadata", function () {
+      if (ratio > 0) { try { v.currentTime = ratio * v.duration; } catch (e) {} }
+      if (captions && v.textTracks.length) v.textTracks[0].mode = "showing";
+      if (playing) { var q = v.play(); if (q && q.catch) q.catch(function () { if (status) status.textContent = "Press play to continue."; }); }
+    }, { once: true });
+    v.load();
+  }
+
+  var players = [];
+  function setup(video) {
+    if (video.dataset.v4) return;
+    var slug = slugOf(video);
+    if (!slug) return;
+    video.dataset.v4 = slug;
+    var p = { video: video, slug: slug, lang: null, picked: false };
+    players.push(p);
+
+    var card = video.closest("#films .film-card");
+    if (card) {
+      var stage = document.createElement("div");
+      stage.className = "v4-stage";
+      video.before(stage);
+      stage.appendChild(video);
+
+      var bar = document.createElement("div");
+      bar.className = "v4-lang"; bar.setAttribute("role", "group");
+      bar.setAttribute("aria-label", "Narration / Narración");
+      var status = document.createElement("span");
+      status.className = "v4-status"; status.setAttribute("role", "status"); status.setAttribute("aria-live", "polite");
+      p.buttons = {};
+      p.status = status;
+      ["en", "es"].forEach(function (lang) {
+        var b = document.createElement("button");
+        b.type = "button"; b.textContent = LABELS[lang]; b.lang = lang;
+        b.addEventListener("click", function () { p.picked = true; status.textContent = ""; show(p, lang, status); press(p); });
+        p.buttons[lang] = b; bar.appendChild(b);
+      });
+      bar.appendChild(status);
+      stage.appendChild(bar);
+    }
+    show(p, siteLang());
+    press(p);
+  }
+  function press(p) {
+    if (!p.buttons) return;
+    Object.keys(p.buttons).forEach(function (k) {
+      p.buttons[k].setAttribute("aria-pressed", String(k === p.lang));
+      p.buttons[k].className = "btn" + (k === p.lang ? "" : " quiet");
+    });
+  }
+
+  function scan() { document.querySelectorAll("video").forEach(setup); }
   scan();
-  new MutationObserver(scan).observe(grid, { childList: true });
+  var grid = document.querySelector("#films .film-grid");
+  if (grid) new MutationObserver(scan).observe(grid, { childList: true });
+
+  // one film at a time
+  document.addEventListener("play", function (e) {
+    document.querySelectorAll("video").forEach(function (o) { if (o !== e.target) o.pause(); });
+  }, true);
 
   // Follow the site language when the visitor has not picked a version on that film.
   function follow() {
-    var want = defaultMode();
-    grid.querySelectorAll(".film-card").forEach(function (c) { if (c._v4Apply && !c.dataset.v4Manual) c._v4Apply(want); });
+    var want = siteLang();
+    players.forEach(function (p) { if (!p.picked) { show(p, want, p.status); press(p); } });
   }
   window.addEventListener("storage", function (e) { if (e.key === "familyTreeLang") follow(); });
   window.addEventListener("hashchange", follow);
-
+  // i18n.js runs after this file, so a ?lang= address is only known once the page has loaded.
+  window.addEventListener("load", follow);
 })();
