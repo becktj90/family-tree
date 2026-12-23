@@ -58,17 +58,54 @@ html.archival .lede{ color:var(--soft); }
 .home .intro > *{ grid-column:1; }
 .home .intro h1{ grid-row:auto; align-self:auto; max-width:15ch; }
 .home .intro .actions{ grid-column:1; }
-.plate{ grid-column:1; margin:.4rem 0 0; max-width:19rem; }
-.plate-mat{ padding:.8rem; background:var(--raised); border:1px solid var(--hair-strong); }
-.plate-mat img{ width:100%; aspect-ratio:5/6; object-fit:cover; object-position:50% 8%; }
-.plate figcaption{ margin-top:.75rem; font-size:.95rem; line-height:1.4; color:var(--soft); }
-.plate figcaption b{ display:block; font:600 1.15rem/1.2 var(--display); color:var(--ink); margin-bottom:.15rem; }
-.plate figcaption a{ font-weight:600; }
-.plate .credit{ margin-top:.3rem; font-size:.9rem; }
-@media (min-width:1000px){
-  .home .intro{ grid-template-columns:minmax(0, 1fr) 19rem; }
-  .home .intro > .plate{ grid-column:2; grid-row:1 / span 5; margin:0; justify-self:end; }
+/* Keepsake: a few of the families' photographs laid out on an archival relief map (the 1881 crossing plate). */
+.keepsake{
+  grid-column:1; position:relative; container-type:inline-size; isolation:isolate;
+  width:100%; max-width:30rem; aspect-ratio:1 / 1; margin:.9rem auto 0;
+  border:1px solid var(--hair-strong); border-radius:3px; overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgb(244 236 220 / .6), 0 10px 24px -16px rgb(40 25 10 / .55);
+  background:#d8c9a8;
 }
+.keep-map{ position:absolute; inset:0; z-index:-1; background:#d8c9a8 url(home/map-navy.webp) 88% 38% / cover no-repeat; }
+html.archival .keep-map{ background-image:url(home/map-paper.webp); }
+html.light .keep-map{ background-image:url(home/map-light.webp); }
+.keep-map::after{ content:""; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 50%, rgb(240 226 196 / .34), rgb(240 226 196 / 0) 72%); }
+.kp{
+  position:absolute; display:block; padding:2.4cqw 2.4cqw 5.5cqw; background:#f6efdf; color:#2a211a; text-decoration:none;
+  box-shadow:0 1px 1px rgb(30 20 10 / .35), 0 8px 16px -6px rgb(30 20 10 / .6);
+  transform:rotate(var(--tilt, 0deg)); transition:transform .18s ease, box-shadow .18s ease;
+}
+.kp img{ display:block; width:100%; height:auto; background:#cbbf9f; filter:sepia(.05) contrast(1.02); }
+.kp-cap{ display:none; }
+.kp:hover, .kp:focus-visible{ transform:rotate(0deg) translateY(-3px) scale(1.015); z-index:5; box-shadow:0 2px 2px rgb(30 20 10 / .35), 0 16px 26px -8px rgb(30 20 10 / .65); }
+.kp:focus-visible{ outline:3px solid #ffd08a; outline-offset:3px; }
+/* Narrow keepsake (phones, or big letter sizes): three prints, no printed names (each picture's description names the people). */
+.kp-lf{ left:3%; top:5%; width:64%; --tilt:-1.4deg; z-index:2; }
+.kp-tw{ left:62%; top:10%; width:35%; --tilt:1.8deg; z-index:3; }
+.kp-mc{ left:30%; top:49%; width:34%; --tilt:-1deg; z-index:4; }
+.kp-ed{ display:none; }
+/* Wide enough for the names: four prints, each with its caption. */
+@container (min-width:460px){
+  .kp{ padding-bottom:0; }
+  .kp-cap{ display:block; padding:.4rem .1rem .5rem; font:600 clamp(13px, 3.1cqw, 17px)/1.15 var(--display); color:#2a211a; text-align:center; text-wrap:balance; }
+  .kp:hover .kp-cap, .kp:focus-visible .kp-cap{ text-decoration:underline; text-decoration-color:#8a3a14; text-decoration-thickness:2px; text-underline-offset:.2em; }
+  .kp-lf{ left:2.5%; top:3%; width:58%; }
+  .kp-tw{ left:64%; top:4%; width:32%; }
+  .kp-mc{ left:36%; top:55%; width:30%; --tilt:1.2deg; }
+  .kp-ed{ display:block; left:3.5%; top:54%; width:27%; --tilt:-1.8deg; z-index:3; }
+}
+/* On a phone or tablet the pictures come right after the headline, then the buttons, then the sentence. */
+@media (max-width:999px){
+  .home .intro > .keepsake{ order:1; }
+  .home .intro > .actions{ order:2; }
+  .home .intro > p:not(.actions):not(.eyebrow){ order:3; }
+}
+@media (prefers-reduced-motion:reduce){ .kp{ transition:none; } .kp:hover, .kp:focus-visible{ transform:none; } }
+@media (min-width:1000px){
+  .home .intro{ grid-template-columns:minmax(0, 1fr) minmax(0, min(28rem, 44%)); }
+  .home .intro > .keepsake{ grid-column:2; grid-row:1 / span 5; margin:0; justify-self:end; }
+}
+@media print{ .keep-map{ display:none; } .keepsake{ box-shadow:none; background:none; } }
 html.archival .home .intro{
   background:var(--raised);
   border:1px solid var(--hair-strong);
@@ -79,8 +116,6 @@ html.archival .home .intro{
 html.archival .home .intro::before{ inset:.5rem; width:auto; background:none; border:1px solid var(--hair); border-radius:0; }
 html.archival .home .intro h1{ font-size:clamp(2.3rem, 1.4rem + 3.6vw, 4rem); line-height:1.04; }
 html.archival .home .intro > p:not(.actions):not(.eyebrow){ font-size:1.2rem; line-height:1.55; color:var(--ink); max-width:31rem; }
-html.archival .plate-mat{ box-shadow:0 1px 0 rgb(31 27 22 / .12), 0 10px 22px -12px rgb(60 40 20 / .45); }
-html.archival .plate-mat img{ filter:sepia(.06) contrast(1.02); }
 
 /* ----- Section index: contents-page plates ----- */
 .sections{ counter-reset:plate; }
@@ -151,4 +186,4 @@ html.archival .viewer, html.archival .viewer::backdrop{ background:var(--deep); 
 html.archival .viewer-close{ background:var(--raised); border:1.5px solid var(--ink); border-radius:3px; box-shadow:0 4px 16px rgb(60 40 20 / .2); }
 html.archival .viewer > img{ background:var(--ground); }
 html.archival .knot::before{ background:var(--ground); }
-@media print{ .plate-mat{ box-shadow:none; } }
+
