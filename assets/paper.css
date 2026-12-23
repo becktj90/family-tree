@@ -1,0 +1,154 @@
+/* Archival paper theme (preview). Warm linen ground, ivory plates, espresso ink and one rust accent.
+   Loaded after site.css and explore.css. Default tone is "paper" (html.archival); navy and black-on-white stay as reader choices.
+   Colour pairs used for text (ratios on the ground / plate / panel):
+     ink #1f1b16 ........ 15.2 / 16.4 / 13.7     stone #574e43 .. 7.2 / 7.8 / 6.5
+     rust #8f3b1b ....... 6.6 / 7.2 / 6.0        on rust #fffdf9 . 7.4
+     tree and kin connector lines (--rule #8f806a) are 3.4 / 3.1 against ground / panel. */
+:root{ --ivory:#fcfaf5; --hair:#d8cebe; }
+html.archival{
+  color-scheme:light;
+  --ground:#f6f1e7; --deep:#ede5d5; --raised:#fcfaf5; --rule:#8f806a; --hair:#d8cebe; --hair-strong:#c8bba7;
+  --ink:#1f1b16; --soft:#574e43; --link:#8f3b1b; --focus:#1d4e89;
+  --fill:#8f3b1b; --on-fill:#fffdf9;
+  --german:#a5501a; --britain:#1d7a70; --america:#85691a; --mexico:#a8365a;
+  --heritage-glow:rgb(143 59 27 / .07);
+  --heritage-line:#d8cebe;
+  --heritage-shade:rgb(143 59 27 / .035);
+}
+html.archival body{
+  background-color:var(--ground);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .18 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+html.archival ::selection{ background:#e9c9b4; color:#1f1b16; }
+
+/* ----- Type: Alegreya for display, Atkinson Hyperlegible Next for reading ----- */
+html.archival h1, html.archival h2, html.archival h3{ font-weight:600; letter-spacing:0; }
+html.archival h1{ font-weight:700; letter-spacing:-.012em; }
+html.archival p, html.archival li{ hanging-punctuation:first; }
+.eyebrow{ margin:0 0 .5rem; font:700 .8rem/1.2 "Atkinson Hyperlegible Next", Verdana, sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); max-width:none; }
+html.archival .eyebrow{ color:#6b3a22; }
+
+/* ----- Top bar: a printed running head with a double hairline ----- */
+html.archival .top{ background:var(--deep); box-shadow:0 1px 0 var(--hair-strong), 0 4px 0 -1px var(--deep), 0 4px 0 0 var(--hair); }
+html.archival .wordmark{ font-weight:700; letter-spacing:.005em; }
+html.archival .wordmark img{ filter:brightness(.55) saturate(1.1) contrast(1.1); }
+html.archival .mainnav a{ color:var(--soft); }
+html.archival .mainnav a:hover{ color:var(--ink); background:rgb(143 59 27 / .06); }
+html.archival .mainnav a[aria-current]{ color:var(--ink); background:none; border-bottom-color:var(--link); }
+html.archival .reading-btn{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:4px; color:var(--ink); }
+html.archival .reading-btn:hover{ border-color:var(--link); }
+html.archival .reading{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:4px; box-shadow:0 14px 34px rgb(60 40 20 / .18); }
+html.archival .reading legend{ font:700 .8rem/1.2 "Atkinson Hyperlegible Next", Verdana, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); }
+html.archival .reading input{ accent-color:var(--link); }
+@media (max-width:860px){
+  html.archival .mainnav a{ font-size:14px !important; letter-spacing:-.02em; padding-inline:0; }
+  html.archival .mainnav{ background:var(--deep); border-top:1px solid var(--hair-strong); box-shadow:0 -1px 0 var(--ground), 0 -4px 14px rgb(60 40 20 / .10); }
+  html.archival .mainnav a[aria-current]{ background:none; border-top-color:var(--link); color:var(--ink); }
+}
+
+/* ----- Buttons ----- */
+html.archival .btn{ border-radius:3px; border:1.5px solid var(--fill); box-shadow:0 1px 0 rgb(31 27 22 / .25); }
+html.archival .btn:hover{ filter:none; background:#762f15; border-color:#762f15; }
+html.archival .btn.quiet{ background:transparent; color:var(--ink); border-color:#574e43; box-shadow:none; }
+html.archival .btn.quiet:hover{ background:var(--raised); border-color:var(--ink); }
+html.archival .lede{ color:var(--soft); }
+
+/* ----- Home opening: headline beside a framed archival photograph ----- */
+.home .intro{ display:grid; gap:1.2rem 3rem; align-items:center; align-content:center; }
+.home .intro > *{ grid-column:1; }
+.home .intro h1{ grid-row:auto; align-self:auto; max-width:15ch; }
+.home .intro .actions{ grid-column:1; }
+.plate{ grid-column:1; margin:.4rem 0 0; max-width:19rem; }
+.plate-mat{ padding:.8rem; background:var(--raised); border:1px solid var(--hair-strong); }
+.plate-mat img{ width:100%; aspect-ratio:5/6; object-fit:cover; object-position:50% 8%; }
+.plate figcaption{ margin-top:.75rem; font-size:.95rem; line-height:1.4; color:var(--soft); }
+.plate figcaption b{ display:block; font:600 1.15rem/1.2 var(--display); color:var(--ink); margin-bottom:.15rem; }
+.plate figcaption a{ font-weight:600; }
+.plate .credit{ margin-top:.3rem; font-size:.9rem; }
+@media (min-width:1000px){
+  .home .intro{ grid-template-columns:minmax(0, 1fr) 19rem; }
+  .home .intro > .plate{ grid-column:2; grid-row:1 / span 5; margin:0; justify-self:end; }
+}
+html.archival .home .intro{
+  background:var(--raised);
+  border:1px solid var(--hair-strong);
+  border-radius:2px;
+  box-shadow:0 1px 0 var(--ground), 0 2px 0 var(--hair);
+  padding:clamp(1.4rem, 3.2vw, 2.6rem) clamp(1.4rem, 3.6vw, 3.2rem);
+}
+html.archival .home .intro::before{ inset:.5rem; width:auto; background:none; border:1px solid var(--hair); border-radius:0; }
+html.archival .home .intro h1{ font-size:clamp(2.3rem, 1.4rem + 3.6vw, 4rem); line-height:1.04; }
+html.archival .home .intro > p:not(.actions):not(.eyebrow){ font-size:1.2rem; line-height:1.55; color:var(--ink); max-width:31rem; }
+html.archival .plate-mat{ box-shadow:0 1px 0 rgb(31 27 22 / .12), 0 10px 22px -12px rgb(60 40 20 / .45); }
+html.archival .plate-mat img{ filter:sepia(.06) contrast(1.02); }
+
+/* ----- Section index: contents-page plates ----- */
+.sections{ counter-reset:plate; }
+.sections a{ counter-increment:plate; position:relative; }
+.sections a::before{ content:counter(plate, upper-roman) / ""; font:700 .8rem/1 "Atkinson Hyperlegible Next", Verdana, sans-serif; letter-spacing:.14em; color:var(--soft); margin-bottom:.35rem; }
+html.archival .sections{ gap:0; border-top:2px solid var(--ink); border-bottom:1px solid var(--hair-strong); margin-top:2.2rem; background:var(--raised); }
+html.archival .sections a{ border:0; border-radius:0; border-right:1px solid var(--hair); border-bottom:1px solid var(--hair); padding:1.1rem 1.2rem 1.25rem; background:transparent; transition:background-color .15s ease; }
+html.archival .sections a:hover{ background:var(--deep); border-color:var(--hair); }
+html.archival .sections a:hover b{ text-decoration:underline; text-decoration-color:var(--link); text-decoration-thickness:2px; text-underline-offset:.2em; }
+html.archival .sections b{ font:600 1.4rem/1.15 var(--display); color:var(--ink); }
+html.archival .sections span{ color:var(--soft); font-size:.95rem; line-height:1.4; }
+html.archival .sections a:focus:not(:focus-visible){ outline:none; }
+html.archival .threads-title{ font-weight:600; padding-top:1.2rem; border-top:1px solid var(--hair-strong); }
+
+/* ----- Chapters on the home page ----- */
+html.archival .home-story > h2, html.archival .home-films > h2, html.archival .home-records > h2{ border-bottom:1px solid var(--hair-strong); font-weight:600; }
+html.archival .journey, html.archival .poster, html.archival .slip{ border-radius:2px; background:var(--raised); border:1px solid var(--hair); }
+html.archival .journey img, html.archival .poster img, html.archival .slip-pic{ border-radius:0; }
+html.archival .journey:hover, html.archival .poster:hover, html.archival .slip:hover{ transform:none; border-color:var(--hair-strong); background:var(--deep); }
+html.archival .help{ border-top:1px solid var(--hair-strong); }
+html.archival .tcaption{ border-left:3px solid var(--hair-strong); }
+
+/* ----- Lists, people, families ----- */
+html.archival .letters button{ border-radius:3px; color:var(--link); }
+html.archival .letters button:hover{ background:var(--deep); }
+html.archival .letter{ border-top-color:var(--hair-strong); }
+html.archival .finder input, html.archival .tree-bar input, html.archival .tree-bar select{ background:var(--raised); border-radius:3px; }
+html.archival .finder input{ border:1.5px solid var(--soft); }
+html.archival .field-controls select, html.archival .field-controls input:not([type=checkbox]), html.archival .field-links a, html.archival .field-time summary, html.archival .field-short summary{ background:var(--raised); border-color:var(--hair-strong); border-radius:3px; }
+html.archival .person-head{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:2px; box-shadow:0 1px 0 var(--ground), 0 2px 0 var(--hair); }
+html.archival .person-head h1::after, html.archival .family-head h1::after{ height:3px; border-radius:0; width:5rem; }
+html.archival .kin{ background:rgb(237 229 213 / .55); border:1px solid var(--hair); border-radius:2px; }
+html.archival .pcard{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:3px; box-shadow:none; }
+html.archival a.pcard:hover{ border-color:var(--link); background:#fff; }
+html.archival .pcard.me{ background:var(--ink); color:var(--ground); border-color:var(--ink); }
+html.archival .pcard .role{ font-size:max(.82rem, 14px); }
+html.archival .pcard.me .role{ color:#e0d6c4; }
+html.archival .pcard.me .pdates{ color:#e0d6c4; }
+html.archival .unknown{ border-color:var(--rule); background:transparent; }
+html.archival .note-card{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:2px; box-shadow:none; }
+html.archival .families a{ background:transparent; border-radius:0; }
+html.archival .families a:hover{ background-color:var(--deep); }
+html.archival .filter button{ border:1.5px solid var(--hair-strong); border-radius:3px; background:var(--raised); }
+html.archival .filter button:hover{ border-color:var(--link); }
+html.archival .filter button[aria-pressed="true"]{ background:var(--ink); color:var(--ground); border-color:var(--ink); }
+html.archival .jump button{ border:1px solid var(--hair-strong); background:var(--raised); border-radius:3px; }
+html.archival .jump button:hover{ border-color:var(--link); }
+html.archival .chapters a[aria-current]{ border-color:var(--link); }
+html.archival .pic{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:2px; }
+html.archival .pic img{ border-radius:0; }
+html.archival .pic:hover{ border-color:var(--link); }
+html.archival .vtimeline li{ border-left-color:var(--link); border-bottom-color:var(--hair); }
+html.archival .vtimeline .thumb, html.archival .paper-pic{ border-radius:2px; border-color:var(--hair-strong); }
+html.archival .foot{ background:var(--deep); border-top:1px solid var(--hair-strong); }
+
+/* ----- Tree, maps, lightbox ----- */
+html.archival #treeView{ background:var(--deep); border:1px solid var(--hair-strong); border-radius:2px; }
+html.archival #treeWorld path{ stroke:var(--rule); stroke-width:2; }
+html.archival .tcard{ background:var(--raised); border-color:var(--hair-strong); border-radius:3px; }
+html.archival .tcard.spouse, html.archival .tcard.sib{ background:#f6f1e7; }
+html.archival .tcard.me{ box-shadow:0 0 0 4px rgb(143 59 27 / .2); border-color:var(--link); }
+.tcard .pname{ font-size:14px; line-height:1.15; }
+.tcard .pdates, .tcard .open{ font-size:14px; line-height:1.2; }
+html.archival .tree-tools button{ background:var(--raised); border:1px solid var(--hair-strong); border-radius:3px; color:var(--ink); }
+html.archival .tree-tools button:hover{ border-color:var(--link); }
+html.archival .map-stop{ background:#1f1b16; color:#fcfaf5; border-radius:3px; }
+html.archival .viewer, html.archival .viewer::backdrop{ background:var(--deep); }
+html.archival .viewer-close{ background:var(--raised); border:1.5px solid var(--ink); border-radius:3px; box-shadow:0 4px 16px rgb(60 40 20 / .2); }
+html.archival .viewer > img{ background:var(--ground); }
+html.archival .knot::before{ background:var(--ground); }
+@media print{ .plate-mat{ box-shadow:none; } }
