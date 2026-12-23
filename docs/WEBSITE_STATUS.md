@@ -1,4 +1,4 @@
-# Shared website work status — 2026-12-22
+# Shared website work status — 2026-12-23
 
 This file is a durable GitHub handoff for Claude, Yamila (Muse), Astra (ChatGPT), and any other assistant working on the family website. Check the open pull requests and latest `main` before editing. The existing `AGENTS.md` rules still govern privacy, research, design approval and merging.
 
@@ -133,3 +133,9 @@ At Trevor's request: more on Raul Tovar (photo with Georgina from an Ancestry me
 Helen confirmed the baby in the four-generations print is her son James (Jim). Her name for her grandmother, Maude Helena Givens Brown, is noted on Maude's card.
 
 At Trevor's request: Jose Ramon Duarte's 1984 petition for naturalization, on a copy with private details blacked out. The Ancestry original is not in this repo.
+
+## Work split and Issue #86 (December 22–23, 2026, Sloane)
+
+Sloane handles non-video work; Claude handles video edits (films, film maps, captions). Merged since the split: #83 (AGENTS.md and agent labels), #84 (shaded-relief maps), #85 (history wording and share buttons), #88 (home page family keepsake), plus Claude's #89 and #90.
+
+Issue #86 progress: six newspaper finds added to `index.html` and `research/people.json` (Frank Littlefield, Rachel Corey, Laura Brown, Martin Maxson with Eva and Ruby, Enos Corey, Julian Cochran) and the GEDCOM refreshed. PR #73 (larger tree cards, phone type and menu sizes) is being rebuilt on latest main as a draft for Trevor's review; nothing from it is live until he approves. The Ancestry trial research (`research/NEXT.md` row 12) is waiting on Trevor's Ancestry sign-in before the trial ends on January 5, 2027.
