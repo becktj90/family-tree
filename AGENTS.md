@@ -1,6 +1,6 @@
 # Rules for every agent working on this family tree
 
-Trevor Beck owns this project. Several agents work on it, including Yamila (Muse), Claude and Astra. **This repo is the one main source for all of them.** Read from it, write to it, and don't keep a separate master copy anywhere else. Anything not in the repo doesn't count as saved.
+Trevor Beck owns this project. Several agents work on it, including Sloane (Grok Bot), Yamila (Muse), Claude and Astra (ChatGPT). **This repo is the one main source for all of them.** Read from it, write to it, and don't keep a separate master copy anywhere else. Anything not in the repo doesn't count as saved.
 
 ## Where things live
 
@@ -8,6 +8,7 @@ Trevor Beck owns this project. Several agents work on it, including Yamila (Muse
 - `research/people.json`: every deceased person any agent has found, including those not on the site, with sources and ratings. It must match `index.html` for anyone in both.
 - `research/family-tree.ged`: made by running `node tools/export_gedcom.js`. Never edit it by hand.
 - `research/NEXT.md`: what to look for next and who has it. Check it before you start, so two agents never do the same work.
+- GitHub Issues & PR labels: use `agent:sloane`, `agent:claude`, `agent:astra`, `agent:muse` to claim or hand off tasks, and `needs-trevor` when waiting on Trevor's decision.
 - `research/images/`: record images that belong to the research but not to the site. Only pictures free to publish: no FamilySearch or Ancestry member copies.
 - `research/*.md`: one report per research round, with record numbers, ratings, conflicts and searches that found nothing. Read the newest first.
 
@@ -33,7 +34,7 @@ If you can't tell whether someone is living, treat them as living.
 ## Making changes
 
 1. Pull `main` right before you start. Put your name on the item in `research/NEXT.md`. Check open pull requests so two agents don't edit the same family line.
-2. Work on a new branch: `muse/<topic>`, `claude/<topic>` or `astra/<topic>`.
+2. Work on a new branch: `sloane/<topic>`, `muse/<topic>`, `claude/<topic>` or `astra/<topic>`.
 3. Make small edits. Never replace `index.html` with a saved copy.
 4. Put the site, `people.json`, GEDCOM and report changes in the same pull request.
 5. Check that parent, child and spouse links match in both directions, that the page scripts run, and that no living person's details show. Also run `node tools/check_site.js index.html research/people.json`.

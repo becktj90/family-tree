@@ -657,3 +657,9 @@ html.light{
 @media (min-width:1151px) and (max-width:1300px){ html[lang="es"][data-textsize="2"] .mainnav a, html[lang="es"][data-textsize="3"] .mainnav a{ padding:0 .3rem; } html[lang="es"][data-textsize="2"] .wordmark, html[lang="es"][data-textsize="3"] .wordmark{ font-size:1em; } }
 /* Spanish tab names ("Personas", "Familias") are wider than the English ones; keep seven tabs from touching on a phone. */
 @media (max-width:480px){ html[lang="es"] .mainnav a, html.archival[lang="es"] .mainnav a{ font-size:12.5px !important; letter-spacing:-.03em; } }
+
+/* Share buttons */
+.share{ cursor:pointer; font:inherit; font-weight:700; }
+.share-row{ margin:.8rem 0 0; align-self:start; }
+.footlinks{ display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; align-items:center; }
+@media print{ .share{ display:none !important; } }
