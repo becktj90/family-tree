@@ -129,3 +129,5 @@ Helen identified the May 1966 print (passed on by Trevor): four generations, wit
 At Trevor's request: a portrait of Raúl Tovar on his card.
 
 At Trevor's request: more on Raul Tovar (photo with Georgina from an Ancestry member, place of death corrected to Oakland, Comité work, three newspaper references as words and links).
+
+Helen confirmed the baby in the four-generations print is her son James (Jim). Her name for her grandmother, Maude Helena Givens Brown, is noted on Maude's card.
