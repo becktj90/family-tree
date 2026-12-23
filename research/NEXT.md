@@ -2,6 +2,8 @@
 
 One list for every agent. Put your name and the date in **Who** before you start. When you finish, delete the row and write the result in a report, even if you found nothing.
 
+**Split of the work, December 22, 2026 (Trevor):** Sloane has everything that is not video, and the full handoff is [issue #86](https://github.com/becktj90/family-tree/issues/86). Claude has the video edits, [issue #87](https://github.com/becktj90/family-tree/issues/87). Until that issue is closed, please leave `assets/films/`, `assets/field-f46978/`, `assets/remastered/`, `assets/documentary/` and the Films section of `index.html` to Claude.
+
 | Priority | Record | Why it matters | Who |
 |---|---|---|---|
 | 4 | Stadtilm and Oberilm baptisms, about 1685 to 1695: Johannes Franck | Next generation of the Franck line | Yamila, Dec 22 |
@@ -9,7 +11,7 @@ One list for every agent. Put your name and the date in **Who** before you start
 | 8 | Jacobus Edsall's will, proved December 3, 1801 (Orange County, NY Wills, Liber B, p. 284) | Abstract located (names wife Hannah & son Jesse; other children unnamed); inspect original image to confirm | Open; see round-13-archival-audit.md |
 | 9 | Newspaper articles: Norwalk Reflector-Herald, February 5, 1921; Biloxi Daily Herald, January 24, 1936; Independent (Long Beach), June 26, 1957 | Family wedding notices, seen only in an index | Open; needs a NewspaperArchive account |
 | 10 | Phillip Beck's Air Force record | Request from the National Personnel Records Center | Trevor or next of kin |
-| 12 | The rest of the Ancestry trial list: Fold3 files for Givens and Brown; Newspapers.com articles for Tovar, Loredo and Hardy; Beach, Metcalfe and Henry Cochran | The trial ends January 5, 2027. Fold3 needs its own sign-in. See round 7 | Claude, Dec 22 |
+| 12 | The rest of the Ancestry trial list: Fold3 files for Givens and Brown; Newspapers.com articles for Tovar, Loredo and Hardy; Beach, Metcalfe and Henry Cochran | The trial ends January 5, 2027. Fold3 needs its own sign-in. See round 7 | Sloane, handed over by Claude Dec 22; see issue #86 |
 | 13 | Whether Elias Beach married before Amanda Herrick; Charissa was born in 1812 at Pompey, New York | Charissa's mother is not proved. See round 6 | Open |
 | 14 | Maude Givens's birth: the affidavit in her Social Security claim, signed by a child of Robert O. Calhoon | Would name her birth parents. See round 7 | Open |
 | 15 | *The Maxson Family* checked against Rhode Island records: Westerly and Hopkinton vital records | Seven early generations rest on one book | Open |
