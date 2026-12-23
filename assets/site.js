@@ -701,7 +701,7 @@ function atlasHTML(st){
   return '<figure class="atlas" data-key="' + st.key + '"><div class="atlas-scroll" tabindex="0" role="region" aria-label="Map: ' + esc(st.title) + '. Scroll sideways on a small screen.">' +
     '<div class="atlas-plate"><img class="atlas-img" src="' + src + '" width="2400" height="1350" alt="' + esc(alt) + '" decoding="async">' +
     '<svg class="atlas-svg" viewBox="0 0 1280 720" focusable="false"><g class="atlas-geo" aria-hidden="true">' + geo + "</g>" + legs + pins + "</svg></div></div>" +
-    '<figcaption><b>' + esc(st.title) + "</b> \u00b7 " + cap + ' <a class="atlas-full" href="' + src + '">Full-size map</a></figcaption></figure>' +
+    '<figcaption><b>' + esc(st.title) + '</b> \u00b7 <span class="atlas-cap">' + cap + '</span> <a class="atlas-full" href="' + src + '">Full-size map</a></figcaption></figure>' +
     '<ol class="atlas-stops">' + stops + '</ol><p class="atlas-note" aria-live="polite"></p>';
 }
 function wireAtlas(st){
