@@ -15,8 +15,7 @@
     "@media (min-width:900px){.film-card>.v4-stage{grid-row:1 / 5}}" +
     ".v4-lang{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}" +
     ".v4-lang button{cursor:pointer;font:inherit;min-height:44px;padding:.35rem .9rem}" +
-    ".v4-lang .v4-status{color:var(--soft,inherit);font-size:.9em}" +
-    ".v4-credit{color:var(--soft,inherit);margin-top:1rem}";
+    ".v4-lang .v4-status{color:var(--soft,inherit);font-size:.9em}";
   document.head.appendChild(css);
 
   function savedLang() { try { return localStorage.getItem("familyTreeLang"); } catch (e) { return null; } }
@@ -27,7 +26,7 @@
     return m && SLUGS.indexOf(m[1]) > -1 ? m[1] : null;
   }
 
-  var LABELS = { en: "English · David (Eleven v4)", es: "Español · Elian (Eleven v4)", original: "Original" };
+  var LABELS = { en: "English", es: "Español", original: "Original" };
 
   function setup(card) {
     var v = card.querySelector("video");
@@ -101,7 +100,7 @@
           n.src = src;
         }
       }
-      status.textContent = initial ? "" : (mode === "original" ? "Original edition." : "Eleven v4 narration: " + (mode === "es" ? "Español" : "English") + ".");
+      status.textContent = "";
       if (!initial) {
         var resume = function () {
           if (to.duration > 0 && isFinite(to.duration) && ratio > 0) { try { to.currentTime = ratio * to.duration; } catch (e) {} }
@@ -127,9 +126,4 @@
   window.addEventListener("storage", function (e) { if (e.key === "familyTreeLang") follow(); });
   window.addEventListener("hashchange", follow);
 
-  var credit = document.createElement("p");
-  credit.className = "v4-credit";
-  credit.innerHTML = "Narration in the English and Español cuts is made by a computer: ElevenLabs Eleven v4, voices David and Elian. " +
-    "La narración en español e inglés es sintética (ElevenLabs Eleven v4). The Original editions are unchanged.";
-  grid.after(credit);
 })();
