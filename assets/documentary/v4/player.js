@@ -1,4 +1,4 @@
-/* Films play the narrated cuts in English (ElevenLabs Eleven v4, voice David) or Spanish (voice Elian).
+/* Films play the narrated cuts in English or Spanish.
    The pages name each film by its first MP4; this points every such <video> at the current cut. Film cards on
    the Films page get English / Español buttons. Other players follow the site language. */
 (function () {

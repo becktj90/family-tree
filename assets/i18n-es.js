@@ -46,10 +46,6 @@ var EXACT = {
 "Main":"Principal",
 "Home":"Inicio",
 "Send a photo or a correction":"Enviar una foto o una corrección",
-"Names, dates, and places come from the family's records and the verified family research of December 2026. Where the records disagree, the disagreement is shown on the person's page, not hidden. For living family, only the birth year is shown.":
-  "Los nombres, las fechas y los lugares provienen de los documentos de la familia y de la investigación familiar verificada de diciembre de 2026. Cuando los documentos no coinciden, la discrepancia se muestra en la página de la persona, no se oculta. De los familiares vivos solo se muestra el año de nacimiento.",
-"The oak seal is a new design made for this family site in 2026. It is not an inherited coat of arms or an old family mark.":
-  "El sello del roble es un diseño nuevo, hecho en 2026 para este sitio familiar. No es un escudo heredado ni una antigua marca de la familia.",
 
 /* ---- menus and section names ---- */
 "Tree":"Árbol", "Family tree":"Árbol familiar", "People":"Personas", "Families":"Familias", "Story":"Historia",
@@ -60,8 +56,8 @@ var EXACT = {
 "Zero":"Cero","One":"Una","Two":"Dos","Three":"Tres","Four":"Cuatro","Five":"Cinco","Six":"Seis","Seven":"Siete","Eight":"Ocho","Nine":"Nueve","Ten":"Diez",
 "Eleven":"Once","Twelve":"Doce","Thirteen":"Trece","Fourteen":"Catorce","Fifteen":"Quince","Sixteen":"Dieciséis","Seventeen":"Diecisiete","Eighteen":"Dieciocho","Nineteen":"Diecinueve","Twenty":"Veinte",
 "families, one family tree":"familias, un solo árbol familiar",
-"Follow any thread from where a family's records begin to the family we are today. Tap a name to read its story and meet its people.":
-  "Sigue cualquier hilo desde donde empiezan los documentos de una familia hasta la familia que somos hoy. Toca un apellido para leer su historia y conocer a su gente.",
+"Start with a family name, then open anyone's page for the records and the story.":
+  "Empieza por un apellido y abre la página de cualquier persona para ver los documentos y la historia.",
 "Find a person":"Buscar a una persona",
 "See all":"Ver a todas las", "people":"personas",
 "Drag around the tree and tap anyone":"Recorre el árbol arrastrando y toca a quien quieras",
@@ -143,14 +139,11 @@ var EXACT = {
 "Two generations before the crossing":"Dos generaciones antes de la travesía",
 "How they got to America":"Cómo llegaron a América",
 "Stories from this branch":"Historias de esta rama",
-"An imagined landscape, not a real place or an old picture.":"Un paisaje imaginado, no un lugar real ni una imagen antigua.",
 "People in this family":"Personas de esta familia",
 "Photos of this family":"Fotos de esta familia",
 "Records and historical documents":"Documentos históricos",
 "Tap one to see the whole page and what it says.":"Toca uno para ver la página completa y lo que dice.",
 "Watch":"Ver",
-"Scenes made for this page":"Escenas creadas para esta página",
-"Made for this page":"Hecha para esta página",
 "On this page":"En esta página",
 
 /* ---- a person's page ---- */
@@ -236,31 +229,24 @@ var EXACT = {
 "The Coppersmith":"El calderero",
 "From a carpenter at":"De un carpintero en",
 "in the Palatinate to the":"en el Palatinado hasta el barco",
-"in 1770, then Lancaster County, Kentucky and Kansas. It includes the 1754 baptism that was missing from the earlier film.":
-  "en 1770, y luego el condado de Lancaster, Kentucky y Kansas. Incluye el bautismo de 1754 que faltaba en la película anterior.",
+"in 1770, then Lancaster County, Kentucky and Kansas. It includes the 1754 baptism at Göllheim.":
+  "en 1770, y luego el condado de Lancaster, Kentucky y Kansas. Incluye el bautismo de 1754 en Göllheim.",
 "Gustav and Rosa Boeck":"Gustav y Rosa Boeck",
 "leave Prussia and put down roots in Dennison, Ohio. See Konitz, where Gustav was born, their own signatures from 1879, and the Hamburg list of 1881.":
   "dejan Prusia y echan raíces en Dennison, Ohio. Conoce Konitz, donde nació Gustav, sus propias firmas de 1879 y la lista de Hamburgo de 1881.",
 "From the mountains of":"De las montañas de",
-"at the end of the Baja peninsula, up the long road north - José Ramón's story, told honestly, including what the records don't say.":
-  "en el extremo de la península de Baja California, y por el largo camino hacia el norte: la historia de José Ramón, contada con franqueza, incluso lo que los documentos no dicen.",
-"at the end of the Baja peninsula, up the long road north — José Ramón's story, told honestly, including what the records don't say.":
-  "en el extremo de la península de Baja California, y por el largo camino hacia el norte: la historia de José Ramón, contada con franqueza, incluso lo que los documentos no dicen.",
+"at the end of the Baja peninsula, up the long road north. José Ramón's story, including what the records do not say.":
+  "en el extremo de la península de Baja California, y por el largo camino hacia el norte. La historia de José Ramón, incluso lo que los documentos no dicen.",
 "From the mission town of":"Del pueblo misional de",
 "The family's road on one map: Guadalcázar and Tula in Mexico, Matamoros on the Rio Grande, the farms of":
   "El camino de la familia en un solo mapa: Guadalcázar y Tula en México, Matamoros a orillas del río Bravo, las granjas del",
 "South Texas":"sur de Texas",
 ", then Lamesa and Peoria, Arizona. It also appears on the":", luego Lamesa y Peoria, Arizona. También aparece en la",
 "Tovar branch page":"página de la rama Tovar",
-"Remade in December 2026 to match the finished research. The voice is made by a computer, and the painted scenes are imagined.":
-  "Rehecha en diciembre de 2026 para ajustarse a la investigación terminada. La voz la genera una computadora y las escenas pintadas son imaginadas.",
-"Remastered December 2026 · additional research and score.":"Remasterizada en diciembre de 2026 · investigación adicional y banda sonora.",
-"The remastered stream could not load. Playing the original edition.":"No se pudo cargar la versión remasterizada. Se reproduce la edición original.",
-"Original edition (streaming is unavailable in this browser).":"Edición original (este navegador no admite la transmisión).",
 "Watch the film":"Ver la película",
 "Open page":"Abrir página",
 "Download film":"Descargar la película", "Read his story":"Leer su historia", "Phillip's profile":"Perfil de Phillip", "View map":"Ver mapa",
-"Transcript and sources":"Transcripción y fuentes", "Illustration · Synthetic narration":"Ilustración · Narración sintética",
+"Transcript and sources":"Transcripción y fuentes",
 
 /* ---- maps ---- */
 "Places in the records":"Lugares en los documentos",
@@ -330,6 +316,7 @@ var EXACT = {
 "Century":"Siglo",
 "All years":"Todos los años",
 "See the picture":"Ver la imagen",
+"See the signatures":"Ver las firmas",
 "The Ryersons reach New Netherland from Amsterdam.":"Los Ryerson llegan a Nueva Holanda desde Ámsterdam.",
 "Valentin Franc lands in Philadelphia aboard the Sally, age 16.":"Valentin Franc desembarca en Filadelfia a bordo del Sally, a los 16 años.",
 "Gustav Boeck, born at Konitz in West Prussia on September 17, is baptized on October 2.":"Gustav Boeck, nacido en Konitz, en Prusia Occidental, el 17 de septiembre, es bautizado el 2 de octubre.",
@@ -343,10 +330,8 @@ var EXACT = {
 "Helen Beck is born in Dinuba, California.":"Nace Helen Beck en Dinuba, California.",
 "Phillip Beck serves in the United States Air Force - as the family remembers it; the exact years are not yet known.":"Phillip Beck sirve en la Fuerza Aérea de los Estados Unidos, según lo recuerda la familia; todavía no se conocen los años exactos.",
 "Phillip Beck serves in the United States Air Force — as the family remembers it; the exact years are not yet known.":"Phillip Beck sirve en la Fuerza Aérea de los Estados Unidos, según lo recuerda la familia; todavía no se conocen los años exactos.",
-"Apollo Beck is born - the newest generation of the Beck and Duarte lines.":"Nace Apollo Beck, la generación más nueva de las líneas Beck y Duarte.",
-"Apollo Beck is born — the newest generation of the Beck and Duarte lines.":"Nace Apollo Beck, la generación más nueva de las líneas Beck y Duarte.",
-"Rocco Beck is born - another new leaf on the Beck and Duarte lines.":"Nace Rocco Beck, otra hoja nueva en las líneas Beck y Duarte.",
-"Rocco Beck is born — another new leaf on the Beck and Duarte lines.":"Nace Rocco Beck, otra hoja nueva en las líneas Beck y Duarte.",
+"Apollo Beck is born.":"Nace Apollo Beck.",
+"Rocco Beck is born.":"Nace Rocco Beck.",
 
 /* ---- threads drawing ---- */
 "Each thread is a family. Threads meet where a couple from two families had their first child in the tree. A dotted thread is the time before a family's first dated birth.":

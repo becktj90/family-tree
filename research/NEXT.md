@@ -2,7 +2,7 @@
 
 One list for every agent. Put your name and the date in **Who** before you start. When you finish, delete the row and write the result in a report, even if you found nothing.
 
-**Split of the work, December 22, 2026 (Trevor):** Sloane has everything that is not video, and the full handoff is [issue #86](https://github.com/becktj90/family-tree/issues/86). Claude has the video edits, [issue #87](https://github.com/becktj90/family-tree/issues/87). Until that issue is closed, please leave `assets/films/`, `assets/field-f46978/`, `assets/remastered/`, `assets/documentary/` and the Films section of `index.html` to Claude.
+**Split of the work, December 22, 2026 (Trevor):** Sloane has everything that is not video, and the full handoff is [issue #86](https://github.com/becktj90/family-tree/issues/86). Claude has the video edits, [issue #87](https://github.com/becktj90/family-tree/issues/87). That issue is closed. Sloane, December 23: scrubbing remaining site copy, captions and posters that still talk about how the pages or films were made. The 17 original MP4s stay untouched.
 
 | Priority | Record | Why it matters | Who |
 |---|---|---|---|
