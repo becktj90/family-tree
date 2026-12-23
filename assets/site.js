@@ -451,9 +451,9 @@ pictures.push(...PHOTOS);
 pictures.sort((a, b) => !!a.made - !!b.made);
 $("albumNames").innerHTML = index.filter(e => familyAlbums.some(a => a[0].includes(e.id)))
   .map(e => '<li><a href="#person-'+e.id+'">'+esc(e.name)+'</a></li>').join("");
-function shortCap(p){ return p.cap.replace(/ ?Rendering based on available data — not a photograph\./, "").replace(/An illustrated map drawn for this family page\./, "").replace(/\.$/, "").trim(); }
+function shortCap(p){ return p.cap.replace(/\.$/, "").trim(); }
 function picButton(p){
-  return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + (p.alt.replace(/\.$/, "") === shortCap(p) ? "" : esc(p.alt)) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Made for this page</small>" : "") + "</span></button>";
+  return '<button type="button" class="pic" data-pic="' + pictures.indexOf(p) + '"><img loading="lazy" decoding="async" width="' + p.w + '" height="' + p.h + '" src="' + p.src + '" alt="' + (p.alt.replace(/\.$/, "") === shortCap(p) ? "" : esc(p.alt)) + '"><span>' + esc(shortCap(p)) + (p.made ? "<small>Painting</small>" : "") + "</span></button>";
 }
 var viewer = $("viewer"), showing = [], at = 0, picKind = "all";
 function kindOf(p){ if(picKind === "faces") return !!p.subject && !p.place; if(picKind === "docs") return !!p.doc; return picKind === "all" || (picKind === "made" ? p.made : !p.made && !p.doc); }
@@ -551,8 +551,8 @@ $("homeRecords").innerHTML = papers.slice(0, 3).map(slip).join("");
 
 /* ---------- Films ---------- */
 var films = all("#films .film-card").map(function(c, i){
-  c.id = "film-" + (i + 1);
   var v = c.querySelector("video");
+  c.id = "film-" + (v.getAttribute("src") || "").replace(/^.*\/|\.\w+$/g, "");
   v.addEventListener("play", function(){ all("video").forEach(function(o){ if(o !== v) o.pause(); }); });
   return { id:c.id, video:v, title:c.querySelector("h2").textContent, time:c.querySelector(".film-meta").textContent, poster:v.getAttribute("data-poster") };
 });
@@ -582,9 +582,9 @@ function renderFamily(k){
   d.innerHTML = part("photos", "Photos of this family", grid(photos)) +
     part("records", "Records and historical documents", myPapers.length ? '<p>Tap one to see the whole page and what it says.</p><div class="slips">' + myPapers.map(slip).join("") + "</div>" : "") +
     part("films", "Watch", myFilms.length ? '<div class="posters">' + myFilms.map(posterLink).join("") + "</div>" : "") +
-    part("scenes", "Scenes made for this page", grid(scenes)) +
+    part("scenes", "Paintings of the places", grid(scenes)) +
     '<p class="onward"><a class="btn quiet" href="#branches">All families</a> <a class="btn" href="#family-' + next + '">Next: ' + esc(FAMILIES[next].label) + "</a></p>";
-  var jumps = [["familyStories","Story",true], ["familySide","People",true], ["fam-photos","Photos",photos.length], ["fam-records","Records",myPapers.length], ["fam-films","Films",myFilms.length], ["fam-scenes","Scenes",scenes.length]];
+  var jumps = [["familyStories","Story",true], ["familySide","People",true], ["fam-photos","Photos",photos.length], ["fam-records","Records",myPapers.length], ["fam-films","Films",myFilms.length], ["fam-scenes","Paintings",scenes.length]];
   $("familyTop").querySelector(".family-head").insertAdjacentHTML("afterend", '<nav class="jump" aria-label="On this page">' + jumps.filter(function(j){ return j[2]; }).map(function(j){ return '<button type="button" data-jump="' + j[0] + '">' + j[1] + "</button>"; }).join("") + "</nav>");
   $("family").appendChild(d);
 }
@@ -851,7 +851,8 @@ function route(){
   else if((m = hash.match(/^tree(?:-(\w+))?$/)) && (!m[1] || PEOPLE[m[1]])){ page = "tree"; title = "Family tree"; nav = "tree"; }
   else if((m = hash.match(/^(?:family|branch)-(\w+)$/)) && FAMILIES[m[1]]){ page = "family"; title = FAMILIES[m[1]].label + " family"; nav = "families"; }
   else if(/^record-/.test(hash) && $(hash)) page = "records";
-  else if(/^film-\d+$/.test(hash) && $(hash)) page = "films";
+  else if(/^film-[\w-]+$/.test(hash) && $(hash)) page = "films";
+  else if(/^picture-/.test(hash)) page = "pictures";
   else if($(hash) && $(hash).classList.contains("hist-card")){ inner = $(hash); page = inner.closest(".page").id; }
   var sec = $(page);
   if(!sec || !sec.classList.contains("page") || (page === "person" || page === "family") && !m){ page = "start"; sec = $("start"); }
@@ -876,7 +877,8 @@ function route(){
   if(page === "records") papers.forEach(function(r){ var b = $("record-" + r.id).querySelector(".paper-pic"); if(b && !b.scrollLeft) b.scrollLeft = r.names * b.scrollWidth - 8; });
   if(hash === "find") $("find").focus({ preventScroll:true });
   else if(!first && viaLink){ h1.tabIndex = -1; h1.focus({ preventScroll:true }); }
-  if(viaLink && page === "films" && /^film-\d+$/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }
+  if(/^picture-/.test(hash)){ var shared = pictures.find(function(p){ return p.src.replace(/^.*\/|\.\w+$/g, "") === hash.slice(8); }); if(shared) openViewer(shared, pictures); }
+  if(viaLink && page === "films" && /^film-[\w-]+$/.test(hash)){ var v = $(hash).querySelector("video"), pr = v.play(); if(pr) pr.catch(function(){}); }
   viaLink = false;
 }
 if("scrollRestoration" in history) history.scrollRestoration = "manual";

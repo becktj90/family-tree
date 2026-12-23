@@ -22,6 +22,13 @@ var EXACT = {
 "Dark letters on warm paper":"Letras oscuras sobre papel crema",
 "Light letters on navy":"Letras claras sobre azul marino",
 "Illustration":"Ilustración",
+"Share this film":"Compartir esta película", "Share this record":"Compartir este documento", "Share this page":"Compartir esta página", "Share":"Compartir", "Link copied":"Enlace copiado",
+"Painting":"Pintura", "Paintings":"Pinturas", "Paintings of the places":"Pinturas de los lugares",
+"The Atlantic crossing":"La travesía del Atlántico",
+"Names, dates, and places come from the family's records. Where the records disagree, the person's page says so. For living family, only the birth year is shown.":
+  "Los nombres, las fechas y los lugares provienen de los documentos de la familia. Cuando los documentos no coinciden, la página de la persona lo dice. De los familiares vivos solo se muestra el año de nacimiento.",
+"Phillip Beck serves in the United States Air Force — as the family remembers it.":"Phillip Beck sirve en la Fuerza Aérea de los Estados Unidos, según lo recuerda la familia.",
+"The page image is not copied here.":"La imagen de la página no se copia aquí.",
 "Our family archive":"Nuestro archivo familiar",
 "Studio portrait, probably about 1905 to 1915.":"Retrato de estudio, probablemente de entre 1905 y 1915.",
 "Read Edgar's story":"Leer la historia de Edgar",
@@ -344,7 +351,7 @@ var PAREN = {
   "the book also says 1775/6":"el libro también indica 1775/6"
 };
 var ROLE = { father:"padre", mother:"madre", grandfather:"abuelo", grandmother:"abuela", wife:"esposa", husband:"esposo" };
-var KIND = { Narrated:"narrada", Music:"música", "Animated map":"mapa animado", "Animated illustration":"ilustración animada", "Full HD":"Full HD", "View map":"Ver mapa" };
+var KIND = { Narrated:"narrada", Music:"música", "Animated map":"mapa animado", "Animated illustration":"ilustración animada", Animation:"animación", "Full HD":"Full HD", "View map":"Ver mapa" };
 
 function cap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
 function roman(n){ var r = "", v = [[1000,"M"],[900,"CM"],[500,"D"],[400,"CD"],[100,"C"],[90,"XC"],[50,"L"],[40,"XL"],[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
@@ -424,12 +431,12 @@ var PATTERNS = [
   [/^(\d+) records?( and films)?$/, function(m){ return m[1] + (m[1] === "1" ? " documento" : " documentos") + (m[2] ? " y películas" : ""); }],
   [/^(\d+) of (\d+) records$/, function(m){ return m[1] + " de " + m[2] + " documentos"; }],
   [/^(.+) family$/, function(m){ return isFamilyName(m[1]) ? "Familia " + m[1] : null; }],
-  [/^Shared on FamilySearch by (.+?)\. Cleaned up and enlarged for this page\.$/, function(m){ return "Compartida en FamilySearch por " + m[1] + ". Retocada y ampliada para esta página."; }],
+  [/^Shared on FamilySearch by (.+?)\.$/, function(m){ return "Compartida en FamilySearch por " + m[1] + "."; }],
   [/^(.+?) story$/, function(m){ return isFamilyName(m[1]) ? "Historia de " + m[1] : null; }],
   [/^(.+?) line( \(by marriage\))?$/, function(m){ return isFamilyName(m[1]) ? "Línea " + m[1] + (m[2] ? " (por matrimonio)" : "") : null; }],
   [/^(.+) · Probable link$/, function(m){ return (tr(m[1]) || m[1]) + " · Vínculo probable"; }],
   [/^(\d+:\d\d)(\s*[,·] .+)$/, function(m){
-    var kinds = /Narrated|Music|Animated map|Animated illustration|Full HD|View map/g;
+    var kinds = /Narrated|Music|Animated map|Animated illustration|Animation|Full HD|View map/g;
     if(m[2].replace(kinds, "").replace(/[,·\s]/g, "") !== "") return null;
     return m[1] + m[2].replace(kinds, function(k){ return KIND[k]; }); }],
   [/^(1[5-9]|20)00s$/, function(m){ return "Siglo " + roman(+m[1] + 1); }],
